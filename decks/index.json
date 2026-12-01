@@ -166,6 +166,21 @@
     "ethics/c4-mix-2.json",
     "ethics/c4-mix-3.json",
     "ethics/c4-mix-4.json",
-    "ethics/c4-mix-5.json"
+    "ethics/c4-mix-5.json",
+    "physpharm/short-a.json",
+    "physpharm/short-b-1.json",
+    "physpharm/short-b-2.json",
+    "physpharm/short-c-1.json",
+    "physpharm/short-c-2.json",
+    "physpharm/short-d-1.json",
+    "physpharm/short-d-2.json",
+    "physpharm/short-e.json",
+    "physpharm/ex-2025-1.json",
+    "physpharm/ex-2025-2.json",
+    "physpharm/ex-2024.json",
+    "physpharm/ex-2023.json",
+    "physpharm/ex-2022.json",
+    "physpharm/ex-2021.json",
+    "physpharm/ex-2020.json"
   ]
 }
