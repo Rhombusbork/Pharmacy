@@ -45,7 +45,9 @@ claude
 | `CLAUDE.md` | 퀴즈 재료 폴더가 `~/study_system/materials/<과목>/` | 교재·족보·강의자료를 둘 **자기 폴더 경로**로 바꾸기 |
 | `.github/pages-branch` | 원작자의 시험 브랜치 이름 | GitHub Pages로 배포할 **자기 브랜치 이름**으로 바꾸기 |
 
-Claude Code에게 *"CLAUDE.md의 퀴즈 재료 폴더 경로를 내 환경에 맞게 바꿔 줘"* 라고 하면 알아서 고쳐 줍니다.
+사실 직접 고치지 않아도 됩니다. 저장소를 처음 받은 상태(재료 폴더가 없거나 덱이 거의 없음)를 Claude Code가 알아보고, 문제를 만들기 전에 **재료 폴더 · 학습 기록 폴더 · 작업 브랜치 · push 가능 여부**를 한 번 물어본 뒤 파일을 고쳐 줍니다([`docs/QUIZ_PLANNING_METHOD.md`](docs/QUIZ_PLANNING_METHOD.md) 00장). 답만 해 주면 됩니다.
+
+참고로 이 저장소에 직접 push할 권한은 없으니, 자기 저장소로 fork 하거나 remote를 바꿔서 쓰세요. 권한이 없는 상태에서는 AI가 push하지 않고 커밋만 한 뒤 알려 줍니다.
 
 ---
 
