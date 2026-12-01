@@ -1,0 +1,42 @@
+{
+ "deckId": "orgmech-draw-d",
+ "subject": "유기반응메커니즘",
+ "title": "그리기 · D 13~15주 자리옮김 (스스로 채점)",
+ "questions": [
+  {
+   "id": 1,
+   "type": "selfcheck",
+   "question": "[13주 · 그리기] 종이에 각 단계의 메커니즘(굽은 화살표·중간체)을 모두 그린 뒤 정답을 보세요.\n[[img:orgmech/images/q13-1-problem.webp|문제지]]",
+   "answer": "교수님 풀이:\n[[img:orgmech/images/w13-1-full.webp|13주 교안]]",
+   "explanation": "핵심: NaH로 엔올레이트 → BuI에 SN2(알킬화) → NaOH로 에스터 가수분해 → β-케토산 + Δ → CO₂ 빠짐(엔올) → 케톤 → 과산의 Baeyer–Villiger: 더 치환된 탄소가 O로 이동해 락톤. 이동 경향 H > 3° > 2° > Ph > 1° > CH₃."
+  },
+  {
+   "id": 2,
+   "type": "selfcheck",
+   "question": "[13주 · 그리기] 종이에 각 단계의 메커니즘(굽은 화살표·중간체)을 모두 그린 뒤 정답을 보세요.\n[[img:orgmech/images/q13-2-problem.webp|문제지]]",
+   "answer": "교수님 풀이:\n[[img:orgmech/images/w13-2-full.webp|13주 교안]]",
+   "explanation": "핵심: NH₂OH가 케톤에 첨가·탈수 → 옥심 → 산이 OH를 양성자화(이탈기) → anti 쪽 알킬이 N으로 이동하며 H₂O 이탈 → 니트릴륨 이온 → 물 첨가 → 이미데이트 → 토토머화 → 락탐(아마이드)."
+  },
+  {
+   "id": 3,
+   "type": "selfcheck",
+   "question": "[14주 · 그리기] 종이에 각 단계의 메커니즘(굽은 화살표·중간체)을 모두 그린 뒤 정답을 보세요.\n[[img:orgmech/images/q14-1-problem.webp|문제지]]",
+   "answer": "교수님 풀이:\n[[img:orgmech/images/w14-1-full.webp|14주 교안]]",
+   "explanation": "핵심: OsO₄ [3+2] 고리 첨가(syn) → 오스메이트 에스터 → NaHSO₃로 vicinal diol → TsCl/py로 2차 OH만 토실화 → LiClO₄(루이스산)로 OTs 이탈하며 C–C 이동(피나콜형) → 고리 축소 케톤."
+  },
+  {
+   "id": 4,
+   "type": "selfcheck",
+   "question": "[14주 · 그리기] 종이에 각 단계의 메커니즘(굽은 화살표·중간체)을 모두 그린 뒤 정답을 보세요.\n[[img:orgmech/images/q14-2-problem.webp|문제지]]",
+   "answer": "교수님 풀이:\n[[img:orgmech/images/w14-2-full.webp|14주 교안]]",
+   "explanation": "핵심: Mg(환원제)로 케톤 두 분자 커플링 → 피나콜(다이올) → 산으로 한 OH 이탈(탄소양이온) → 고리 C–C 1,2-이동(고리 확장) → 스피로 케톤 → n-BuLi 첨가 → SOCl₂/py로 Cl화 → β-H 제거(더 치환된 알켄이 주생성물)."
+  },
+  {
+   "id": 5,
+   "type": "selfcheck",
+   "question": "[15주 · 그리기] 종이에 각 단계의 메커니즘(굽은 화살표·중간체)을 모두 그린 뒤 정답을 보세요.\n[[img:orgmech/images/q15-1-problem.webp|문제지]]",
+   "answer": "교수님 풀이:\n[[img:orgmech/images/w15-1-full.webp|15주 교안]]",
+   "explanation": "핵심: CH₃NO₂ + 염기 → 니트로네이트 → 케톤에 첨가(니트로알돌) → H₂/Raney Ni로 NO₂ → NH₂ → HNO₂(NaNO₂ + HCl)에서 생긴 NO⁺가 아민을 니트로소화 → 다이아조늄 → N₂가 빠지며 고리 C–C가 이동 → 한 탄소 큰 고리 케톤."
+  }
+ ]
+}

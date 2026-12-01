@@ -1,0 +1,235 @@
+{
+ "deckId": "orgmech-c2-d-3",
+ "subject": "유기반응메커니즘",
+ "title": "2회전 구별 · D 13~15주 자리옮김 ③",
+ "questions": [
+  {
+   "id": 1,
+   "question": "[14주 · 피나콜 커플링 → 피나콜 자리옮김 → 스피로 케톤 → 알켄] ?에 맞는 중간체를 고르시오. (다른 반응의 비슷한 중간체가 섞여 있음)\n[[img:orgmech/images/w14-2-s8-r2.webp|가린 교안]]",
+   "choices": [
+    "[[img:orgmech/images/w14-2-s8.webp|정답 후보]]",
+    "[[img:orgmech/images/w14-2-s7.webp|후보]]",
+    "[[img:orgmech/images/w15-1-s3.webp|후보]]",
+    "[[img:orgmech/images/w13-1-s7.webp|후보]]"
+   ],
+   "answer": "[[img:orgmech/images/w14-2-s8.webp|정답 후보]]",
+   "explanation": "정답: 주생성물 알켄(Major) — 더 치환된 알켄(Zaitsev).\n원래 교안:\n[[img:orgmech/images/w14-2-full.webp|14주 교안]]\n\n핵심: Mg(환원제)로 케톤 두 분자 커플링 → 피나콜(다이올) → 산으로 한 OH 이탈(탄소양이온) → 고리 C–C 1,2-이동(고리 확장) → 스피로 케톤 → n-BuLi 첨가 → SOCl₂/py로 Cl화 → β-H 제거(더 치환된 알켄이 주생성물)."
+  },
+  {
+   "id": 2,
+   "question": "[14주 · 이름 칸] 헷갈리는 이름 구별 — 다이올 → 케톤으로 바뀌는 이 자리옮김의 이름은?\n[[img:orgmech/images/w14-2-t9-r2.webp|가린 교안]]",
+   "explanation": "정답: pinacol — 1,2-다이올 + 산 → 1,2-이동 → 케톤.\n원래 교안:\n[[img:orgmech/images/w14-2-full.webp|14주 교안]]\n\n핵심: Mg(환원제)로 케톤 두 분자 커플링 → 피나콜(다이올) → 산으로 한 OH 이탈(탄소양이온) → 고리 C–C 1,2-이동(고리 확장) → 스피로 케톤 → n-BuLi 첨가 → SOCl₂/py로 Cl화 → β-H 제거(더 치환된 알켄이 주생성물).",
+   "choices": [
+    "pinacol",
+    "h+ scavenger",
+    "baeyer-villiger",
+    "catalytic hydrogenation"
+   ],
+   "answer": "pinacol"
+  },
+  {
+   "id": 3,
+   "question": "[14주 · 이름 칸] 헷갈리는 이름 구별 — 피리딘의 역할(가려진 글씨)은?\n[[img:orgmech/images/w14-2-t10-r2.webp|가린 교안]]",
+   "explanation": "정답: h+ scavenger — 생긴 HCl을 잡는다.\n원래 교안:\n[[img:orgmech/images/w14-2-full.webp|14주 교안]]\n\n핵심: Mg(환원제)로 케톤 두 분자 커플링 → 피나콜(다이올) → 산으로 한 OH 이탈(탄소양이온) → 고리 C–C 1,2-이동(고리 확장) → 스피로 케톤 → n-BuLi 첨가 → SOCl₂/py로 Cl화 → β-H 제거(더 치환된 알켄이 주생성물).",
+   "choices": [
+    "h+ scavenger",
+    "osmate ester",
+    "bromohydrin",
+    "pinacol"
+   ],
+   "answer": "h+ scavenger"
+  },
+  {
+   "id": 4,
+   "question": "[14주 · 피나콜 커플링 → 피나콜 자리옮김 → 스피로 케톤 → 알켄] 아래 중간체 조각들을 반응이 진행되는 순서대로 바르게 늘어놓은 것은?\n[[img:orgmech/images/w14-2-order-r2.webp|중간체 조각]]",
+   "choices": [
+    "ㄷ → ㄴ → ㄹ → ㄱ",
+    "ㄷ → ㄹ → ㄴ → ㄱ",
+    "ㄷ → ㄴ → ㄱ → ㄹ",
+    "ㄴ → ㄷ → ㄹ → ㄱ"
+   ],
+   "answer": "ㄷ → ㄴ → ㄹ → ㄱ",
+   "explanation": "정답: ㄷ → ㄴ → ㄹ → ㄱ\nㄷ: 스피로 케톤\nㄴ: BuLi 첨가 알콕사이드\nㄹ: 3차 알코올\nㄱ: 클로로설파이트 중간체\n원래 교안:\n[[img:orgmech/images/w14-2-full.webp|14주 교안]]\n\n핵심: Mg(환원제)로 케톤 두 분자 커플링 → 피나콜(다이올) → 산으로 한 OH 이탈(탄소양이온) → 고리 C–C 1,2-이동(고리 확장) → 스피로 케톤 → n-BuLi 첨가 → SOCl₂/py로 Cl화 → β-H 제거(더 치환된 알켄이 주생성물)."
+  },
+  {
+   "id": 5,
+   "question": "[15주 · 니트로알돌 → 환원 → Tiffeneau–Demjanov 고리 확장] ?에 맞는 중간체를 고르시오. (다른 반응의 비슷한 중간체가 섞여 있음)\n[[img:orgmech/images/w15-1-s0-r2.webp|가린 교안]]",
+   "choices": [
+    "[[img:orgmech/images/w15-1-s0.webp|정답 후보]]",
+    "[[img:orgmech/images/w15-1-s1.webp|후보]]",
+    "[[img:orgmech/images/w13-2-s6.webp|후보]]",
+    "[[img:orgmech/images/w13-1-s2.webp|후보]]"
+   ],
+   "answer": "[[img:orgmech/images/w15-1-s0.webp|정답 후보]]",
+   "explanation": "정답: 니트로네이트 음이온 — EtO⁻가 CH₃NO₂의 H를 뗌(pKa 10.2).\n원래 교안:\n[[img:orgmech/images/w15-1-full.webp|15주 교안]]\n\n핵심: CH₃NO₂ + 염기 → 니트로네이트 → 케톤에 첨가(니트로알돌) → H₂/Raney Ni로 NO₂ → NH₂ → HNO₂(NaNO₂ + HCl)에서 생긴 NO⁺가 아민을 니트로소화 → 다이아조늄 → N₂가 빠지며 고리 C–C가 이동 → 한 탄소 큰 고리 케톤."
+  },
+  {
+   "id": 6,
+   "question": "[15주 · 니트로알돌 → 환원 → Tiffeneau–Demjanov 고리 확장] ?에 맞는 중간체를 고르시오. (다른 반응의 비슷한 중간체가 섞여 있음)\n[[img:orgmech/images/w15-1-s1-r2.webp|가린 교안]]",
+   "choices": [
+    "[[img:orgmech/images/w15-1-s1.webp|정답 후보]]",
+    "[[img:orgmech/images/w15-1-s2.webp|후보]]",
+    "[[img:orgmech/images/w14-2-s7.webp|후보]]",
+    "[[img:orgmech/images/w14-2-s6.webp|후보]]"
+   ],
+   "answer": "[[img:orgmech/images/w15-1-s1.webp|정답 후보]]",
+   "explanation": "정답: 니트로알돌 알콕사이드 — 니트로네이트가 C=O를 공격.\n원래 교안:\n[[img:orgmech/images/w15-1-full.webp|15주 교안]]\n\n핵심: CH₃NO₂ + 염기 → 니트로네이트 → 케톤에 첨가(니트로알돌) → H₂/Raney Ni로 NO₂ → NH₂ → HNO₂(NaNO₂ + HCl)에서 생긴 NO⁺가 아민을 니트로소화 → 다이아조늄 → N₂가 빠지며 고리 C–C가 이동 → 한 탄소 큰 고리 케톤."
+  },
+  {
+   "id": 7,
+   "question": "[15주 · 니트로알돌 → 환원 → Tiffeneau–Demjanov 고리 확장] ?에 맞는 중간체를 고르시오. (다른 반응의 비슷한 중간체가 섞여 있음)\n[[img:orgmech/images/w15-1-s2-r2.webp|가린 교안]]",
+   "choices": [
+    "[[img:orgmech/images/w15-1-s2.webp|정답 후보]]",
+    "[[img:orgmech/images/w15-1-s3.webp|후보]]",
+    "[[img:orgmech/images/w13-1-s3.webp|후보]]",
+    "[[img:orgmech/images/w13-1-s6.webp|후보]]"
+   ],
+   "answer": "[[img:orgmech/images/w15-1-s2.webp|정답 후보]]",
+   "explanation": "정답: β-니트로 알코올 — O⁻가 H⁺를 받음.\n원래 교안:\n[[img:orgmech/images/w15-1-full.webp|15주 교안]]\n\n핵심: CH₃NO₂ + 염기 → 니트로네이트 → 케톤에 첨가(니트로알돌) → H₂/Raney Ni로 NO₂ → NH₂ → HNO₂(NaNO₂ + HCl)에서 생긴 NO⁺가 아민을 니트로소화 → 다이아조늄 → N₂가 빠지며 고리 C–C가 이동 → 한 탄소 큰 고리 케톤."
+  },
+  {
+   "id": 8,
+   "question": "[15주 · 니트로알돌 → 환원 → Tiffeneau–Demjanov 고리 확장] ?에 맞는 중간체를 고르시오. (다른 반응의 비슷한 중간체가 섞여 있음)\n[[img:orgmech/images/w15-1-s3-r2.webp|가린 교안]]",
+   "choices": [
+    "[[img:orgmech/images/w15-1-s3.webp|정답 후보]]",
+    "[[img:orgmech/images/w15-1-s4.webp|후보]]",
+    "[[img:orgmech/images/w14-2-s5.webp|후보]]",
+    "[[img:orgmech/images/w14-2-s7.webp|후보]]"
+   ],
+   "answer": "[[img:orgmech/images/w15-1-s3.webp|정답 후보]]",
+   "explanation": "정답: 1-아미노메틸 사이클로헥산올 — NO₂가 NH₂로 환원.\n원래 교안:\n[[img:orgmech/images/w15-1-full.webp|15주 교안]]\n\n핵심: CH₃NO₂ + 염기 → 니트로네이트 → 케톤에 첨가(니트로알돌) → H₂/Raney Ni로 NO₂ → NH₂ → HNO₂(NaNO₂ + HCl)에서 생긴 NO⁺가 아민을 니트로소화 → 다이아조늄 → N₂가 빠지며 고리 C–C가 이동 → 한 탄소 큰 고리 케톤."
+  },
+  {
+   "id": 9,
+   "question": "[15주 · 니트로알돌 → 환원 → Tiffeneau–Demjanov 고리 확장] ?에 맞는 중간체를 고르시오. (다른 반응의 비슷한 중간체가 섞여 있음)\n[[img:orgmech/images/w15-1-s4-r2.webp|가린 교안]]",
+   "choices": [
+    "[[img:orgmech/images/w15-1-s4.webp|정답 후보]]",
+    "[[img:orgmech/images/w15-1-s5.webp|후보]]",
+    "[[img:orgmech/images/w14-2-s3.webp|후보]]",
+    "[[img:orgmech/images/w13-2-s2.webp|후보]]"
+   ],
+   "answer": "[[img:orgmech/images/w15-1-s4.webp|정답 후보]]",
+   "explanation": "정답: 아질산(HO–N=O) — NaNO₂ + HCl.\n원래 교안:\n[[img:orgmech/images/w15-1-full.webp|15주 교안]]\n\n핵심: CH₃NO₂ + 염기 → 니트로네이트 → 케톤에 첨가(니트로알돌) → H₂/Raney Ni로 NO₂ → NH₂ → HNO₂(NaNO₂ + HCl)에서 생긴 NO⁺가 아민을 니트로소화 → 다이아조늄 → N₂가 빠지며 고리 C–C가 이동 → 한 탄소 큰 고리 케톤."
+  },
+  {
+   "id": 10,
+   "question": "[15주 · 니트로알돌 → 환원 → Tiffeneau–Demjanov 고리 확장] ?에 맞는 중간체를 고르시오. (다른 반응의 비슷한 중간체가 섞여 있음)\n[[img:orgmech/images/w15-1-s5-r2.webp|가린 교안]]",
+   "choices": [
+    "[[img:orgmech/images/w15-1-s5.webp|정답 후보]]",
+    "[[img:orgmech/images/w15-1-s6.webp|후보]]",
+    "[[img:orgmech/images/w13-1-s3.webp|후보]]",
+    "[[img:orgmech/images/w14-2-s2.webp|후보]]"
+   ],
+   "answer": "[[img:orgmech/images/w15-1-s5.webp|정답 후보]]",
+   "explanation": "정답: 니트로소늄 이온(NO⁺) — 양성자화 → H₂O 이탈.\n원래 교안:\n[[img:orgmech/images/w15-1-full.webp|15주 교안]]\n\n핵심: CH₃NO₂ + 염기 → 니트로네이트 → 케톤에 첨가(니트로알돌) → H₂/Raney Ni로 NO₂ → NH₂ → HNO₂(NaNO₂ + HCl)에서 생긴 NO⁺가 아민을 니트로소화 → 다이아조늄 → N₂가 빠지며 고리 C–C가 이동 → 한 탄소 큰 고리 케톤."
+  },
+  {
+   "id": 11,
+   "question": "[15주 · 니트로알돌 → 환원 → Tiffeneau–Demjanov 고리 확장] ?에 맞는 중간체를 고르시오. (다른 반응의 비슷한 중간체가 섞여 있음)\n[[img:orgmech/images/w15-1-s6-r2.webp|가린 교안]]",
+   "choices": [
+    "[[img:orgmech/images/w15-1-s6.webp|정답 후보]]",
+    "[[img:orgmech/images/w15-1-s7.webp|후보]]",
+    "[[img:orgmech/images/w13-1-s0.webp|후보]]",
+    "[[img:orgmech/images/w13-1-s5.webp|후보]]"
+   ],
+   "answer": "[[img:orgmech/images/w15-1-s6.webp|정답 후보]]",
+   "explanation": "정답: N-니트로소아민 — NH₂가 NO⁺를 공격.\n원래 교안:\n[[img:orgmech/images/w15-1-full.webp|15주 교안]]\n\n핵심: CH₃NO₂ + 염기 → 니트로네이트 → 케톤에 첨가(니트로알돌) → H₂/Raney Ni로 NO₂ → NH₂ → HNO₂(NaNO₂ + HCl)에서 생긴 NO⁺가 아민을 니트로소화 → 다이아조늄 → N₂가 빠지며 고리 C–C가 이동 → 한 탄소 큰 고리 케톤."
+  },
+  {
+   "id": 12,
+   "question": "[15주 · 니트로알돌 → 환원 → Tiffeneau–Demjanov 고리 확장] ?에 맞는 중간체를 고르시오. (다른 반응의 비슷한 중간체가 섞여 있음)\n[[img:orgmech/images/w15-1-s7-r2.webp|가린 교안]]",
+   "choices": [
+    "[[img:orgmech/images/w15-1-s7.webp|정답 후보]]",
+    "[[img:orgmech/images/w15-1-s8.webp|후보]]",
+    "[[img:orgmech/images/w13-2-s2.webp|후보]]",
+    "[[img:orgmech/images/w14-2-s0.webp|후보]]"
+   ],
+   "answer": "[[img:orgmech/images/w15-1-s7.webp|정답 후보]]",
+   "explanation": "정답: 다이아조 수산화물 — 양성자 이동.\n원래 교안:\n[[img:orgmech/images/w15-1-full.webp|15주 교안]]\n\n핵심: CH₃NO₂ + 염기 → 니트로네이트 → 케톤에 첨가(니트로알돌) → H₂/Raney Ni로 NO₂ → NH₂ → HNO₂(NaNO₂ + HCl)에서 생긴 NO⁺가 아민을 니트로소화 → 다이아조늄 → N₂가 빠지며 고리 C–C가 이동 → 한 탄소 큰 고리 케톤."
+  },
+  {
+   "id": 13,
+   "question": "[15주 · 니트로알돌 → 환원 → Tiffeneau–Demjanov 고리 확장] ?에 맞는 중간체를 고르시오. (다른 반응의 비슷한 중간체가 섞여 있음)\n[[img:orgmech/images/w15-1-s8-r2.webp|가린 교안]]",
+   "choices": [
+    "[[img:orgmech/images/w15-1-s8.webp|정답 후보]]",
+    "[[img:orgmech/images/w15-1-s9.webp|후보]]",
+    "[[img:orgmech/images/w14-1-s1.webp|후보]]",
+    "[[img:orgmech/images/w13-2-s6.webp|후보]]"
+   ],
+   "answer": "[[img:orgmech/images/w15-1-s8.webp|정답 후보]]",
+   "explanation": "정답: 다이아조늄(–N₂⁺)과 1,2-이동 — N₂가 떠나며 고리 C–C가 이동.\n원래 교안:\n[[img:orgmech/images/w15-1-full.webp|15주 교안]]\n\n핵심: CH₃NO₂ + 염기 → 니트로네이트 → 케톤에 첨가(니트로알돌) → H₂/Raney Ni로 NO₂ → NH₂ → HNO₂(NaNO₂ + HCl)에서 생긴 NO⁺가 아민을 니트로소화 → 다이아조늄 → N₂가 빠지며 고리 C–C가 이동 → 한 탄소 큰 고리 케톤."
+  },
+  {
+   "id": 14,
+   "question": "[15주 · 니트로알돌 → 환원 → Tiffeneau–Demjanov 고리 확장] ?에 맞는 중간체를 고르시오. (다른 반응의 비슷한 중간체가 섞여 있음)\n[[img:orgmech/images/w15-1-s9-r2.webp|가린 교안]]",
+   "choices": [
+    "[[img:orgmech/images/w15-1-s9.webp|정답 후보]]",
+    "[[img:orgmech/images/w15-1-s8.webp|후보]]",
+    "[[img:orgmech/images/w14-1-s3.webp|후보]]",
+    "[[img:orgmech/images/w13-2-s1.webp|후보]]"
+   ],
+   "answer": "[[img:orgmech/images/w15-1-s9.webp|정답 후보]]",
+   "explanation": "정답: 생성물 사이클로헵탄온 — 고리가 한 탄소 커짐.\n원래 교안:\n[[img:orgmech/images/w15-1-full.webp|15주 교안]]\n\n핵심: CH₃NO₂ + 염기 → 니트로네이트 → 케톤에 첨가(니트로알돌) → H₂/Raney Ni로 NO₂ → NH₂ → HNO₂(NaNO₂ + HCl)에서 생긴 NO⁺가 아민을 니트로소화 → 다이아조늄 → N₂가 빠지며 고리 C–C가 이동 → 한 탄소 큰 고리 케톤."
+  },
+  {
+   "id": 15,
+   "question": "[15주 · 이름 칸] 헷갈리는 이름 구별 — 노란 동그라미의 N≡O⁺(가려진 이름)는?\n[[img:orgmech/images/w15-1-t10-r2.webp|가린 교안]]",
+   "explanation": "정답: nitrosonium — 아민을 니트로소화하는 친전자체.\n원래 교안:\n[[img:orgmech/images/w15-1-full.webp|15주 교안]]\n\n핵심: CH₃NO₂ + 염기 → 니트로네이트 → 케톤에 첨가(니트로알돌) → H₂/Raney Ni로 NO₂ → NH₂ → HNO₂(NaNO₂ + HCl)에서 생긴 NO⁺가 아민을 니트로소화 → 다이아조늄 → N₂가 빠지며 고리 C–C가 이동 → 한 탄소 큰 고리 케톤.",
+   "choices": [
+    "nitrosonium",
+    "acetal",
+    "EDG",
+    "reimer-tiemann"
+   ],
+   "answer": "nitrosonium"
+  },
+  {
+   "id": 16,
+   "question": "[15주 · 이름 칸] 헷갈리는 이름 구별 — NaNO₂ + HCl로 만드는 산(가려진 이름)은?\n[[img:orgmech/images/w15-1-t11-r2.webp|가린 교안]]",
+   "explanation": "정답: nitrous acid — pKa ≈ 3.15.\n원래 교안:\n[[img:orgmech/images/w15-1-full.webp|15주 교안]]\n\n핵심: CH₃NO₂ + 염기 → 니트로네이트 → 케톤에 첨가(니트로알돌) → H₂/Raney Ni로 NO₂ → NH₂ → HNO₂(NaNO₂ + HCl)에서 생긴 NO⁺가 아민을 니트로소화 → 다이아조늄 → N₂가 빠지며 고리 C–C가 이동 → 한 탄소 큰 고리 케톤.",
+   "choices": [
+    "nitrous acid",
+    "nitrosonium",
+    "nitrilium",
+    "alkyl shift"
+   ],
+   "answer": "nitrous acid"
+  },
+  {
+   "id": 17,
+   "question": "[15주 · 이름 칸] 헷갈리는 이름 구별 — H₂ + Raney Ni로 NO₂를 NH₂로 바꾸는 방법(가려진 글씨)은?\n[[img:orgmech/images/w15-1-t12-r2.webp|가린 교안]]",
+   "explanation": "정답: catalytic hydrogenation — 금속 표면에서 H₂가 첨가.\n원래 교안:\n[[img:orgmech/images/w15-1-full.webp|15주 교안]]\n\n핵심: CH₃NO₂ + 염기 → 니트로네이트 → 케톤에 첨가(니트로알돌) → H₂/Raney Ni로 NO₂ → NH₂ → HNO₂(NaNO₂ + HCl)에서 생긴 NO⁺가 아민을 니트로소화 → 다이아조늄 → N₂가 빠지며 고리 C–C가 이동 → 한 탄소 큰 고리 케톤.",
+   "choices": [
+    "catalytic hydrogenation",
+    "nitrilium",
+    "enol",
+    "nitrosonium"
+   ],
+   "answer": "catalytic hydrogenation"
+  },
+  {
+   "id": 18,
+   "question": "[15주 · 이름 칸] 헷갈리는 이름 구별 — 1-아미노메틸 사이클로알칸올 + HNO₂ → 고리 확장 케톤, 이 반응의 이름은?\n[[img:orgmech/images/w15-1-t13-r2.webp|가린 교안]]",
+   "explanation": "정답: tiffeneau-demjanov — 다이아조늄 이탈 + 1,2-이동으로 고리 확장.\n원래 교안:\n[[img:orgmech/images/w15-1-full.webp|15주 교안]]\n\n핵심: CH₃NO₂ + 염기 → 니트로네이트 → 케톤에 첨가(니트로알돌) → H₂/Raney Ni로 NO₂ → NH₂ → HNO₂(NaNO₂ + HCl)에서 생긴 NO⁺가 아민을 니트로소화 → 다이아조늄 → N₂가 빠지며 고리 C–C가 이동 → 한 탄소 큰 고리 케톤.",
+   "choices": [
+    "tiffeneau-demjanov",
+    "nitrilium",
+    "EAS",
+    "EDG"
+   ],
+   "answer": "tiffeneau-demjanov"
+  },
+  {
+   "id": 19,
+   "question": "[15주 · 니트로알돌 → 환원 → Tiffeneau–Demjanov 고리 확장] 아래 중간체 조각들을 반응이 진행되는 순서대로 바르게 늘어놓은 것은?\n[[img:orgmech/images/w15-1-order-r2.webp|중간체 조각]]",
+   "choices": [
+    "ㄷ → ㄴ → ㄱ → ㄹ",
+    "ㄷ → ㄴ → ㄹ → ㄱ",
+    "ㄷ → ㄱ → ㄴ → ㄹ",
+    "ㄴ → ㄷ → ㄱ → ㄹ"
+   ],
+   "answer": "ㄷ → ㄴ → ㄱ → ㄹ",
+   "explanation": "정답: ㄷ → ㄴ → ㄱ → ㄹ\nㄷ: N-니트로소아민\nㄴ: 다이아조 수산화물\nㄱ: 다이아조늄(–N₂⁺)과 1,2-이동\nㄹ: 생성물 사이클로헵탄온\n원래 교안:\n[[img:orgmech/images/w15-1-full.webp|15주 교안]]\n\n핵심: CH₃NO₂ + 염기 → 니트로네이트 → 케톤에 첨가(니트로알돌) → H₂/Raney Ni로 NO₂ → NH₂ → HNO₂(NaNO₂ + HCl)에서 생긴 NO⁺가 아민을 니트로소화 → 다이아조늄 → N₂가 빠지며 고리 C–C가 이동 → 한 탄소 큰 고리 케톤."
+  }
+ ]
+}

@@ -1,0 +1,49 @@
+{
+ "deckId": "orgmech-draw-b",
+ "subject": "유기반응메커니즘",
+ "title": "그리기 · B 7~9주 카보닐·엔올레이트 (스스로 채점)",
+ "questions": [
+  {
+   "id": 1,
+   "type": "selfcheck",
+   "question": "[7주 · 그리기] 종이에 각 단계의 메커니즘(굽은 화살표·중간체)을 모두 그린 뒤 정답을 보세요.\n[[img:orgmech/images/q07-1-problem.webp|문제지]]",
+   "answer": "교수님 풀이:\n[[img:orgmech/images/w07-1-full.webp|7주 교안]]",
+   "explanation": "핵심: CN⁻가 알데하이드에 첨가 → 사이아노히드린의 C–H가 산성 → 탄소 음이온(극성 반전)이 두 번째 알데하이드 공격 → CN⁻가 떠나며 벤조인 → LiAlH₄로 다이올."
+  },
+  {
+   "id": 2,
+   "type": "selfcheck",
+   "question": "[7주 · 그리기] 종이에 각 단계의 메커니즘(굽은 화살표·중간체)을 모두 그린 뒤 정답을 보세요.\n[[img:orgmech/images/q07-2-problem.webp|문제지]]",
+   "answer": "교수님 풀이:\n[[img:orgmech/images/w07-2-full.webp|7주 교안]]",
+   "explanation": "핵심: 에스터 + Grignard 2당량: 첫 번째로 케톤이 되고(OEt 이탈) 두 번째로 3차 알콕사이드 → 산으로 아세탈 탈보호(케톤 복원) → 3차 알코올 탈수로 짝지은 엔온."
+  },
+  {
+   "id": 3,
+   "type": "selfcheck",
+   "question": "[8주 · 그리기] 종이에 각 단계의 메커니즘(굽은 화살표·중간체)을 모두 그린 뒤 정답을 보세요.\n[[img:orgmech/images/q08-1-problem.webp|문제지]]",
+   "answer": "교수님 풀이:\n[[img:orgmech/images/w08-1-full.webp|8주 교안]]",
+   "explanation": "핵심: NaHSO₃ 부가물 → CN⁻ 첨가로 사이아노히드린 → 산에서 니트릴 가수분해: 니트릴(양성자화) → 이미드산 → 아마이드 → 카복실산(NH₄⁺ 이탈)."
+  },
+  {
+   "id": 4,
+   "type": "selfcheck",
+   "question": "[8주 · 그리기] 종이에 각 단계의 메커니즘(굽은 화살표·중간체)을 모두 그린 뒤 정답을 보세요.\n[[img:orgmech/images/q08-2-problem.webp|문제지]]",
+   "answer": "교수님 풀이:\n[[img:orgmech/images/w08-2-full.webp|8주 교안]]",
+   "explanation": "핵심: α-H가 없는 알데하이드 + 진한 OH⁻: OH⁻ 첨가 → 사면체 음이온이 H⁻를 이웃 C=O로 넘김(하이드라이드 이동) → 한쪽은 산화(카복실산), 한쪽은 환원(알코올)."
+  },
+  {
+   "id": 5,
+   "type": "selfcheck",
+   "question": "[9주 · 그리기] 종이에 각 단계의 메커니즘(굽은 화살표·중간체)을 모두 그린 뒤 정답을 보세요.\n[[img:orgmech/images/q09-1-problem.webp|문제지]]",
+   "answer": "교수님 풀이:\n[[img:orgmech/images/w09-1-full.webp|9주 교안]]",
+   "explanation": "핵심: HOO⁻가 엔온에 1,4-첨가(Michael) → 엔올레이트가 O–O를 공격해 에폭시 케톤 → TsNHNH₂로 하이드라존 → 염기로 에폭사이드가 열리며 단편화(N₂·Ts⁻ 이탈) → 알킨 + 케톤."
+  },
+  {
+   "id": 6,
+   "type": "selfcheck",
+   "question": "[9주 · 그리기] 종이에 각 단계의 메커니즘(굽은 화살표·중간체)을 모두 그린 뒤 정답을 보세요.\n[[img:orgmech/images/q09-2-problem.webp|문제지]]",
+   "answer": "교수님 풀이:\n[[img:orgmech/images/w09-2-full.webp|9주 교안]]",
+   "explanation": "핵심: KOtBu(부피 큰 강염기)로 석시네이트 엔올레이트 → 벤조페논 첨가 → 알콕사이드가 먼 쪽 에스터를 공격해 5원 락톤(Favored) → 염기로 락톤이 열리며 알켄 + 카복실산(반에스터)."
+  }
+ ]
+}

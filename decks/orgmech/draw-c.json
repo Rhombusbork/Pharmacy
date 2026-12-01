@@ -1,0 +1,35 @@
+{
+ "deckId": "orgmech-draw-c",
+ "subject": "유기반응메커니즘",
+ "title": "그리기 · C 10~12주 방향족·엔아민 (스스로 채점)",
+ "questions": [
+  {
+   "id": 1,
+   "type": "selfcheck",
+   "question": "[10주 · 그리기] 종이에 각 단계의 메커니즘(굽은 화살표·중간체)을 모두 그린 뒤 정답을 보세요.\n[[img:orgmech/images/q10-1-problem.webp|문제지]]",
+   "answer": "교수님 풀이:\n[[img:orgmech/images/w10-1-full.webp|10주 교안]]",
+   "explanation": "핵심: NH₂를 TsCl로 보호(설폰아마이드) → PCl₅로 산염화물 → AlCl₃(루이스산)가 Cl을 떼어 아실륨 이온 → 벤젠이 공격(σ 착물) → H⁺ 이탈로 케톤."
+  },
+  {
+   "id": 2,
+   "type": "selfcheck",
+   "question": "[11주 · 그리기] 종이에 각 단계의 메커니즘(굽은 화살표·중간체)을 모두 그린 뒤 정답을 보세요.\n[[img:orgmech/images/q11-1-problem.webp|문제지]]",
+   "answer": "교수님 풀이:\n[[img:orgmech/images/w11-1-full.webp|11주 교안]]",
+   "explanation": "핵심: 2차 아민 + 케톤 → 카비놀아민 → 이미늄 → 엔아민(중성 친핵체) → Michael 수용체에 1,4-첨가 → 이미늄을 물로 가수분해해 1,5-다이카보닐. 친핵성: 엔올레이트 ≫ 엔아민 > 엔올."
+  },
+  {
+   "id": 3,
+   "type": "selfcheck",
+   "question": "[12주 · 그리기] 종이에 각 단계의 메커니즘(굽은 화살표·중간체)을 모두 그린 뒤 정답을 보세요.\n[[img:orgmech/images/q12-1-problem.webp|문제지]]",
+   "answer": "교수님 풀이:\n[[img:orgmech/images/w12-1-full.webp|12주 교안]]",
+   "explanation": "핵심: 아마이드 O가 POCl₃를 공격(활성화) → 이미노일 중간체/니트릴륨(친전자체) → 전자 많은(EDG: OMe) 고리가 분자 내 EAS → H⁺ 이탈로 다이하이드로아이소퀴놀린."
+  },
+  {
+   "id": 4,
+   "type": "selfcheck",
+   "question": "[12주 · 그리기] 종이에 각 단계의 메커니즘(굽은 화살표·중간체)을 모두 그린 뒤 정답을 보세요.\n[[img:orgmech/images/q12-2-problem.webp|문제지]]",
+   "answer": "교수님 풀이:\n[[img:orgmech/images/w12-2-full.webp|12주 교안]]",
+   "explanation": "핵심: OH⁻가 CHCl₃의 H를 뗌 → CCl₃⁻ → Cl⁻ 이탈로 다이클로로카벤(:CCl₂, 친전자체) → 인돌 3번 탄소가 공격(EAS) → CHCl₂기를 OH⁻가 가수분해 → CHO."
+  }
+ ]
+}

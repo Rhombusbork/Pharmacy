@@ -1,0 +1,216 @@
+{
+ "deckId": "orgmech-c1-c-2",
+ "subject": "유기반응메커니즘",
+ "title": "1회전 각인 · C 10~12주 방향족·엔아민 ②",
+ "questions": [
+  {
+   "id": 1,
+   "question": "[12주 · Bischler–Napieralski 고리화 (POCl₃)] 가려진 칸(?)에 들어갈 구조는?\n[[img:orgmech/images/w12-1-s0-r1.webp|가린 교안]]",
+   "choices": [
+    "[[img:orgmech/images/w12-1-s0.webp|정답 후보]]",
+    "[[img:orgmech/images/w12-1-s1.webp|후보]]",
+    "[[img:orgmech/images/w12-1-s2.webp|후보]]",
+    "[[img:orgmech/images/w12-1-s3.webp|후보]]"
+   ],
+   "answer": "[[img:orgmech/images/w12-1-s0.webp|정답 후보]]",
+   "explanation": "정답: O–P 활성화 아마이드(이미노일 포스페이트) — 아마이드 O가 P를 공격, Cl⁻ 이탈.\n원래 교안:\n[[img:orgmech/images/w12-1-full.webp|12주 교안]]\n\n핵심: 아마이드 O가 POCl₃를 공격(활성화) → 이미노일 중간체/니트릴륨(친전자체) → 전자 많은(EDG: OMe) 고리가 분자 내 EAS → H⁺ 이탈로 다이하이드로아이소퀴놀린."
+  },
+  {
+   "id": 2,
+   "question": "[12주 · Bischler–Napieralski 고리화 (POCl₃)] 가려진 칸(?)에 들어갈 구조는?\n[[img:orgmech/images/w12-1-s1-r1.webp|가린 교안]]",
+   "choices": [
+    "[[img:orgmech/images/w12-1-s1.webp|정답 후보]]",
+    "[[img:orgmech/images/w12-1-s2.webp|후보]]",
+    "[[img:orgmech/images/w12-1-s0.webp|후보]]",
+    "[[img:orgmech/images/w12-1-s3.webp|후보]]"
+   ],
+   "answer": "[[img:orgmech/images/w12-1-s1.webp|정답 후보]]",
+   "explanation": "정답: 고리화 직전 친전자체 — C=N⁺가 친전자체가 됨.\n원래 교안:\n[[img:orgmech/images/w12-1-full.webp|12주 교안]]\n\n핵심: 아마이드 O가 POCl₃를 공격(활성화) → 이미노일 중간체/니트릴륨(친전자체) → 전자 많은(EDG: OMe) 고리가 분자 내 EAS → H⁺ 이탈로 다이하이드로아이소퀴놀린."
+  },
+  {
+   "id": 3,
+   "question": "[12주 · Bischler–Napieralski 고리화 (POCl₃)] 가려진 칸(?)에 들어갈 구조는?\n[[img:orgmech/images/w12-1-s2-r1.webp|가린 교안]]",
+   "choices": [
+    "[[img:orgmech/images/w12-1-s2.webp|정답 후보]]",
+    "[[img:orgmech/images/w12-1-s3.webp|후보]]",
+    "[[img:orgmech/images/w12-1-s1.webp|후보]]",
+    "[[img:orgmech/images/w12-1-s0.webp|후보]]"
+   ],
+   "answer": "[[img:orgmech/images/w12-1-s2.webp|정답 후보]]",
+   "explanation": "정답: σ 착물(고리화 후) — OMe 쪽 고리가 C=N⁺를 공격(EAS).\n원래 교안:\n[[img:orgmech/images/w12-1-full.webp|12주 교안]]\n\n핵심: 아마이드 O가 POCl₃를 공격(활성화) → 이미노일 중간체/니트릴륨(친전자체) → 전자 많은(EDG: OMe) 고리가 분자 내 EAS → H⁺ 이탈로 다이하이드로아이소퀴놀린."
+  },
+  {
+   "id": 4,
+   "question": "[12주 · Bischler–Napieralski 고리화 (POCl₃)] 가려진 칸(?)에 들어갈 구조는?\n[[img:orgmech/images/w12-1-s3-r1.webp|가린 교안]]",
+   "choices": [
+    "[[img:orgmech/images/w12-1-s3.webp|정답 후보]]",
+    "[[img:orgmech/images/w12-1-s2.webp|후보]]",
+    "[[img:orgmech/images/w12-1-s1.webp|후보]]",
+    "[[img:orgmech/images/w12-1-s0.webp|후보]]"
+   ],
+   "answer": "[[img:orgmech/images/w12-1-s3.webp|정답 후보]]",
+   "explanation": "정답: 생성물 다이하이드로아이소퀴놀린 — H⁺가 빠져 방향족성 회복.\n원래 교안:\n[[img:orgmech/images/w12-1-full.webp|12주 교안]]\n\n핵심: 아마이드 O가 POCl₃를 공격(활성화) → 이미노일 중간체/니트릴륨(친전자체) → 전자 많은(EDG: OMe) 고리가 분자 내 EAS → H⁺ 이탈로 다이하이드로아이소퀴놀린."
+  },
+  {
+   "id": 5,
+   "question": "[12주 · 이름 칸] 고리가 친전자체를 공격하는 단계의 종류(가려진 약어)는?\n[[img:orgmech/images/w12-1-t4-r1.webp|가린 교안]]",
+   "explanation": "정답: EAS — 방향족 고리가 친핵체, 친전자체가 H를 대신.\n원래 교안:\n[[img:orgmech/images/w12-1-full.webp|12주 교안]]\n\n핵심: 아마이드 O가 POCl₃를 공격(활성화) → 이미노일 중간체/니트릴륨(친전자체) → 전자 많은(EDG: OMe) 고리가 분자 내 EAS → H⁺ 이탈로 다이하이드로아이소퀴놀린.",
+   "answer": [
+    "EAS",
+    "친전자성 방향족 치환",
+    "친전자성방향족치환",
+    "electrophilic aromatic substitution",
+    "SEAr",
+    "친전자 방향족 치환"
+   ]
+  },
+  {
+   "id": 6,
+   "question": "[12주 · 이름 칸] MeO기를 부르는 말(가려진 약어)은?\n[[img:orgmech/images/w12-1-t5-r1.webp|가린 교안]]",
+   "explanation": "정답: EDG — 고리의 전자를 늘려 EAS를 빠르게.\n원래 교안:\n[[img:orgmech/images/w12-1-full.webp|12주 교안]]\n\n핵심: 아마이드 O가 POCl₃를 공격(활성화) → 이미노일 중간체/니트릴륨(친전자체) → 전자 많은(EDG: OMe) 고리가 분자 내 EAS → H⁺ 이탈로 다이하이드로아이소퀴놀린.",
+   "answer": [
+    "EDG",
+    "전자주는기",
+    "전자 주는 기",
+    "전자공여기",
+    "electron donating group"
+   ]
+  },
+  {
+   "id": 7,
+   "question": "[12주 · 이름 칸] POCl₃ + DMF로 만든 친전자체로 포르밀화하는 비슷한 반응(가려진 이름)은?\n[[img:orgmech/images/w12-1-t6-r1.webp|가린 교안]]",
+   "explanation": "정답: vilsmeier-haack — 같은 POCl₃ 활성화 + EAS.\n원래 교안:\n[[img:orgmech/images/w12-1-full.webp|12주 교안]]\n\n핵심: 아마이드 O가 POCl₃를 공격(활성화) → 이미노일 중간체/니트릴륨(친전자체) → 전자 많은(EDG: OMe) 고리가 분자 내 EAS → H⁺ 이탈로 다이하이드로아이소퀴놀린.",
+   "answer": [
+    "vilsmeier-haack",
+    "vilsmeier haack",
+    "vilsmeier",
+    "빌스마이어-하크",
+    "빌스마이어-학",
+    "빌스마이어"
+   ]
+  },
+  {
+   "id": 8,
+   "question": "[12주 · Reimer–Tiemann 반응 (인돌 + CHCl₃/NaOH)] 가려진 칸(?)에 들어갈 구조는?\n[[img:orgmech/images/w12-2-s0-r1.webp|가린 교안]]",
+   "choices": [
+    "[[img:orgmech/images/w12-2-s0.webp|정답 후보]]",
+    "[[img:orgmech/images/w12-2-s1.webp|후보]]",
+    "[[img:orgmech/images/w12-2-s2.webp|후보]]",
+    "[[img:orgmech/images/w12-2-s3.webp|후보]]"
+   ],
+   "answer": "[[img:orgmech/images/w12-2-s0.webp|정답 후보]]",
+   "explanation": "정답: 트라이클로로메틸 음이온(CCl₃⁻) — OH⁻가 CHCl₃의 H를 뗌.\n원래 교안:\n[[img:orgmech/images/w12-2-full.webp|12주 교안]]\n\n핵심: OH⁻가 CHCl₃의 H를 뗌 → CCl₃⁻ → Cl⁻ 이탈로 다이클로로카벤(:CCl₂, 친전자체) → 인돌 3번 탄소가 공격(EAS) → CHCl₂기를 OH⁻가 가수분해 → CHO."
+  },
+  {
+   "id": 9,
+   "question": "[12주 · Reimer–Tiemann 반응 (인돌 + CHCl₃/NaOH)] 가려진 칸(?)에 들어갈 구조는?\n[[img:orgmech/images/w12-2-s1-r1.webp|가린 교안]]",
+   "choices": [
+    "[[img:orgmech/images/w12-2-s1.webp|정답 후보]]",
+    "[[img:orgmech/images/w12-2-s2.webp|후보]]",
+    "[[img:orgmech/images/w12-2-s0.webp|후보]]",
+    "[[img:orgmech/images/w12-2-s3.webp|후보]]"
+   ],
+   "answer": "[[img:orgmech/images/w12-2-s1.webp|정답 후보]]",
+   "explanation": "정답: 다이클로로카벤(:CCl₂) — Cl⁻가 빠짐(α-제거).\n원래 교안:\n[[img:orgmech/images/w12-2-full.webp|12주 교안]]\n\n핵심: OH⁻가 CHCl₃의 H를 뗌 → CCl₃⁻ → Cl⁻ 이탈로 다이클로로카벤(:CCl₂, 친전자체) → 인돌 3번 탄소가 공격(EAS) → CHCl₂기를 OH⁻가 가수분해 → CHO."
+  },
+  {
+   "id": 10,
+   "question": "[12주 · Reimer–Tiemann 반응 (인돌 + CHCl₃/NaOH)] 가려진 칸(?)에 들어갈 구조는?\n[[img:orgmech/images/w12-2-s2-r1.webp|가린 교안]]",
+   "choices": [
+    "[[img:orgmech/images/w12-2-s2.webp|정답 후보]]",
+    "[[img:orgmech/images/w12-2-s3.webp|후보]]",
+    "[[img:orgmech/images/w12-2-s1.webp|후보]]",
+    "[[img:orgmech/images/w12-2-s4.webp|후보]]"
+   ],
+   "answer": "[[img:orgmech/images/w12-2-s2.webp|정답 후보]]",
+   "explanation": "정답: 카벤이 붙은 인돌륨 중간체 — 인돌 C3가 카벤을 공격.\n원래 교안:\n[[img:orgmech/images/w12-2-full.webp|12주 교안]]\n\n핵심: OH⁻가 CHCl₃의 H를 뗌 → CCl₃⁻ → Cl⁻ 이탈로 다이클로로카벤(:CCl₂, 친전자체) → 인돌 3번 탄소가 공격(EAS) → CHCl₂기를 OH⁻가 가수분해 → CHO."
+  },
+  {
+   "id": 11,
+   "question": "[12주 · Reimer–Tiemann 반응 (인돌 + CHCl₃/NaOH)] 가려진 칸(?)에 들어갈 구조는?\n[[img:orgmech/images/w12-2-s3-r1.webp|가린 교안]]",
+   "choices": [
+    "[[img:orgmech/images/w12-2-s3.webp|정답 후보]]",
+    "[[img:orgmech/images/w12-2-s4.webp|후보]]",
+    "[[img:orgmech/images/w12-2-s2.webp|후보]]",
+    "[[img:orgmech/images/w12-2-s5.webp|후보]]"
+   ],
+   "answer": "[[img:orgmech/images/w12-2-s3.webp|정답 후보]]",
+   "explanation": "정답: 3-다이클로로메틸 인돌 — 양성자 이동으로 방향족성 회복.\n원래 교안:\n[[img:orgmech/images/w12-2-full.webp|12주 교안]]\n\n핵심: OH⁻가 CHCl₃의 H를 뗌 → CCl₃⁻ → Cl⁻ 이탈로 다이클로로카벤(:CCl₂, 친전자체) → 인돌 3번 탄소가 공격(EAS) → CHCl₂기를 OH⁻가 가수분해 → CHO."
+  },
+  {
+   "id": 12,
+   "question": "[12주 · Reimer–Tiemann 반응 (인돌 + CHCl₃/NaOH)] 가려진 칸(?)에 들어갈 구조는?\n[[img:orgmech/images/w12-2-s4-r1.webp|가린 교안]]",
+   "choices": [
+    "[[img:orgmech/images/w12-2-s4.webp|정답 후보]]",
+    "[[img:orgmech/images/w12-2-s5.webp|후보]]",
+    "[[img:orgmech/images/w12-2-s3.webp|후보]]",
+    "[[img:orgmech/images/w12-2-s6.webp|후보]]"
+   ],
+   "answer": "[[img:orgmech/images/w12-2-s4.webp|정답 후보]]",
+   "explanation": "정답: Cl⁻가 빠진 양이온 중간체 — N 전자쌍이 밀어 Cl⁻ 이탈.\n원래 교안:\n[[img:orgmech/images/w12-2-full.webp|12주 교안]]\n\n핵심: OH⁻가 CHCl₃의 H를 뗌 → CCl₃⁻ → Cl⁻ 이탈로 다이클로로카벤(:CCl₂, 친전자체) → 인돌 3번 탄소가 공격(EAS) → CHCl₂기를 OH⁻가 가수분해 → CHO."
+  },
+  {
+   "id": 13,
+   "question": "[12주 · Reimer–Tiemann 반응 (인돌 + CHCl₃/NaOH)] 가려진 칸(?)에 들어갈 구조는?\n[[img:orgmech/images/w12-2-s5-r1.webp|가린 교안]]",
+   "choices": [
+    "[[img:orgmech/images/w12-2-s5.webp|정답 후보]]",
+    "[[img:orgmech/images/w12-2-s6.webp|후보]]",
+    "[[img:orgmech/images/w12-2-s4.webp|후보]]",
+    "[[img:orgmech/images/w12-2-s3.webp|후보]]"
+   ],
+   "answer": "[[img:orgmech/images/w12-2-s5.webp|정답 후보]]",
+   "explanation": "정답: OH⁻가 첨가된 중간체 — OH⁻가 공격 → 다시 Cl⁻ 이탈.\n원래 교안:\n[[img:orgmech/images/w12-2-full.webp|12주 교안]]\n\n핵심: OH⁻가 CHCl₃의 H를 뗌 → CCl₃⁻ → Cl⁻ 이탈로 다이클로로카벤(:CCl₂, 친전자체) → 인돌 3번 탄소가 공격(EAS) → CHCl₂기를 OH⁻가 가수분해 → CHO."
+  },
+  {
+   "id": 14,
+   "question": "[12주 · Reimer–Tiemann 반응 (인돌 + CHCl₃/NaOH)] 가려진 칸(?)에 들어갈 구조는?\n[[img:orgmech/images/w12-2-s6-r1.webp|가린 교안]]",
+   "choices": [
+    "[[img:orgmech/images/w12-2-s6.webp|정답 후보]]",
+    "[[img:orgmech/images/w12-2-s5.webp|후보]]",
+    "[[img:orgmech/images/w12-2-s4.webp|후보]]",
+    "[[img:orgmech/images/w12-2-s3.webp|후보]]"
+   ],
+   "answer": "[[img:orgmech/images/w12-2-s6.webp|정답 후보]]",
+   "explanation": "정답: 생성물 3-포르밀 인돌 — CHO 완성.\n원래 교안:\n[[img:orgmech/images/w12-2-full.webp|12주 교안]]\n\n핵심: OH⁻가 CHCl₃의 H를 뗌 → CCl₃⁻ → Cl⁻ 이탈로 다이클로로카벤(:CCl₂, 친전자체) → 인돌 3번 탄소가 공격(EAS) → CHCl₂기를 OH⁻가 가수분해 → CHO."
+  },
+  {
+   "id": 15,
+   "question": "[12주 · 이름 칸] 빨간 줄로 표시된 중성 2가 탄소 화학종(가려진 이름)은?\n[[img:orgmech/images/w12-2-t7-r1.webp|가린 교안]]",
+   "explanation": "정답: carbene — 전자 6개, 친전자체.\n원래 교안:\n[[img:orgmech/images/w12-2-full.webp|12주 교안]]\n\n핵심: OH⁻가 CHCl₃의 H를 뗌 → CCl₃⁻ → Cl⁻ 이탈로 다이클로로카벤(:CCl₂, 친전자체) → 인돌 3번 탄소가 공격(EAS) → CHCl₂기를 OH⁻가 가수분해 → CHO.",
+   "answer": [
+    "carbene",
+    "카벤",
+    "dichlorocarbene",
+    "다이클로로카벤",
+    "디클로로카벤"
+   ]
+  },
+  {
+   "id": 16,
+   "question": "[12주 · 이름 칸] 페놀의 ortho-포르밀화로 쓰이는 이 반응의 이름은?\n[[img:orgmech/images/w12-2-t8-r1.webp|가린 교안]]",
+   "explanation": "정답: reimer-tiemann — CHCl₃ + 염기 → 카벤 → CHO.\n원래 교안:\n[[img:orgmech/images/w12-2-full.webp|12주 교안]]\n\n핵심: OH⁻가 CHCl₃의 H를 뗌 → CCl₃⁻ → Cl⁻ 이탈로 다이클로로카벤(:CCl₂, 친전자체) → 인돌 3번 탄소가 공격(EAS) → CHCl₂기를 OH⁻가 가수분해 → CHO.",
+   "answer": [
+    "reimer-tiemann",
+    "reimer tiemann",
+    "reimertiemann",
+    "라이머-티만",
+    "라이머티만",
+    "라이머-티만 반응",
+    "reimer-tiemann reaction"
+   ]
+  },
+  {
+   "id": 17,
+   "question": "[12주 · 이름 칸] 인돌이 카벤을 공격하는 단계의 종류(가려진 약어)는?\n[[img:orgmech/images/w12-2-t9-r1.webp|가린 교안]]",
+   "explanation": "정답: EAS — 인돌 C3가 친핵체.\n원래 교안:\n[[img:orgmech/images/w12-2-full.webp|12주 교안]]\n\n핵심: OH⁻가 CHCl₃의 H를 뗌 → CCl₃⁻ → Cl⁻ 이탈로 다이클로로카벤(:CCl₂, 친전자체) → 인돌 3번 탄소가 공격(EAS) → CHCl₂기를 OH⁻가 가수분해 → CHO.",
+   "answer": [
+    "EAS",
+    "친전자성 방향족 치환",
+    "친전자성방향족치환",
+    "electrophilic aromatic substitution",
+    "SEAr",
+    "친전자 방향족 치환"
+   ]
+  }
+ ]
+}

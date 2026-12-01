@@ -1,0 +1,353 @@
+{
+ "deckId": "orgmech-c1-d-2",
+ "subject": "유기반응메커니즘",
+ "title": "1회전 각인 · D 13~15주 자리옮김 ②",
+ "questions": [
+  {
+   "id": 1,
+   "question": "[14주 · 이름 칸] OTs가 떠나며 이웃 C–C가 옮겨 가는 이 단계의 이름은?\n[[img:orgmech/images/w14-1-t7-r1.webp|가린 교안]]",
+   "explanation": "정답: pinacol — 1,2-다이올 계열의 1,2-이동 → 카보닐.\n원래 교안:\n[[img:orgmech/images/w14-1-full.webp|14주 교안]]\n\n핵심: OsO₄ [3+2] 고리 첨가(syn) → 오스메이트 에스터 → NaHSO₃로 vicinal diol → TsCl/py로 2차 OH만 토실화 → LiClO₄(루이스산)로 OTs 이탈하며 C–C 이동(피나콜형) → 고리 축소 케톤.",
+   "answer": [
+    "pinacol",
+    "pinacol rearrangement",
+    "pinacol-type rearrangement",
+    "semipinacol",
+    "semi-pinacol",
+    "피나콜",
+    "피나콜 자리옮김",
+    "세미피나콜",
+    "피나콜형 자리옮김"
+   ]
+  },
+  {
+   "id": 2,
+   "question": "[14주 · 이름 칸] LiClO₄(Li⁺)의 역할(가려진 글씨)은?\n[[img:orgmech/images/w14-1-t8-r1.webp|가린 교안]]",
+   "explanation": "정답: lewis acid — 전자쌍 받개, 이탈기를 당김.\n원래 교안:\n[[img:orgmech/images/w14-1-full.webp|14주 교안]]\n\n핵심: OsO₄ [3+2] 고리 첨가(syn) → 오스메이트 에스터 → NaHSO₃로 vicinal diol → TsCl/py로 2차 OH만 토실화 → LiClO₄(루이스산)로 OTs 이탈하며 C–C 이동(피나콜형) → 고리 축소 케톤.",
+   "answer": [
+    "lewis acid",
+    "루이스산",
+    "루이스 산"
+   ]
+  },
+  {
+   "id": 3,
+   "question": "[14주 · 이름 칸] OsO₄ 단계의 반응 이름(가려진 글씨)은?\n[[img:orgmech/images/w14-1-t9-r1.webp|가린 교안]]",
+   "explanation": "정답: dihydroxylation — C=C에 OH 두 개를 syn으로.\n원래 교안:\n[[img:orgmech/images/w14-1-full.webp|14주 교안]]\n\n핵심: OsO₄ [3+2] 고리 첨가(syn) → 오스메이트 에스터 → NaHSO₃로 vicinal diol → TsCl/py로 2차 OH만 토실화 → LiClO₄(루이스산)로 OTs 이탈하며 C–C 이동(피나콜형) → 고리 축소 케톤.",
+   "answer": [
+    "dihydroxylation",
+    "다이하이드록실화",
+    "디하이드록실화",
+    "syn-dihydroxylation",
+    "syn 다이하이드록실화"
+   ]
+  },
+  {
+   "id": 4,
+   "question": "[14주 · 피나콜 커플링 → 피나콜 자리옮김 → 스피로 케톤 → 알켄] 가려진 칸(?)에 들어갈 구조는?\n[[img:orgmech/images/w14-2-s0-r1.webp|가린 교안]]",
+   "choices": [
+    "[[img:orgmech/images/w14-2-s0.webp|정답 후보]]",
+    "[[img:orgmech/images/w14-2-s1.webp|후보]]",
+    "[[img:orgmech/images/w14-2-s2.webp|후보]]",
+    "[[img:orgmech/images/w14-2-s3.webp|후보]]"
+   ],
+   "answer": "[[img:orgmech/images/w14-2-s0.webp|정답 후보]]",
+   "explanation": "정답: Mg²⁺에 묶인 다이올레이트 — 두 케틸 라디칼이 커플링.\n원래 교안:\n[[img:orgmech/images/w14-2-full.webp|14주 교안]]\n\n핵심: Mg(환원제)로 케톤 두 분자 커플링 → 피나콜(다이올) → 산으로 한 OH 이탈(탄소양이온) → 고리 C–C 1,2-이동(고리 확장) → 스피로 케톤 → n-BuLi 첨가 → SOCl₂/py로 Cl화 → β-H 제거(더 치환된 알켄이 주생성물)."
+  },
+  {
+   "id": 5,
+   "question": "[14주 · 피나콜 커플링 → 피나콜 자리옮김 → 스피로 케톤 → 알켄] 가려진 칸(?)에 들어갈 구조는?\n[[img:orgmech/images/w14-2-s1-r1.webp|가린 교안]]",
+   "choices": [
+    "[[img:orgmech/images/w14-2-s1.webp|정답 후보]]",
+    "[[img:orgmech/images/w14-2-s2.webp|후보]]",
+    "[[img:orgmech/images/w14-2-s0.webp|후보]]",
+    "[[img:orgmech/images/w14-2-s3.webp|후보]]"
+   ],
+   "answer": "[[img:orgmech/images/w14-2-s1.webp|정답 후보]]",
+   "explanation": "정답: 피나콜(다이올) — H₂O로 양성자화.\n원래 교안:\n[[img:orgmech/images/w14-2-full.webp|14주 교안]]\n\n핵심: Mg(환원제)로 케톤 두 분자 커플링 → 피나콜(다이올) → 산으로 한 OH 이탈(탄소양이온) → 고리 C–C 1,2-이동(고리 확장) → 스피로 케톤 → n-BuLi 첨가 → SOCl₂/py로 Cl화 → β-H 제거(더 치환된 알켄이 주생성물)."
+  },
+  {
+   "id": 6,
+   "question": "[14주 · 피나콜 커플링 → 피나콜 자리옮김 → 스피로 케톤 → 알켄] 가려진 칸(?)에 들어갈 구조는?\n[[img:orgmech/images/w14-2-s2-r1.webp|가린 교안]]",
+   "choices": [
+    "[[img:orgmech/images/w14-2-s2.webp|정답 후보]]",
+    "[[img:orgmech/images/w14-2-s3.webp|후보]]",
+    "[[img:orgmech/images/w14-2-s1.webp|후보]]",
+    "[[img:orgmech/images/w14-2-s4.webp|후보]]"
+   ],
+   "answer": "[[img:orgmech/images/w14-2-s2.webp|정답 후보]]",
+   "explanation": "정답: 양성자화된 OH(–OH₂⁺) — 한 OH에 H⁺.\n원래 교안:\n[[img:orgmech/images/w14-2-full.webp|14주 교안]]\n\n핵심: Mg(환원제)로 케톤 두 분자 커플링 → 피나콜(다이올) → 산으로 한 OH 이탈(탄소양이온) → 고리 C–C 1,2-이동(고리 확장) → 스피로 케톤 → n-BuLi 첨가 → SOCl₂/py로 Cl화 → β-H 제거(더 치환된 알켄이 주생성물)."
+  },
+  {
+   "id": 7,
+   "question": "[14주 · 피나콜 커플링 → 피나콜 자리옮김 → 스피로 케톤 → 알켄] 가려진 칸(?)에 들어갈 구조는?\n[[img:orgmech/images/w14-2-s3-r1.webp|가린 교안]]",
+   "choices": [
+    "[[img:orgmech/images/w14-2-s3.webp|정답 후보]]",
+    "[[img:orgmech/images/w14-2-s4.webp|후보]]",
+    "[[img:orgmech/images/w14-2-s2.webp|후보]]",
+    "[[img:orgmech/images/w14-2-s5.webp|후보]]"
+   ],
+   "answer": "[[img:orgmech/images/w14-2-s3.webp|정답 후보]]",
+   "explanation": "정답: 스피로 케톤 — 물이 빠지고 C–C가 이동한 뒤 H⁺ 이탈.\n원래 교안:\n[[img:orgmech/images/w14-2-full.webp|14주 교안]]\n\n핵심: Mg(환원제)로 케톤 두 분자 커플링 → 피나콜(다이올) → 산으로 한 OH 이탈(탄소양이온) → 고리 C–C 1,2-이동(고리 확장) → 스피로 케톤 → n-BuLi 첨가 → SOCl₂/py로 Cl화 → β-H 제거(더 치환된 알켄이 주생성물)."
+  },
+  {
+   "id": 8,
+   "question": "[14주 · 피나콜 커플링 → 피나콜 자리옮김 → 스피로 케톤 → 알켄] 가려진 칸(?)에 들어갈 구조는?\n[[img:orgmech/images/w14-2-s4-r1.webp|가린 교안]]",
+   "choices": [
+    "[[img:orgmech/images/w14-2-s4.webp|정답 후보]]",
+    "[[img:orgmech/images/w14-2-s5.webp|후보]]",
+    "[[img:orgmech/images/w14-2-s3.webp|후보]]",
+    "[[img:orgmech/images/w14-2-s6.webp|후보]]"
+   ],
+   "answer": "[[img:orgmech/images/w14-2-s4.webp|정답 후보]]",
+   "explanation": "정답: BuLi 첨가 알콕사이드 — Bu⁻가 C=O를 공격.\n원래 교안:\n[[img:orgmech/images/w14-2-full.webp|14주 교안]]\n\n핵심: Mg(환원제)로 케톤 두 분자 커플링 → 피나콜(다이올) → 산으로 한 OH 이탈(탄소양이온) → 고리 C–C 1,2-이동(고리 확장) → 스피로 케톤 → n-BuLi 첨가 → SOCl₂/py로 Cl화 → β-H 제거(더 치환된 알켄이 주생성물)."
+  },
+  {
+   "id": 9,
+   "question": "[14주 · 피나콜 커플링 → 피나콜 자리옮김 → 스피로 케톤 → 알켄] 가려진 칸(?)에 들어갈 구조는?\n[[img:orgmech/images/w14-2-s5-r1.webp|가린 교안]]",
+   "choices": [
+    "[[img:orgmech/images/w14-2-s5.webp|정답 후보]]",
+    "[[img:orgmech/images/w14-2-s6.webp|후보]]",
+    "[[img:orgmech/images/w14-2-s4.webp|후보]]",
+    "[[img:orgmech/images/w14-2-s7.webp|후보]]"
+   ],
+   "answer": "[[img:orgmech/images/w14-2-s5.webp|정답 후보]]",
+   "explanation": "정답: 3차 알코올 — 산 work-up.\n원래 교안:\n[[img:orgmech/images/w14-2-full.webp|14주 교안]]\n\n핵심: Mg(환원제)로 케톤 두 분자 커플링 → 피나콜(다이올) → 산으로 한 OH 이탈(탄소양이온) → 고리 C–C 1,2-이동(고리 확장) → 스피로 케톤 → n-BuLi 첨가 → SOCl₂/py로 Cl화 → β-H 제거(더 치환된 알켄이 주생성물)."
+  },
+  {
+   "id": 10,
+   "question": "[14주 · 피나콜 커플링 → 피나콜 자리옮김 → 스피로 케톤 → 알켄] 가려진 칸(?)에 들어갈 구조는?\n[[img:orgmech/images/w14-2-s6-r1.webp|가린 교안]]",
+   "choices": [
+    "[[img:orgmech/images/w14-2-s6.webp|정답 후보]]",
+    "[[img:orgmech/images/w14-2-s7.webp|후보]]",
+    "[[img:orgmech/images/w14-2-s5.webp|후보]]",
+    "[[img:orgmech/images/w14-2-s8.webp|후보]]"
+   ],
+   "answer": "[[img:orgmech/images/w14-2-s6.webp|정답 후보]]",
+   "explanation": "정답: 클로로설파이트 중간체 — OH가 SOCl₂의 S를 공격.\n원래 교안:\n[[img:orgmech/images/w14-2-full.webp|14주 교안]]\n\n핵심: Mg(환원제)로 케톤 두 분자 커플링 → 피나콜(다이올) → 산으로 한 OH 이탈(탄소양이온) → 고리 C–C 1,2-이동(고리 확장) → 스피로 케톤 → n-BuLi 첨가 → SOCl₂/py로 Cl화 → β-H 제거(더 치환된 알켄이 주생성물)."
+  },
+  {
+   "id": 11,
+   "question": "[14주 · 피나콜 커플링 → 피나콜 자리옮김 → 스피로 케톤 → 알켄] 가려진 칸(?)에 들어갈 구조는?\n[[img:orgmech/images/w14-2-s7-r1.webp|가린 교안]]",
+   "choices": [
+    "[[img:orgmech/images/w14-2-s7.webp|정답 후보]]",
+    "[[img:orgmech/images/w14-2-s8.webp|후보]]",
+    "[[img:orgmech/images/w14-2-s6.webp|후보]]",
+    "[[img:orgmech/images/w14-2-s5.webp|후보]]"
+   ],
+   "answer": "[[img:orgmech/images/w14-2-s7.webp|정답 후보]]",
+   "explanation": "정답: 알킬 클로라이드 — Cl⁻가 들어감.\n원래 교안:\n[[img:orgmech/images/w14-2-full.webp|14주 교안]]\n\n핵심: Mg(환원제)로 케톤 두 분자 커플링 → 피나콜(다이올) → 산으로 한 OH 이탈(탄소양이온) → 고리 C–C 1,2-이동(고리 확장) → 스피로 케톤 → n-BuLi 첨가 → SOCl₂/py로 Cl화 → β-H 제거(더 치환된 알켄이 주생성물)."
+  },
+  {
+   "id": 12,
+   "question": "[14주 · 피나콜 커플링 → 피나콜 자리옮김 → 스피로 케톤 → 알켄] 가려진 칸(?)에 들어갈 구조는?\n[[img:orgmech/images/w14-2-s8-r1.webp|가린 교안]]",
+   "choices": [
+    "[[img:orgmech/images/w14-2-s8.webp|정답 후보]]",
+    "[[img:orgmech/images/w14-2-s7.webp|후보]]",
+    "[[img:orgmech/images/w14-2-s6.webp|후보]]",
+    "[[img:orgmech/images/w14-2-s5.webp|후보]]"
+   ],
+   "answer": "[[img:orgmech/images/w14-2-s8.webp|정답 후보]]",
+   "explanation": "정답: 주생성물 알켄(Major) — 더 치환된 알켄(Zaitsev).\n원래 교안:\n[[img:orgmech/images/w14-2-full.webp|14주 교안]]\n\n핵심: Mg(환원제)로 케톤 두 분자 커플링 → 피나콜(다이올) → 산으로 한 OH 이탈(탄소양이온) → 고리 C–C 1,2-이동(고리 확장) → 스피로 케톤 → n-BuLi 첨가 → SOCl₂/py로 Cl화 → β-H 제거(더 치환된 알켄이 주생성물)."
+  },
+  {
+   "id": 13,
+   "question": "[14주 · 이름 칸] 다이올 → 케톤으로 바뀌는 이 자리옮김의 이름은?\n[[img:orgmech/images/w14-2-t9-r1.webp|가린 교안]]",
+   "explanation": "정답: pinacol — 1,2-다이올 + 산 → 1,2-이동 → 케톤.\n원래 교안:\n[[img:orgmech/images/w14-2-full.webp|14주 교안]]\n\n핵심: Mg(환원제)로 케톤 두 분자 커플링 → 피나콜(다이올) → 산으로 한 OH 이탈(탄소양이온) → 고리 C–C 1,2-이동(고리 확장) → 스피로 케톤 → n-BuLi 첨가 → SOCl₂/py로 Cl화 → β-H 제거(더 치환된 알켄이 주생성물).",
+   "answer": [
+    "pinacol",
+    "pinacol rearrangement",
+    "피나콜",
+    "피나콜 자리옮김",
+    "피나콜 재배열",
+    "pinacol-pinacolone rearrangement"
+   ]
+  },
+  {
+   "id": 14,
+   "question": "[14주 · 이름 칸] 피리딘의 역할(가려진 글씨)은?\n[[img:orgmech/images/w14-2-t10-r1.webp|가린 교안]]",
+   "explanation": "정답: h+ scavenger — 생긴 HCl을 잡는다.\n원래 교안:\n[[img:orgmech/images/w14-2-full.webp|14주 교안]]\n\n핵심: Mg(환원제)로 케톤 두 분자 커플링 → 피나콜(다이올) → 산으로 한 OH 이탈(탄소양이온) → 고리 C–C 1,2-이동(고리 확장) → 스피로 케톤 → n-BuLi 첨가 → SOCl₂/py로 Cl화 → β-H 제거(더 치환된 알켄이 주생성물).",
+   "answer": [
+    "h+ scavenger",
+    "h⁺ scavenger",
+    "proton scavenger",
+    "산 제거제",
+    "산 포착제",
+    "염기",
+    "base"
+   ]
+  },
+  {
+   "id": 15,
+   "question": "[15주 · 니트로알돌 → 환원 → Tiffeneau–Demjanov 고리 확장] 가려진 칸(?)에 들어갈 구조는?\n[[img:orgmech/images/w15-1-s0-r1.webp|가린 교안]]",
+   "choices": [
+    "[[img:orgmech/images/w15-1-s0.webp|정답 후보]]",
+    "[[img:orgmech/images/w15-1-s1.webp|후보]]",
+    "[[img:orgmech/images/w15-1-s2.webp|후보]]",
+    "[[img:orgmech/images/w15-1-s3.webp|후보]]"
+   ],
+   "answer": "[[img:orgmech/images/w15-1-s0.webp|정답 후보]]",
+   "explanation": "정답: 니트로네이트 음이온 — EtO⁻가 CH₃NO₂의 H를 뗌(pKa 10.2).\n원래 교안:\n[[img:orgmech/images/w15-1-full.webp|15주 교안]]\n\n핵심: CH₃NO₂ + 염기 → 니트로네이트 → 케톤에 첨가(니트로알돌) → H₂/Raney Ni로 NO₂ → NH₂ → HNO₂(NaNO₂ + HCl)에서 생긴 NO⁺가 아민을 니트로소화 → 다이아조늄 → N₂가 빠지며 고리 C–C가 이동 → 한 탄소 큰 고리 케톤."
+  },
+  {
+   "id": 16,
+   "question": "[15주 · 니트로알돌 → 환원 → Tiffeneau–Demjanov 고리 확장] 가려진 칸(?)에 들어갈 구조는?\n[[img:orgmech/images/w15-1-s1-r1.webp|가린 교안]]",
+   "choices": [
+    "[[img:orgmech/images/w15-1-s1.webp|정답 후보]]",
+    "[[img:orgmech/images/w15-1-s2.webp|후보]]",
+    "[[img:orgmech/images/w15-1-s0.webp|후보]]",
+    "[[img:orgmech/images/w15-1-s3.webp|후보]]"
+   ],
+   "answer": "[[img:orgmech/images/w15-1-s1.webp|정답 후보]]",
+   "explanation": "정답: 니트로알돌 알콕사이드 — 니트로네이트가 C=O를 공격.\n원래 교안:\n[[img:orgmech/images/w15-1-full.webp|15주 교안]]\n\n핵심: CH₃NO₂ + 염기 → 니트로네이트 → 케톤에 첨가(니트로알돌) → H₂/Raney Ni로 NO₂ → NH₂ → HNO₂(NaNO₂ + HCl)에서 생긴 NO⁺가 아민을 니트로소화 → 다이아조늄 → N₂가 빠지며 고리 C–C가 이동 → 한 탄소 큰 고리 케톤."
+  },
+  {
+   "id": 17,
+   "question": "[15주 · 니트로알돌 → 환원 → Tiffeneau–Demjanov 고리 확장] 가려진 칸(?)에 들어갈 구조는?\n[[img:orgmech/images/w15-1-s2-r1.webp|가린 교안]]",
+   "choices": [
+    "[[img:orgmech/images/w15-1-s2.webp|정답 후보]]",
+    "[[img:orgmech/images/w15-1-s3.webp|후보]]",
+    "[[img:orgmech/images/w15-1-s1.webp|후보]]",
+    "[[img:orgmech/images/w15-1-s4.webp|후보]]"
+   ],
+   "answer": "[[img:orgmech/images/w15-1-s2.webp|정답 후보]]",
+   "explanation": "정답: β-니트로 알코올 — O⁻가 H⁺를 받음.\n원래 교안:\n[[img:orgmech/images/w15-1-full.webp|15주 교안]]\n\n핵심: CH₃NO₂ + 염기 → 니트로네이트 → 케톤에 첨가(니트로알돌) → H₂/Raney Ni로 NO₂ → NH₂ → HNO₂(NaNO₂ + HCl)에서 생긴 NO⁺가 아민을 니트로소화 → 다이아조늄 → N₂가 빠지며 고리 C–C가 이동 → 한 탄소 큰 고리 케톤."
+  },
+  {
+   "id": 18,
+   "question": "[15주 · 니트로알돌 → 환원 → Tiffeneau–Demjanov 고리 확장] 가려진 칸(?)에 들어갈 구조는?\n[[img:orgmech/images/w15-1-s3-r1.webp|가린 교안]]",
+   "choices": [
+    "[[img:orgmech/images/w15-1-s3.webp|정답 후보]]",
+    "[[img:orgmech/images/w15-1-s4.webp|후보]]",
+    "[[img:orgmech/images/w15-1-s2.webp|후보]]",
+    "[[img:orgmech/images/w15-1-s5.webp|후보]]"
+   ],
+   "answer": "[[img:orgmech/images/w15-1-s3.webp|정답 후보]]",
+   "explanation": "정답: 1-아미노메틸 사이클로헥산올 — NO₂가 NH₂로 환원.\n원래 교안:\n[[img:orgmech/images/w15-1-full.webp|15주 교안]]\n\n핵심: CH₃NO₂ + 염기 → 니트로네이트 → 케톤에 첨가(니트로알돌) → H₂/Raney Ni로 NO₂ → NH₂ → HNO₂(NaNO₂ + HCl)에서 생긴 NO⁺가 아민을 니트로소화 → 다이아조늄 → N₂가 빠지며 고리 C–C가 이동 → 한 탄소 큰 고리 케톤."
+  },
+  {
+   "id": 19,
+   "question": "[15주 · 니트로알돌 → 환원 → Tiffeneau–Demjanov 고리 확장] 가려진 칸(?)에 들어갈 구조는?\n[[img:orgmech/images/w15-1-s4-r1.webp|가린 교안]]",
+   "choices": [
+    "[[img:orgmech/images/w15-1-s4.webp|정답 후보]]",
+    "[[img:orgmech/images/w15-1-s5.webp|후보]]",
+    "[[img:orgmech/images/w15-1-s3.webp|후보]]",
+    "[[img:orgmech/images/w15-1-s6.webp|후보]]"
+   ],
+   "answer": "[[img:orgmech/images/w15-1-s4.webp|정답 후보]]",
+   "explanation": "정답: 아질산(HO–N=O) — NaNO₂ + HCl.\n원래 교안:\n[[img:orgmech/images/w15-1-full.webp|15주 교안]]\n\n핵심: CH₃NO₂ + 염기 → 니트로네이트 → 케톤에 첨가(니트로알돌) → H₂/Raney Ni로 NO₂ → NH₂ → HNO₂(NaNO₂ + HCl)에서 생긴 NO⁺가 아민을 니트로소화 → 다이아조늄 → N₂가 빠지며 고리 C–C가 이동 → 한 탄소 큰 고리 케톤."
+  },
+  {
+   "id": 20,
+   "question": "[15주 · 니트로알돌 → 환원 → Tiffeneau–Demjanov 고리 확장] 가려진 칸(?)에 들어갈 구조는?\n[[img:orgmech/images/w15-1-s5-r1.webp|가린 교안]]",
+   "choices": [
+    "[[img:orgmech/images/w15-1-s5.webp|정답 후보]]",
+    "[[img:orgmech/images/w15-1-s6.webp|후보]]",
+    "[[img:orgmech/images/w15-1-s4.webp|후보]]",
+    "[[img:orgmech/images/w15-1-s7.webp|후보]]"
+   ],
+   "answer": "[[img:orgmech/images/w15-1-s5.webp|정답 후보]]",
+   "explanation": "정답: 니트로소늄 이온(NO⁺) — 양성자화 → H₂O 이탈.\n원래 교안:\n[[img:orgmech/images/w15-1-full.webp|15주 교안]]\n\n핵심: CH₃NO₂ + 염기 → 니트로네이트 → 케톤에 첨가(니트로알돌) → H₂/Raney Ni로 NO₂ → NH₂ → HNO₂(NaNO₂ + HCl)에서 생긴 NO⁺가 아민을 니트로소화 → 다이아조늄 → N₂가 빠지며 고리 C–C가 이동 → 한 탄소 큰 고리 케톤."
+  },
+  {
+   "id": 21,
+   "question": "[15주 · 니트로알돌 → 환원 → Tiffeneau–Demjanov 고리 확장] 가려진 칸(?)에 들어갈 구조는?\n[[img:orgmech/images/w15-1-s6-r1.webp|가린 교안]]",
+   "choices": [
+    "[[img:orgmech/images/w15-1-s6.webp|정답 후보]]",
+    "[[img:orgmech/images/w15-1-s7.webp|후보]]",
+    "[[img:orgmech/images/w15-1-s5.webp|후보]]",
+    "[[img:orgmech/images/w15-1-s8.webp|후보]]"
+   ],
+   "answer": "[[img:orgmech/images/w15-1-s6.webp|정답 후보]]",
+   "explanation": "정답: N-니트로소아민 — NH₂가 NO⁺를 공격.\n원래 교안:\n[[img:orgmech/images/w15-1-full.webp|15주 교안]]\n\n핵심: CH₃NO₂ + 염기 → 니트로네이트 → 케톤에 첨가(니트로알돌) → H₂/Raney Ni로 NO₂ → NH₂ → HNO₂(NaNO₂ + HCl)에서 생긴 NO⁺가 아민을 니트로소화 → 다이아조늄 → N₂가 빠지며 고리 C–C가 이동 → 한 탄소 큰 고리 케톤."
+  },
+  {
+   "id": 22,
+   "question": "[15주 · 니트로알돌 → 환원 → Tiffeneau–Demjanov 고리 확장] 가려진 칸(?)에 들어갈 구조는?\n[[img:orgmech/images/w15-1-s7-r1.webp|가린 교안]]",
+   "choices": [
+    "[[img:orgmech/images/w15-1-s7.webp|정답 후보]]",
+    "[[img:orgmech/images/w15-1-s8.webp|후보]]",
+    "[[img:orgmech/images/w15-1-s6.webp|후보]]",
+    "[[img:orgmech/images/w15-1-s9.webp|후보]]"
+   ],
+   "answer": "[[img:orgmech/images/w15-1-s7.webp|정답 후보]]",
+   "explanation": "정답: 다이아조 수산화물 — 양성자 이동.\n원래 교안:\n[[img:orgmech/images/w15-1-full.webp|15주 교안]]\n\n핵심: CH₃NO₂ + 염기 → 니트로네이트 → 케톤에 첨가(니트로알돌) → H₂/Raney Ni로 NO₂ → NH₂ → HNO₂(NaNO₂ + HCl)에서 생긴 NO⁺가 아민을 니트로소화 → 다이아조늄 → N₂가 빠지며 고리 C–C가 이동 → 한 탄소 큰 고리 케톤."
+  },
+  {
+   "id": 23,
+   "question": "[15주 · 니트로알돌 → 환원 → Tiffeneau–Demjanov 고리 확장] 가려진 칸(?)에 들어갈 구조는?\n[[img:orgmech/images/w15-1-s8-r1.webp|가린 교안]]",
+   "choices": [
+    "[[img:orgmech/images/w15-1-s8.webp|정답 후보]]",
+    "[[img:orgmech/images/w15-1-s9.webp|후보]]",
+    "[[img:orgmech/images/w15-1-s7.webp|후보]]",
+    "[[img:orgmech/images/w15-1-s6.webp|후보]]"
+   ],
+   "answer": "[[img:orgmech/images/w15-1-s8.webp|정답 후보]]",
+   "explanation": "정답: 다이아조늄(–N₂⁺)과 1,2-이동 — N₂가 떠나며 고리 C–C가 이동.\n원래 교안:\n[[img:orgmech/images/w15-1-full.webp|15주 교안]]\n\n핵심: CH₃NO₂ + 염기 → 니트로네이트 → 케톤에 첨가(니트로알돌) → H₂/Raney Ni로 NO₂ → NH₂ → HNO₂(NaNO₂ + HCl)에서 생긴 NO⁺가 아민을 니트로소화 → 다이아조늄 → N₂가 빠지며 고리 C–C가 이동 → 한 탄소 큰 고리 케톤."
+  },
+  {
+   "id": 24,
+   "question": "[15주 · 니트로알돌 → 환원 → Tiffeneau–Demjanov 고리 확장] 가려진 칸(?)에 들어갈 구조는?\n[[img:orgmech/images/w15-1-s9-r1.webp|가린 교안]]",
+   "choices": [
+    "[[img:orgmech/images/w15-1-s9.webp|정답 후보]]",
+    "[[img:orgmech/images/w15-1-s8.webp|후보]]",
+    "[[img:orgmech/images/w15-1-s7.webp|후보]]",
+    "[[img:orgmech/images/w15-1-s6.webp|후보]]"
+   ],
+   "answer": "[[img:orgmech/images/w15-1-s9.webp|정답 후보]]",
+   "explanation": "정답: 생성물 사이클로헵탄온 — 고리가 한 탄소 커짐.\n원래 교안:\n[[img:orgmech/images/w15-1-full.webp|15주 교안]]\n\n핵심: CH₃NO₂ + 염기 → 니트로네이트 → 케톤에 첨가(니트로알돌) → H₂/Raney Ni로 NO₂ → NH₂ → HNO₂(NaNO₂ + HCl)에서 생긴 NO⁺가 아민을 니트로소화 → 다이아조늄 → N₂가 빠지며 고리 C–C가 이동 → 한 탄소 큰 고리 케톤."
+  },
+  {
+   "id": 25,
+   "question": "[15주 · 이름 칸] 노란 동그라미의 N≡O⁺(가려진 이름)는?\n[[img:orgmech/images/w15-1-t10-r1.webp|가린 교안]]",
+   "explanation": "정답: nitrosonium — 아민을 니트로소화하는 친전자체.\n원래 교안:\n[[img:orgmech/images/w15-1-full.webp|15주 교안]]\n\n핵심: CH₃NO₂ + 염기 → 니트로네이트 → 케톤에 첨가(니트로알돌) → H₂/Raney Ni로 NO₂ → NH₂ → HNO₂(NaNO₂ + HCl)에서 생긴 NO⁺가 아민을 니트로소화 → 다이아조늄 → N₂가 빠지며 고리 C–C가 이동 → 한 탄소 큰 고리 케톤.",
+   "answer": [
+    "nitrosonium",
+    "nitrosonium ion",
+    "니트로소늄",
+    "니트로소늄 이온",
+    "no+",
+    "no⁺"
+   ]
+  },
+  {
+   "id": 26,
+   "question": "[15주 · 이름 칸] NaNO₂ + HCl로 만드는 산(가려진 이름)은?\n[[img:orgmech/images/w15-1-t11-r1.webp|가린 교안]]",
+   "explanation": "정답: nitrous acid — pKa ≈ 3.15.\n원래 교안:\n[[img:orgmech/images/w15-1-full.webp|15주 교안]]\n\n핵심: CH₃NO₂ + 염기 → 니트로네이트 → 케톤에 첨가(니트로알돌) → H₂/Raney Ni로 NO₂ → NH₂ → HNO₂(NaNO₂ + HCl)에서 생긴 NO⁺가 아민을 니트로소화 → 다이아조늄 → N₂가 빠지며 고리 C–C가 이동 → 한 탄소 큰 고리 케톤.",
+   "answer": [
+    "nitrous acid",
+    "아질산",
+    "hno2",
+    "hono"
+   ]
+  },
+  {
+   "id": 27,
+   "question": "[15주 · 이름 칸] H₂ + Raney Ni로 NO₂를 NH₂로 바꾸는 방법(가려진 글씨)은?\n[[img:orgmech/images/w15-1-t12-r1.webp|가린 교안]]",
+   "explanation": "정답: catalytic hydrogenation — 금속 표면에서 H₂가 첨가.\n원래 교안:\n[[img:orgmech/images/w15-1-full.webp|15주 교안]]\n\n핵심: CH₃NO₂ + 염기 → 니트로네이트 → 케톤에 첨가(니트로알돌) → H₂/Raney Ni로 NO₂ → NH₂ → HNO₂(NaNO₂ + HCl)에서 생긴 NO⁺가 아민을 니트로소화 → 다이아조늄 → N₂가 빠지며 고리 C–C가 이동 → 한 탄소 큰 고리 케톤.",
+   "answer": [
+    "catalytic hydrogenation",
+    "catalytic hydrogen reduction",
+    "촉매 수소화",
+    "접촉 수소화",
+    "수소화",
+    "hydrogenation",
+    "촉매수소환원",
+    "촉매 수소 환원"
+   ]
+  },
+  {
+   "id": 28,
+   "question": "[15주 · 이름 칸] 1-아미노메틸 사이클로알칸올 + HNO₂ → 고리 확장 케톤, 이 반응의 이름은?\n[[img:orgmech/images/w15-1-t13-r1.webp|가린 교안]]",
+   "explanation": "정답: tiffeneau-demjanov — 다이아조늄 이탈 + 1,2-이동으로 고리 확장.\n원래 교안:\n[[img:orgmech/images/w15-1-full.webp|15주 교안]]\n\n핵심: CH₃NO₂ + 염기 → 니트로네이트 → 케톤에 첨가(니트로알돌) → H₂/Raney Ni로 NO₂ → NH₂ → HNO₂(NaNO₂ + HCl)에서 생긴 NO⁺가 아민을 니트로소화 → 다이아조늄 → N₂가 빠지며 고리 C–C가 이동 → 한 탄소 큰 고리 케톤.",
+   "answer": [
+    "tiffeneau-demjanov",
+    "tiffeneau demjanov",
+    "tiffeneau-demjanov rearrangement",
+    "티페노-뎀야노프",
+    "티프노-뎀야노프",
+    "티페노-뎀야노프 자리옮김",
+    "티페노뎀야노프"
+   ]
+  }
+ ]
+}

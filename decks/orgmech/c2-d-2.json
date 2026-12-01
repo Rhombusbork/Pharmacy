@@ -1,0 +1,259 @@
+{
+ "deckId": "orgmech-c2-d-2",
+ "subject": "유기반응메커니즘",
+ "title": "2회전 구별 · D 13~15주 자리옮김 ②",
+ "questions": [
+  {
+   "id": 1,
+   "question": "[13주 · 이름 칸] 헷갈리는 이름 구별 — 이 자리옮김 반응의 이름은?\n[[img:orgmech/images/w13-2-t10-r2.webp|가린 교안]]",
+   "explanation": "정답: beckmann — 옥심 → 아마이드.\n원래 교안:\n[[img:orgmech/images/w13-2-full.webp|13주 교안]]\n\n핵심: NH₂OH가 케톤에 첨가·탈수 → 옥심 → 산이 OH를 양성자화(이탈기) → anti 쪽 알킬이 N으로 이동하며 H₂O 이탈 → 니트릴륨 이온 → 물 첨가 → 이미데이트 → 토토머화 → 락탐(아마이드).",
+   "choices": [
+    "beckmann",
+    "N2",
+    "michael",
+    "osmate ester"
+   ],
+   "answer": "beckmann"
+  },
+  {
+   "id": 2,
+   "question": "[13주 · 옥심 → Beckmann 자리옮김 → 락탐] 아래 중간체 조각들을 반응이 진행되는 순서대로 바르게 늘어놓은 것은?\n[[img:orgmech/images/w13-2-order-r2.webp|중간체 조각]]",
+   "choices": [
+    "ㄹ → ㄴ → ㄱ → ㄷ",
+    "ㄴ → ㄹ → ㄱ → ㄷ",
+    "ㄹ → ㄴ → ㄷ → ㄱ",
+    "ㄹ → ㄱ → ㄴ → ㄷ"
+   ],
+   "answer": "ㄹ → ㄴ → ㄱ → ㄷ",
+   "explanation": "정답: ㄹ → ㄴ → ㄱ → ㄷ\nㄹ: 카비놀아민(사면체)\nㄴ: 옥심\nㄱ: 양성자화된 옥심(–OH₂⁺)\nㄷ: 니트릴륨 이온\n원래 교안:\n[[img:orgmech/images/w13-2-full.webp|13주 교안]]\n\n핵심: NH₂OH가 케톤에 첨가·탈수 → 옥심 → 산이 OH를 양성자화(이탈기) → anti 쪽 알킬이 N으로 이동하며 H₂O 이탈 → 니트릴륨 이온 → 물 첨가 → 이미데이트 → 토토머화 → 락탐(아마이드)."
+  },
+  {
+   "id": 3,
+   "question": "[14주 · OsO₄ 다이하이드록실화 → 토실화 → 세미피나콜 고리 축소] ?에 맞는 중간체를 고르시오. (다른 반응의 비슷한 중간체가 섞여 있음)\n[[img:orgmech/images/w14-1-s0-r2.webp|가린 교안]]",
+   "choices": [
+    "[[img:orgmech/images/w14-1-s0.webp|정답 후보]]",
+    "[[img:orgmech/images/w14-1-s1.webp|후보]]",
+    "[[img:orgmech/images/w15-1-s2.webp|후보]]",
+    "[[img:orgmech/images/w15-1-s1.webp|후보]]"
+   ],
+   "answer": "[[img:orgmech/images/w14-1-s0.webp|정답 후보]]",
+   "explanation": "정답: 오스메이트 에스터 — OsO₄가 C=C에 [3+2] 고리 첨가(syn).\n원래 교안:\n[[img:orgmech/images/w14-1-full.webp|14주 교안]]\n\n핵심: OsO₄ [3+2] 고리 첨가(syn) → 오스메이트 에스터 → NaHSO₃로 vicinal diol → TsCl/py로 2차 OH만 토실화 → LiClO₄(루이스산)로 OTs 이탈하며 C–C 이동(피나콜형) → 고리 축소 케톤."
+  },
+  {
+   "id": 4,
+   "question": "[14주 · OsO₄ 다이하이드록실화 → 토실화 → 세미피나콜 고리 축소] ?에 맞는 중간체를 고르시오. (다른 반응의 비슷한 중간체가 섞여 있음)\n[[img:orgmech/images/w14-1-s1-r2.webp|가린 교안]]",
+   "choices": [
+    "[[img:orgmech/images/w14-1-s1.webp|정답 후보]]",
+    "[[img:orgmech/images/w14-1-s2.webp|후보]]",
+    "[[img:orgmech/images/w14-2-s8.webp|후보]]",
+    "[[img:orgmech/images/w13-1-s1.webp|후보]]"
+   ],
+   "answer": "[[img:orgmech/images/w14-1-s1.webp|정답 후보]]",
+   "explanation": "정답: vicinal diol — NaHSO₃가 Os–O를 끊음.\n원래 교안:\n[[img:orgmech/images/w14-1-full.webp|14주 교안]]\n\n핵심: OsO₄ [3+2] 고리 첨가(syn) → 오스메이트 에스터 → NaHSO₃로 vicinal diol → TsCl/py로 2차 OH만 토실화 → LiClO₄(루이스산)로 OTs 이탈하며 C–C 이동(피나콜형) → 고리 축소 케톤."
+  },
+  {
+   "id": 5,
+   "question": "[14주 · OsO₄ 다이하이드록실화 → 토실화 → 세미피나콜 고리 축소] ?에 맞는 중간체를 고르시오. (다른 반응의 비슷한 중간체가 섞여 있음)\n[[img:orgmech/images/w14-1-s2-r2.webp|가린 교안]]",
+   "choices": [
+    "[[img:orgmech/images/w14-1-s2.webp|정답 후보]]",
+    "[[img:orgmech/images/w14-1-s3.webp|후보]]",
+    "[[img:orgmech/images/w15-1-s1.webp|후보]]",
+    "[[img:orgmech/images/w13-2-s0.webp|후보]]"
+   ],
+   "answer": "[[img:orgmech/images/w14-1-s2.webp|정답 후보]]",
+   "explanation": "정답: 토실레이트 + 루이스산 — 덜 막힌 OH가 OTs로, Li⁺가 OTs를 당김.\n원래 교안:\n[[img:orgmech/images/w14-1-full.webp|14주 교안]]\n\n핵심: OsO₄ [3+2] 고리 첨가(syn) → 오스메이트 에스터 → NaHSO₃로 vicinal diol → TsCl/py로 2차 OH만 토실화 → LiClO₄(루이스산)로 OTs 이탈하며 C–C 이동(피나콜형) → 고리 축소 케톤."
+  },
+  {
+   "id": 6,
+   "question": "[14주 · OsO₄ 다이하이드록실화 → 토실화 → 세미피나콜 고리 축소] ?에 맞는 중간체를 고르시오. (다른 반응의 비슷한 중간체가 섞여 있음)\n[[img:orgmech/images/w14-1-s3-r2.webp|가린 교안]]",
+   "choices": [
+    "[[img:orgmech/images/w14-1-s3.webp|정답 후보]]",
+    "[[img:orgmech/images/w14-1-s4.webp|후보]]",
+    "[[img:orgmech/images/w13-2-s2.webp|후보]]",
+    "[[img:orgmech/images/w13-1-s1.webp|후보]]"
+   ],
+   "answer": "[[img:orgmech/images/w14-1-s3.webp|정답 후보]]",
+   "explanation": "정답: 자리옮김 후 옥소카베늄(+OH) — C–C 결합이 이동하며 고리 축소.\n원래 교안:\n[[img:orgmech/images/w14-1-full.webp|14주 교안]]\n\n핵심: OsO₄ [3+2] 고리 첨가(syn) → 오스메이트 에스터 → NaHSO₃로 vicinal diol → TsCl/py로 2차 OH만 토실화 → LiClO₄(루이스산)로 OTs 이탈하며 C–C 이동(피나콜형) → 고리 축소 케톤."
+  },
+  {
+   "id": 7,
+   "question": "[14주 · OsO₄ 다이하이드록실화 → 토실화 → 세미피나콜 고리 축소] ?에 맞는 중간체를 고르시오. (다른 반응의 비슷한 중간체가 섞여 있음)\n[[img:orgmech/images/w14-1-s4-r2.webp|가린 교안]]",
+   "choices": [
+    "[[img:orgmech/images/w14-1-s4.webp|정답 후보]]",
+    "[[img:orgmech/images/w14-1-s3.webp|후보]]",
+    "[[img:orgmech/images/w15-1-s4.webp|후보]]",
+    "[[img:orgmech/images/w13-1-s2.webp|후보]]"
+   ],
+   "answer": "[[img:orgmech/images/w14-1-s4.webp|정답 후보]]",
+   "explanation": "정답: 생성물 케톤 — H⁺가 빠져 C=O.\n원래 교안:\n[[img:orgmech/images/w14-1-full.webp|14주 교안]]\n\n핵심: OsO₄ [3+2] 고리 첨가(syn) → 오스메이트 에스터 → NaHSO₃로 vicinal diol → TsCl/py로 2차 OH만 토실화 → LiClO₄(루이스산)로 OTs 이탈하며 C–C 이동(피나콜형) → 고리 축소 케톤."
+  },
+  {
+   "id": 8,
+   "question": "[14주 · 이름 칸] 헷갈리는 이름 구별 — OH 두 개가 이웃 탄소에 붙은 화합물(가려진 이름)은?\n[[img:orgmech/images/w14-1-t5-r2.webp|가린 교안]]",
+   "explanation": "정답: vicinal diol — OsO₄ 결과물.\n원래 교안:\n[[img:orgmech/images/w14-1-full.webp|14주 교안]]\n\n핵심: OsO₄ [3+2] 고리 첨가(syn) → 오스메이트 에스터 → NaHSO₃로 vicinal diol → TsCl/py로 2차 OH만 토실화 → LiClO₄(루이스산)로 OTs 이탈하며 C–C 이동(피나콜형) → 고리 축소 케톤.",
+   "choices": [
+    "vicinal diol",
+    "h+ scavenger",
+    "cannizzaro",
+    "beckmann"
+   ],
+   "answer": "vicinal diol"
+  },
+  {
+   "id": 9,
+   "question": "[14주 · 이름 칸] 헷갈리는 이름 구별 — OsO₄ 첨가 직후 고리형 중간체(가려진 이름)는?\n[[img:orgmech/images/w14-1-t6-r2.webp|가린 교안]]",
+   "explanation": "정답: osmate ester — Os를 포함한 5원 고리.\n원래 교안:\n[[img:orgmech/images/w14-1-full.webp|14주 교안]]\n\n핵심: OsO₄ [3+2] 고리 첨가(syn) → 오스메이트 에스터 → NaHSO₃로 vicinal diol → TsCl/py로 2차 OH만 토실화 → LiClO₄(루이스산)로 OTs 이탈하며 C–C 이동(피나콜형) → 고리 축소 케톤.",
+   "choices": [
+    "osmate ester",
+    "enol",
+    "glyoxal",
+    "enol-keto tautomerism"
+   ],
+   "answer": "osmate ester"
+  },
+  {
+   "id": 10,
+   "question": "[14주 · 이름 칸] 헷갈리는 이름 구별 — OTs가 떠나며 이웃 C–C가 옮겨 가는 이 단계의 이름은?\n[[img:orgmech/images/w14-1-t7-r2.webp|가린 교안]]",
+   "explanation": "정답: pinacol — 1,2-다이올 계열의 1,2-이동 → 카보닐.\n원래 교안:\n[[img:orgmech/images/w14-1-full.webp|14주 교안]]\n\n핵심: OsO₄ [3+2] 고리 첨가(syn) → 오스메이트 에스터 → NaHSO₃로 vicinal diol → TsCl/py로 2차 OH만 토실화 → LiClO₄(루이스산)로 OTs 이탈하며 C–C 이동(피나콜형) → 고리 축소 케톤.",
+   "choices": [
+    "pinacol",
+    "carbene",
+    "vilsmeier-haack",
+    "lactone"
+   ],
+   "answer": "pinacol"
+  },
+  {
+   "id": 11,
+   "question": "[14주 · 이름 칸] 헷갈리는 이름 구별 — LiClO₄(Li⁺)의 역할(가려진 글씨)은?\n[[img:orgmech/images/w14-1-t8-r2.webp|가린 교안]]",
+   "explanation": "정답: lewis acid — 전자쌍 받개, 이탈기를 당김.\n원래 교안:\n[[img:orgmech/images/w14-1-full.webp|14주 교안]]\n\n핵심: OsO₄ [3+2] 고리 첨가(syn) → 오스메이트 에스터 → NaHSO₃로 vicinal diol → TsCl/py로 2차 OH만 토실화 → LiClO₄(루이스산)로 OTs 이탈하며 C–C 이동(피나콜형) → 고리 축소 케톤.",
+   "choices": [
+    "lewis acid",
+    "syn",
+    "bromohydrin",
+    "oxime"
+   ],
+   "answer": "lewis acid"
+  },
+  {
+   "id": 12,
+   "question": "[14주 · 이름 칸] 헷갈리는 이름 구별 — OsO₄ 단계의 반응 이름(가려진 글씨)은?\n[[img:orgmech/images/w14-1-t9-r2.webp|가린 교안]]",
+   "explanation": "정답: dihydroxylation — C=C에 OH 두 개를 syn으로.\n원래 교안:\n[[img:orgmech/images/w14-1-full.webp|14주 교안]]\n\n핵심: OsO₄ [3+2] 고리 첨가(syn) → 오스메이트 에스터 → NaHSO₃로 vicinal diol → TsCl/py로 2차 OH만 토실화 → LiClO₄(루이스산)로 OTs 이탈하며 C–C 이동(피나콜형) → 고리 축소 케톤.",
+   "choices": [
+    "dihydroxylation",
+    "glyoxal",
+    "osmate ester",
+    "EDG"
+   ],
+   "answer": "dihydroxylation"
+  },
+  {
+   "id": 13,
+   "question": "[14주 · OsO₄ 다이하이드록실화 → 토실화 → 세미피나콜 고리 축소] 아래 중간체 조각들을 반응이 진행되는 순서대로 바르게 늘어놓은 것은?\n[[img:orgmech/images/w14-1-order-r2.webp|중간체 조각]]",
+   "choices": [
+    "ㄴ → ㄹ → ㄷ → ㄱ",
+    "ㄴ → ㄷ → ㄹ → ㄱ",
+    "ㄹ → ㄴ → ㄷ → ㄱ",
+    "ㄴ → ㄹ → ㄱ → ㄷ"
+   ],
+   "answer": "ㄴ → ㄹ → ㄷ → ㄱ",
+   "explanation": "정답: ㄴ → ㄹ → ㄷ → ㄱ\nㄴ: vicinal diol\nㄹ: 토실레이트 + 루이스산\nㄷ: 자리옮김 후 옥소카베늄(+OH)\nㄱ: 생성물 케톤\n원래 교안:\n[[img:orgmech/images/w14-1-full.webp|14주 교안]]\n\n핵심: OsO₄ [3+2] 고리 첨가(syn) → 오스메이트 에스터 → NaHSO₃로 vicinal diol → TsCl/py로 2차 OH만 토실화 → LiClO₄(루이스산)로 OTs 이탈하며 C–C 이동(피나콜형) → 고리 축소 케톤."
+  },
+  {
+   "id": 14,
+   "question": "[14주 · 피나콜 커플링 → 피나콜 자리옮김 → 스피로 케톤 → 알켄] ?에 맞는 중간체를 고르시오. (다른 반응의 비슷한 중간체가 섞여 있음)\n[[img:orgmech/images/w14-2-s0-r2.webp|가린 교안]]",
+   "choices": [
+    "[[img:orgmech/images/w14-2-s0.webp|정답 후보]]",
+    "[[img:orgmech/images/w14-2-s1.webp|후보]]",
+    "[[img:orgmech/images/w13-2-s1.webp|후보]]",
+    "[[img:orgmech/images/w13-2-s0.webp|후보]]"
+   ],
+   "answer": "[[img:orgmech/images/w14-2-s0.webp|정답 후보]]",
+   "explanation": "정답: Mg²⁺에 묶인 다이올레이트 — 두 케틸 라디칼이 커플링.\n원래 교안:\n[[img:orgmech/images/w14-2-full.webp|14주 교안]]\n\n핵심: Mg(환원제)로 케톤 두 분자 커플링 → 피나콜(다이올) → 산으로 한 OH 이탈(탄소양이온) → 고리 C–C 1,2-이동(고리 확장) → 스피로 케톤 → n-BuLi 첨가 → SOCl₂/py로 Cl화 → β-H 제거(더 치환된 알켄이 주생성물)."
+  },
+  {
+   "id": 15,
+   "question": "[14주 · 피나콜 커플링 → 피나콜 자리옮김 → 스피로 케톤 → 알켄] ?에 맞는 중간체를 고르시오. (다른 반응의 비슷한 중간체가 섞여 있음)\n[[img:orgmech/images/w14-2-s1-r2.webp|가린 교안]]",
+   "choices": [
+    "[[img:orgmech/images/w14-2-s1.webp|정답 후보]]",
+    "[[img:orgmech/images/w14-2-s2.webp|후보]]",
+    "[[img:orgmech/images/w13-2-s6.webp|후보]]",
+    "[[img:orgmech/images/w15-1-s3.webp|후보]]"
+   ],
+   "answer": "[[img:orgmech/images/w14-2-s1.webp|정답 후보]]",
+   "explanation": "정답: 피나콜(다이올) — H₂O로 양성자화.\n원래 교안:\n[[img:orgmech/images/w14-2-full.webp|14주 교안]]\n\n핵심: Mg(환원제)로 케톤 두 분자 커플링 → 피나콜(다이올) → 산으로 한 OH 이탈(탄소양이온) → 고리 C–C 1,2-이동(고리 확장) → 스피로 케톤 → n-BuLi 첨가 → SOCl₂/py로 Cl화 → β-H 제거(더 치환된 알켄이 주생성물)."
+  },
+  {
+   "id": 16,
+   "question": "[14주 · 피나콜 커플링 → 피나콜 자리옮김 → 스피로 케톤 → 알켄] ?에 맞는 중간체를 고르시오. (다른 반응의 비슷한 중간체가 섞여 있음)\n[[img:orgmech/images/w14-2-s2-r2.webp|가린 교안]]",
+   "choices": [
+    "[[img:orgmech/images/w14-2-s2.webp|정답 후보]]",
+    "[[img:orgmech/images/w14-2-s3.webp|후보]]",
+    "[[img:orgmech/images/w13-1-s3.webp|후보]]",
+    "[[img:orgmech/images/w14-1-s0.webp|후보]]"
+   ],
+   "answer": "[[img:orgmech/images/w14-2-s2.webp|정답 후보]]",
+   "explanation": "정답: 양성자화된 OH(–OH₂⁺) — 한 OH에 H⁺.\n원래 교안:\n[[img:orgmech/images/w14-2-full.webp|14주 교안]]\n\n핵심: Mg(환원제)로 케톤 두 분자 커플링 → 피나콜(다이올) → 산으로 한 OH 이탈(탄소양이온) → 고리 C–C 1,2-이동(고리 확장) → 스피로 케톤 → n-BuLi 첨가 → SOCl₂/py로 Cl화 → β-H 제거(더 치환된 알켄이 주생성물)."
+  },
+  {
+   "id": 17,
+   "question": "[14주 · 피나콜 커플링 → 피나콜 자리옮김 → 스피로 케톤 → 알켄] ?에 맞는 중간체를 고르시오. (다른 반응의 비슷한 중간체가 섞여 있음)\n[[img:orgmech/images/w14-2-s3-r2.webp|가린 교안]]",
+   "choices": [
+    "[[img:orgmech/images/w14-2-s3.webp|정답 후보]]",
+    "[[img:orgmech/images/w14-2-s4.webp|후보]]",
+    "[[img:orgmech/images/w13-2-s6.webp|후보]]",
+    "[[img:orgmech/images/w15-1-s4.webp|후보]]"
+   ],
+   "answer": "[[img:orgmech/images/w14-2-s3.webp|정답 후보]]",
+   "explanation": "정답: 스피로 케톤 — 물이 빠지고 C–C가 이동한 뒤 H⁺ 이탈.\n원래 교안:\n[[img:orgmech/images/w14-2-full.webp|14주 교안]]\n\n핵심: Mg(환원제)로 케톤 두 분자 커플링 → 피나콜(다이올) → 산으로 한 OH 이탈(탄소양이온) → 고리 C–C 1,2-이동(고리 확장) → 스피로 케톤 → n-BuLi 첨가 → SOCl₂/py로 Cl화 → β-H 제거(더 치환된 알켄이 주생성물)."
+  },
+  {
+   "id": 18,
+   "question": "[14주 · 피나콜 커플링 → 피나콜 자리옮김 → 스피로 케톤 → 알켄] ?에 맞는 중간체를 고르시오. (다른 반응의 비슷한 중간체가 섞여 있음)\n[[img:orgmech/images/w14-2-s4-r2.webp|가린 교안]]",
+   "choices": [
+    "[[img:orgmech/images/w14-2-s4.webp|정답 후보]]",
+    "[[img:orgmech/images/w14-2-s5.webp|후보]]",
+    "[[img:orgmech/images/w14-1-s4.webp|후보]]",
+    "[[img:orgmech/images/w15-1-s3.webp|후보]]"
+   ],
+   "answer": "[[img:orgmech/images/w14-2-s4.webp|정답 후보]]",
+   "explanation": "정답: BuLi 첨가 알콕사이드 — Bu⁻가 C=O를 공격.\n원래 교안:\n[[img:orgmech/images/w14-2-full.webp|14주 교안]]\n\n핵심: Mg(환원제)로 케톤 두 분자 커플링 → 피나콜(다이올) → 산으로 한 OH 이탈(탄소양이온) → 고리 C–C 1,2-이동(고리 확장) → 스피로 케톤 → n-BuLi 첨가 → SOCl₂/py로 Cl화 → β-H 제거(더 치환된 알켄이 주생성물)."
+  },
+  {
+   "id": 19,
+   "question": "[14주 · 피나콜 커플링 → 피나콜 자리옮김 → 스피로 케톤 → 알켄] ?에 맞는 중간체를 고르시오. (다른 반응의 비슷한 중간체가 섞여 있음)\n[[img:orgmech/images/w14-2-s5-r2.webp|가린 교안]]",
+   "choices": [
+    "[[img:orgmech/images/w14-2-s5.webp|정답 후보]]",
+    "[[img:orgmech/images/w14-2-s6.webp|후보]]",
+    "[[img:orgmech/images/w14-1-s1.webp|후보]]",
+    "[[img:orgmech/images/w13-2-s3.webp|후보]]"
+   ],
+   "answer": "[[img:orgmech/images/w14-2-s5.webp|정답 후보]]",
+   "explanation": "정답: 3차 알코올 — 산 work-up.\n원래 교안:\n[[img:orgmech/images/w14-2-full.webp|14주 교안]]\n\n핵심: Mg(환원제)로 케톤 두 분자 커플링 → 피나콜(다이올) → 산으로 한 OH 이탈(탄소양이온) → 고리 C–C 1,2-이동(고리 확장) → 스피로 케톤 → n-BuLi 첨가 → SOCl₂/py로 Cl화 → β-H 제거(더 치환된 알켄이 주생성물)."
+  },
+  {
+   "id": 20,
+   "question": "[14주 · 피나콜 커플링 → 피나콜 자리옮김 → 스피로 케톤 → 알켄] ?에 맞는 중간체를 고르시오. (다른 반응의 비슷한 중간체가 섞여 있음)\n[[img:orgmech/images/w14-2-s6-r2.webp|가린 교안]]",
+   "choices": [
+    "[[img:orgmech/images/w14-2-s6.webp|정답 후보]]",
+    "[[img:orgmech/images/w14-2-s7.webp|후보]]",
+    "[[img:orgmech/images/w14-1-s3.webp|후보]]",
+    "[[img:orgmech/images/w13-2-s1.webp|후보]]"
+   ],
+   "answer": "[[img:orgmech/images/w14-2-s6.webp|정답 후보]]",
+   "explanation": "정답: 클로로설파이트 중간체 — OH가 SOCl₂의 S를 공격.\n원래 교안:\n[[img:orgmech/images/w14-2-full.webp|14주 교안]]\n\n핵심: Mg(환원제)로 케톤 두 분자 커플링 → 피나콜(다이올) → 산으로 한 OH 이탈(탄소양이온) → 고리 C–C 1,2-이동(고리 확장) → 스피로 케톤 → n-BuLi 첨가 → SOCl₂/py로 Cl화 → β-H 제거(더 치환된 알켄이 주생성물)."
+  },
+  {
+   "id": 21,
+   "question": "[14주 · 피나콜 커플링 → 피나콜 자리옮김 → 스피로 케톤 → 알켄] ?에 맞는 중간체를 고르시오. (다른 반응의 비슷한 중간체가 섞여 있음)\n[[img:orgmech/images/w14-2-s7-r2.webp|가린 교안]]",
+   "choices": [
+    "[[img:orgmech/images/w14-2-s7.webp|정답 후보]]",
+    "[[img:orgmech/images/w14-2-s8.webp|후보]]",
+    "[[img:orgmech/images/w15-1-s9.webp|후보]]",
+    "[[img:orgmech/images/w13-1-s4.webp|후보]]"
+   ],
+   "answer": "[[img:orgmech/images/w14-2-s7.webp|정답 후보]]",
+   "explanation": "정답: 알킬 클로라이드 — Cl⁻가 들어감.\n원래 교안:\n[[img:orgmech/images/w14-2-full.webp|14주 교안]]\n\n핵심: Mg(환원제)로 케톤 두 분자 커플링 → 피나콜(다이올) → 산으로 한 OH 이탈(탄소양이온) → 고리 C–C 1,2-이동(고리 확장) → 스피로 케톤 → n-BuLi 첨가 → SOCl₂/py로 Cl화 → β-H 제거(더 치환된 알켄이 주생성물)."
+  }
+ ]
+}

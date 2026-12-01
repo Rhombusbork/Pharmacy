@@ -1,0 +1,344 @@
+{
+ "deckId": "orgmech-c4-mix-1",
+ "subject": "유기반응메커니즘",
+ "title": "4회전 섞기 · 모의고사 ① (전 범위)",
+ "questions": [
+  {
+   "id": 1,
+   "question": "[12주 · Reimer–Tiemann 반응 (인돌 + CHCl₃/NaOH)] 모의고사 — ? 자리에 들어갈 구조는?\n[[img:orgmech/images/w12-2-s5-r4.webp|가린 교안]]",
+   "choices": [
+    "[[img:orgmech/images/w12-2-s5.webp|정답 후보]]",
+    "[[img:orgmech/images/w12-2-s6.webp|후보]]",
+    "[[img:orgmech/images/w10-1-s3.webp|후보]]",
+    "[[img:orgmech/images/w08-1-s2.webp|후보]]"
+   ],
+   "answer": "[[img:orgmech/images/w12-2-s5.webp|정답 후보]]",
+   "explanation": "정답: OH⁻가 첨가된 중간체 — OH⁻가 공격 → 다시 Cl⁻ 이탈.\n원래 교안:\n[[img:orgmech/images/w12-2-full.webp|12주 교안]]\n\n핵심: OH⁻가 CHCl₃의 H를 뗌 → CCl₃⁻ → Cl⁻ 이탈로 다이클로로카벤(:CCl₂, 친전자체) → 인돌 3번 탄소가 공격(EAS) → CHCl₂기를 OH⁻가 가수분해 → CHO."
+  },
+  {
+   "id": 2,
+   "question": "[12주 · Bischler–Napieralski 고리화 (POCl₃)] 모의고사 — ? 자리에 들어갈 구조는?\n[[img:orgmech/images/w12-1-s1-r4.webp|가린 교안]]",
+   "choices": [
+    "[[img:orgmech/images/w12-1-s1.webp|정답 후보]]",
+    "[[img:orgmech/images/w12-1-s3.webp|후보]]",
+    "[[img:orgmech/images/w15-1-s4.webp|후보]]",
+    "[[img:orgmech/images/w09-2-s4.webp|후보]]"
+   ],
+   "answer": "[[img:orgmech/images/w12-1-s1.webp|정답 후보]]",
+   "explanation": "정답: 고리화 직전 친전자체 — C=N⁺가 친전자체가 됨.\n원래 교안:\n[[img:orgmech/images/w12-1-full.webp|12주 교안]]\n\n핵심: 아마이드 O가 POCl₃를 공격(활성화) → 이미노일 중간체/니트릴륨(친전자체) → 전자 많은(EDG: OMe) 고리가 분자 내 EAS → H⁺ 이탈로 다이하이드로아이소퀴놀린."
+  },
+  {
+   "id": 3,
+   "question": "[6주 · 수소화붕소화–산화 (BH₃ → H₂O₂/NaOH)] 모의고사 — ? 자리에 들어갈 구조는?\n[[img:orgmech/images/w06-2-s0-r4.webp|가린 교안]]",
+   "choices": [
+    "[[img:orgmech/images/w06-2-s0.webp|정답 후보]]",
+    "[[img:orgmech/images/w06-2-s5.webp|후보]]",
+    "[[img:orgmech/images/w04-2-s0.webp|후보]]",
+    "[[img:orgmech/images/w13-2-s6.webp|후보]]"
+   ],
+   "answer": "[[img:orgmech/images/w06-2-s0.webp|정답 후보]]",
+   "explanation": "정답: 4중심 전이상태 — B–H가 C=C에 한꺼번에(syn) 첨가.\n원래 교안:\n[[img:orgmech/images/w06-2-full.webp|6주 교안]]\n\n핵심: BH₃는 4중심 전이상태로 syn·anti-Markovnikov 첨가(3번 → 트라이알킬보레인) → HOO⁻가 B를 공격하고 알킬이 O로 1,2-이동(입체 유지) → 트라이알콕시보레인 → 가수분해로 알코올."
+  },
+  {
+   "id": 4,
+   "question": "[15주 · 니트로알돌 → 환원 → Tiffeneau–Demjanov 고리 확장] 아래 중간체 조각들을 반응이 진행되는 순서대로 바르게 늘어놓은 것은?\n[[img:orgmech/images/w15-1-order-r4.webp|중간체 조각]]",
+   "choices": [
+    "ㄹ → ㄱ → ㄴ → ㄷ → ㅁ",
+    "ㄹ → ㄴ → ㄱ → ㄷ → ㅁ",
+    "ㄱ → ㄹ → ㄴ → ㄷ → ㅁ",
+    "ㄹ → ㄱ → ㄴ → ㅁ → ㄷ"
+   ],
+   "answer": "ㄹ → ㄱ → ㄴ → ㄷ → ㅁ",
+   "explanation": "정답: ㄹ → ㄱ → ㄴ → ㄷ → ㅁ\nㄹ: 니트로네이트 음이온\nㄱ: 니트로알돌 알콕사이드\nㄴ: β-니트로 알코올\nㄷ: 1-아미노메틸 사이클로헥산올\nㅁ: 아질산(HO–N=O)\n원래 교안:\n[[img:orgmech/images/w15-1-full.webp|15주 교안]]\n\n핵심: CH₃NO₂ + 염기 → 니트로네이트 → 케톤에 첨가(니트로알돌) → H₂/Raney Ni로 NO₂ → NH₂ → HNO₂(NaNO₂ + HCl)에서 생긴 NO⁺가 아민을 니트로소화 → 다이아조늄 → N₂가 빠지며 고리 C–C가 이동 → 한 탄소 큰 고리 케톤."
+  },
+  {
+   "id": 5,
+   "question": "[7주 · 아세탈 보호 에스터 + 2 PhMgBr → 탈보호·탈수] 아래 중간체 조각들을 반응이 진행되는 순서대로 바르게 늘어놓은 것은?\n[[img:orgmech/images/w07-2-order-r4.webp|중간체 조각]]",
+   "choices": [
+    "ㄴ → ㅁ → ㄹ → ㄷ → ㄱ",
+    "ㄴ → ㄹ → ㅁ → ㄷ → ㄱ",
+    "ㄴ → ㅁ → ㄹ → ㄱ → ㄷ",
+    "ㄴ → ㅁ → ㄷ → ㄹ → ㄱ"
+   ],
+   "answer": "ㄴ → ㅁ → ㄹ → ㄷ → ㄱ",
+   "explanation": "정답: ㄴ → ㅁ → ㄹ → ㄷ → ㄱ\nㄴ: 3차 알코올\nㅁ: 하이드록시 케톤(아세탈 제거)\nㄹ: 엔올\nㄷ: 양성자화된 OH(–OH₂⁺)\nㄱ: 생성물 엔온\n원래 교안:\n[[img:orgmech/images/w07-2-full.webp|7주 교안]]\n\n핵심: 에스터 + Grignard 2당량: 첫 번째로 케톤이 되고(OEt 이탈) 두 번째로 3차 알콕사이드 → 산으로 아세탈 탈보호(케톤 복원) → 3차 알코올 탈수로 짝지은 엔온."
+  },
+  {
+   "id": 6,
+   "question": "[4주 · 3차 알코올 → 알켄 → 에폭사이드 → 절단] 아래 중간체 조각들을 반응이 진행되는 순서대로 바르게 늘어놓은 것은?\n[[img:orgmech/images/w04-2-order-r4.webp|중간체 조각]]",
+   "choices": [
+    "ㅁ → ㄷ → ㄱ → ㄴ → ㄹ",
+    "ㅁ → ㄷ → ㄱ → ㄹ → ㄴ",
+    "ㅁ → ㄷ → ㄴ → ㄱ → ㄹ",
+    "ㅁ → ㄱ → ㄷ → ㄴ → ㄹ"
+   ],
+   "answer": "ㅁ → ㄷ → ㄱ → ㄴ → ㄹ",
+   "explanation": "정답: ㅁ → ㄷ → ㄱ → ㄴ → ㄹ\nㅁ: 탄소 양이온\nㄷ: 알켄(1,1-다이페닐에텐)\nㄱ: 에폭사이드(옥시레인)\nㄴ: 고리가 열린 탄소 양이온\nㄹ: 하이드로퍼옥사이드 부가물\n원래 교안:\n[[img:orgmech/images/w04-2-full.webp|4주 교안]]\n\n핵심: 산·열로 탈수(E1: 탄소양이온) → 알켄을 과산으로 에폭시화(협동, pericyclic) → 산으로 고리 열림 → 과산화물 자리옮김 → 염기로 C–C 절단해 케톤 + 포름알데하이드."
+  },
+  {
+   "id": 7,
+   "question": "[6주 · 수소화붕소화–산화 (BH₃ → H₂O₂/NaOH)] 아래 중간체 조각들을 반응이 진행되는 순서대로 바르게 늘어놓은 것은?\n[[img:orgmech/images/w06-2-order-r4.webp|중간체 조각]]",
+   "choices": [
+    "ㄴ → ㅁ → ㄷ → ㄱ → ㄹ",
+    "ㄴ → ㅁ → ㄷ → ㄹ → ㄱ",
+    "ㄴ → ㅁ → ㄱ → ㄷ → ㄹ",
+    "ㅁ → ㄴ → ㄷ → ㄱ → ㄹ"
+   ],
+   "answer": "ㄴ → ㅁ → ㄷ → ㄱ → ㄹ",
+   "explanation": "정답: ㄴ → ㅁ → ㄷ → ㄱ → ㄹ\nㄴ: 모노알킬보레인(R–BH₂)\nㅁ: 트라이알킬보레인\nㄷ: 하이드로퍼옥사이드 음이온(HOO⁻)\nㄱ: B에 HOO⁻가 붙은 보레이트\nㄹ: 트라이알콕시보레인\n원래 교안:\n[[img:orgmech/images/w06-2-full.webp|6주 교안]]\n\n핵심: BH₃는 4중심 전이상태로 syn·anti-Markovnikov 첨가(3번 → 트라이알킬보레인) → HOO⁻가 B를 공격하고 알킬이 O로 1,2-이동(입체 유지) → 트라이알콕시보레인 → 가수분해로 알코올."
+  },
+  {
+   "id": 8,
+   "question": "[11주 · Stork 엔아민 반응 (β-케토에스터 + 피롤리딘)] 모의고사 — ? 자리에 들어갈 구조는?\n[[img:orgmech/images/w11-1-s6-r4.webp|가린 교안]]",
+   "choices": [
+    "[[img:orgmech/images/w11-1-s6.webp|정답 후보]]",
+    "[[img:orgmech/images/w11-1-s3.webp|후보]]",
+    "[[img:orgmech/images/w08-1-s4.webp|후보]]",
+    "[[img:orgmech/images/w12-2-s2.webp|후보]]"
+   ],
+   "answer": "[[img:orgmech/images/w11-1-s6.webp|정답 후보]]",
+   "explanation": "정답: 생성물 1,5-다이카보닐 — 피롤리딘이 떠나며 케톤 복원.\n원래 교안:\n[[img:orgmech/images/w11-1-full.webp|11주 교안]]\n\n핵심: 2차 아민 + 케톤 → 카비놀아민 → 이미늄 → 엔아민(중성 친핵체) → Michael 수용체에 1,4-첨가 → 이미늄을 물로 가수분해해 1,5-다이카보닐. 친핵성: 엔올레이트 ≫ 엔아민 > 엔올."
+  },
+  {
+   "id": 9,
+   "question": "[6주 · 이름 칸] 모의고사 — 알킬이 B에서 O로 옮겨 가는 단계의 이름은?\n[[img:orgmech/images/w06-2-t7-r4.webp|가린 교안]]",
+   "explanation": "정답: 1,2-shift — 이웃 원자로 알킬이 옮겨 가는 이동, 입체는 유지.\n원래 교안:\n[[img:orgmech/images/w06-2-full.webp|6주 교안]]\n\n핵심: BH₃는 4중심 전이상태로 syn·anti-Markovnikov 첨가(3번 → 트라이알킬보레인) → HOO⁻가 B를 공격하고 알킬이 O로 1,2-이동(입체 유지) → 트라이알콕시보레인 → 가수분해로 알코올.",
+   "choices": [
+    "1,2-shift",
+    "lewis acid",
+    "enol",
+    "amide"
+   ],
+   "answer": "1,2-shift"
+  },
+  {
+   "id": 10,
+   "question": "[12주 · Reimer–Tiemann 반응 (인돌 + CHCl₃/NaOH)] 아래 중간체 조각들을 반응이 진행되는 순서대로 바르게 늘어놓은 것은?\n[[img:orgmech/images/w12-2-order-r4.webp|중간체 조각]]",
+   "choices": [
+    "ㄷ → ㄱ → ㄴ → ㄹ → ㅁ",
+    "ㄷ → ㄱ → ㄹ → ㄴ → ㅁ",
+    "ㄷ → ㄴ → ㄱ → ㄹ → ㅁ",
+    "ㄱ → ㄷ → ㄴ → ㄹ → ㅁ"
+   ],
+   "answer": "ㄷ → ㄱ → ㄴ → ㄹ → ㅁ",
+   "explanation": "정답: ㄷ → ㄱ → ㄴ → ㄹ → ㅁ\nㄷ: 카벤이 붙은 인돌륨 중간체\nㄱ: 3-다이클로로메틸 인돌\nㄴ: Cl⁻가 빠진 양이온 중간체\nㄹ: OH⁻가 첨가된 중간체\nㅁ: 생성물 3-포르밀 인돌\n원래 교안:\n[[img:orgmech/images/w12-2-full.webp|12주 교안]]\n\n핵심: OH⁻가 CHCl₃의 H를 뗌 → CCl₃⁻ → Cl⁻ 이탈로 다이클로로카벤(:CCl₂, 친전자체) → 인돌 3번 탄소가 공격(EAS) → CHCl₂기를 OH⁻가 가수분해 → CHO."
+  },
+  {
+   "id": 11,
+   "question": "[7주 · 벤조인 축합 → LiAlH₄ 환원] 모의고사 — ? 자리에 들어갈 구조는?\n[[img:orgmech/images/w07-1-s6-r4.webp|가린 교안]]",
+   "choices": [
+    "[[img:orgmech/images/w07-1-s6.webp|정답 후보]]",
+    "[[img:orgmech/images/w07-1-s3.webp|후보]]",
+    "[[img:orgmech/images/w08-1-s2.webp|후보]]",
+    "[[img:orgmech/images/w14-2-s2.webp|후보]]"
+   ],
+   "answer": "[[img:orgmech/images/w07-1-s6.webp|정답 후보]]",
+   "explanation": "정답: 생성물 다이올 — LiAlH₄의 H⁻가 C=O를 환원 → 산 처리로 다이올.\n원래 교안:\n[[img:orgmech/images/w07-1-full.webp|7주 교안]]\n\n핵심: CN⁻가 알데하이드에 첨가 → 사이아노히드린의 C–H가 산성 → 탄소 음이온(극성 반전)이 두 번째 알데하이드 공격 → CN⁻가 떠나며 벤조인 → LiAlH₄로 다이올."
+  },
+  {
+   "id": 12,
+   "question": "[14주 · 이름 칸] 모의고사 — OsO₄ 단계의 반응 이름(가려진 글씨)은?\n[[img:orgmech/images/w14-1-t9-r4.webp|가린 교안]]",
+   "explanation": "정답: dihydroxylation — C=C에 OH 두 개를 syn으로.\n원래 교안:\n[[img:orgmech/images/w14-1-full.webp|14주 교안]]\n\n핵심: OsO₄ [3+2] 고리 첨가(syn) → 오스메이트 에스터 → NaHSO₃로 vicinal diol → TsCl/py로 2차 OH만 토실화 → LiClO₄(루이스산)로 OTs 이탈하며 C–C 이동(피나콜형) → 고리 축소 케톤.",
+   "answer": [
+    "dihydroxylation",
+    "다이하이드록실화",
+    "디하이드록실화",
+    "syn-dihydroxylation",
+    "syn 다이하이드록실화"
+   ]
+  },
+  {
+   "id": 13,
+   "question": "[13주 · 옥심 → Beckmann 자리옮김 → 락탐] 모의고사 — ? 자리에 들어갈 구조는?\n[[img:orgmech/images/w13-2-s0-r4.webp|가린 교안]]",
+   "choices": [
+    "[[img:orgmech/images/w13-2-s0.webp|정답 후보]]",
+    "[[img:orgmech/images/w13-2-s1.webp|후보]]",
+    "[[img:orgmech/images/w06-1-s1.webp|후보]]",
+    "[[img:orgmech/images/w07-2-s4.webp|후보]]"
+   ],
+   "answer": "[[img:orgmech/images/w13-2-s0.webp|정답 후보]]",
+   "explanation": "정답: 카비놀아민(사면체) — NH₂OH의 N이 C=O를 공격.\n원래 교안:\n[[img:orgmech/images/w13-2-full.webp|13주 교안]]\n\n핵심: NH₂OH가 케톤에 첨가·탈수 → 옥심 → 산이 OH를 양성자화(이탈기) → anti 쪽 알킬이 N으로 이동하며 H₂O 이탈 → 니트릴륨 이온 → 물 첨가 → 이미데이트 → 토토머화 → 락탐(아마이드)."
+  },
+  {
+   "id": 14,
+   "question": "[4주 · 이름 칸] 모의고사 — 가려진 이름표에 들어갈 화합물 이름은?\n[[img:orgmech/images/w04-1-t7-r4.webp|가린 교안]]",
+   "explanation": "정답: bromohydrin — Br과 OH가 이웃 탄소에 붙은 화합물.\n원래 교안:\n[[img:orgmech/images/w04-1-full.webp|4주 교안]]\n\n핵심: Br₂/H₂O: 브로모늄 → 물이 뒤에서(anti) 공격 → 브로모히드린 → OH⁻로 분자 내 SN2 → 에폭사이드 → N₃⁻가 뒤에서 열어 anti 생성물.",
+   "answer": [
+    "bromohydrin",
+    "브로모히드린",
+    "브로모하이드린",
+    "halohydrin",
+    "할로히드린"
+   ]
+  },
+  {
+   "id": 15,
+   "question": "[4주 · 3차 알코올 → 알켄 → 에폭사이드 → 절단] 모의고사 — ? 자리에 들어갈 구조는?\n[[img:orgmech/images/w04-2-s1-r4.webp|가린 교안]]",
+   "choices": [
+    "[[img:orgmech/images/w04-2-s1.webp|정답 후보]]",
+    "[[img:orgmech/images/w04-2-s2.webp|후보]]",
+    "[[img:orgmech/images/w07-2-s3.webp|후보]]",
+    "[[img:orgmech/images/w04-1-s5.webp|후보]]"
+   ],
+   "answer": "[[img:orgmech/images/w04-2-s1.webp|정답 후보]]",
+   "explanation": "정답: 탄소 양이온 — H₂O가 빠지며 3차(벤질) 탄소 양이온 — 공명으로 안정.\n원래 교안:\n[[img:orgmech/images/w04-2-full.webp|4주 교안]]\n\n핵심: 산·열로 탈수(E1: 탄소양이온) → 알켄을 과산으로 에폭시화(협동, pericyclic) → 산으로 고리 열림 → 과산화물 자리옮김 → 염기로 C–C 절단해 케톤 + 포름알데하이드."
+  },
+  {
+   "id": 16,
+   "question": "[7주 · 벤조인 축합 → LiAlH₄ 환원] 아래 중간체 조각들을 반응이 진행되는 순서대로 바르게 늘어놓은 것은?\n[[img:orgmech/images/w07-1-order-r4.webp|중간체 조각]]",
+   "choices": [
+    "ㄴ → ㄹ → ㄷ → ㅁ → ㄱ",
+    "ㄴ → ㄹ → ㄷ → ㄱ → ㅁ",
+    "ㄴ → ㄷ → ㄹ → ㅁ → ㄱ",
+    "ㄹ → ㄴ → ㄷ → ㅁ → ㄱ"
+   ],
+   "answer": "ㄴ → ㄹ → ㄷ → ㅁ → ㄱ",
+   "explanation": "정답: ㄴ → ㄹ → ㄷ → ㅁ → ㄱ\nㄴ: 사이아노히드린 알콕사이드\nㄹ: 사이아노히드린\nㄷ: 사이아노히드린 탄소 음이온\nㅁ: 두 번째 알데하이드와의 부가물\nㄱ: CN⁻이 떠나는 알콕사이드\n원래 교안:\n[[img:orgmech/images/w07-1-full.webp|7주 교안]]\n\n핵심: CN⁻가 알데하이드에 첨가 → 사이아노히드린의 C–H가 산성 → 탄소 음이온(극성 반전)이 두 번째 알데하이드 공격 → CN⁻가 떠나며 벤조인 → LiAlH₄로 다이올."
+  },
+  {
+   "id": 17,
+   "question": "[6주 · 알키닐 에테르 + H₃O⁺ → 에스터] 모의고사 — ? 자리에 들어갈 구조는?\n[[img:orgmech/images/w06-1-s1-r4.webp|가린 교안]]",
+   "choices": [
+    "[[img:orgmech/images/w06-1-s1.webp|정답 후보]]",
+    "[[img:orgmech/images/w06-1-s2.webp|후보]]",
+    "[[img:orgmech/images/w13-1-s5.webp|후보]]",
+    "[[img:orgmech/images/w13-2-s5.webp|후보]]"
+   ],
+   "answer": "[[img:orgmech/images/w06-1-s1.webp|정답 후보]]",
+   "explanation": "정답: 옥소카베늄 공명 구조(더 안정) — O의 비공유 전자쌍이 양전하를 나눔.\n원래 교안:\n[[img:orgmech/images/w06-1-full.webp|6주 교안]]\n\n핵심: 알키닐 에테르는 β-탄소에 H⁺가 붙어 O가 양전하를 나눠 갖는 양이온(더 안정)이 되고, 물이 공격 → 엔올 → 엔올–케토 토토머화로 에스터."
+  },
+  {
+   "id": 18,
+   "question": "[8주 · 글리옥살의 분자 내 Cannizzaro 반응] 모의고사 — ? 자리에 들어갈 구조는?\n[[img:orgmech/images/w08-2-s2-r4.webp|가린 교안]]",
+   "choices": [
+    "[[img:orgmech/images/w08-2-s2.webp|정답 후보]]",
+    "[[img:orgmech/images/w08-2-s1.webp|후보]]",
+    "[[img:orgmech/images/w15-1-s6.webp|후보]]",
+    "[[img:orgmech/images/w10-1-s5.webp|후보]]"
+   ],
+   "answer": "[[img:orgmech/images/w08-2-s2.webp|정답 후보]]",
+   "explanation": "정답: H⁻를 넘기기 직전의 다이음이온 — O⁻가 C=O를 다시 만들며 H⁻가 밀려남.\n원래 교안:\n[[img:orgmech/images/w08-2-full.webp|8주 교안]]\n\n핵심: α-H가 없는 알데하이드 + 진한 OH⁻: OH⁻ 첨가 → 사면체 음이온이 H⁻를 이웃 C=O로 넘김(하이드라이드 이동) → 한쪽은 산화(카복실산), 한쪽은 환원(알코올)."
+  },
+  {
+   "id": 19,
+   "question": "[11주 · 이름 칸] 모의고사 — 가려진 친핵성 비교로 옳은 것은?\n[[img:orgmech/images/w11-1-t8-r4.webp|가린 교안]]",
+   "explanation": "정답: Enolate ≫ Enamine > Enol — 음전하 > 중성 N > 중성 O.\n원래 교안:\n[[img:orgmech/images/w11-1-full.webp|11주 교안]]\n\n핵심: 2차 아민 + 케톤 → 카비놀아민 → 이미늄 → 엔아민(중성 친핵체) → Michael 수용체에 1,4-첨가 → 이미늄을 물로 가수분해해 1,5-다이카보닐. 친핵성: 엔올레이트 ≫ 엔아민 > 엔올.",
+   "choices": [
+    "Enolate ≫ Enamine > Enol",
+    "Enamine ≫ Enolate > Enol",
+    "Enol ≫ Enamine > Enolate",
+    "Enolate ≫ Enol > Enamine"
+   ],
+   "answer": "Enolate ≫ Enamine > Enol"
+  },
+  {
+   "id": 20,
+   "question": "[14주 · 피나콜 커플링 → 피나콜 자리옮김 → 스피로 케톤 → 알켄] 아래 중간체 조각들을 반응이 진행되는 순서대로 바르게 늘어놓은 것은?\n[[img:orgmech/images/w14-2-order-r4.webp|중간체 조각]]",
+   "choices": [
+    "ㄹ → ㄴ → ㅁ → ㄱ → ㄷ",
+    "ㄹ → ㄴ → ㄱ → ㅁ → ㄷ",
+    "ㄴ → ㄹ → ㅁ → ㄱ → ㄷ",
+    "ㄹ → ㄴ → ㅁ → ㄷ → ㄱ"
+   ],
+   "answer": "ㄹ → ㄴ → ㅁ → ㄱ → ㄷ",
+   "explanation": "정답: ㄹ → ㄴ → ㅁ → ㄱ → ㄷ\nㄹ: 양성자화된 OH(–OH₂⁺)\nㄴ: 스피로 케톤\nㅁ: BuLi 첨가 알콕사이드\nㄱ: 3차 알코올\nㄷ: 클로로설파이트 중간체\n원래 교안:\n[[img:orgmech/images/w14-2-full.webp|14주 교안]]\n\n핵심: Mg(환원제)로 케톤 두 분자 커플링 → 피나콜(다이올) → 산으로 한 OH 이탈(탄소양이온) → 고리 C–C 1,2-이동(고리 확장) → 스피로 케톤 → n-BuLi 첨가 → SOCl₂/py로 Cl화 → β-H 제거(더 치환된 알켄이 주생성물)."
+  },
+  {
+   "id": 21,
+   "question": "[9주 · 엔온 에폭시화 → Eschenmoser 단편화] 모의고사 — ? 자리에 들어갈 구조는?\n[[img:orgmech/images/w09-1-s3-r4.webp|가린 교안]]",
+   "choices": [
+    "[[img:orgmech/images/w09-1-s3.webp|정답 후보]]",
+    "[[img:orgmech/images/w09-1-s0.webp|후보]]",
+    "[[img:orgmech/images/w08-2-s2.webp|후보]]",
+    "[[img:orgmech/images/w14-2-s0.webp|후보]]"
+   ],
+   "answer": "[[img:orgmech/images/w09-1-s3.webp|정답 후보]]",
+   "explanation": "정답: 단편화 직전의 음이온 — 염기가 N–H를 뗀 뒤 에폭사이드가 열림.\n원래 교안:\n[[img:orgmech/images/w09-1-full.webp|9주 교안]]\n\n핵심: HOO⁻가 엔온에 1,4-첨가(Michael) → 엔올레이트가 O–O를 공격해 에폭시 케톤 → TsNHNH₂로 하이드라존 → 염기로 에폭사이드가 열리며 단편화(N₂·Ts⁻ 이탈) → 알킨 + 케톤."
+  },
+  {
+   "id": 22,
+   "question": "[13주 · 이름 칸] 모의고사 — C=N–OH 화합물(가려진 이름)은?\n[[img:orgmech/images/w13-2-t7-r4.webp|가린 교안]]",
+   "explanation": "정답: oxime — 케톤 + NH₂OH.\n원래 교안:\n[[img:orgmech/images/w13-2-full.webp|13주 교안]]\n\n핵심: NH₂OH가 케톤에 첨가·탈수 → 옥심 → 산이 OH를 양성자화(이탈기) → anti 쪽 알킬이 N으로 이동하며 H₂O 이탈 → 니트릴륨 이온 → 물 첨가 → 이미데이트 → 토토머화 → 락탐(아마이드).",
+   "choices": [
+    "oxime",
+    "tiffeneau-demjanov",
+    "EAS",
+    "reimer-tiemann"
+   ],
+   "answer": "oxime"
+  },
+  {
+   "id": 23,
+   "question": "[8주 · 이름 칸] 모의고사 — 이 반응(α-H 없는 알데하이드의 불균등화)의 이름은?\n[[img:orgmech/images/w08-2-t5-r4.webp|가린 교안]]",
+   "explanation": "정답: cannizzaro — 산화와 환원이 같이 일어나는 불균등화.\n원래 교안:\n[[img:orgmech/images/w08-2-full.webp|8주 교안]]\n\n핵심: α-H가 없는 알데하이드 + 진한 OH⁻: OH⁻ 첨가 → 사면체 음이온이 H⁻를 이웃 C=O로 넘김(하이드라이드 이동) → 한쪽은 산화(카복실산), 한쪽은 환원(알코올).",
+   "answer": [
+    "cannizzaro",
+    "cannizzaro reaction",
+    "카니자로",
+    "칸니자로",
+    "카니차로",
+    "카니자로 반응"
+   ]
+  },
+  {
+   "id": 24,
+   "question": "[14주 · OsO₄ 다이하이드록실화 → 토실화 → 세미피나콜 고리 축소] 모의고사 — ? 자리에 들어갈 구조는?\n[[img:orgmech/images/w14-1-s4-r4.webp|가린 교안]]",
+   "choices": [
+    "[[img:orgmech/images/w14-1-s4.webp|정답 후보]]",
+    "[[img:orgmech/images/w14-1-s0.webp|후보]]",
+    "[[img:orgmech/images/w07-2-s4.webp|후보]]",
+    "[[img:orgmech/images/w08-1-s5.webp|후보]]"
+   ],
+   "answer": "[[img:orgmech/images/w14-1-s4.webp|정답 후보]]",
+   "explanation": "정답: 생성물 케톤 — H⁺가 빠져 C=O.\n원래 교안:\n[[img:orgmech/images/w14-1-full.webp|14주 교안]]\n\n핵심: OsO₄ [3+2] 고리 첨가(syn) → 오스메이트 에스터 → NaHSO₃로 vicinal diol → TsCl/py로 2차 OH만 토실화 → LiClO₄(루이스산)로 OTs 이탈하며 C–C 이동(피나콜형) → 고리 축소 케톤."
+  },
+  {
+   "id": 25,
+   "question": "[15주 · 이름 칸] 모의고사 — H₂ + Raney Ni로 NO₂를 NH₂로 바꾸는 방법(가려진 글씨)은?\n[[img:orgmech/images/w15-1-t12-r4.webp|가린 교안]]",
+   "explanation": "정답: catalytic hydrogenation — 금속 표면에서 H₂가 첨가.\n원래 교안:\n[[img:orgmech/images/w15-1-full.webp|15주 교안]]\n\n핵심: CH₃NO₂ + 염기 → 니트로네이트 → 케톤에 첨가(니트로알돌) → H₂/Raney Ni로 NO₂ → NH₂ → HNO₂(NaNO₂ + HCl)에서 생긴 NO⁺가 아민을 니트로소화 → 다이아조늄 → N₂가 빠지며 고리 C–C가 이동 → 한 탄소 큰 고리 케톤.",
+   "answer": [
+    "catalytic hydrogenation",
+    "catalytic hydrogen reduction",
+    "촉매 수소화",
+    "접촉 수소화",
+    "수소화",
+    "hydrogenation",
+    "촉매수소환원",
+    "촉매 수소 환원"
+   ]
+  },
+  {
+   "id": 26,
+   "question": "[8주 · 이름 칸] 모의고사 — 첫 시약 NaHSO₃의 이름은?\n[[img:orgmech/images/w08-1-t8-r4.webp|가린 교안]]",
+   "explanation": "정답: sodium bisulfite — 약산이자 환원제, 알데하이드와 부가물을 만든다.\n원래 교안:\n[[img:orgmech/images/w08-1-full.webp|8주 교안]]\n\n핵심: NaHSO₃ 부가물 → CN⁻ 첨가로 사이아노히드린 → 산에서 니트릴 가수분해: 니트릴(양성자화) → 이미드산 → 아마이드 → 카복실산(NH₄⁺ 이탈).",
+   "answer": [
+    "sodium bisulfite",
+    "sodiumbisulfite",
+    "아황산수소나트륨",
+    "중아황산나트륨",
+    "bisulfite"
+   ]
+  },
+  {
+   "id": 27,
+   "question": "[9주 · 이름 칸] 모의고사 — 분홍 밑줄로 강조된 고리형 에스터(가려진 이름)는?\n[[img:orgmech/images/w09-2-t5-r4.webp|가린 교안]]",
+   "explanation": "정답: lactone — 분자 내 에스터 = 락톤.\n원래 교안:\n[[img:orgmech/images/w09-2-full.webp|9주 교안]]\n\n핵심: KOtBu(부피 큰 강염기)로 석시네이트 엔올레이트 → 벤조페논 첨가 → 알콕사이드가 먼 쪽 에스터를 공격해 5원 락톤(Favored) → 염기로 락톤이 열리며 알켄 + 카복실산(반에스터).",
+   "answer": [
+    "lactone",
+    "락톤"
+   ]
+  },
+  {
+   "id": 28,
+   "question": "[8주 · 벤즈알데하이드 → 사이아노히드린 → 만델산] 모의고사 — ? 자리에 들어갈 구조는?\n[[img:orgmech/images/w08-1-s1-r4.webp|가린 교안]]",
+   "choices": [
+    "[[img:orgmech/images/w08-1-s1.webp|정답 후보]]",
+    "[[img:orgmech/images/w08-1-s7.webp|후보]]",
+    "[[img:orgmech/images/w13-1-s2.webp|후보]]",
+    "[[img:orgmech/images/w07-1-s4.webp|후보]]"
+   ],
+   "answer": "[[img:orgmech/images/w08-1-s1.webp|정답 후보]]",
+   "explanation": "정답: 사이아노히드린 — CN⁻가 카보닐 탄소에 첨가.\n원래 교안:\n[[img:orgmech/images/w08-1-full.webp|8주 교안]]\n\n핵심: NaHSO₃ 부가물 → CN⁻ 첨가로 사이아노히드린 → 산에서 니트릴 가수분해: 니트릴(양성자화) → 이미드산 → 아마이드 → 카복실산(NH₄⁺ 이탈)."
+  }
+ ]
+}

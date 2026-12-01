@@ -1,0 +1,299 @@
+{
+ "deckId": "orgmech-c3-b-1",
+ "subject": "유기반응메커니즘",
+ "title": "3회전 적용 · B 7~9주 카보닐·엔올레이트 ①",
+ "questions": [
+  {
+   "id": 1,
+   "question": "[7주 · 벤조인 축합 → LiAlH₄ 환원] 보이는 단계 다음에 바로 생기는 구조(?)는?\n[[img:orgmech/images/w07-1-n0-r3.webp|앞 단계까지만 보이는 교안]]",
+   "choices": [
+    "[[img:orgmech/images/w07-1-s1.webp|정답 후보]]",
+    "[[img:orgmech/images/w07-1-s2.webp|후보]]",
+    "[[img:orgmech/images/w07-1-s0.webp|후보]]",
+    "[[img:orgmech/images/w11-1-s4.webp|후보]]"
+   ],
+   "answer": "[[img:orgmech/images/w07-1-s1.webp|정답 후보]]",
+   "explanation": "정답: 사이아노히드린 — O⁻가 물에서 H⁺를 받음.\n원래 교안:\n[[img:orgmech/images/w07-1-full.webp|7주 교안]]\n\n핵심: CN⁻가 알데하이드에 첨가 → 사이아노히드린의 C–H가 산성 → 탄소 음이온(극성 반전)이 두 번째 알데하이드 공격 → CN⁻가 떠나며 벤조인 → LiAlH₄로 다이올."
+  },
+  {
+   "id": 2,
+   "question": "[7주 · 벤조인 축합 → LiAlH₄ 환원] 보이는 단계 다음에 바로 생기는 구조(?)는?\n[[img:orgmech/images/w07-1-n1-r3.webp|앞 단계까지만 보이는 교안]]",
+   "choices": [
+    "[[img:orgmech/images/w07-1-s2.webp|정답 후보]]",
+    "[[img:orgmech/images/w07-1-s3.webp|후보]]",
+    "[[img:orgmech/images/w07-1-s1.webp|후보]]",
+    "[[img:orgmech/images/w08-1-s1.webp|후보]]"
+   ],
+   "answer": "[[img:orgmech/images/w07-1-s2.webp|정답 후보]]",
+   "explanation": "정답: 사이아노히드린 탄소 음이온 — CN 옆 C–H를 OH⁻가 뗌 → 친핵성 탄소(극성 반전).\n원래 교안:\n[[img:orgmech/images/w07-1-full.webp|7주 교안]]\n\n핵심: CN⁻가 알데하이드에 첨가 → 사이아노히드린의 C–H가 산성 → 탄소 음이온(극성 반전)이 두 번째 알데하이드 공격 → CN⁻가 떠나며 벤조인 → LiAlH₄로 다이올."
+  },
+  {
+   "id": 3,
+   "question": "[7주 · 벤조인 축합 → LiAlH₄ 환원] 보이는 단계 다음에 바로 생기는 구조(?)는?\n[[img:orgmech/images/w07-1-n2-r3.webp|앞 단계까지만 보이는 교안]]",
+   "choices": [
+    "[[img:orgmech/images/w07-1-s3.webp|정답 후보]]",
+    "[[img:orgmech/images/w07-1-s4.webp|후보]]",
+    "[[img:orgmech/images/w07-1-s2.webp|후보]]",
+    "[[img:orgmech/images/w14-2-s0.webp|후보]]"
+   ],
+   "answer": "[[img:orgmech/images/w07-1-s3.webp|정답 후보]]",
+   "explanation": "정답: 두 번째 알데하이드와의 부가물 — 탄소 음이온이 다른 PhCHO를 공격.\n원래 교안:\n[[img:orgmech/images/w07-1-full.webp|7주 교안]]\n\n핵심: CN⁻가 알데하이드에 첨가 → 사이아노히드린의 C–H가 산성 → 탄소 음이온(극성 반전)이 두 번째 알데하이드 공격 → CN⁻가 떠나며 벤조인 → LiAlH₄로 다이올."
+  },
+  {
+   "id": 4,
+   "question": "[7주 · 벤조인 축합 → LiAlH₄ 환원] 보이는 단계 다음에 바로 생기는 구조(?)는?\n[[img:orgmech/images/w07-1-n3-r3.webp|앞 단계까지만 보이는 교안]]",
+   "choices": [
+    "[[img:orgmech/images/w07-1-s4.webp|정답 후보]]",
+    "[[img:orgmech/images/w07-1-s5.webp|후보]]",
+    "[[img:orgmech/images/w07-1-s3.webp|후보]]",
+    "[[img:orgmech/images/w04-2-s6.webp|후보]]"
+   ],
+   "answer": "[[img:orgmech/images/w07-1-s4.webp|정답 후보]]",
+   "explanation": "정답: CN⁻이 떠나는 알콕사이드 — O⁻가 C=O를 다시 만들며 CN⁻가 떠남.\n원래 교안:\n[[img:orgmech/images/w07-1-full.webp|7주 교안]]\n\n핵심: CN⁻가 알데하이드에 첨가 → 사이아노히드린의 C–H가 산성 → 탄소 음이온(극성 반전)이 두 번째 알데하이드 공격 → CN⁻가 떠나며 벤조인 → LiAlH₄로 다이올."
+  },
+  {
+   "id": 5,
+   "question": "[7주 · 벤조인 축합 → LiAlH₄ 환원] 보이는 단계 다음에 바로 생기는 구조(?)는?\n[[img:orgmech/images/w07-1-n4-r3.webp|앞 단계까지만 보이는 교안]]",
+   "choices": [
+    "[[img:orgmech/images/w07-1-s5.webp|정답 후보]]",
+    "[[img:orgmech/images/w07-1-s6.webp|후보]]",
+    "[[img:orgmech/images/w07-1-s4.webp|후보]]",
+    "[[img:orgmech/images/w15-1-s4.webp|후보]]"
+   ],
+   "answer": "[[img:orgmech/images/w07-1-s5.webp|정답 후보]]",
+   "explanation": "정답: 벤조인(Li⁺ 배위) — α-하이드록시 케톤 = 벤조인.\n원래 교안:\n[[img:orgmech/images/w07-1-full.webp|7주 교안]]\n\n핵심: CN⁻가 알데하이드에 첨가 → 사이아노히드린의 C–H가 산성 → 탄소 음이온(극성 반전)이 두 번째 알데하이드 공격 → CN⁻가 떠나며 벤조인 → LiAlH₄로 다이올."
+  },
+  {
+   "id": 6,
+   "question": "[7주 · 벤조인 축합 → LiAlH₄ 환원] 보이는 단계 다음에 바로 생기는 구조(?)는?\n[[img:orgmech/images/w07-1-n5-r3.webp|앞 단계까지만 보이는 교안]]",
+   "choices": [
+    "[[img:orgmech/images/w07-1-s6.webp|정답 후보]]",
+    "[[img:orgmech/images/w07-1-s5.webp|후보]]",
+    "[[img:orgmech/images/w07-1-s4.webp|후보]]",
+    "[[img:orgmech/images/w10-1-s0.webp|후보]]"
+   ],
+   "answer": "[[img:orgmech/images/w07-1-s6.webp|정답 후보]]",
+   "explanation": "정답: 생성물 다이올 — LiAlH₄의 H⁻가 C=O를 환원 → 산 처리로 다이올.\n원래 교안:\n[[img:orgmech/images/w07-1-full.webp|7주 교안]]\n\n핵심: CN⁻가 알데하이드에 첨가 → 사이아노히드린의 C–H가 산성 → 탄소 음이온(극성 반전)이 두 번째 알데하이드 공격 → CN⁻가 떠나며 벤조인 → LiAlH₄로 다이올."
+  },
+  {
+   "id": 7,
+   "question": "[7주 · 이름 칸] 흐름 전체를 보고 쓰기 — 파란 상자 위쪽, E⁺와 반응하는 음이온(가려진 이름)은?\n[[img:orgmech/images/w07-1-t7-r3.webp|가린 교안]]",
+   "explanation": "정답: enolate — C=C–O⁻, 강한 친핵체.\n원래 교안:\n[[img:orgmech/images/w07-1-full.webp|7주 교안]]\n\n핵심: CN⁻가 알데하이드에 첨가 → 사이아노히드린의 C–H가 산성 → 탄소 음이온(극성 반전)이 두 번째 알데하이드 공격 → CN⁻가 떠나며 벤조인 → LiAlH₄로 다이올.",
+   "answer": [
+    "enolate",
+    "엔올레이트",
+    "에놀레이트"
+   ]
+  },
+  {
+   "id": 8,
+   "question": "[7주 · 이름 칸] 흐름 전체를 보고 쓰기 — 파란 상자 아래쪽, 산 조건에서 E⁺와 반응하는 형태(가려진 이름)는?\n[[img:orgmech/images/w07-1-t8-r3.webp|가린 교안]]",
+   "explanation": "정답: enol — C=C–OH, 엔올레이트보다 약한 친핵체.\n원래 교안:\n[[img:orgmech/images/w07-1-full.webp|7주 교안]]\n\n핵심: CN⁻가 알데하이드에 첨가 → 사이아노히드린의 C–H가 산성 → 탄소 음이온(극성 반전)이 두 번째 알데하이드 공격 → CN⁻가 떠나며 벤조인 → LiAlH₄로 다이올.",
+   "answer": [
+    "enol",
+    "엔올",
+    "에놀"
+   ]
+  },
+  {
+   "id": 9,
+   "question": "[7주 · 벤조인 축합 → LiAlH₄ 환원] 아래 중간체 조각들을 반응이 진행되는 순서대로 바르게 늘어놓은 것은?\n[[img:orgmech/images/w07-1-order-r3.webp|중간체 조각]]",
+   "choices": [
+    "ㅂ → ㄱ → ㄹ → ㅁ → ㄷ → ㄴ",
+    "ㅂ → ㄹ → ㄱ → ㅁ → ㄷ → ㄴ",
+    "ㄱ → ㅂ → ㄹ → ㅁ → ㄷ → ㄴ",
+    "ㅂ → ㄱ → ㄹ → ㅁ → ㄴ → ㄷ"
+   ],
+   "answer": "ㅂ → ㄱ → ㄹ → ㅁ → ㄷ → ㄴ",
+   "explanation": "정답: ㅂ → ㄱ → ㄹ → ㅁ → ㄷ → ㄴ\nㅂ: 사이아노히드린\nㄱ: 사이아노히드린 탄소 음이온\nㄹ: 두 번째 알데하이드와의 부가물\nㅁ: CN⁻이 떠나는 알콕사이드\nㄷ: 벤조인(Li⁺ 배위)\nㄴ: 생성물 다이올\n원래 교안:\n[[img:orgmech/images/w07-1-full.webp|7주 교안]]\n\n핵심: CN⁻가 알데하이드에 첨가 → 사이아노히드린의 C–H가 산성 → 탄소 음이온(극성 반전)이 두 번째 알데하이드 공격 → CN⁻가 떠나며 벤조인 → LiAlH₄로 다이올."
+  },
+  {
+   "id": 10,
+   "question": "[7주 · 아세탈 보호 에스터 + 2 PhMgBr → 탈보호·탈수] 보이는 단계 다음에 바로 생기는 구조(?)는?\n[[img:orgmech/images/w07-2-n0-r3.webp|앞 단계까지만 보이는 교안]]",
+   "choices": [
+    "[[img:orgmech/images/w07-2-s1.webp|정답 후보]]",
+    "[[img:orgmech/images/w07-2-s2.webp|후보]]",
+    "[[img:orgmech/images/w07-2-s0.webp|후보]]",
+    "[[img:orgmech/images/w12-2-s1.webp|후보]]"
+   ],
+   "answer": "[[img:orgmech/images/w07-2-s1.webp|정답 후보]]",
+   "explanation": "정답: 3차 알콕사이드 — 두 번째 PhMgBr이 케톤을 공격.\n원래 교안:\n[[img:orgmech/images/w07-2-full.webp|7주 교안]]\n\n핵심: 에스터 + Grignard 2당량: 첫 번째로 케톤이 되고(OEt 이탈) 두 번째로 3차 알콕사이드 → 산으로 아세탈 탈보호(케톤 복원) → 3차 알코올 탈수로 짝지은 엔온."
+  },
+  {
+   "id": 11,
+   "question": "[7주 · 아세탈 보호 에스터 + 2 PhMgBr → 탈보호·탈수] 보이는 단계 다음에 바로 생기는 구조(?)는?\n[[img:orgmech/images/w07-2-n1-r3.webp|앞 단계까지만 보이는 교안]]",
+   "choices": [
+    "[[img:orgmech/images/w07-2-s2.webp|정답 후보]]",
+    "[[img:orgmech/images/w07-2-s3.webp|후보]]",
+    "[[img:orgmech/images/w07-2-s1.webp|후보]]",
+    "[[img:orgmech/images/w09-2-s2.webp|후보]]"
+   ],
+   "answer": "[[img:orgmech/images/w07-2-s2.webp|정답 후보]]",
+   "explanation": "정답: 3차 알코올 — 산 work-up으로 O⁻에 H⁺.\n원래 교안:\n[[img:orgmech/images/w07-2-full.webp|7주 교안]]\n\n핵심: 에스터 + Grignard 2당량: 첫 번째로 케톤이 되고(OEt 이탈) 두 번째로 3차 알콕사이드 → 산으로 아세탈 탈보호(케톤 복원) → 3차 알코올 탈수로 짝지은 엔온."
+  },
+  {
+   "id": 12,
+   "question": "[7주 · 아세탈 보호 에스터 + 2 PhMgBr → 탈보호·탈수] 보이는 단계 다음에 바로 생기는 구조(?)는?\n[[img:orgmech/images/w07-2-n2-r3.webp|앞 단계까지만 보이는 교안]]",
+   "choices": [
+    "[[img:orgmech/images/w07-2-s3.webp|정답 후보]]",
+    "[[img:orgmech/images/w07-2-s4.webp|후보]]",
+    "[[img:orgmech/images/w07-2-s2.webp|후보]]",
+    "[[img:orgmech/images/w11-1-s4.webp|후보]]"
+   ],
+   "answer": "[[img:orgmech/images/w07-2-s3.webp|정답 후보]]",
+   "explanation": "정답: 하이드록시 케톤(아세탈 제거) — HCl·H₂O로 아세탈이 가수분해되어 케톤 복원.\n원래 교안:\n[[img:orgmech/images/w07-2-full.webp|7주 교안]]\n\n핵심: 에스터 + Grignard 2당량: 첫 번째로 케톤이 되고(OEt 이탈) 두 번째로 3차 알콕사이드 → 산으로 아세탈 탈보호(케톤 복원) → 3차 알코올 탈수로 짝지은 엔온."
+  },
+  {
+   "id": 13,
+   "question": "[7주 · 아세탈 보호 에스터 + 2 PhMgBr → 탈보호·탈수] 보이는 단계 다음에 바로 생기는 구조(?)는?\n[[img:orgmech/images/w07-2-n3-r3.webp|앞 단계까지만 보이는 교안]]",
+   "choices": [
+    "[[img:orgmech/images/w07-2-s4.webp|정답 후보]]",
+    "[[img:orgmech/images/w07-2-s5.webp|후보]]",
+    "[[img:orgmech/images/w07-2-s3.webp|후보]]",
+    "[[img:orgmech/images/w04-1-s0.webp|후보]]"
+   ],
+   "answer": "[[img:orgmech/images/w07-2-s4.webp|정답 후보]]",
+   "explanation": "정답: 엔올 — 케톤이 엔올로 토토머화.\n원래 교안:\n[[img:orgmech/images/w07-2-full.webp|7주 교안]]\n\n핵심: 에스터 + Grignard 2당량: 첫 번째로 케톤이 되고(OEt 이탈) 두 번째로 3차 알콕사이드 → 산으로 아세탈 탈보호(케톤 복원) → 3차 알코올 탈수로 짝지은 엔온."
+  },
+  {
+   "id": 14,
+   "question": "[7주 · 아세탈 보호 에스터 + 2 PhMgBr → 탈보호·탈수] 보이는 단계 다음에 바로 생기는 구조(?)는?\n[[img:orgmech/images/w07-2-n4-r3.webp|앞 단계까지만 보이는 교안]]",
+   "choices": [
+    "[[img:orgmech/images/w07-2-s5.webp|정답 후보]]",
+    "[[img:orgmech/images/w07-2-s6.webp|후보]]",
+    "[[img:orgmech/images/w07-2-s4.webp|후보]]",
+    "[[img:orgmech/images/w14-2-s0.webp|후보]]"
+   ],
+   "answer": "[[img:orgmech/images/w07-2-s5.webp|정답 후보]]",
+   "explanation": "정답: 양성자화된 OH(–OH₂⁺) — 3차 OH에 H⁺ → 좋은 이탈기.\n원래 교안:\n[[img:orgmech/images/w07-2-full.webp|7주 교안]]\n\n핵심: 에스터 + Grignard 2당량: 첫 번째로 케톤이 되고(OEt 이탈) 두 번째로 3차 알콕사이드 → 산으로 아세탈 탈보호(케톤 복원) → 3차 알코올 탈수로 짝지은 엔온."
+  },
+  {
+   "id": 15,
+   "question": "[7주 · 아세탈 보호 에스터 + 2 PhMgBr → 탈보호·탈수] 보이는 단계 다음에 바로 생기는 구조(?)는?\n[[img:orgmech/images/w07-2-n5-r3.webp|앞 단계까지만 보이는 교안]]",
+   "choices": [
+    "[[img:orgmech/images/w07-2-s6.webp|정답 후보]]",
+    "[[img:orgmech/images/w07-2-s5.webp|후보]]",
+    "[[img:orgmech/images/w07-2-s4.webp|후보]]",
+    "[[img:orgmech/images/w15-1-s7.webp|후보]]"
+   ],
+   "answer": "[[img:orgmech/images/w07-2-s6.webp|정답 후보]]",
+   "explanation": "정답: 생성물 엔온 — H₂O가 빠져 C=C가 C=O와 짝지음.\n원래 교안:\n[[img:orgmech/images/w07-2-full.webp|7주 교안]]\n\n핵심: 에스터 + Grignard 2당량: 첫 번째로 케톤이 되고(OEt 이탈) 두 번째로 3차 알콕사이드 → 산으로 아세탈 탈보호(케톤 복원) → 3차 알코올 탈수로 짝지은 엔온."
+  },
+  {
+   "id": 16,
+   "question": "[7주 · 이름 칸] 흐름 전체를 보고 쓰기 — 분홍 상자 안, 알코올이 1개 붙은 중간체(가려진 이름)는?\n[[img:orgmech/images/w07-2-t7-r3.webp|가린 교안]]",
+   "explanation": "정답: hemiacetal — C에 OH와 OR이 하나씩.\n원래 교안:\n[[img:orgmech/images/w07-2-full.webp|7주 교안]]\n\n핵심: 에스터 + Grignard 2당량: 첫 번째로 케톤이 되고(OEt 이탈) 두 번째로 3차 알콕사이드 → 산으로 아세탈 탈보호(케톤 복원) → 3차 알코올 탈수로 짝지은 엔온.",
+   "answer": [
+    "hemiacetal",
+    "헤미아세탈"
+   ]
+  },
+  {
+   "id": 17,
+   "question": "[7주 · 이름 칸] 흐름 전체를 보고 쓰기 — 분홍 상자 끝, OR이 2개 붙은 생성물(가려진 이름)은?\n[[img:orgmech/images/w07-2-t8-r3.webp|가린 교안]]",
+   "explanation": "정답: acetal — C에 OR이 둘 — 염기·Grignard에 안정한 보호기.\n원래 교안:\n[[img:orgmech/images/w07-2-full.webp|7주 교안]]\n\n핵심: 에스터 + Grignard 2당량: 첫 번째로 케톤이 되고(OEt 이탈) 두 번째로 3차 알콕사이드 → 산으로 아세탈 탈보호(케톤 복원) → 3차 알코올 탈수로 짝지은 엔온.",
+   "answer": [
+    "acetal",
+    "아세탈",
+    "ketal",
+    "케탈"
+   ]
+  },
+  {
+   "id": 18,
+   "question": "[7주 · 아세탈 보호 에스터 + 2 PhMgBr → 탈보호·탈수] 아래 중간체 조각들을 반응이 진행되는 순서대로 바르게 늘어놓은 것은?\n[[img:orgmech/images/w07-2-order-r3.webp|중간체 조각]]",
+   "choices": [
+    "ㄷ → ㅂ → ㄹ → ㅁ → ㄴ → ㄱ",
+    "ㄷ → ㅂ → ㅁ → ㄹ → ㄴ → ㄱ",
+    "ㅂ → ㄷ → ㄹ → ㅁ → ㄴ → ㄱ",
+    "ㄷ → ㅂ → ㄹ → ㅁ → ㄱ → ㄴ"
+   ],
+   "answer": "ㄷ → ㅂ → ㄹ → ㅁ → ㄴ → ㄱ",
+   "explanation": "정답: ㄷ → ㅂ → ㄹ → ㅁ → ㄴ → ㄱ\nㄷ: 케톤(첫 번째 첨가 후 OEt 이탈)\nㅂ: 3차 알콕사이드\nㄹ: 3차 알코올\nㅁ: 하이드록시 케톤(아세탈 제거)\nㄴ: 엔올\nㄱ: 양성자화된 OH(–OH₂⁺)\n원래 교안:\n[[img:orgmech/images/w07-2-full.webp|7주 교안]]\n\n핵심: 에스터 + Grignard 2당량: 첫 번째로 케톤이 되고(OEt 이탈) 두 번째로 3차 알콕사이드 → 산으로 아세탈 탈보호(케톤 복원) → 3차 알코올 탈수로 짝지은 엔온."
+  },
+  {
+   "id": 19,
+   "question": "[8주 · 벤즈알데하이드 → 사이아노히드린 → 만델산] 보이는 단계 다음에 바로 생기는 구조(?)는?\n[[img:orgmech/images/w08-1-n0-r3.webp|앞 단계까지만 보이는 교안]]",
+   "choices": [
+    "[[img:orgmech/images/w08-1-s1.webp|정답 후보]]",
+    "[[img:orgmech/images/w08-1-s2.webp|후보]]",
+    "[[img:orgmech/images/w08-1-s0.webp|후보]]",
+    "[[img:orgmech/images/w04-2-s0.webp|후보]]"
+   ],
+   "answer": "[[img:orgmech/images/w08-1-s1.webp|정답 후보]]",
+   "explanation": "정답: 사이아노히드린 — CN⁻가 카보닐 탄소에 첨가.\n원래 교안:\n[[img:orgmech/images/w08-1-full.webp|8주 교안]]\n\n핵심: NaHSO₃ 부가물 → CN⁻ 첨가로 사이아노히드린 → 산에서 니트릴 가수분해: 니트릴(양성자화) → 이미드산 → 아마이드 → 카복실산(NH₄⁺ 이탈)."
+  },
+  {
+   "id": 20,
+   "question": "[8주 · 벤즈알데하이드 → 사이아노히드린 → 만델산] 보이는 단계 다음에 바로 생기는 구조(?)는?\n[[img:orgmech/images/w08-1-n1-r3.webp|앞 단계까지만 보이는 교안]]",
+   "choices": [
+    "[[img:orgmech/images/w08-1-s2.webp|정답 후보]]",
+    "[[img:orgmech/images/w08-1-s3.webp|후보]]",
+    "[[img:orgmech/images/w08-1-s1.webp|후보]]",
+    "[[img:orgmech/images/w11-1-s3.webp|후보]]"
+   ],
+   "answer": "[[img:orgmech/images/w08-1-s2.webp|정답 후보]]",
+   "explanation": "정답: 양성자화된 니트릴(니트릴륨) — C≡N의 N에 H⁺.\n원래 교안:\n[[img:orgmech/images/w08-1-full.webp|8주 교안]]\n\n핵심: NaHSO₃ 부가물 → CN⁻ 첨가로 사이아노히드린 → 산에서 니트릴 가수분해: 니트릴(양성자화) → 이미드산 → 아마이드 → 카복실산(NH₄⁺ 이탈)."
+  },
+  {
+   "id": 21,
+   "question": "[8주 · 벤즈알데하이드 → 사이아노히드린 → 만델산] 보이는 단계 다음에 바로 생기는 구조(?)는?\n[[img:orgmech/images/w08-1-n2-r3.webp|앞 단계까지만 보이는 교안]]",
+   "choices": [
+    "[[img:orgmech/images/w08-1-s3.webp|정답 후보]]",
+    "[[img:orgmech/images/w08-1-s4.webp|후보]]",
+    "[[img:orgmech/images/w08-1-s2.webp|후보]]",
+    "[[img:orgmech/images/w04-2-s5.webp|후보]]"
+   ],
+   "answer": "[[img:orgmech/images/w08-1-s3.webp|정답 후보]]",
+   "explanation": "정답: 물이 첨가된 중간체 — H₂O가 니트릴 탄소를 공격.\n원래 교안:\n[[img:orgmech/images/w08-1-full.webp|8주 교안]]\n\n핵심: NaHSO₃ 부가물 → CN⁻ 첨가로 사이아노히드린 → 산에서 니트릴 가수분해: 니트릴(양성자화) → 이미드산 → 아마이드 → 카복실산(NH₄⁺ 이탈)."
+  },
+  {
+   "id": 22,
+   "question": "[8주 · 벤즈알데하이드 → 사이아노히드린 → 만델산] 보이는 단계 다음에 바로 생기는 구조(?)는?\n[[img:orgmech/images/w08-1-n3-r3.webp|앞 단계까지만 보이는 교안]]",
+   "choices": [
+    "[[img:orgmech/images/w08-1-s4.webp|정답 후보]]",
+    "[[img:orgmech/images/w08-1-s5.webp|후보]]",
+    "[[img:orgmech/images/w08-1-s3.webp|후보]]",
+    "[[img:orgmech/images/w13-1-s6.webp|후보]]"
+   ],
+   "answer": "[[img:orgmech/images/w08-1-s4.webp|정답 후보]]",
+   "explanation": "정답: 이미드산(C(OH)=NH) — 양성자 이동.\n원래 교안:\n[[img:orgmech/images/w08-1-full.webp|8주 교안]]\n\n핵심: NaHSO₃ 부가물 → CN⁻ 첨가로 사이아노히드린 → 산에서 니트릴 가수분해: 니트릴(양성자화) → 이미드산 → 아마이드 → 카복실산(NH₄⁺ 이탈)."
+  },
+  {
+   "id": 23,
+   "question": "[8주 · 벤즈알데하이드 → 사이아노히드린 → 만델산] 보이는 단계 다음에 바로 생기는 구조(?)는?\n[[img:orgmech/images/w08-1-n4-r3.webp|앞 단계까지만 보이는 교안]]",
+   "choices": [
+    "[[img:orgmech/images/w08-1-s5.webp|정답 후보]]",
+    "[[img:orgmech/images/w08-1-s6.webp|후보]]",
+    "[[img:orgmech/images/w08-1-s4.webp|후보]]",
+    "[[img:orgmech/images/w11-1-s4.webp|후보]]"
+   ],
+   "answer": "[[img:orgmech/images/w08-1-s5.webp|정답 후보]]",
+   "explanation": "정답: 아마이드 — 이미드산이 토토머화.\n원래 교안:\n[[img:orgmech/images/w08-1-full.webp|8주 교안]]\n\n핵심: NaHSO₃ 부가물 → CN⁻ 첨가로 사이아노히드린 → 산에서 니트릴 가수분해: 니트릴(양성자화) → 이미드산 → 아마이드 → 카복실산(NH₄⁺ 이탈)."
+  },
+  {
+   "id": 24,
+   "question": "[8주 · 벤즈알데하이드 → 사이아노히드린 → 만델산] 보이는 단계 다음에 바로 생기는 구조(?)는?\n[[img:orgmech/images/w08-1-n5-r3.webp|앞 단계까지만 보이는 교안]]",
+   "choices": [
+    "[[img:orgmech/images/w08-1-s6.webp|정답 후보]]",
+    "[[img:orgmech/images/w08-1-s7.webp|후보]]",
+    "[[img:orgmech/images/w08-1-s5.webp|후보]]",
+    "[[img:orgmech/images/w12-2-s0.webp|후보]]"
+   ],
+   "answer": "[[img:orgmech/images/w08-1-s6.webp|정답 후보]]",
+   "explanation": "정답: 사면체 중간체 — 아마이드에 물이 첨가.\n원래 교안:\n[[img:orgmech/images/w08-1-full.webp|8주 교안]]\n\n핵심: NaHSO₃ 부가물 → CN⁻ 첨가로 사이아노히드린 → 산에서 니트릴 가수분해: 니트릴(양성자화) → 이미드산 → 아마이드 → 카복실산(NH₄⁺ 이탈)."
+  },
+  {
+   "id": 25,
+   "question": "[8주 · 벤즈알데하이드 → 사이아노히드린 → 만델산] 보이는 단계 다음에 바로 생기는 구조(?)는?\n[[img:orgmech/images/w08-1-n6-r3.webp|앞 단계까지만 보이는 교안]]",
+   "choices": [
+    "[[img:orgmech/images/w08-1-s7.webp|정답 후보]]",
+    "[[img:orgmech/images/w08-1-s6.webp|후보]]",
+    "[[img:orgmech/images/w08-1-s5.webp|후보]]",
+    "[[img:orgmech/images/w04-1-s4.webp|후보]]"
+   ],
+   "answer": "[[img:orgmech/images/w08-1-s7.webp|정답 후보]]",
+   "explanation": "정답: 생성물 α-하이드록시산(만델산) — NH₃(NH₄⁺)가 떠나며 카복실산.\n원래 교안:\n[[img:orgmech/images/w08-1-full.webp|8주 교안]]\n\n핵심: NaHSO₃ 부가물 → CN⁻ 첨가로 사이아노히드린 → 산에서 니트릴 가수분해: 니트릴(양성자화) → 이미드산 → 아마이드 → 카복실산(NH₄⁺ 이탈)."
+  }
+ ]
+}

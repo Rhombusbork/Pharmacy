@@ -58,7 +58,8 @@ quiz-app/
 │   │   └── smiles-drawer.min.js  # 외부 라이브러리(구조식 그리기)
 │   ├── renderers/
 │   │   ├── mcq.js        # 객관식
-│   │   └── short.js      # 주관식
+│   │   ├── short.js      # 주관식
+│   │   └── selfcheck.js  # 스스로 채점(종이에 그리기)
 │   └── ui/
 │       ├── home.js       # 과목·덱 목록
 │       ├── quiz.js       # 풀이 화면
@@ -167,6 +168,10 @@ quiz-app/
 - 확장자: svg, png, jpg, gif, webp. 인터넷 주소(`http...`)와 `..`은 쓰지 않는다.
 - 설명(`|` 뒤)은 생략 가능. 그림을 못 읽으면 `[그림 없음: 경로]`가 표시된다.
 - 그림은 ChemDraw, Ketcher 등으로 그려 SVG/PNG로 저장한다(AI는 그림 파일을 만들지 않음).
+
+### 스스로 채점 문제 (`"type": "selfcheck"`)
+
+종이에 직접 그리는 문제(메커니즘 등)용. `question`을 보고 그린 뒤 [정답 보기](Space)를 누르면 `answer`(+`explanation`)가 보이고, [맞게 그렸다](1) / [틀린 곳이 있다](2)를 눌러 기록한다. `choices`는 쓰지 않는다. 렌더러: `js/renderers/selfcheck.js` (2026-12-01 추가, 유기반응메커니즘).
 
 ### 전역 문제 ID
 

@@ -1,0 +1,259 @@
+{
+ "deckId": "orgmech-c2-d-1",
+ "subject": "유기반응메커니즘",
+ "title": "2회전 구별 · D 13~15주 자리옮김 ①",
+ "questions": [
+  {
+   "id": 1,
+   "question": "[13주 · β-케토에스터 알킬화 → 탈카복실화 → Baeyer–Villiger] ?에 맞는 중간체를 고르시오. (다른 반응의 비슷한 중간체가 섞여 있음)\n[[img:orgmech/images/w13-1-s0-r2.webp|가린 교안]]",
+   "choices": [
+    "[[img:orgmech/images/w13-1-s0.webp|정답 후보]]",
+    "[[img:orgmech/images/w13-1-s1.webp|후보]]",
+    "[[img:orgmech/images/w15-1-s9.webp|후보]]",
+    "[[img:orgmech/images/w15-1-s7.webp|후보]]"
+   ],
+   "answer": "[[img:orgmech/images/w13-1-s0.webp|정답 후보]]",
+   "explanation": "정답: 카보음이온 — NaH가 두 카보닐 사이 H를 뗌.\n원래 교안:\n[[img:orgmech/images/w13-1-full.webp|13주 교안]]\n\n핵심: NaH로 엔올레이트 → BuI에 SN2(알킬화) → NaOH로 에스터 가수분해 → β-케토산 + Δ → CO₂ 빠짐(엔올) → 케톤 → 과산의 Baeyer–Villiger: 더 치환된 탄소가 O로 이동해 락톤. 이동 경향 H > 3° > 2° > Ph > 1° > CH₃."
+  },
+  {
+   "id": 2,
+   "question": "[13주 · β-케토에스터 알킬화 → 탈카복실화 → Baeyer–Villiger] ?에 맞는 중간체를 고르시오. (다른 반응의 비슷한 중간체가 섞여 있음)\n[[img:orgmech/images/w13-1-s1-r2.webp|가린 교안]]",
+   "choices": [
+    "[[img:orgmech/images/w13-1-s1.webp|정답 후보]]",
+    "[[img:orgmech/images/w13-1-s2.webp|후보]]",
+    "[[img:orgmech/images/w15-1-s6.webp|후보]]",
+    "[[img:orgmech/images/w15-1-s3.webp|후보]]"
+   ],
+   "answer": "[[img:orgmech/images/w13-1-s1.webp|정답 후보]]",
+   "explanation": "정답: 엔올레이트(공명) — 음전하가 O로 퍼짐.\n원래 교안:\n[[img:orgmech/images/w13-1-full.webp|13주 교안]]\n\n핵심: NaH로 엔올레이트 → BuI에 SN2(알킬화) → NaOH로 에스터 가수분해 → β-케토산 + Δ → CO₂ 빠짐(엔올) → 케톤 → 과산의 Baeyer–Villiger: 더 치환된 탄소가 O로 이동해 락톤. 이동 경향 H > 3° > 2° > Ph > 1° > CH₃."
+  },
+  {
+   "id": 3,
+   "question": "[13주 · β-케토에스터 알킬화 → 탈카복실화 → Baeyer–Villiger] ?에 맞는 중간체를 고르시오. (다른 반응의 비슷한 중간체가 섞여 있음)\n[[img:orgmech/images/w13-1-s2-r2.webp|가린 교안]]",
+   "choices": [
+    "[[img:orgmech/images/w13-1-s2.webp|정답 후보]]",
+    "[[img:orgmech/images/w13-1-s3.webp|후보]]",
+    "[[img:orgmech/images/w15-1-s0.webp|후보]]",
+    "[[img:orgmech/images/w15-1-s9.webp|후보]]"
+   ],
+   "answer": "[[img:orgmech/images/w13-1-s2.webp|정답 후보]]",
+   "explanation": "정답: 알킬화된 β-케토에스터 — 엔올레이트가 BuI를 SN2 공격.\n원래 교안:\n[[img:orgmech/images/w13-1-full.webp|13주 교안]]\n\n핵심: NaH로 엔올레이트 → BuI에 SN2(알킬화) → NaOH로 에스터 가수분해 → β-케토산 + Δ → CO₂ 빠짐(엔올) → 케톤 → 과산의 Baeyer–Villiger: 더 치환된 탄소가 O로 이동해 락톤. 이동 경향 H > 3° > 2° > Ph > 1° > CH₃."
+  },
+  {
+   "id": 4,
+   "question": "[13주 · β-케토에스터 알킬화 → 탈카복실화 → Baeyer–Villiger] ?에 맞는 중간체를 고르시오. (다른 반응의 비슷한 중간체가 섞여 있음)\n[[img:orgmech/images/w13-1-s3-r2.webp|가린 교안]]",
+   "choices": [
+    "[[img:orgmech/images/w13-1-s3.webp|정답 후보]]",
+    "[[img:orgmech/images/w13-1-s4.webp|후보]]",
+    "[[img:orgmech/images/w14-1-s0.webp|후보]]",
+    "[[img:orgmech/images/w14-2-s1.webp|후보]]"
+   ],
+   "answer": "[[img:orgmech/images/w13-1-s3.webp|정답 후보]]",
+   "explanation": "정답: β-케토산(탈카복실화 전이상태) — OH⁻로 에스터 가수분해 → 산, 6원 고리로 CO₂ 이탈.\n원래 교안:\n[[img:orgmech/images/w13-1-full.webp|13주 교안]]\n\n핵심: NaH로 엔올레이트 → BuI에 SN2(알킬화) → NaOH로 에스터 가수분해 → β-케토산 + Δ → CO₂ 빠짐(엔올) → 케톤 → 과산의 Baeyer–Villiger: 더 치환된 탄소가 O로 이동해 락톤. 이동 경향 H > 3° > 2° > Ph > 1° > CH₃."
+  },
+  {
+   "id": 5,
+   "question": "[13주 · β-케토에스터 알킬화 → 탈카복실화 → Baeyer–Villiger] ?에 맞는 중간체를 고르시오. (다른 반응의 비슷한 중간체가 섞여 있음)\n[[img:orgmech/images/w13-1-s4-r2.webp|가린 교안]]",
+   "choices": [
+    "[[img:orgmech/images/w13-1-s4.webp|정답 후보]]",
+    "[[img:orgmech/images/w13-1-s5.webp|후보]]",
+    "[[img:orgmech/images/w14-1-s1.webp|후보]]",
+    "[[img:orgmech/images/w14-2-s3.webp|후보]]"
+   ],
+   "answer": "[[img:orgmech/images/w13-1-s4.webp|정답 후보]]",
+   "explanation": "정답: 엔올 — CO₂가 빠진 직후.\n원래 교안:\n[[img:orgmech/images/w13-1-full.webp|13주 교안]]\n\n핵심: NaH로 엔올레이트 → BuI에 SN2(알킬화) → NaOH로 에스터 가수분해 → β-케토산 + Δ → CO₂ 빠짐(엔올) → 케톤 → 과산의 Baeyer–Villiger: 더 치환된 탄소가 O로 이동해 락톤. 이동 경향 H > 3° > 2° > Ph > 1° > CH₃."
+  },
+  {
+   "id": 6,
+   "question": "[13주 · β-케토에스터 알킬화 → 탈카복실화 → Baeyer–Villiger] ?에 맞는 중간체를 고르시오. (다른 반응의 비슷한 중간체가 섞여 있음)\n[[img:orgmech/images/w13-1-s5-r2.webp|가린 교안]]",
+   "choices": [
+    "[[img:orgmech/images/w13-1-s5.webp|정답 후보]]",
+    "[[img:orgmech/images/w13-1-s6.webp|후보]]",
+    "[[img:orgmech/images/w13-2-s4.webp|후보]]",
+    "[[img:orgmech/images/w14-2-s3.webp|후보]]"
+   ],
+   "answer": "[[img:orgmech/images/w13-1-s5.webp|정답 후보]]",
+   "explanation": "정답: 2-뷰틸 사이클로펜탄온 — 엔올 → 케톤 토토머화.\n원래 교안:\n[[img:orgmech/images/w13-1-full.webp|13주 교안]]\n\n핵심: NaH로 엔올레이트 → BuI에 SN2(알킬화) → NaOH로 에스터 가수분해 → β-케토산 + Δ → CO₂ 빠짐(엔올) → 케톤 → 과산의 Baeyer–Villiger: 더 치환된 탄소가 O로 이동해 락톤. 이동 경향 H > 3° > 2° > Ph > 1° > CH₃."
+  },
+  {
+   "id": 7,
+   "question": "[13주 · β-케토에스터 알킬화 → 탈카복실화 → Baeyer–Villiger] ?에 맞는 중간체를 고르시오. (다른 반응의 비슷한 중간체가 섞여 있음)\n[[img:orgmech/images/w13-1-s6-r2.webp|가린 교안]]",
+   "choices": [
+    "[[img:orgmech/images/w13-1-s6.webp|정답 후보]]",
+    "[[img:orgmech/images/w13-1-s7.webp|후보]]",
+    "[[img:orgmech/images/w15-1-s6.webp|후보]]",
+    "[[img:orgmech/images/w13-2-s5.webp|후보]]"
+   ],
+   "answer": "[[img:orgmech/images/w13-1-s6.webp|정답 후보]]",
+   "explanation": "정답: Criegee 중간체 — 과산이 C=O에 첨가.\n원래 교안:\n[[img:orgmech/images/w13-1-full.webp|13주 교안]]\n\n핵심: NaH로 엔올레이트 → BuI에 SN2(알킬화) → NaOH로 에스터 가수분해 → β-케토산 + Δ → CO₂ 빠짐(엔올) → 케톤 → 과산의 Baeyer–Villiger: 더 치환된 탄소가 O로 이동해 락톤. 이동 경향 H > 3° > 2° > Ph > 1° > CH₃."
+  },
+  {
+   "id": 8,
+   "question": "[13주 · β-케토에스터 알킬화 → 탈카복실화 → Baeyer–Villiger] ?에 맞는 중간체를 고르시오. (다른 반응의 비슷한 중간체가 섞여 있음)\n[[img:orgmech/images/w13-1-s7-r2.webp|가린 교안]]",
+   "choices": [
+    "[[img:orgmech/images/w13-1-s7.webp|정답 후보]]",
+    "[[img:orgmech/images/w13-1-s6.webp|후보]]",
+    "[[img:orgmech/images/w13-2-s3.webp|후보]]",
+    "[[img:orgmech/images/w14-2-s3.webp|후보]]"
+   ],
+   "answer": "[[img:orgmech/images/w13-1-s7.webp|정답 후보]]",
+   "explanation": "정답: 생성물 락톤 — 치환이 많은 탄소가 O로 이동, CF₃CO₂⁻ 이탈.\n원래 교안:\n[[img:orgmech/images/w13-1-full.webp|13주 교안]]\n\n핵심: NaH로 엔올레이트 → BuI에 SN2(알킬화) → NaOH로 에스터 가수분해 → β-케토산 + Δ → CO₂ 빠짐(엔올) → 케톤 → 과산의 Baeyer–Villiger: 더 치환된 탄소가 O로 이동해 락톤. 이동 경향 H > 3° > 2° > Ph > 1° > CH₃."
+  },
+  {
+   "id": 9,
+   "question": "[13주 · 이름 칸] 헷갈리는 이름 구별 — 과산으로 케톤을 에스터(락톤)로 바꾸는 반응의 이름은?\n[[img:orgmech/images/w13-1-t8-r2.webp|가린 교안]]",
+   "explanation": "정답: baeyer-villiger — C=O 옆에 O가 끼어듦.\n원래 교안:\n[[img:orgmech/images/w13-1-full.webp|13주 교안]]\n\n핵심: NaH로 엔올레이트 → BuI에 SN2(알킬화) → NaOH로 에스터 가수분해 → β-케토산 + Δ → CO₂ 빠짐(엔올) → 케톤 → 과산의 Baeyer–Villiger: 더 치환된 탄소가 O로 이동해 락톤. 이동 경향 H > 3° > 2° > Ph > 1° > CH₃.",
+   "choices": [
+    "baeyer-villiger",
+    "nitrosonium",
+    "anti",
+    "EAS"
+   ],
+   "answer": "baeyer-villiger"
+  },
+  {
+   "id": 10,
+   "question": "[13주 · 이름 칸] 헷갈리는 이름 구별 — Baeyer–Villiger 이동 경향(가려진 순서)으로 옳은 것은?\n[[img:orgmech/images/w13-1-t9-r2.webp|가린 교안]]",
+   "explanation": "정답: H > 3° > 2° > Ph > 1° > CH₃ — 양전하를 잘 견디는 기가 먼저 이동.\n원래 교안:\n[[img:orgmech/images/w13-1-full.webp|13주 교안]]\n\n핵심: NaH로 엔올레이트 → BuI에 SN2(알킬화) → NaOH로 에스터 가수분해 → β-케토산 + Δ → CO₂ 빠짐(엔올) → 케톤 → 과산의 Baeyer–Villiger: 더 치환된 탄소가 O로 이동해 락톤. 이동 경향 H > 3° > 2° > Ph > 1° > CH₃.",
+   "choices": [
+    "H > 3° > 2° > Ph > 1° > CH₃",
+    "CH₃ > 1° > Ph > 2° > 3° > H",
+    "3° > H > Ph > 2° > 1° > CH₃",
+    "Ph > H > 3° > 2° > 1° > CH₃"
+   ],
+   "answer": "H > 3° > 2° > Ph > 1° > CH₃"
+  },
+  {
+   "id": 11,
+   "question": "[13주 · β-케토에스터 알킬화 → 탈카복실화 → Baeyer–Villiger] 아래 중간체 조각들을 반응이 진행되는 순서대로 바르게 늘어놓은 것은?\n[[img:orgmech/images/w13-1-order-r2.webp|중간체 조각]]",
+   "choices": [
+    "ㄴ → ㄷ → ㄹ → ㄱ",
+    "ㄴ → ㄹ → ㄷ → ㄱ",
+    "ㄷ → ㄴ → ㄹ → ㄱ",
+    "ㄴ → ㄷ → ㄱ → ㄹ"
+   ],
+   "answer": "ㄴ → ㄷ → ㄹ → ㄱ",
+   "explanation": "정답: ㄴ → ㄷ → ㄹ → ㄱ\nㄴ: 엔올레이트(공명)\nㄷ: 알킬화된 β-케토에스터\nㄹ: β-케토산(탈카복실화 전이상태)\nㄱ: 엔올\n원래 교안:\n[[img:orgmech/images/w13-1-full.webp|13주 교안]]\n\n핵심: NaH로 엔올레이트 → BuI에 SN2(알킬화) → NaOH로 에스터 가수분해 → β-케토산 + Δ → CO₂ 빠짐(엔올) → 케톤 → 과산의 Baeyer–Villiger: 더 치환된 탄소가 O로 이동해 락톤. 이동 경향 H > 3° > 2° > Ph > 1° > CH₃."
+  },
+  {
+   "id": 12,
+   "question": "[13주 · 옥심 → Beckmann 자리옮김 → 락탐] ?에 맞는 중간체를 고르시오. (다른 반응의 비슷한 중간체가 섞여 있음)\n[[img:orgmech/images/w13-2-s0-r2.webp|가린 교안]]",
+   "choices": [
+    "[[img:orgmech/images/w13-2-s0.webp|정답 후보]]",
+    "[[img:orgmech/images/w13-2-s1.webp|후보]]",
+    "[[img:orgmech/images/w14-1-s3.webp|후보]]",
+    "[[img:orgmech/images/w15-1-s2.webp|후보]]"
+   ],
+   "answer": "[[img:orgmech/images/w13-2-s0.webp|정답 후보]]",
+   "explanation": "정답: 카비놀아민(사면체) — NH₂OH의 N이 C=O를 공격.\n원래 교안:\n[[img:orgmech/images/w13-2-full.webp|13주 교안]]\n\n핵심: NH₂OH가 케톤에 첨가·탈수 → 옥심 → 산이 OH를 양성자화(이탈기) → anti 쪽 알킬이 N으로 이동하며 H₂O 이탈 → 니트릴륨 이온 → 물 첨가 → 이미데이트 → 토토머화 → 락탐(아마이드)."
+  },
+  {
+   "id": 13,
+   "question": "[13주 · 옥심 → Beckmann 자리옮김 → 락탐] ?에 맞는 중간체를 고르시오. (다른 반응의 비슷한 중간체가 섞여 있음)\n[[img:orgmech/images/w13-2-s1-r2.webp|가린 교안]]",
+   "choices": [
+    "[[img:orgmech/images/w13-2-s1.webp|정답 후보]]",
+    "[[img:orgmech/images/w13-2-s2.webp|후보]]",
+    "[[img:orgmech/images/w15-1-s6.webp|후보]]",
+    "[[img:orgmech/images/w13-1-s5.webp|후보]]"
+   ],
+   "answer": "[[img:orgmech/images/w13-2-s1.webp|정답 후보]]",
+   "explanation": "정답: 옥심 — H₂O가 빠져 C=N–OH.\n원래 교안:\n[[img:orgmech/images/w13-2-full.webp|13주 교안]]\n\n핵심: NH₂OH가 케톤에 첨가·탈수 → 옥심 → 산이 OH를 양성자화(이탈기) → anti 쪽 알킬이 N으로 이동하며 H₂O 이탈 → 니트릴륨 이온 → 물 첨가 → 이미데이트 → 토토머화 → 락탐(아마이드)."
+  },
+  {
+   "id": 14,
+   "question": "[13주 · 옥심 → Beckmann 자리옮김 → 락탐] ?에 맞는 중간체를 고르시오. (다른 반응의 비슷한 중간체가 섞여 있음)\n[[img:orgmech/images/w13-2-s2-r2.webp|가린 교안]]",
+   "choices": [
+    "[[img:orgmech/images/w13-2-s2.webp|정답 후보]]",
+    "[[img:orgmech/images/w13-2-s3.webp|후보]]",
+    "[[img:orgmech/images/w13-1-s2.webp|후보]]",
+    "[[img:orgmech/images/w13-1-s4.webp|후보]]"
+   ],
+   "answer": "[[img:orgmech/images/w13-2-s2.webp|정답 후보]]",
+   "explanation": "정답: 양성자화된 옥심(–OH₂⁺) — OH에 H⁺ → 좋은 이탈기.\n원래 교안:\n[[img:orgmech/images/w13-2-full.webp|13주 교안]]\n\n핵심: NH₂OH가 케톤에 첨가·탈수 → 옥심 → 산이 OH를 양성자화(이탈기) → anti 쪽 알킬이 N으로 이동하며 H₂O 이탈 → 니트릴륨 이온 → 물 첨가 → 이미데이트 → 토토머화 → 락탐(아마이드)."
+  },
+  {
+   "id": 15,
+   "question": "[13주 · 옥심 → Beckmann 자리옮김 → 락탐] ?에 맞는 중간체를 고르시오. (다른 반응의 비슷한 중간체가 섞여 있음)\n[[img:orgmech/images/w13-2-s3-r2.webp|가린 교안]]",
+   "choices": [
+    "[[img:orgmech/images/w13-2-s3.webp|정답 후보]]",
+    "[[img:orgmech/images/w13-2-s4.webp|후보]]",
+    "[[img:orgmech/images/w14-2-s0.webp|후보]]",
+    "[[img:orgmech/images/w15-1-s6.webp|후보]]"
+   ],
+   "answer": "[[img:orgmech/images/w13-2-s3.webp|정답 후보]]",
+   "explanation": "정답: 니트릴륨 이온 — 알킬이 N으로 이동, 고리가 7원으로 커짐.\n원래 교안:\n[[img:orgmech/images/w13-2-full.webp|13주 교안]]\n\n핵심: NH₂OH가 케톤에 첨가·탈수 → 옥심 → 산이 OH를 양성자화(이탈기) → anti 쪽 알킬이 N으로 이동하며 H₂O 이탈 → 니트릴륨 이온 → 물 첨가 → 이미데이트 → 토토머화 → 락탐(아마이드)."
+  },
+  {
+   "id": 16,
+   "question": "[13주 · 옥심 → Beckmann 자리옮김 → 락탐] ?에 맞는 중간체를 고르시오. (다른 반응의 비슷한 중간체가 섞여 있음)\n[[img:orgmech/images/w13-2-s4-r2.webp|가린 교안]]",
+   "choices": [
+    "[[img:orgmech/images/w13-2-s4.webp|정답 후보]]",
+    "[[img:orgmech/images/w13-2-s5.webp|후보]]",
+    "[[img:orgmech/images/w13-1-s6.webp|후보]]",
+    "[[img:orgmech/images/w15-1-s3.webp|후보]]"
+   ],
+   "answer": "[[img:orgmech/images/w13-2-s4.webp|정답 후보]]",
+   "explanation": "정답: 물이 첨가된 이미드 중간체 — H₂O가 니트릴륨 탄소를 공격.\n원래 교안:\n[[img:orgmech/images/w13-2-full.webp|13주 교안]]\n\n핵심: NH₂OH가 케톤에 첨가·탈수 → 옥심 → 산이 OH를 양성자화(이탈기) → anti 쪽 알킬이 N으로 이동하며 H₂O 이탈 → 니트릴륨 이온 → 물 첨가 → 이미데이트 → 토토머화 → 락탐(아마이드)."
+  },
+  {
+   "id": 17,
+   "question": "[13주 · 옥심 → Beckmann 자리옮김 → 락탐] ?에 맞는 중간체를 고르시오. (다른 반응의 비슷한 중간체가 섞여 있음)\n[[img:orgmech/images/w13-2-s5-r2.webp|가린 교안]]",
+   "choices": [
+    "[[img:orgmech/images/w13-2-s5.webp|정답 후보]]",
+    "[[img:orgmech/images/w13-2-s6.webp|후보]]",
+    "[[img:orgmech/images/w14-2-s8.webp|후보]]",
+    "[[img:orgmech/images/w13-1-s6.webp|후보]]"
+   ],
+   "answer": "[[img:orgmech/images/w13-2-s5.webp|정답 후보]]",
+   "explanation": "정답: 이미데이트 — H⁺ 이동.\n원래 교안:\n[[img:orgmech/images/w13-2-full.webp|13주 교안]]\n\n핵심: NH₂OH가 케톤에 첨가·탈수 → 옥심 → 산이 OH를 양성자화(이탈기) → anti 쪽 알킬이 N으로 이동하며 H₂O 이탈 → 니트릴륨 이온 → 물 첨가 → 이미데이트 → 토토머화 → 락탐(아마이드)."
+  },
+  {
+   "id": 18,
+   "question": "[13주 · 옥심 → Beckmann 자리옮김 → 락탐] ?에 맞는 중간체를 고르시오. (다른 반응의 비슷한 중간체가 섞여 있음)\n[[img:orgmech/images/w13-2-s6-r2.webp|가린 교안]]",
+   "choices": [
+    "[[img:orgmech/images/w13-2-s6.webp|정답 후보]]",
+    "[[img:orgmech/images/w13-2-s5.webp|후보]]",
+    "[[img:orgmech/images/w14-2-s5.webp|후보]]",
+    "[[img:orgmech/images/w14-1-s0.webp|후보]]"
+   ],
+   "answer": "[[img:orgmech/images/w13-2-s6.webp|정답 후보]]",
+   "explanation": "정답: 생성물 락탐(카프로락탐) — 토토머화로 고리 아마이드.\n원래 교안:\n[[img:orgmech/images/w13-2-full.webp|13주 교안]]\n\n핵심: NH₂OH가 케톤에 첨가·탈수 → 옥심 → 산이 OH를 양성자화(이탈기) → anti 쪽 알킬이 N으로 이동하며 H₂O 이탈 → 니트릴륨 이온 → 물 첨가 → 이미데이트 → 토토머화 → 락탐(아마이드)."
+  },
+  {
+   "id": 19,
+   "question": "[13주 · 이름 칸] 헷갈리는 이름 구별 — C=N–OH 화합물(가려진 이름)은?\n[[img:orgmech/images/w13-2-t7-r2.webp|가린 교안]]",
+   "explanation": "정답: oxime — 케톤 + NH₂OH.\n원래 교안:\n[[img:orgmech/images/w13-2-full.webp|13주 교안]]\n\n핵심: NH₂OH가 케톤에 첨가·탈수 → 옥심 → 산이 OH를 양성자화(이탈기) → anti 쪽 알킬이 N으로 이동하며 H₂O 이탈 → 니트릴륨 이온 → 물 첨가 → 이미데이트 → 토토머화 → 락탐(아마이드).",
+   "choices": [
+    "oxime",
+    "glyoxal",
+    "nitrosonium",
+    "EDG"
+   ],
+   "answer": "oxime"
+  },
+  {
+   "id": 20,
+   "question": "[13주 · 이름 칸] 헷갈리는 이름 구별 — 알킬 이동 직후 생기는 양이온(보라 밑줄, 가려진 이름)은?\n[[img:orgmech/images/w13-2-t8-r2.webp|가린 교안]]",
+   "explanation": "정답: nitrilium — R–C≡N⁺–R.\n원래 교안:\n[[img:orgmech/images/w13-2-full.webp|13주 교안]]\n\n핵심: NH₂OH가 케톤에 첨가·탈수 → 옥심 → 산이 OH를 양성자화(이탈기) → anti 쪽 알킬이 N으로 이동하며 H₂O 이탈 → 니트릴륨 이온 → 물 첨가 → 이미데이트 → 토토머화 → 락탐(아마이드).",
+   "choices": [
+    "nitrilium",
+    "nitrous acid",
+    "pericyclic",
+    "cannizzaro"
+   ],
+   "answer": "nitrilium"
+  },
+  {
+   "id": 21,
+   "question": "[13주 · 이름 칸] 헷갈리는 이름 구별 — 파란 글씨, 고리가 커지는 그 단계의 이름은?\n[[img:orgmech/images/w13-2-t9-r2.webp|가린 교안]]",
+   "explanation": "정답: alkyl shift — 이탈기와 anti인 알킬이 이동.\n원래 교안:\n[[img:orgmech/images/w13-2-full.webp|13주 교안]]\n\n핵심: NH₂OH가 케톤에 첨가·탈수 → 옥심 → 산이 OH를 양성자화(이탈기) → anti 쪽 알킬이 N으로 이동하며 H₂O 이탈 → 니트릴륨 이온 → 물 첨가 → 이미데이트 → 토토머화 → 락탐(아마이드).",
+   "choices": [
+    "alkyl shift",
+    "lewis acid",
+    "pinacol",
+    "friedel-crafts"
+   ],
+   "answer": "alkyl shift"
+  }
+ ]
+}

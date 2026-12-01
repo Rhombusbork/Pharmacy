@@ -41,7 +41,8 @@ for path in index.get("decks", []):
                 errors.append(f"{path} (id {qid}): 선지가 2개 미만이거나 중복")
             if q.get("answer") not in ch:
                 errors.append(f"{path} (id {qid}): 정답이 선지에 없음")
-        texts = [q.get("question", ""), q.get("explanation", "")] + (ch or [])
+        ans = q.get("answer")
+        texts = [q.get("question", ""), q.get("explanation", "")] + (ch or []) + (ans if isinstance(ans, list) else [ans])
         for t in texts:
             for img in re.findall(r"\[\[img:([^|\]]+)", str(t)):
                 # decks/<과목>/local/ 그림은 GitHub에 올리지 않는 내 컴퓨터 전용이므로 검사하지 않는다

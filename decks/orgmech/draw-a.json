@@ -1,0 +1,35 @@
+{
+ "deckId": "orgmech-draw-a",
+ "subject": "유기반응메커니즘",
+ "title": "그리기 · A 4~6주 알켄·알킨 (스스로 채점)",
+ "questions": [
+  {
+   "id": 1,
+   "type": "selfcheck",
+   "question": "[4주 · 그리기] 종이에 각 단계의 메커니즘(굽은 화살표·중간체)을 모두 그린 뒤 정답을 보세요.\n[[img:orgmech/images/q04-1-problem.webp|문제지]]",
+   "answer": "교수님 풀이:\n[[img:orgmech/images/w04-1-full.webp|4주 교안]]",
+   "explanation": "핵심: Br₂/H₂O: 브로모늄 → 물이 뒤에서(anti) 공격 → 브로모히드린 → OH⁻로 분자 내 SN2 → 에폭사이드 → N₃⁻가 뒤에서 열어 anti 생성물."
+  },
+  {
+   "id": 2,
+   "type": "selfcheck",
+   "question": "[4주 · 그리기] 종이에 각 단계의 메커니즘(굽은 화살표·중간체)을 모두 그린 뒤 정답을 보세요.\n[[img:orgmech/images/q04-2-problem.webp|문제지]]",
+   "answer": "교수님 풀이:\n[[img:orgmech/images/w04-2-full.webp|4주 교안]]",
+   "explanation": "핵심: 산·열로 탈수(E1: 탄소양이온) → 알켄을 과산으로 에폭시화(협동, pericyclic) → 산으로 고리 열림 → 과산화물 자리옮김 → 염기로 C–C 절단해 케톤 + 포름알데하이드."
+  },
+  {
+   "id": 3,
+   "type": "selfcheck",
+   "question": "[6주 · 그리기] 종이에 각 단계의 메커니즘(굽은 화살표·중간체)을 모두 그린 뒤 정답을 보세요.\n[[img:orgmech/images/q06-1-problem.webp|문제지]]",
+   "answer": "교수님 풀이:\n[[img:orgmech/images/w06-1-full.webp|6주 교안]]",
+   "explanation": "핵심: 알키닐 에테르는 β-탄소에 H⁺가 붙어 O가 양전하를 나눠 갖는 양이온(더 안정)이 되고, 물이 공격 → 엔올 → 엔올–케토 토토머화로 에스터."
+  },
+  {
+   "id": 4,
+   "type": "selfcheck",
+   "question": "[6주 · 그리기] 종이에 각 단계의 메커니즘(굽은 화살표·중간체)을 모두 그린 뒤 정답을 보세요.\n[[img:orgmech/images/q06-2-problem.webp|문제지]]",
+   "answer": "교수님 풀이:\n[[img:orgmech/images/w06-2-full.webp|6주 교안]]",
+   "explanation": "핵심: BH₃는 4중심 전이상태로 syn·anti-Markovnikov 첨가(3번 → 트라이알킬보레인) → HOO⁻가 B를 공격하고 알킬이 O로 1,2-이동(입체 유지) → 트라이알콕시보레인 → 가수분해로 알코올."
+  }
+ ]
+}

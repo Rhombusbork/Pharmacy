@@ -1,0 +1,235 @@
+{
+ "deckId": "orgmech-c2-a-2",
+ "subject": "유기반응메커니즘",
+ "title": "2회전 구별 · A 4~6주 알켄·알킨 ②",
+ "questions": [
+  {
+   "id": 1,
+   "question": "[4주 · 3차 알코올 → 알켄 → 에폭사이드 → 절단] 아래 중간체 조각들을 반응이 진행되는 순서대로 바르게 늘어놓은 것은?\n[[img:orgmech/images/w04-2-order-r2.webp|중간체 조각]]",
+   "choices": [
+    "ㄷ → ㄹ → ㄴ → ㄱ",
+    "ㄷ → ㄹ → ㄱ → ㄴ",
+    "ㄷ → ㄴ → ㄹ → ㄱ",
+    "ㄹ → ㄷ → ㄴ → ㄱ"
+   ],
+   "answer": "ㄷ → ㄹ → ㄴ → ㄱ",
+   "explanation": "정답: ㄷ → ㄹ → ㄴ → ㄱ\nㄷ: 에폭사이드(옥시레인)\nㄹ: 고리가 열린 탄소 양이온\nㄴ: 하이드로퍼옥사이드 부가물\nㄱ: 최종 생성물(벤조페논 + 포름알데하이드)\n원래 교안:\n[[img:orgmech/images/w04-2-full.webp|4주 교안]]\n\n핵심: 산·열로 탈수(E1: 탄소양이온) → 알켄을 과산으로 에폭시화(협동, pericyclic) → 산으로 고리 열림 → 과산화물 자리옮김 → 염기로 C–C 절단해 케톤 + 포름알데하이드."
+  },
+  {
+   "id": 2,
+   "question": "[6주 · 알키닐 에테르 + H₃O⁺ → 에스터] ?에 맞는 중간체를 고르시오. (다른 반응의 비슷한 중간체가 섞여 있음)\n[[img:orgmech/images/w06-1-s0-r2.webp|가린 교안]]",
+   "choices": [
+    "[[img:orgmech/images/w06-1-s0.webp|정답 후보]]",
+    "[[img:orgmech/images/w06-1-s1.webp|후보]]",
+    "[[img:orgmech/images/w04-2-s6.webp|후보]]",
+    "[[img:orgmech/images/w04-2-s0.webp|후보]]"
+   ],
+   "answer": "[[img:orgmech/images/w06-1-s0.webp|정답 후보]]",
+   "explanation": "정답: 비닐 양이온(양성자화) — H⁺가 알킨에 붙어 생긴 양이온.\n원래 교안:\n[[img:orgmech/images/w06-1-full.webp|6주 교안]]\n\n핵심: 알키닐 에테르는 β-탄소에 H⁺가 붙어 O가 양전하를 나눠 갖는 양이온(더 안정)이 되고, 물이 공격 → 엔올 → 엔올–케토 토토머화로 에스터."
+  },
+  {
+   "id": 3,
+   "question": "[6주 · 알키닐 에테르 + H₃O⁺ → 에스터] ?에 맞는 중간체를 고르시오. (다른 반응의 비슷한 중간체가 섞여 있음)\n[[img:orgmech/images/w06-1-s1-r2.webp|가린 교안]]",
+   "choices": [
+    "[[img:orgmech/images/w06-1-s1.webp|정답 후보]]",
+    "[[img:orgmech/images/w06-1-s2.webp|후보]]",
+    "[[img:orgmech/images/w06-2-s3.webp|후보]]",
+    "[[img:orgmech/images/w06-2-s4.webp|후보]]"
+   ],
+   "answer": "[[img:orgmech/images/w06-1-s1.webp|정답 후보]]",
+   "explanation": "정답: 옥소카베늄 공명 구조(더 안정) — O의 비공유 전자쌍이 양전하를 나눔.\n원래 교안:\n[[img:orgmech/images/w06-1-full.webp|6주 교안]]\n\n핵심: 알키닐 에테르는 β-탄소에 H⁺가 붙어 O가 양전하를 나눠 갖는 양이온(더 안정)이 되고, 물이 공격 → 엔올 → 엔올–케토 토토머화로 에스터."
+  },
+  {
+   "id": 4,
+   "question": "[6주 · 알키닐 에테르 + H₃O⁺ → 에스터] ?에 맞는 중간체를 고르시오. (다른 반응의 비슷한 중간체가 섞여 있음)\n[[img:orgmech/images/w06-1-s2-r2.webp|가린 교안]]",
+   "choices": [
+    "[[img:orgmech/images/w06-1-s2.webp|정답 후보]]",
+    "[[img:orgmech/images/w06-1-s3.webp|후보]]",
+    "[[img:orgmech/images/w04-1-s4.webp|후보]]",
+    "[[img:orgmech/images/w06-2-s3.webp|후보]]"
+   ],
+   "answer": "[[img:orgmech/images/w06-1-s2.webp|정답 후보]]",
+   "explanation": "정답: 케텐 아세탈형 양이온(O⁺=C) — H⁺가 붙은 뒤 O=C⁺ 형태.\n원래 교안:\n[[img:orgmech/images/w06-1-full.webp|6주 교안]]\n\n핵심: 알키닐 에테르는 β-탄소에 H⁺가 붙어 O가 양전하를 나눠 갖는 양이온(더 안정)이 되고, 물이 공격 → 엔올 → 엔올–케토 토토머화로 에스터."
+  },
+  {
+   "id": 5,
+   "question": "[6주 · 알키닐 에테르 + H₃O⁺ → 에스터] ?에 맞는 중간체를 고르시오. (다른 반응의 비슷한 중간체가 섞여 있음)\n[[img:orgmech/images/w06-1-s3-r2.webp|가린 교안]]",
+   "choices": [
+    "[[img:orgmech/images/w06-1-s3.webp|정답 후보]]",
+    "[[img:orgmech/images/w06-1-s4.webp|후보]]",
+    "[[img:orgmech/images/w04-2-s2.webp|후보]]",
+    "[[img:orgmech/images/w06-2-s0.webp|후보]]"
+   ],
+   "answer": "[[img:orgmech/images/w06-1-s3.webp|정답 후보]]",
+   "explanation": "정답: 물이 첨가된 양성자화 중간체 — H₂O가 친전자성 탄소를 공격.\n원래 교안:\n[[img:orgmech/images/w06-1-full.webp|6주 교안]]\n\n핵심: 알키닐 에테르는 β-탄소에 H⁺가 붙어 O가 양전하를 나눠 갖는 양이온(더 안정)이 되고, 물이 공격 → 엔올 → 엔올–케토 토토머화로 에스터."
+  },
+  {
+   "id": 6,
+   "question": "[6주 · 알키닐 에테르 + H₃O⁺ → 에스터] ?에 맞는 중간체를 고르시오. (다른 반응의 비슷한 중간체가 섞여 있음)\n[[img:orgmech/images/w06-1-s4-r2.webp|가린 교안]]",
+   "choices": [
+    "[[img:orgmech/images/w06-1-s4.webp|정답 후보]]",
+    "[[img:orgmech/images/w06-1-s5.webp|후보]]",
+    "[[img:orgmech/images/w04-1-s1.webp|후보]]",
+    "[[img:orgmech/images/w04-2-s0.webp|후보]]"
+   ],
+   "answer": "[[img:orgmech/images/w06-1-s4.webp|정답 후보]]",
+   "explanation": "정답: 엔올(에스터의 엔올형) — H⁺가 빠져 엔올.\n원래 교안:\n[[img:orgmech/images/w06-1-full.webp|6주 교안]]\n\n핵심: 알키닐 에테르는 β-탄소에 H⁺가 붙어 O가 양전하를 나눠 갖는 양이온(더 안정)이 되고, 물이 공격 → 엔올 → 엔올–케토 토토머화로 에스터."
+  },
+  {
+   "id": 7,
+   "question": "[6주 · 알키닐 에테르 + H₃O⁺ → 에스터] ?에 맞는 중간체를 고르시오. (다른 반응의 비슷한 중간체가 섞여 있음)\n[[img:orgmech/images/w06-1-s5-r2.webp|가린 교안]]",
+   "choices": [
+    "[[img:orgmech/images/w06-1-s5.webp|정답 후보]]",
+    "[[img:orgmech/images/w06-1-s4.webp|후보]]",
+    "[[img:orgmech/images/w04-2-s3.webp|후보]]",
+    "[[img:orgmech/images/w04-1-s3.webp|후보]]"
+   ],
+   "answer": "[[img:orgmech/images/w06-1-s5.webp|정답 후보]]",
+   "explanation": "정답: 최종 에스터 — 엔올이 케토(에스터)형으로 토토머화.\n원래 교안:\n[[img:orgmech/images/w06-1-full.webp|6주 교안]]\n\n핵심: 알키닐 에테르는 β-탄소에 H⁺가 붙어 O가 양전하를 나눠 갖는 양이온(더 안정)이 되고, 물이 공격 → 엔올 → 엔올–케토 토토머화로 에스터."
+  },
+  {
+   "id": 8,
+   "question": "[6주 · 이름 칸] 헷갈리는 이름 구별 — 상자 제목: 산·염기 모두에서 일어나는 이 평형의 이름은?\n[[img:orgmech/images/w06-1-t6-r2.webp|가린 교안]]",
+   "explanation": "정답: enol-keto tautomerism — 엔올 ⇌ 케토, 산·염기 모두 촉매.\n원래 교안:\n[[img:orgmech/images/w06-1-full.webp|6주 교안]]\n\n핵심: 알키닐 에테르는 β-탄소에 H⁺가 붙어 O가 양전하를 나눠 갖는 양이온(더 안정)이 되고, 물이 공격 → 엔올 → 엔올–케토 토토머화로 에스터.",
+   "choices": [
+    "enol-keto tautomerism",
+    "h+ scavenger",
+    "syn",
+    "vicinal diol"
+   ],
+   "answer": "enol-keto tautomerism"
+  },
+  {
+   "id": 9,
+   "question": "[6주 · 알키닐 에테르 + H₃O⁺ → 에스터] 아래 중간체 조각들을 반응이 진행되는 순서대로 바르게 늘어놓은 것은?\n[[img:orgmech/images/w06-1-order-r2.webp|중간체 조각]]",
+   "choices": [
+    "ㄴ → ㄱ → ㄹ → ㄷ",
+    "ㄴ → ㄹ → ㄱ → ㄷ",
+    "ㄱ → ㄴ → ㄹ → ㄷ",
+    "ㄴ → ㄱ → ㄷ → ㄹ"
+   ],
+   "answer": "ㄴ → ㄱ → ㄹ → ㄷ",
+   "explanation": "정답: ㄴ → ㄱ → ㄹ → ㄷ\nㄴ: 케텐 아세탈형 양이온(O⁺=C)\nㄱ: 물이 첨가된 양성자화 중간체\nㄹ: 엔올(에스터의 엔올형)\nㄷ: 최종 에스터\n원래 교안:\n[[img:orgmech/images/w06-1-full.webp|6주 교안]]\n\n핵심: 알키닐 에테르는 β-탄소에 H⁺가 붙어 O가 양전하를 나눠 갖는 양이온(더 안정)이 되고, 물이 공격 → 엔올 → 엔올–케토 토토머화로 에스터."
+  },
+  {
+   "id": 10,
+   "question": "[6주 · 수소화붕소화–산화 (BH₃ → H₂O₂/NaOH)] ?에 맞는 중간체를 고르시오. (다른 반응의 비슷한 중간체가 섞여 있음)\n[[img:orgmech/images/w06-2-s0-r2.webp|가린 교안]]",
+   "choices": [
+    "[[img:orgmech/images/w06-2-s0.webp|정답 후보]]",
+    "[[img:orgmech/images/w06-2-s1.webp|후보]]",
+    "[[img:orgmech/images/w06-1-s1.webp|후보]]",
+    "[[img:orgmech/images/w06-1-s4.webp|후보]]"
+   ],
+   "answer": "[[img:orgmech/images/w06-2-s0.webp|정답 후보]]",
+   "explanation": "정답: 4중심 전이상태 — B–H가 C=C에 한꺼번에(syn) 첨가.\n원래 교안:\n[[img:orgmech/images/w06-2-full.webp|6주 교안]]\n\n핵심: BH₃는 4중심 전이상태로 syn·anti-Markovnikov 첨가(3번 → 트라이알킬보레인) → HOO⁻가 B를 공격하고 알킬이 O로 1,2-이동(입체 유지) → 트라이알콕시보레인 → 가수분해로 알코올."
+  },
+  {
+   "id": 11,
+   "question": "[6주 · 수소화붕소화–산화 (BH₃ → H₂O₂/NaOH)] ?에 맞는 중간체를 고르시오. (다른 반응의 비슷한 중간체가 섞여 있음)\n[[img:orgmech/images/w06-2-s1-r2.webp|가린 교안]]",
+   "choices": [
+    "[[img:orgmech/images/w06-2-s1.webp|정답 후보]]",
+    "[[img:orgmech/images/w06-2-s2.webp|후보]]",
+    "[[img:orgmech/images/w04-1-s3.webp|후보]]",
+    "[[img:orgmech/images/w06-1-s0.webp|후보]]"
+   ],
+   "answer": "[[img:orgmech/images/w06-2-s1.webp|정답 후보]]",
+   "explanation": "정답: 모노알킬보레인(R–BH₂) — B가 덜 치환된 탄소에 붙음(anti-Markovnikov).\n원래 교안:\n[[img:orgmech/images/w06-2-full.webp|6주 교안]]\n\n핵심: BH₃는 4중심 전이상태로 syn·anti-Markovnikov 첨가(3번 → 트라이알킬보레인) → HOO⁻가 B를 공격하고 알킬이 O로 1,2-이동(입체 유지) → 트라이알콕시보레인 → 가수분해로 알코올."
+  },
+  {
+   "id": 12,
+   "question": "[6주 · 수소화붕소화–산화 (BH₃ → H₂O₂/NaOH)] ?에 맞는 중간체를 고르시오. (다른 반응의 비슷한 중간체가 섞여 있음)\n[[img:orgmech/images/w06-2-s2-r2.webp|가린 교안]]",
+   "choices": [
+    "[[img:orgmech/images/w06-2-s2.webp|정답 후보]]",
+    "[[img:orgmech/images/w06-2-s3.webp|후보]]",
+    "[[img:orgmech/images/w04-2-s0.webp|후보]]",
+    "[[img:orgmech/images/w04-2-s1.webp|후보]]"
+   ],
+   "answer": "[[img:orgmech/images/w06-2-s2.webp|정답 후보]]",
+   "explanation": "정답: 트라이알킬보레인 — 같은 첨가가 3번 반복.\n원래 교안:\n[[img:orgmech/images/w06-2-full.webp|6주 교안]]\n\n핵심: BH₃는 4중심 전이상태로 syn·anti-Markovnikov 첨가(3번 → 트라이알킬보레인) → HOO⁻가 B를 공격하고 알킬이 O로 1,2-이동(입체 유지) → 트라이알콕시보레인 → 가수분해로 알코올."
+  },
+  {
+   "id": 13,
+   "question": "[6주 · 수소화붕소화–산화 (BH₃ → H₂O₂/NaOH)] ?에 맞는 중간체를 고르시오. (다른 반응의 비슷한 중간체가 섞여 있음)\n[[img:orgmech/images/w06-2-s3-r2.webp|가린 교안]]",
+   "choices": [
+    "[[img:orgmech/images/w06-2-s3.webp|정답 후보]]",
+    "[[img:orgmech/images/w06-2-s4.webp|후보]]",
+    "[[img:orgmech/images/w06-1-s2.webp|후보]]",
+    "[[img:orgmech/images/w06-1-s4.webp|후보]]"
+   ],
+   "answer": "[[img:orgmech/images/w06-2-s3.webp|정답 후보]]",
+   "explanation": "정답: 하이드로퍼옥사이드 음이온(HOO⁻) — OH⁻가 H₂O₂의 H를 뗌.\n원래 교안:\n[[img:orgmech/images/w06-2-full.webp|6주 교안]]\n\n핵심: BH₃는 4중심 전이상태로 syn·anti-Markovnikov 첨가(3번 → 트라이알킬보레인) → HOO⁻가 B를 공격하고 알킬이 O로 1,2-이동(입체 유지) → 트라이알콕시보레인 → 가수분해로 알코올."
+  },
+  {
+   "id": 14,
+   "question": "[6주 · 수소화붕소화–산화 (BH₃ → H₂O₂/NaOH)] ?에 맞는 중간체를 고르시오. (다른 반응의 비슷한 중간체가 섞여 있음)\n[[img:orgmech/images/w06-2-s4-r2.webp|가린 교안]]",
+   "choices": [
+    "[[img:orgmech/images/w06-2-s4.webp|정답 후보]]",
+    "[[img:orgmech/images/w06-2-s5.webp|후보]]",
+    "[[img:orgmech/images/w06-1-s0.webp|후보]]",
+    "[[img:orgmech/images/w04-1-s6.webp|후보]]"
+   ],
+   "answer": "[[img:orgmech/images/w06-2-s4.webp|정답 후보]]",
+   "explanation": "정답: B에 HOO⁻가 붙은 보레이트 — B(빈 p 오비탈)에 HOO⁻가 결합.\n원래 교안:\n[[img:orgmech/images/w06-2-full.webp|6주 교안]]\n\n핵심: BH₃는 4중심 전이상태로 syn·anti-Markovnikov 첨가(3번 → 트라이알킬보레인) → HOO⁻가 B를 공격하고 알킬이 O로 1,2-이동(입체 유지) → 트라이알콕시보레인 → 가수분해로 알코올."
+  },
+  {
+   "id": 15,
+   "question": "[6주 · 수소화붕소화–산화 (BH₃ → H₂O₂/NaOH)] ?에 맞는 중간체를 고르시오. (다른 반응의 비슷한 중간체가 섞여 있음)\n[[img:orgmech/images/w06-2-s5-r2.webp|가린 교안]]",
+   "choices": [
+    "[[img:orgmech/images/w06-2-s5.webp|정답 후보]]",
+    "[[img:orgmech/images/w06-2-s6.webp|후보]]",
+    "[[img:orgmech/images/w06-1-s0.webp|후보]]",
+    "[[img:orgmech/images/w04-2-s0.webp|후보]]"
+   ],
+   "answer": "[[img:orgmech/images/w06-2-s5.webp|정답 후보]]",
+   "explanation": "정답: 트라이알콕시보레인 — 1,2-이동이 3번 일어나 B(OR)₃.\n원래 교안:\n[[img:orgmech/images/w06-2-full.webp|6주 교안]]\n\n핵심: BH₃는 4중심 전이상태로 syn·anti-Markovnikov 첨가(3번 → 트라이알킬보레인) → HOO⁻가 B를 공격하고 알킬이 O로 1,2-이동(입체 유지) → 트라이알콕시보레인 → 가수분해로 알코올."
+  },
+  {
+   "id": 16,
+   "question": "[6주 · 수소화붕소화–산화 (BH₃ → H₂O₂/NaOH)] ?에 맞는 중간체를 고르시오. (다른 반응의 비슷한 중간체가 섞여 있음)\n[[img:orgmech/images/w06-2-s6-r2.webp|가린 교안]]",
+   "choices": [
+    "[[img:orgmech/images/w06-2-s6.webp|정답 후보]]",
+    "[[img:orgmech/images/w06-2-s5.webp|후보]]",
+    "[[img:orgmech/images/w04-2-s1.webp|후보]]",
+    "[[img:orgmech/images/w04-1-s3.webp|후보]]"
+   ],
+   "answer": "[[img:orgmech/images/w06-2-s6.webp|정답 후보]]",
+   "explanation": "정답: 생성물 알코올 — 가수분해로 R–OH (입체 유지).\n원래 교안:\n[[img:orgmech/images/w06-2-full.webp|6주 교안]]\n\n핵심: BH₃는 4중심 전이상태로 syn·anti-Markovnikov 첨가(3번 → 트라이알킬보레인) → HOO⁻가 B를 공격하고 알킬이 O로 1,2-이동(입체 유지) → 트라이알콕시보레인 → 가수분해로 알코올."
+  },
+  {
+   "id": 17,
+   "question": "[6주 · 이름 칸] 헷갈리는 이름 구별 — 알킬이 B에서 O로 옮겨 가는 단계의 이름은?\n[[img:orgmech/images/w06-2-t7-r2.webp|가린 교안]]",
+   "explanation": "정답: 1,2-shift — 이웃 원자로 알킬이 옮겨 가는 이동, 입체는 유지.\n원래 교안:\n[[img:orgmech/images/w06-2-full.webp|6주 교안]]\n\n핵심: BH₃는 4중심 전이상태로 syn·anti-Markovnikov 첨가(3번 → 트라이알킬보레인) → HOO⁻가 B를 공격하고 알킬이 O로 1,2-이동(입체 유지) → 트라이알콕시보레인 → 가수분해로 알코올.",
+   "choices": [
+    "1,2-shift",
+    "amide",
+    "h+ scavenger",
+    "cannizzaro"
+   ],
+   "answer": "1,2-shift"
+  },
+  {
+   "id": 18,
+   "question": "[6주 · 이름 칸] 헷갈리는 이름 구별 — BH₃ 첨가의 입체 방식은?\n[[img:orgmech/images/w06-2-t8-r2.webp|가린 교안]]",
+   "explanation": "정답: syn — B와 H가 같은 면에서 들어감.\n원래 교안:\n[[img:orgmech/images/w06-2-full.webp|6주 교안]]\n\n핵심: BH₃는 4중심 전이상태로 syn·anti-Markovnikov 첨가(3번 → 트라이알킬보레인) → HOO⁻가 B를 공격하고 알킬이 O로 1,2-이동(입체 유지) → 트라이알콕시보레인 → 가수분해로 알코올.",
+   "choices": [
+    "syn",
+    "enol",
+    "alkyl shift",
+    "anti"
+   ],
+   "answer": "syn"
+  },
+  {
+   "id": 19,
+   "question": "[6주 · 수소화붕소화–산화 (BH₃ → H₂O₂/NaOH)] 아래 중간체 조각들을 반응이 진행되는 순서대로 바르게 늘어놓은 것은?\n[[img:orgmech/images/w06-2-order-r2.webp|중간체 조각]]",
+   "choices": [
+    "ㄴ → ㄱ → ㄷ → ㄹ",
+    "ㄴ → ㄱ → ㄹ → ㄷ",
+    "ㄱ → ㄴ → ㄷ → ㄹ",
+    "ㄴ → ㄷ → ㄱ → ㄹ"
+   ],
+   "answer": "ㄴ → ㄱ → ㄷ → ㄹ",
+   "explanation": "정답: ㄴ → ㄱ → ㄷ → ㄹ\nㄴ: 모노알킬보레인(R–BH₂)\nㄱ: 트라이알킬보레인\nㄷ: 하이드로퍼옥사이드 음이온(HOO⁻)\nㄹ: B에 HOO⁻가 붙은 보레이트\n원래 교안:\n[[img:orgmech/images/w06-2-full.webp|6주 교안]]\n\n핵심: BH₃는 4중심 전이상태로 syn·anti-Markovnikov 첨가(3번 → 트라이알킬보레인) → HOO⁻가 B를 공격하고 알킬이 O로 1,2-이동(입체 유지) → 트라이알콕시보레인 → 가수분해로 알코올."
+  }
+ ]
+}

@@ -342,3 +342,11 @@ h2 {
   color: #a35b00;
   font-size: 0.85rem;
 }
+
+/* 스스로 채점(selfcheck): 종이에 그린 뒤 정답 보기 → 맞음/틀림 */
+.selfcheck-reveal { margin: 0.8rem 0; padding: 0.6rem 1.2rem; }
+.selfcheck-answer { margin: 0.8rem 0; padding-top: 0.6rem; border-top: 2px dashed #bbb; }
+.selfcheck-buttons { display: flex; gap: 0.6rem; flex-wrap: wrap; }
+.selfcheck-buttons button { padding: 0.6rem 1rem; }
+.selfcheck-ok.chosen { background: #d6f5d6; border-color: #2e8b57; }
+.selfcheck-ng.chosen { background: #f9d6d6; border-color: #c0392b; }

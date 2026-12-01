@@ -1,0 +1,213 @@
+{
+ "deckId": "orgmech-c1-a-1",
+ "subject": "유기반응메커니즘",
+ "title": "1회전 각인 · A 4~6주 알켄·알킨 ①",
+ "questions": [
+  {
+   "id": 1,
+   "question": "[4주 · 알켄 + Br₂/H₂O → 에폭사이드 → 아자이드 열림] 가려진 칸(?)에 들어갈 구조는?\n[[img:orgmech/images/w04-1-s0-r1.webp|가린 교안]]",
+   "choices": [
+    "[[img:orgmech/images/w04-1-s0.webp|정답 후보]]",
+    "[[img:orgmech/images/w04-1-s1.webp|후보]]",
+    "[[img:orgmech/images/w04-1-s2.webp|후보]]",
+    "[[img:orgmech/images/w04-1-s3.webp|후보]]"
+   ],
+   "answer": "[[img:orgmech/images/w04-1-s0.webp|정답 후보]]",
+   "explanation": "정답: 브로모늄 이온(다리걸친 Br⁺) — 알켄 π 전자가 Br₂를 공격해 3원 고리 브로모늄이 생긴다.\n원래 교안:\n[[img:orgmech/images/w04-1-full.webp|4주 교안]]\n\n핵심: Br₂/H₂O: 브로모늄 → 물이 뒤에서(anti) 공격 → 브로모히드린 → OH⁻로 분자 내 SN2 → 에폭사이드 → N₃⁻가 뒤에서 열어 anti 생성물."
+  },
+  {
+   "id": 2,
+   "question": "[4주 · 알켄 + Br₂/H₂O → 에폭사이드 → 아자이드 열림] 가려진 칸(?)에 들어갈 구조는?\n[[img:orgmech/images/w04-1-s1-r1.webp|가린 교안]]",
+   "choices": [
+    "[[img:orgmech/images/w04-1-s1.webp|정답 후보]]",
+    "[[img:orgmech/images/w04-1-s2.webp|후보]]",
+    "[[img:orgmech/images/w04-1-s0.webp|후보]]",
+    "[[img:orgmech/images/w04-1-s3.webp|후보]]"
+   ],
+   "answer": "[[img:orgmech/images/w04-1-s1.webp|정답 후보]]",
+   "explanation": "정답: 브로모히드린(뉴먼 투영) — 물이 브로모늄의 뒤쪽에서 공격(SN2) → Br과 OH가 anti.\n원래 교안:\n[[img:orgmech/images/w04-1-full.webp|4주 교안]]\n\n핵심: Br₂/H₂O: 브로모늄 → 물이 뒤에서(anti) 공격 → 브로모히드린 → OH⁻로 분자 내 SN2 → 에폭사이드 → N₃⁻가 뒤에서 열어 anti 생성물."
+  },
+  {
+   "id": 3,
+   "question": "[4주 · 알켄 + Br₂/H₂O → 에폭사이드 → 아자이드 열림] 가려진 칸(?)에 들어갈 구조는?\n[[img:orgmech/images/w04-1-s2-r1.webp|가린 교안]]",
+   "choices": [
+    "[[img:orgmech/images/w04-1-s2.webp|정답 후보]]",
+    "[[img:orgmech/images/w04-1-s3.webp|후보]]",
+    "[[img:orgmech/images/w04-1-s1.webp|후보]]",
+    "[[img:orgmech/images/w04-1-s4.webp|후보]]"
+   ],
+   "answer": "[[img:orgmech/images/w04-1-s2.webp|정답 후보]]",
+   "explanation": "정답: 알콕사이드(OH⁻가 OH의 H를 뗌) — O⁻와 Br이 anti 배열이어야 분자 내 SN2가 된다.\n원래 교안:\n[[img:orgmech/images/w04-1-full.webp|4주 교안]]\n\n핵심: Br₂/H₂O: 브로모늄 → 물이 뒤에서(anti) 공격 → 브로모히드린 → OH⁻로 분자 내 SN2 → 에폭사이드 → N₃⁻가 뒤에서 열어 anti 생성물."
+  },
+  {
+   "id": 4,
+   "question": "[4주 · 알켄 + Br₂/H₂O → 에폭사이드 → 아자이드 열림] 가려진 칸(?)에 들어갈 구조는?\n[[img:orgmech/images/w04-1-s3-r1.webp|가린 교안]]",
+   "choices": [
+    "[[img:orgmech/images/w04-1-s3.webp|정답 후보]]",
+    "[[img:orgmech/images/w04-1-s4.webp|후보]]",
+    "[[img:orgmech/images/w04-1-s2.webp|후보]]",
+    "[[img:orgmech/images/w04-1-s5.webp|후보]]"
+   ],
+   "answer": "[[img:orgmech/images/w04-1-s3.webp|정답 후보]]",
+   "explanation": "정답: 에폭사이드 — O⁻가 Br 반대편에서 공격해 Br⁻가 떠나며 3원 고리 에폭사이드.\n원래 교안:\n[[img:orgmech/images/w04-1-full.webp|4주 교안]]\n\n핵심: Br₂/H₂O: 브로모늄 → 물이 뒤에서(anti) 공격 → 브로모히드린 → OH⁻로 분자 내 SN2 → 에폭사이드 → N₃⁻가 뒤에서 열어 anti 생성물."
+  },
+  {
+   "id": 5,
+   "question": "[4주 · 알켄 + Br₂/H₂O → 에폭사이드 → 아자이드 열림] 가려진 칸(?)에 들어갈 구조는?\n[[img:orgmech/images/w04-1-s4-r1.webp|가린 교안]]",
+   "choices": [
+    "[[img:orgmech/images/w04-1-s4.webp|정답 후보]]",
+    "[[img:orgmech/images/w04-1-s5.webp|후보]]",
+    "[[img:orgmech/images/w04-1-s3.webp|후보]]",
+    "[[img:orgmech/images/w04-1-s6.webp|후보]]"
+   ],
+   "answer": "[[img:orgmech/images/w04-1-s4.webp|정답 후보]]",
+   "explanation": "정답: 아자이드가 연 알콕사이드 — N₃⁻가 에폭사이드 탄소를 뒤에서 공격(SN2) → 고리 열림.\n원래 교안:\n[[img:orgmech/images/w04-1-full.webp|4주 교안]]\n\n핵심: Br₂/H₂O: 브로모늄 → 물이 뒤에서(anti) 공격 → 브로모히드린 → OH⁻로 분자 내 SN2 → 에폭사이드 → N₃⁻가 뒤에서 열어 anti 생성물."
+  },
+  {
+   "id": 6,
+   "question": "[4주 · 알켄 + Br₂/H₂O → 에폭사이드 → 아자이드 열림] 가려진 칸(?)에 들어갈 구조는?\n[[img:orgmech/images/w04-1-s5-r1.webp|가린 교안]]",
+   "choices": [
+    "[[img:orgmech/images/w04-1-s5.webp|정답 후보]]",
+    "[[img:orgmech/images/w04-1-s6.webp|후보]]",
+    "[[img:orgmech/images/w04-1-s4.webp|후보]]",
+    "[[img:orgmech/images/w04-1-s3.webp|후보]]"
+   ],
+   "answer": "[[img:orgmech/images/w04-1-s5.webp|정답 후보]]",
+   "explanation": "정답: 양성자화된 아자이도 알코올(뉴먼) — 산성 work-up으로 O⁻에 H⁺.\n원래 교안:\n[[img:orgmech/images/w04-1-full.webp|4주 교안]]\n\n핵심: Br₂/H₂O: 브로모늄 → 물이 뒤에서(anti) 공격 → 브로모히드린 → OH⁻로 분자 내 SN2 → 에폭사이드 → N₃⁻가 뒤에서 열어 anti 생성물."
+  },
+  {
+   "id": 7,
+   "question": "[4주 · 알켄 + Br₂/H₂O → 에폭사이드 → 아자이드 열림] 가려진 칸(?)에 들어갈 구조는?\n[[img:orgmech/images/w04-1-s6-r1.webp|가린 교안]]",
+   "choices": [
+    "[[img:orgmech/images/w04-1-s6.webp|정답 후보]]",
+    "[[img:orgmech/images/w04-1-s5.webp|후보]]",
+    "[[img:orgmech/images/w04-1-s4.webp|후보]]",
+    "[[img:orgmech/images/w04-1-s3.webp|후보]]"
+   ],
+   "answer": "[[img:orgmech/images/w04-1-s6.webp|정답 후보]]",
+   "explanation": "정답: 최종 생성물(anti 첨가) — N₃와 OH가 anti로 들어간 생성물(+ 거울상).\n원래 교안:\n[[img:orgmech/images/w04-1-full.webp|4주 교안]]\n\n핵심: Br₂/H₂O: 브로모늄 → 물이 뒤에서(anti) 공격 → 브로모히드린 → OH⁻로 분자 내 SN2 → 에폭사이드 → N₃⁻가 뒤에서 열어 anti 생성물."
+  },
+  {
+   "id": 8,
+   "question": "[4주 · 이름 칸] 가려진 이름표에 들어갈 화합물 이름은?\n[[img:orgmech/images/w04-1-t7-r1.webp|가린 교안]]",
+   "explanation": "정답: bromohydrin — Br과 OH가 이웃 탄소에 붙은 화합물.\n원래 교안:\n[[img:orgmech/images/w04-1-full.webp|4주 교안]]\n\n핵심: Br₂/H₂O: 브로모늄 → 물이 뒤에서(anti) 공격 → 브로모히드린 → OH⁻로 분자 내 SN2 → 에폭사이드 → N₃⁻가 뒤에서 열어 anti 생성물.",
+   "answer": [
+    "bromohydrin",
+    "브로모히드린",
+    "브로모하이드린",
+    "halohydrin",
+    "할로히드린"
+   ]
+  },
+  {
+   "id": 9,
+   "question": "[4주 · 이름 칸] 가려진 칸에 적힌 첨가 방식은? (syn/anti)\n[[img:orgmech/images/w04-1-t8-r1.webp|가린 교안]]",
+   "explanation": "정답: anti — 뒤쪽 공격이 두 번 → 두 기가 반대편.\n원래 교안:\n[[img:orgmech/images/w04-1-full.webp|4주 교안]]\n\n핵심: Br₂/H₂O: 브로모늄 → 물이 뒤에서(anti) 공격 → 브로모히드린 → OH⁻로 분자 내 SN2 → 에폭사이드 → N₃⁻가 뒤에서 열어 anti 생성물.",
+   "answer": [
+    "anti",
+    "anti-addition",
+    "anti addition",
+    "안티",
+    "안티 첨가",
+    "anti 첨가"
+   ]
+  },
+  {
+   "id": 10,
+   "question": "[4주 · 3차 알코올 → 알켄 → 에폭사이드 → 절단] 가려진 칸(?)에 들어갈 구조는?\n[[img:orgmech/images/w04-2-s0-r1.webp|가린 교안]]",
+   "choices": [
+    "[[img:orgmech/images/w04-2-s0.webp|정답 후보]]",
+    "[[img:orgmech/images/w04-2-s1.webp|후보]]",
+    "[[img:orgmech/images/w04-2-s2.webp|후보]]",
+    "[[img:orgmech/images/w04-2-s3.webp|후보]]"
+   ],
+   "answer": "[[img:orgmech/images/w04-2-s0.webp|정답 후보]]",
+   "explanation": "정답: 양성자화된 알코올(–OH₂⁺) — OH에 H⁺가 붙어 좋은 이탈기 H₂O가 된다.\n원래 교안:\n[[img:orgmech/images/w04-2-full.webp|4주 교안]]\n\n핵심: 산·열로 탈수(E1: 탄소양이온) → 알켄을 과산으로 에폭시화(협동, pericyclic) → 산으로 고리 열림 → 과산화물 자리옮김 → 염기로 C–C 절단해 케톤 + 포름알데하이드."
+  },
+  {
+   "id": 11,
+   "question": "[4주 · 3차 알코올 → 알켄 → 에폭사이드 → 절단] 가려진 칸(?)에 들어갈 구조는?\n[[img:orgmech/images/w04-2-s1-r1.webp|가린 교안]]",
+   "choices": [
+    "[[img:orgmech/images/w04-2-s1.webp|정답 후보]]",
+    "[[img:orgmech/images/w04-2-s2.webp|후보]]",
+    "[[img:orgmech/images/w04-2-s0.webp|후보]]",
+    "[[img:orgmech/images/w04-2-s3.webp|후보]]"
+   ],
+   "answer": "[[img:orgmech/images/w04-2-s1.webp|정답 후보]]",
+   "explanation": "정답: 탄소 양이온 — H₂O가 빠지며 3차(벤질) 탄소 양이온 — 공명으로 안정.\n원래 교안:\n[[img:orgmech/images/w04-2-full.webp|4주 교안]]\n\n핵심: 산·열로 탈수(E1: 탄소양이온) → 알켄을 과산으로 에폭시화(협동, pericyclic) → 산으로 고리 열림 → 과산화물 자리옮김 → 염기로 C–C 절단해 케톤 + 포름알데하이드."
+  },
+  {
+   "id": 12,
+   "question": "[4주 · 3차 알코올 → 알켄 → 에폭사이드 → 절단] 가려진 칸(?)에 들어갈 구조는?\n[[img:orgmech/images/w04-2-s2-r1.webp|가린 교안]]",
+   "choices": [
+    "[[img:orgmech/images/w04-2-s2.webp|정답 후보]]",
+    "[[img:orgmech/images/w04-2-s3.webp|후보]]",
+    "[[img:orgmech/images/w04-2-s1.webp|후보]]",
+    "[[img:orgmech/images/w04-2-s4.webp|후보]]"
+   ],
+   "answer": "[[img:orgmech/images/w04-2-s2.webp|정답 후보]]",
+   "explanation": "정답: 알켄(1,1-다이페닐에텐) — β-H가 빠져 알켄(E1).\n원래 교안:\n[[img:orgmech/images/w04-2-full.webp|4주 교안]]\n\n핵심: 산·열로 탈수(E1: 탄소양이온) → 알켄을 과산으로 에폭시화(협동, pericyclic) → 산으로 고리 열림 → 과산화물 자리옮김 → 염기로 C–C 절단해 케톤 + 포름알데하이드."
+  },
+  {
+   "id": 13,
+   "question": "[4주 · 3차 알코올 → 알켄 → 에폭사이드 → 절단] 가려진 칸(?)에 들어갈 구조는?\n[[img:orgmech/images/w04-2-s3-r1.webp|가린 교안]]",
+   "choices": [
+    "[[img:orgmech/images/w04-2-s3.webp|정답 후보]]",
+    "[[img:orgmech/images/w04-2-s4.webp|후보]]",
+    "[[img:orgmech/images/w04-2-s2.webp|후보]]",
+    "[[img:orgmech/images/w04-2-s5.webp|후보]]"
+   ],
+   "answer": "[[img:orgmech/images/w04-2-s3.webp|정답 후보]]",
+   "explanation": "정답: 에폭사이드(옥시레인) — 과산(PhCO₃H)이 한 번에 O를 넘김(협동 반응).\n원래 교안:\n[[img:orgmech/images/w04-2-full.webp|4주 교안]]\n\n핵심: 산·열로 탈수(E1: 탄소양이온) → 알켄을 과산으로 에폭시화(협동, pericyclic) → 산으로 고리 열림 → 과산화물 자리옮김 → 염기로 C–C 절단해 케톤 + 포름알데하이드."
+  },
+  {
+   "id": 14,
+   "question": "[4주 · 3차 알코올 → 알켄 → 에폭사이드 → 절단] 가려진 칸(?)에 들어갈 구조는?\n[[img:orgmech/images/w04-2-s4-r1.webp|가린 교안]]",
+   "choices": [
+    "[[img:orgmech/images/w04-2-s4.webp|정답 후보]]",
+    "[[img:orgmech/images/w04-2-s5.webp|후보]]",
+    "[[img:orgmech/images/w04-2-s3.webp|후보]]",
+    "[[img:orgmech/images/w04-2-s6.webp|후보]]"
+   ],
+   "answer": "[[img:orgmech/images/w04-2-s4.webp|정답 후보]]",
+   "explanation": "정답: 고리가 열린 탄소 양이온 — TFA로 에폭사이드 O가 양성자화되어 안정한 쪽 C–O가 끊어진다.\n원래 교안:\n[[img:orgmech/images/w04-2-full.webp|4주 교안]]\n\n핵심: 산·열로 탈수(E1: 탄소양이온) → 알켄을 과산으로 에폭시화(협동, pericyclic) → 산으로 고리 열림 → 과산화물 자리옮김 → 염기로 C–C 절단해 케톤 + 포름알데하이드."
+  },
+  {
+   "id": 15,
+   "question": "[4주 · 3차 알코올 → 알켄 → 에폭사이드 → 절단] 가려진 칸(?)에 들어갈 구조는?\n[[img:orgmech/images/w04-2-s5-r1.webp|가린 교안]]",
+   "choices": [
+    "[[img:orgmech/images/w04-2-s5.webp|정답 후보]]",
+    "[[img:orgmech/images/w04-2-s6.webp|후보]]",
+    "[[img:orgmech/images/w04-2-s4.webp|후보]]",
+    "[[img:orgmech/images/w04-2-s3.webp|후보]]"
+   ],
+   "answer": "[[img:orgmech/images/w04-2-s5.webp|정답 후보]]",
+   "explanation": "정답: 하이드로퍼옥사이드 부가물 — H₂O₂가 양이온을 잡고, OH⁻로 O–O를 향한 이동이 시작된다.\n원래 교안:\n[[img:orgmech/images/w04-2-full.webp|4주 교안]]\n\n핵심: 산·열로 탈수(E1: 탄소양이온) → 알켄을 과산으로 에폭시화(협동, pericyclic) → 산으로 고리 열림 → 과산화물 자리옮김 → 염기로 C–C 절단해 케톤 + 포름알데하이드."
+  },
+  {
+   "id": 16,
+   "question": "[4주 · 3차 알코올 → 알켄 → 에폭사이드 → 절단] 가려진 칸(?)에 들어갈 구조는?\n[[img:orgmech/images/w04-2-s6-r1.webp|가린 교안]]",
+   "choices": [
+    "[[img:orgmech/images/w04-2-s6.webp|정답 후보]]",
+    "[[img:orgmech/images/w04-2-s5.webp|후보]]",
+    "[[img:orgmech/images/w04-2-s4.webp|후보]]",
+    "[[img:orgmech/images/w04-2-s3.webp|후보]]"
+   ],
+   "answer": "[[img:orgmech/images/w04-2-s6.webp|정답 후보]]",
+   "explanation": "정답: 최종 생성물(벤조페논 + 포름알데하이드) — C–C 결합이 끊어져 두 카보닐 화합물.\n원래 교안:\n[[img:orgmech/images/w04-2-full.webp|4주 교안]]\n\n핵심: 산·열로 탈수(E1: 탄소양이온) → 알켄을 과산으로 에폭시화(협동, pericyclic) → 산으로 고리 열림 → 과산화물 자리옮김 → 염기로 C–C 절단해 케톤 + 포름알데하이드."
+  },
+  {
+   "id": 17,
+   "question": "[4주 · 이름 칸] 과산이 알켄에 O를 주는 단계는 어떤 반응으로 분류되나?\n[[img:orgmech/images/w04-2-t7-r1.webp|가린 교안]]",
+   "explanation": "정답: pericyclic — 결합이 한 번에 끊어지고 생기는 고리형 협동 반응.\n원래 교안:\n[[img:orgmech/images/w04-2-full.webp|4주 교안]]\n\n핵심: 산·열로 탈수(E1: 탄소양이온) → 알켄을 과산으로 에폭시화(협동, pericyclic) → 산으로 고리 열림 → 과산화물 자리옮김 → 염기로 C–C 절단해 케톤 + 포름알데하이드.",
+   "answer": [
+    "pericyclic",
+    "pericyclic reaction",
+    "고리형 협동 반응",
+    "협동반응",
+    "협동 반응",
+    "concerted"
+   ]
+  }
+ ]
+}

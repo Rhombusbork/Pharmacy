@@ -1,0 +1,227 @@
+{
+ "deckId": "orgmech-c3-c-1",
+ "subject": "유기반응메커니즘",
+ "title": "3회전 적용 · C 10~12주 방향족·엔아민 ①",
+ "questions": [
+  {
+   "id": 1,
+   "question": "[10주 · 안트라닐산 토실화 → 산염화물 → Friedel–Crafts 아실화] 보이는 단계 다음에 바로 생기는 구조(?)는?\n[[img:orgmech/images/w10-1-n0-r3.webp|앞 단계까지만 보이는 교안]]",
+   "choices": [
+    "[[img:orgmech/images/w10-1-s1.webp|정답 후보]]",
+    "[[img:orgmech/images/w10-1-s2.webp|후보]]",
+    "[[img:orgmech/images/w10-1-s0.webp|후보]]",
+    "[[img:orgmech/images/w14-2-s7.webp|후보]]"
+   ],
+   "answer": "[[img:orgmech/images/w10-1-s1.webp|정답 후보]]",
+   "explanation": "정답: N-토실 안트라닐산 — 산 work-up.\n원래 교안:\n[[img:orgmech/images/w10-1-full.webp|10주 교안]]\n\n핵심: NH₂를 TsCl로 보호(설폰아마이드) → PCl₅로 산염화물 → AlCl₃(루이스산)가 Cl을 떼어 아실륨 이온 → 벤젠이 공격(σ 착물) → H⁺ 이탈로 케톤."
+  },
+  {
+   "id": 2,
+   "question": "[10주 · 안트라닐산 토실화 → 산염화물 → Friedel–Crafts 아실화] 보이는 단계 다음에 바로 생기는 구조(?)는?\n[[img:orgmech/images/w10-1-n1-r3.webp|앞 단계까지만 보이는 교안]]",
+   "choices": [
+    "[[img:orgmech/images/w10-1-s2.webp|정답 후보]]",
+    "[[img:orgmech/images/w10-1-s3.webp|후보]]",
+    "[[img:orgmech/images/w10-1-s1.webp|후보]]",
+    "[[img:orgmech/images/w04-1-s5.webp|후보]]"
+   ],
+   "answer": "[[img:orgmech/images/w10-1-s2.webp|정답 후보]]",
+   "explanation": "정답: 아실-인 중간체(–O–PCl₄) — 카복실산 O가 PCl₅의 P를 공격.\n원래 교안:\n[[img:orgmech/images/w10-1-full.webp|10주 교안]]\n\n핵심: NH₂를 TsCl로 보호(설폰아마이드) → PCl₅로 산염화물 → AlCl₃(루이스산)가 Cl을 떼어 아실륨 이온 → 벤젠이 공격(σ 착물) → H⁺ 이탈로 케톤."
+  },
+  {
+   "id": 3,
+   "question": "[10주 · 안트라닐산 토실화 → 산염화물 → Friedel–Crafts 아실화] 보이는 단계 다음에 바로 생기는 구조(?)는?\n[[img:orgmech/images/w10-1-n2-r3.webp|앞 단계까지만 보이는 교안]]",
+   "choices": [
+    "[[img:orgmech/images/w10-1-s3.webp|정답 후보]]",
+    "[[img:orgmech/images/w10-1-s4.webp|후보]]",
+    "[[img:orgmech/images/w10-1-s2.webp|후보]]",
+    "[[img:orgmech/images/w04-2-s1.webp|후보]]"
+   ],
+   "answer": "[[img:orgmech/images/w10-1-s3.webp|정답 후보]]",
+   "explanation": "정답: 산염화물 — Cl⁻가 카보닐을 공격, POCl₃ 이탈.\n원래 교안:\n[[img:orgmech/images/w10-1-full.webp|10주 교안]]\n\n핵심: NH₂를 TsCl로 보호(설폰아마이드) → PCl₅로 산염화물 → AlCl₃(루이스산)가 Cl을 떼어 아실륨 이온 → 벤젠이 공격(σ 착물) → H⁺ 이탈로 케톤."
+  },
+  {
+   "id": 4,
+   "question": "[10주 · 안트라닐산 토실화 → 산염화물 → Friedel–Crafts 아실화] 보이는 단계 다음에 바로 생기는 구조(?)는?\n[[img:orgmech/images/w10-1-n3-r3.webp|앞 단계까지만 보이는 교안]]",
+   "choices": [
+    "[[img:orgmech/images/w10-1-s4.webp|정답 후보]]",
+    "[[img:orgmech/images/w10-1-s5.webp|후보]]",
+    "[[img:orgmech/images/w10-1-s3.webp|후보]]",
+    "[[img:orgmech/images/w12-2-s5.webp|후보]]"
+   ],
+   "answer": "[[img:orgmech/images/w10-1-s4.webp|정답 후보]]",
+   "explanation": "정답: 아실륨 이온 — AlCl₃가 Cl⁻를 떼어 감.\n원래 교안:\n[[img:orgmech/images/w10-1-full.webp|10주 교안]]\n\n핵심: NH₂를 TsCl로 보호(설폰아마이드) → PCl₅로 산염화물 → AlCl₃(루이스산)가 Cl을 떼어 아실륨 이온 → 벤젠이 공격(σ 착물) → H⁺ 이탈로 케톤."
+  },
+  {
+   "id": 5,
+   "question": "[10주 · 안트라닐산 토실화 → 산염화물 → Friedel–Crafts 아실화] 보이는 단계 다음에 바로 생기는 구조(?)는?\n[[img:orgmech/images/w10-1-n4-r3.webp|앞 단계까지만 보이는 교안]]",
+   "choices": [
+    "[[img:orgmech/images/w10-1-s5.webp|정답 후보]]",
+    "[[img:orgmech/images/w10-1-s6.webp|후보]]",
+    "[[img:orgmech/images/w10-1-s4.webp|후보]]",
+    "[[img:orgmech/images/w07-2-s3.webp|후보]]"
+   ],
+   "answer": "[[img:orgmech/images/w10-1-s5.webp|정답 후보]]",
+   "explanation": "정답: σ 착물(아레늄 이온) — 벤젠 π 전자가 아실륨을 공격.\n원래 교안:\n[[img:orgmech/images/w10-1-full.webp|10주 교안]]\n\n핵심: NH₂를 TsCl로 보호(설폰아마이드) → PCl₅로 산염화물 → AlCl₃(루이스산)가 Cl을 떼어 아실륨 이온 → 벤젠이 공격(σ 착물) → H⁺ 이탈로 케톤."
+  },
+  {
+   "id": 6,
+   "question": "[10주 · 안트라닐산 토실화 → 산염화물 → Friedel–Crafts 아실화] 보이는 단계 다음에 바로 생기는 구조(?)는?\n[[img:orgmech/images/w10-1-n5-r3.webp|앞 단계까지만 보이는 교안]]",
+   "choices": [
+    "[[img:orgmech/images/w10-1-s6.webp|정답 후보]]",
+    "[[img:orgmech/images/w10-1-s5.webp|후보]]",
+    "[[img:orgmech/images/w10-1-s4.webp|후보]]",
+    "[[img:orgmech/images/w09-2-s2.webp|후보]]"
+   ],
+   "answer": "[[img:orgmech/images/w10-1-s6.webp|정답 후보]]",
+   "explanation": "정답: 생성물 케톤 — H⁺가 빠져 방향족성 회복.\n원래 교안:\n[[img:orgmech/images/w10-1-full.webp|10주 교안]]\n\n핵심: NH₂를 TsCl로 보호(설폰아마이드) → PCl₅로 산염화물 → AlCl₃(루이스산)가 Cl을 떼어 아실륨 이온 → 벤젠이 공격(σ 착물) → H⁺ 이탈로 케톤."
+  },
+  {
+   "id": 7,
+   "question": "[10주 · 이름 칸] 흐름 전체를 보고 쓰기 — AlCl₃로 방향족에 아실기를 붙이는 이 반응의 이름은?\n[[img:orgmech/images/w10-1-t7-r3.webp|가린 교안]]",
+   "explanation": "정답: friedel-crafts — 아실화·알킬화 두 종류, 모두 EAS.\n원래 교안:\n[[img:orgmech/images/w10-1-full.webp|10주 교안]]\n\n핵심: NH₂를 TsCl로 보호(설폰아마이드) → PCl₅로 산염화물 → AlCl₃(루이스산)가 Cl을 떼어 아실륨 이온 → 벤젠이 공격(σ 착물) → H⁺ 이탈로 케톤.",
+   "answer": [
+    "friedel-crafts",
+    "friedel crafts",
+    "friedelcrafts",
+    "프리델-크래프츠",
+    "프리델크래프츠",
+    "friedel-crafts acylation",
+    "프리델-크래프츠 아실화"
+   ]
+  },
+  {
+   "id": 8,
+   "question": "[10주 · 안트라닐산 토실화 → 산염화물 → Friedel–Crafts 아실화] 아래 중간체 조각들을 반응이 진행되는 순서대로 바르게 늘어놓은 것은?\n[[img:orgmech/images/w10-1-order-r3.webp|중간체 조각]]",
+   "choices": [
+    "ㅂ → ㄷ → ㄴ → ㅁ → ㄱ → ㄹ",
+    "ㄷ → ㅂ → ㄴ → ㅁ → ㄱ → ㄹ",
+    "ㅂ → ㄴ → ㄷ → ㅁ → ㄱ → ㄹ",
+    "ㅂ → ㄷ → ㄴ → ㅁ → ㄹ → ㄱ"
+   ],
+   "answer": "ㅂ → ㄷ → ㄴ → ㅁ → ㄱ → ㄹ",
+   "explanation": "정답: ㅂ → ㄷ → ㄴ → ㅁ → ㄱ → ㄹ\nㅂ: N-토실 카복실산염\nㄷ: N-토실 안트라닐산\nㄴ: 아실-인 중간체(–O–PCl₄)\nㅁ: 산염화물\nㄱ: 아실륨 이온\nㄹ: 생성물 케톤\n원래 교안:\n[[img:orgmech/images/w10-1-full.webp|10주 교안]]\n\n핵심: NH₂를 TsCl로 보호(설폰아마이드) → PCl₅로 산염화물 → AlCl₃(루이스산)가 Cl을 떼어 아실륨 이온 → 벤젠이 공격(σ 착물) → H⁺ 이탈로 케톤."
+  },
+  {
+   "id": 9,
+   "question": "[11주 · Stork 엔아민 반응 (β-케토에스터 + 피롤리딘)] 보이는 단계 다음에 바로 생기는 구조(?)는?\n[[img:orgmech/images/w11-1-n0-r3.webp|앞 단계까지만 보이는 교안]]",
+   "choices": [
+    "[[img:orgmech/images/w11-1-s1.webp|정답 후보]]",
+    "[[img:orgmech/images/w11-1-s2.webp|후보]]",
+    "[[img:orgmech/images/w11-1-s0.webp|후보]]",
+    "[[img:orgmech/images/w09-1-s2.webp|후보]]"
+   ],
+   "answer": "[[img:orgmech/images/w11-1-s1.webp|정답 후보]]",
+   "explanation": "정답: 이미늄 이온 — OH가 양성자화되어 물로 빠짐.\n원래 교안:\n[[img:orgmech/images/w11-1-full.webp|11주 교안]]\n\n핵심: 2차 아민 + 케톤 → 카비놀아민 → 이미늄 → 엔아민(중성 친핵체) → Michael 수용체에 1,4-첨가 → 이미늄을 물로 가수분해해 1,5-다이카보닐. 친핵성: 엔올레이트 ≫ 엔아민 > 엔올."
+  },
+  {
+   "id": 10,
+   "question": "[11주 · Stork 엔아민 반응 (β-케토에스터 + 피롤리딘)] 보이는 단계 다음에 바로 생기는 구조(?)는?\n[[img:orgmech/images/w11-1-n1-r3.webp|앞 단계까지만 보이는 교안]]",
+   "choices": [
+    "[[img:orgmech/images/w11-1-s2.webp|정답 후보]]",
+    "[[img:orgmech/images/w11-1-s3.webp|후보]]",
+    "[[img:orgmech/images/w11-1-s1.webp|후보]]",
+    "[[img:orgmech/images/w12-1-s0.webp|후보]]"
+   ],
+   "answer": "[[img:orgmech/images/w11-1-s2.webp|정답 후보]]",
+   "explanation": "정답: 엔아민 — α-H가 빠져 C=C–N.\n원래 교안:\n[[img:orgmech/images/w11-1-full.webp|11주 교안]]\n\n핵심: 2차 아민 + 케톤 → 카비놀아민 → 이미늄 → 엔아민(중성 친핵체) → Michael 수용체에 1,4-첨가 → 이미늄을 물로 가수분해해 1,5-다이카보닐. 친핵성: 엔올레이트 ≫ 엔아민 > 엔올."
+  },
+  {
+   "id": 11,
+   "question": "[11주 · Stork 엔아민 반응 (β-케토에스터 + 피롤리딘)] 보이는 단계 다음에 바로 생기는 구조(?)는?\n[[img:orgmech/images/w11-1-n2-r3.webp|앞 단계까지만 보이는 교안]]",
+   "choices": [
+    "[[img:orgmech/images/w11-1-s3.webp|정답 후보]]",
+    "[[img:orgmech/images/w11-1-s4.webp|후보]]",
+    "[[img:orgmech/images/w11-1-s2.webp|후보]]",
+    "[[img:orgmech/images/w06-2-s4.webp|후보]]"
+   ],
+   "answer": "[[img:orgmech/images/w11-1-s3.webp|정답 후보]]",
+   "explanation": "정답: 1,4-첨가 후 이미늄·엔올레이트 — 엔아민이 아크릴레이트 β-탄소를 공격.\n원래 교안:\n[[img:orgmech/images/w11-1-full.webp|11주 교안]]\n\n핵심: 2차 아민 + 케톤 → 카비놀아민 → 이미늄 → 엔아민(중성 친핵체) → Michael 수용체에 1,4-첨가 → 이미늄을 물로 가수분해해 1,5-다이카보닐. 친핵성: 엔올레이트 ≫ 엔아민 > 엔올."
+  },
+  {
+   "id": 12,
+   "question": "[11주 · Stork 엔아민 반응 (β-케토에스터 + 피롤리딘)] 보이는 단계 다음에 바로 생기는 구조(?)는?\n[[img:orgmech/images/w11-1-n3-r3.webp|앞 단계까지만 보이는 교안]]",
+   "choices": [
+    "[[img:orgmech/images/w11-1-s4.webp|정답 후보]]",
+    "[[img:orgmech/images/w11-1-s5.webp|후보]]",
+    "[[img:orgmech/images/w11-1-s3.webp|후보]]",
+    "[[img:orgmech/images/w04-1-s4.webp|후보]]"
+   ],
+   "answer": "[[img:orgmech/images/w11-1-s4.webp|정답 후보]]",
+   "explanation": "정답: 양성자화된 이미늄 — 엔올레이트가 H⁺를 받음.\n원래 교안:\n[[img:orgmech/images/w11-1-full.webp|11주 교안]]\n\n핵심: 2차 아민 + 케톤 → 카비놀아민 → 이미늄 → 엔아민(중성 친핵체) → Michael 수용체에 1,4-첨가 → 이미늄을 물로 가수분해해 1,5-다이카보닐. 친핵성: 엔올레이트 ≫ 엔아민 > 엔올."
+  },
+  {
+   "id": 13,
+   "question": "[11주 · Stork 엔아민 반응 (β-케토에스터 + 피롤리딘)] 보이는 단계 다음에 바로 생기는 구조(?)는?\n[[img:orgmech/images/w11-1-n4-r3.webp|앞 단계까지만 보이는 교안]]",
+   "choices": [
+    "[[img:orgmech/images/w11-1-s5.webp|정답 후보]]",
+    "[[img:orgmech/images/w11-1-s6.webp|후보]]",
+    "[[img:orgmech/images/w11-1-s4.webp|후보]]",
+    "[[img:orgmech/images/w13-1-s1.webp|후보]]"
+   ],
+   "answer": "[[img:orgmech/images/w11-1-s5.webp|정답 후보]]",
+   "explanation": "정답: 가수분해 중 카비놀아민 — 물이 이미늄을 공격.\n원래 교안:\n[[img:orgmech/images/w11-1-full.webp|11주 교안]]\n\n핵심: 2차 아민 + 케톤 → 카비놀아민 → 이미늄 → 엔아민(중성 친핵체) → Michael 수용체에 1,4-첨가 → 이미늄을 물로 가수분해해 1,5-다이카보닐. 친핵성: 엔올레이트 ≫ 엔아민 > 엔올."
+  },
+  {
+   "id": 14,
+   "question": "[11주 · Stork 엔아민 반응 (β-케토에스터 + 피롤리딘)] 보이는 단계 다음에 바로 생기는 구조(?)는?\n[[img:orgmech/images/w11-1-n5-r3.webp|앞 단계까지만 보이는 교안]]",
+   "choices": [
+    "[[img:orgmech/images/w11-1-s6.webp|정답 후보]]",
+    "[[img:orgmech/images/w11-1-s5.webp|후보]]",
+    "[[img:orgmech/images/w11-1-s4.webp|후보]]",
+    "[[img:orgmech/images/w06-2-s0.webp|후보]]"
+   ],
+   "answer": "[[img:orgmech/images/w11-1-s6.webp|정답 후보]]",
+   "explanation": "정답: 생성물 1,5-다이카보닐 — 피롤리딘이 떠나며 케톤 복원.\n원래 교안:\n[[img:orgmech/images/w11-1-full.webp|11주 교안]]\n\n핵심: 2차 아민 + 케톤 → 카비놀아민 → 이미늄 → 엔아민(중성 친핵체) → Michael 수용체에 1,4-첨가 → 이미늄을 물로 가수분해해 1,5-다이카보닐. 친핵성: 엔올레이트 ≫ 엔아민 > 엔올."
+  },
+  {
+   "id": 15,
+   "question": "[11주 · 이름 칸] 흐름 전체를 보고 쓰기 — 노란 상자 오른쪽, 피롤리딘으로 만든 중성 친핵체(가려진 이름)는?\n[[img:orgmech/images/w11-1-t7-r3.webp|가린 교안]]",
+   "explanation": "정답: enamine — C=C–NR₂, 엔올보다 강하고 엔올레이트보다 약함.\n원래 교안:\n[[img:orgmech/images/w11-1-full.webp|11주 교안]]\n\n핵심: 2차 아민 + 케톤 → 카비놀아민 → 이미늄 → 엔아민(중성 친핵체) → Michael 수용체에 1,4-첨가 → 이미늄을 물로 가수분해해 1,5-다이카보닐. 친핵성: 엔올레이트 ≫ 엔아민 > 엔올.",
+   "answer": [
+    "enamine",
+    "엔아민",
+    "에나민"
+   ]
+  },
+  {
+   "id": 16,
+   "question": "[11주 · 이름 칸] 흐름 전체를 보고 쓰기 — 가려진 친핵성 비교로 옳은 것은?\n[[img:orgmech/images/w11-1-t8-r3.webp|가린 교안]]",
+   "explanation": "정답: Enolate ≫ Enamine > Enol — 음전하 > 중성 N > 중성 O.\n원래 교안:\n[[img:orgmech/images/w11-1-full.webp|11주 교안]]\n\n핵심: 2차 아민 + 케톤 → 카비놀아민 → 이미늄 → 엔아민(중성 친핵체) → Michael 수용체에 1,4-첨가 → 이미늄을 물로 가수분해해 1,5-다이카보닐. 친핵성: 엔올레이트 ≫ 엔아민 > 엔올.",
+   "choices": [
+    "Enolate ≫ Enamine > Enol",
+    "Enamine ≫ Enolate > Enol",
+    "Enol ≫ Enamine > Enolate",
+    "Enolate ≫ Enol > Enamine"
+   ],
+   "answer": "Enolate ≫ Enamine > Enol"
+  },
+  {
+   "id": 17,
+   "question": "[11주 · 이름 칸] 흐름 전체를 보고 쓰기 — 엔아민이 아크릴레이트에 첨가하는 방식(가려진 글씨)은?\n[[img:orgmech/images/w11-1-t9-r3.webp|가린 교안]]",
+   "explanation": "정답: 1,4-addition — β-탄소 공격 = 1,4-첨가.\n원래 교안:\n[[img:orgmech/images/w11-1-full.webp|11주 교안]]\n\n핵심: 2차 아민 + 케톤 → 카비놀아민 → 이미늄 → 엔아민(중성 친핵체) → Michael 수용체에 1,4-첨가 → 이미늄을 물로 가수분해해 1,5-다이카보닐. 친핵성: 엔올레이트 ≫ 엔아민 > 엔올.",
+   "answer": [
+    "1,4-addition",
+    "1,4-첨가",
+    "1,4 addition",
+    "michael",
+    "michael addition",
+    "마이클",
+    "마이클 첨가",
+    "conjugate addition",
+    "짝지음 첨가"
+   ]
+  },
+  {
+   "id": 18,
+   "question": "[11주 · Stork 엔아민 반응 (β-케토에스터 + 피롤리딘)] 아래 중간체 조각들을 반응이 진행되는 순서대로 바르게 늘어놓은 것은?\n[[img:orgmech/images/w11-1-order-r3.webp|중간체 조각]]",
+   "choices": [
+    "ㅂ → ㄹ → ㄴ → ㅁ → ㄱ → ㄷ",
+    "ㄹ → ㅂ → ㄴ → ㅁ → ㄱ → ㄷ",
+    "ㅂ → ㄴ → ㄹ → ㅁ → ㄱ → ㄷ",
+    "ㅂ → ㄹ → ㄴ → ㅁ → ㄷ → ㄱ"
+   ],
+   "answer": "ㅂ → ㄹ → ㄴ → ㅁ → ㄱ → ㄷ",
+   "explanation": "정답: ㅂ → ㄹ → ㄴ → ㅁ → ㄱ → ㄷ\nㅂ: 카비놀아민\nㄹ: 이미늄 이온\nㄴ: 1,4-첨가 후 이미늄·엔올레이트\nㅁ: 양성자화된 이미늄\nㄱ: 가수분해 중 카비놀아민\nㄷ: 생성물 1,5-다이카보닐\n원래 교안:\n[[img:orgmech/images/w11-1-full.webp|11주 교안]]\n\n핵심: 2차 아민 + 케톤 → 카비놀아민 → 이미늄 → 엔아민(중성 친핵체) → Michael 수용체에 1,4-첨가 → 이미늄을 물로 가수분해해 1,5-다이카보닐. 친핵성: 엔올레이트 ≫ 엔아민 > 엔올."
+  }
+ ]
+}

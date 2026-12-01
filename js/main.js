@@ -12,6 +12,7 @@ import { saveSession } from "./storage.js";
 // 새 유형을 추가할 때는 렌더러 파일 하나 추가 + 여기에 import 한 줄만 있으면 된다.
 import "./renderers/mcq.js";
 import "./renderers/short.js";
+import "./renderers/selfcheck.js";
 
 const app = document.getElementById("app");
 

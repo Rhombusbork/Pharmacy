@@ -1,0 +1,296 @@
+{
+ "deckId": "orgmech-c1-b-2",
+ "subject": "유기반응메커니즘",
+ "title": "1회전 각인 · B 7~9주 카보닐·엔올레이트 ②",
+ "questions": [
+  {
+   "id": 1,
+   "question": "[8주 · 벤즈알데하이드 → 사이아노히드린 → 만델산] 가려진 칸(?)에 들어갈 구조는?\n[[img:orgmech/images/w08-1-s7-r1.webp|가린 교안]]",
+   "choices": [
+    "[[img:orgmech/images/w08-1-s7.webp|정답 후보]]",
+    "[[img:orgmech/images/w08-1-s6.webp|후보]]",
+    "[[img:orgmech/images/w08-1-s5.webp|후보]]",
+    "[[img:orgmech/images/w08-1-s4.webp|후보]]"
+   ],
+   "answer": "[[img:orgmech/images/w08-1-s7.webp|정답 후보]]",
+   "explanation": "정답: 생성물 α-하이드록시산(만델산) — NH₃(NH₄⁺)가 떠나며 카복실산.\n원래 교안:\n[[img:orgmech/images/w08-1-full.webp|8주 교안]]\n\n핵심: NaHSO₃ 부가물 → CN⁻ 첨가로 사이아노히드린 → 산에서 니트릴 가수분해: 니트릴(양성자화) → 이미드산 → 아마이드 → 카복실산(NH₄⁺ 이탈)."
+  },
+  {
+   "id": 2,
+   "question": "[8주 · 이름 칸] 첫 시약 NaHSO₃의 이름은?\n[[img:orgmech/images/w08-1-t8-r1.webp|가린 교안]]",
+   "explanation": "정답: sodium bisulfite — 약산이자 환원제, 알데하이드와 부가물을 만든다.\n원래 교안:\n[[img:orgmech/images/w08-1-full.webp|8주 교안]]\n\n핵심: NaHSO₃ 부가물 → CN⁻ 첨가로 사이아노히드린 → 산에서 니트릴 가수분해: 니트릴(양성자화) → 이미드산 → 아마이드 → 카복실산(NH₄⁺ 이탈).",
+   "answer": [
+    "sodium bisulfite",
+    "sodiumbisulfite",
+    "아황산수소나트륨",
+    "중아황산나트륨",
+    "bisulfite"
+   ]
+  },
+  {
+   "id": 3,
+   "question": "[8주 · 이름 칸] 니트릴 → ? → 카복실산, 가운데 단계(가려진 이름)는?\n[[img:orgmech/images/w08-1-t9-r1.webp|가린 교안]]",
+   "explanation": "정답: amide — 니트릴 가수분해는 아마이드를 거친다.\n원래 교안:\n[[img:orgmech/images/w08-1-full.webp|8주 교안]]\n\n핵심: NaHSO₃ 부가물 → CN⁻ 첨가로 사이아노히드린 → 산에서 니트릴 가수분해: 니트릴(양성자화) → 이미드산 → 아마이드 → 카복실산(NH₄⁺ 이탈).",
+   "answer": [
+    "amide",
+    "아마이드",
+    "아미드"
+   ]
+  },
+  {
+   "id": 4,
+   "question": "[8주 · 글리옥살의 분자 내 Cannizzaro 반응] 가려진 칸(?)에 들어갈 구조는?\n[[img:orgmech/images/w08-2-s0-r1.webp|가린 교안]]",
+   "choices": [
+    "[[img:orgmech/images/w08-2-s0.webp|정답 후보]]",
+    "[[img:orgmech/images/w08-2-s1.webp|후보]]",
+    "[[img:orgmech/images/w08-2-s2.webp|후보]]",
+    "[[img:orgmech/images/w08-2-s3.webp|후보]]"
+   ],
+   "answer": "[[img:orgmech/images/w08-2-s0.webp|정답 후보]]",
+   "explanation": "정답: OH⁻가 첨가된 알콕사이드 — OH⁻가 한 쪽 CHO를 공격.\n원래 교안:\n[[img:orgmech/images/w08-2-full.webp|8주 교안]]\n\n핵심: α-H가 없는 알데하이드 + 진한 OH⁻: OH⁻ 첨가 → 사면체 음이온이 H⁻를 이웃 C=O로 넘김(하이드라이드 이동) → 한쪽은 산화(카복실산), 한쪽은 환원(알코올)."
+  },
+  {
+   "id": 5,
+   "question": "[8주 · 글리옥살의 분자 내 Cannizzaro 반응] 가려진 칸(?)에 들어갈 구조는?\n[[img:orgmech/images/w08-2-s1-r1.webp|가린 교안]]",
+   "choices": [
+    "[[img:orgmech/images/w08-2-s1.webp|정답 후보]]",
+    "[[img:orgmech/images/w08-2-s2.webp|후보]]",
+    "[[img:orgmech/images/w08-2-s0.webp|후보]]",
+    "[[img:orgmech/images/w08-2-s3.webp|후보]]"
+   ],
+   "answer": "[[img:orgmech/images/w08-2-s1.webp|정답 후보]]",
+   "explanation": "정답: 수화물(gem-다이올) 형태 — 양성자 이동.\n원래 교안:\n[[img:orgmech/images/w08-2-full.webp|8주 교안]]\n\n핵심: α-H가 없는 알데하이드 + 진한 OH⁻: OH⁻ 첨가 → 사면체 음이온이 H⁻를 이웃 C=O로 넘김(하이드라이드 이동) → 한쪽은 산화(카복실산), 한쪽은 환원(알코올)."
+  },
+  {
+   "id": 6,
+   "question": "[8주 · 글리옥살의 분자 내 Cannizzaro 반응] 가려진 칸(?)에 들어갈 구조는?\n[[img:orgmech/images/w08-2-s2-r1.webp|가린 교안]]",
+   "choices": [
+    "[[img:orgmech/images/w08-2-s2.webp|정답 후보]]",
+    "[[img:orgmech/images/w08-2-s3.webp|후보]]",
+    "[[img:orgmech/images/w08-2-s1.webp|후보]]",
+    "[[img:orgmech/images/w08-2-s0.webp|후보]]"
+   ],
+   "answer": "[[img:orgmech/images/w08-2-s2.webp|정답 후보]]",
+   "explanation": "정답: H⁻를 넘기기 직전의 다이음이온 — O⁻가 C=O를 다시 만들며 H⁻가 밀려남.\n원래 교안:\n[[img:orgmech/images/w08-2-full.webp|8주 교안]]\n\n핵심: α-H가 없는 알데하이드 + 진한 OH⁻: OH⁻ 첨가 → 사면체 음이온이 H⁻를 이웃 C=O로 넘김(하이드라이드 이동) → 한쪽은 산화(카복실산), 한쪽은 환원(알코올)."
+  },
+  {
+   "id": 7,
+   "question": "[8주 · 글리옥살의 분자 내 Cannizzaro 반응] 가려진 칸(?)에 들어갈 구조는?\n[[img:orgmech/images/w08-2-s3-r1.webp|가린 교안]]",
+   "choices": [
+    "[[img:orgmech/images/w08-2-s3.webp|정답 후보]]",
+    "[[img:orgmech/images/w08-2-s2.webp|후보]]",
+    "[[img:orgmech/images/w08-2-s1.webp|후보]]",
+    "[[img:orgmech/images/w08-2-s0.webp|후보]]"
+   ],
+   "answer": "[[img:orgmech/images/w08-2-s3.webp|정답 후보]]",
+   "explanation": "정답: H⁻ 이동 후 생성물(하이드록시 카복실산염) — 한 탄소는 산화, 다른 탄소는 환원.\n원래 교안:\n[[img:orgmech/images/w08-2-full.webp|8주 교안]]\n\n핵심: α-H가 없는 알데하이드 + 진한 OH⁻: OH⁻ 첨가 → 사면체 음이온이 H⁻를 이웃 C=O로 넘김(하이드라이드 이동) → 한쪽은 산화(카복실산), 한쪽은 환원(알코올)."
+  },
+  {
+   "id": 8,
+   "question": "[8주 · 이름 칸] 파란 글씨로 가려진 이동 단계의 이름은?\n[[img:orgmech/images/w08-2-t4-r1.webp|가린 교안]]",
+   "explanation": "정답: hydride shift — H⁻가 이웃 탄소로 옮겨 감.\n원래 교안:\n[[img:orgmech/images/w08-2-full.webp|8주 교안]]\n\n핵심: α-H가 없는 알데하이드 + 진한 OH⁻: OH⁻ 첨가 → 사면체 음이온이 H⁻를 이웃 C=O로 넘김(하이드라이드 이동) → 한쪽은 산화(카복실산), 한쪽은 환원(알코올).",
+   "answer": [
+    "hydride shift",
+    "h- shift",
+    "h-shift",
+    "h⁻ shift",
+    "하이드라이드 이동",
+    "1,2-hydride shift",
+    "수소화 이온 이동"
+   ]
+  },
+  {
+   "id": 9,
+   "question": "[8주 · 이름 칸] 이 반응(α-H 없는 알데하이드의 불균등화)의 이름은?\n[[img:orgmech/images/w08-2-t5-r1.webp|가린 교안]]",
+   "explanation": "정답: cannizzaro — 산화와 환원이 같이 일어나는 불균등화.\n원래 교안:\n[[img:orgmech/images/w08-2-full.webp|8주 교안]]\n\n핵심: α-H가 없는 알데하이드 + 진한 OH⁻: OH⁻ 첨가 → 사면체 음이온이 H⁻를 이웃 C=O로 넘김(하이드라이드 이동) → 한쪽은 산화(카복실산), 한쪽은 환원(알코올).",
+   "answer": [
+    "cannizzaro",
+    "cannizzaro reaction",
+    "카니자로",
+    "칸니자로",
+    "카니차로",
+    "카니자로 반응"
+   ]
+  },
+  {
+   "id": 10,
+   "question": "[8주 · 이름 칸] 출발물질 OHC–CHO의 이름은?\n[[img:orgmech/images/w08-2-t6-r1.webp|가린 교안]]",
+   "explanation": "정답: glyoxal — 가장 간단한 다이알데하이드.\n원래 교안:\n[[img:orgmech/images/w08-2-full.webp|8주 교안]]\n\n핵심: α-H가 없는 알데하이드 + 진한 OH⁻: OH⁻ 첨가 → 사면체 음이온이 H⁻를 이웃 C=O로 넘김(하이드라이드 이동) → 한쪽은 산화(카복실산), 한쪽은 환원(알코올).",
+   "answer": [
+    "glyoxal",
+    "글리옥살"
+   ]
+  },
+  {
+   "id": 11,
+   "question": "[9주 · 엔온 에폭시화 → Eschenmoser 단편화] 가려진 칸(?)에 들어갈 구조는?\n[[img:orgmech/images/w09-1-s0-r1.webp|가린 교안]]",
+   "choices": [
+    "[[img:orgmech/images/w09-1-s0.webp|정답 후보]]",
+    "[[img:orgmech/images/w09-1-s1.webp|후보]]",
+    "[[img:orgmech/images/w09-1-s2.webp|후보]]",
+    "[[img:orgmech/images/w09-1-s3.webp|후보]]"
+   ],
+   "answer": "[[img:orgmech/images/w09-1-s0.webp|정답 후보]]",
+   "explanation": "정답: 엔올레이트(퍼옥사이드 1,4-첨가 후) — HOO⁻가 β-탄소에 첨가.\n원래 교안:\n[[img:orgmech/images/w09-1-full.webp|9주 교안]]\n\n핵심: HOO⁻가 엔온에 1,4-첨가(Michael) → 엔올레이트가 O–O를 공격해 에폭시 케톤 → TsNHNH₂로 하이드라존 → 염기로 에폭사이드가 열리며 단편화(N₂·Ts⁻ 이탈) → 알킨 + 케톤."
+  },
+  {
+   "id": 12,
+   "question": "[9주 · 엔온 에폭시화 → Eschenmoser 단편화] 가려진 칸(?)에 들어갈 구조는?\n[[img:orgmech/images/w09-1-s1-r1.webp|가린 교안]]",
+   "choices": [
+    "[[img:orgmech/images/w09-1-s1.webp|정답 후보]]",
+    "[[img:orgmech/images/w09-1-s2.webp|후보]]",
+    "[[img:orgmech/images/w09-1-s0.webp|후보]]",
+    "[[img:orgmech/images/w09-1-s3.webp|후보]]"
+   ],
+   "answer": "[[img:orgmech/images/w09-1-s1.webp|정답 후보]]",
+   "explanation": "정답: 에폭시 케톤 — 엔올레이트가 O–O를 공격, OH⁻ 이탈.\n원래 교안:\n[[img:orgmech/images/w09-1-full.webp|9주 교안]]\n\n핵심: HOO⁻가 엔온에 1,4-첨가(Michael) → 엔올레이트가 O–O를 공격해 에폭시 케톤 → TsNHNH₂로 하이드라존 → 염기로 에폭사이드가 열리며 단편화(N₂·Ts⁻ 이탈) → 알킨 + 케톤."
+  },
+  {
+   "id": 13,
+   "question": "[9주 · 엔온 에폭시화 → Eschenmoser 단편화] 가려진 칸(?)에 들어갈 구조는?\n[[img:orgmech/images/w09-1-s2-r1.webp|가린 교안]]",
+   "choices": [
+    "[[img:orgmech/images/w09-1-s2.webp|정답 후보]]",
+    "[[img:orgmech/images/w09-1-s3.webp|후보]]",
+    "[[img:orgmech/images/w09-1-s1.webp|후보]]",
+    "[[img:orgmech/images/w09-1-s4.webp|후보]]"
+   ],
+   "answer": "[[img:orgmech/images/w09-1-s2.webp|정답 후보]]",
+   "explanation": "정답: 토실하이드라존 — TsNHNH₂가 케톤과 축합(H₂O 이탈).\n원래 교안:\n[[img:orgmech/images/w09-1-full.webp|9주 교안]]\n\n핵심: HOO⁻가 엔온에 1,4-첨가(Michael) → 엔올레이트가 O–O를 공격해 에폭시 케톤 → TsNHNH₂로 하이드라존 → 염기로 에폭사이드가 열리며 단편화(N₂·Ts⁻ 이탈) → 알킨 + 케톤."
+  },
+  {
+   "id": 14,
+   "question": "[9주 · 엔온 에폭시화 → Eschenmoser 단편화] 가려진 칸(?)에 들어갈 구조는?\n[[img:orgmech/images/w09-1-s3-r1.webp|가린 교안]]",
+   "choices": [
+    "[[img:orgmech/images/w09-1-s3.webp|정답 후보]]",
+    "[[img:orgmech/images/w09-1-s4.webp|후보]]",
+    "[[img:orgmech/images/w09-1-s2.webp|후보]]",
+    "[[img:orgmech/images/w09-1-s1.webp|후보]]"
+   ],
+   "answer": "[[img:orgmech/images/w09-1-s3.webp|정답 후보]]",
+   "explanation": "정답: 단편화 직전의 음이온 — 염기가 N–H를 뗀 뒤 에폭사이드가 열림.\n원래 교안:\n[[img:orgmech/images/w09-1-full.webp|9주 교안]]\n\n핵심: HOO⁻가 엔온에 1,4-첨가(Michael) → 엔올레이트가 O–O를 공격해 에폭시 케톤 → TsNHNH₂로 하이드라존 → 염기로 에폭사이드가 열리며 단편화(N₂·Ts⁻ 이탈) → 알킨 + 케톤."
+  },
+  {
+   "id": 15,
+   "question": "[9주 · 엔온 에폭시화 → Eschenmoser 단편화] 가려진 칸(?)에 들어갈 구조는?\n[[img:orgmech/images/w09-1-s4-r1.webp|가린 교안]]",
+   "choices": [
+    "[[img:orgmech/images/w09-1-s4.webp|정답 후보]]",
+    "[[img:orgmech/images/w09-1-s3.webp|후보]]",
+    "[[img:orgmech/images/w09-1-s2.webp|후보]]",
+    "[[img:orgmech/images/w09-1-s1.webp|후보]]"
+   ],
+   "answer": "[[img:orgmech/images/w09-1-s4.webp|정답 후보]]",
+   "explanation": "정답: 생성물(알킨 케톤) — N₂와 Ts⁻가 빠지며 C–C가 끊어져 알킨.\n원래 교안:\n[[img:orgmech/images/w09-1-full.webp|9주 교안]]\n\n핵심: HOO⁻가 엔온에 1,4-첨가(Michael) → 엔올레이트가 O–O를 공격해 에폭시 케톤 → TsNHNH₂로 하이드라존 → 염기로 에폭사이드가 열리며 단편화(N₂·Ts⁻ 이탈) → 알킨 + 케톤."
+  },
+  {
+   "id": 16,
+   "question": "[9주 · 이름 칸] β-탄소에 친핵체가 들어가는 첨가(가려진 이름)는?\n[[img:orgmech/images/w09-1-t5-r1.webp|가린 교안]]",
+   "explanation": "정답: michael — 1,4-첨가 = Michael 첨가 = 짝지음 첨가.\n원래 교안:\n[[img:orgmech/images/w09-1-full.webp|9주 교안]]\n\n핵심: HOO⁻가 엔온에 1,4-첨가(Michael) → 엔올레이트가 O–O를 공격해 에폭시 케톤 → TsNHNH₂로 하이드라존 → 염기로 에폭사이드가 열리며 단편화(N₂·Ts⁻ 이탈) → 알킨 + 케톤.",
+   "answer": [
+    "michael",
+    "michael addition",
+    "마이클",
+    "마이클 첨가",
+    "1,4-addition",
+    "1,4-첨가",
+    "conjugate addition",
+    "conjugated addition",
+    "짝지음 첨가"
+   ]
+  },
+  {
+   "id": 17,
+   "question": "[9주 · 이름 칸] 단편화에서 빠져나가는 기체는?\n[[img:orgmech/images/w09-1-t6-r1.webp|가린 교안]]",
+   "explanation": "정답: N2 — N≡N이 빠지는 것이 추진력.\n원래 교안:\n[[img:orgmech/images/w09-1-full.webp|9주 교안]]\n\n핵심: HOO⁻가 엔온에 1,4-첨가(Michael) → 엔올레이트가 O–O를 공격해 에폭시 케톤 → TsNHNH₂로 하이드라존 → 염기로 에폭사이드가 열리며 단편화(N₂·Ts⁻ 이탈) → 알킨 + 케톤.",
+   "answer": [
+    "N2",
+    "N₂",
+    "질소",
+    "질소 기체",
+    "N2 gas",
+    "질소기체"
+   ]
+  },
+  {
+   "id": 18,
+   "question": "[9주 · Stobbe 축합 (석시네이트 + 벤조페논)] 가려진 칸(?)에 들어갈 구조는?\n[[img:orgmech/images/w09-2-s0-r1.webp|가린 교안]]",
+   "choices": [
+    "[[img:orgmech/images/w09-2-s0.webp|정답 후보]]",
+    "[[img:orgmech/images/w09-2-s1.webp|후보]]",
+    "[[img:orgmech/images/w09-2-s2.webp|후보]]",
+    "[[img:orgmech/images/w09-2-s3.webp|후보]]"
+   ],
+   "answer": "[[img:orgmech/images/w09-2-s0.webp|정답 후보]]",
+   "explanation": "정답: 석시네이트 엔올레이트 — KOtBu가 α-H를 뗌.\n원래 교안:\n[[img:orgmech/images/w09-2-full.webp|9주 교안]]\n\n핵심: KOtBu(부피 큰 강염기)로 석시네이트 엔올레이트 → 벤조페논 첨가 → 알콕사이드가 먼 쪽 에스터를 공격해 5원 락톤(Favored) → 염기로 락톤이 열리며 알켄 + 카복실산(반에스터)."
+  },
+  {
+   "id": 19,
+   "question": "[9주 · Stobbe 축합 (석시네이트 + 벤조페논)] 가려진 칸(?)에 들어갈 구조는?\n[[img:orgmech/images/w09-2-s1-r1.webp|가린 교안]]",
+   "choices": [
+    "[[img:orgmech/images/w09-2-s1.webp|정답 후보]]",
+    "[[img:orgmech/images/w09-2-s2.webp|후보]]",
+    "[[img:orgmech/images/w09-2-s0.webp|후보]]",
+    "[[img:orgmech/images/w09-2-s3.webp|후보]]"
+   ],
+   "answer": "[[img:orgmech/images/w09-2-s1.webp|정답 후보]]",
+   "explanation": "정답: 벤조페논 첨가 알콕사이드 — 엔올레이트가 C=O를 공격.\n원래 교안:\n[[img:orgmech/images/w09-2-full.webp|9주 교안]]\n\n핵심: KOtBu(부피 큰 강염기)로 석시네이트 엔올레이트 → 벤조페논 첨가 → 알콕사이드가 먼 쪽 에스터를 공격해 5원 락톤(Favored) → 염기로 락톤이 열리며 알켄 + 카복실산(반에스터)."
+  },
+  {
+   "id": 20,
+   "question": "[9주 · Stobbe 축합 (석시네이트 + 벤조페논)] 가려진 칸(?)에 들어갈 구조는?\n[[img:orgmech/images/w09-2-s2-r1.webp|가린 교안]]",
+   "choices": [
+    "[[img:orgmech/images/w09-2-s2.webp|정답 후보]]",
+    "[[img:orgmech/images/w09-2-s3.webp|후보]]",
+    "[[img:orgmech/images/w09-2-s1.webp|후보]]",
+    "[[img:orgmech/images/w09-2-s4.webp|후보]]"
+   ],
+   "answer": "[[img:orgmech/images/w09-2-s2.webp|정답 후보]]",
+   "explanation": "정답: 5원 락톤 중간체 — O⁻가 에스터를 공격(분자 내), EtO⁻ 이탈.\n원래 교안:\n[[img:orgmech/images/w09-2-full.webp|9주 교안]]\n\n핵심: KOtBu(부피 큰 강염기)로 석시네이트 엔올레이트 → 벤조페논 첨가 → 알콕사이드가 먼 쪽 에스터를 공격해 5원 락톤(Favored) → 염기로 락톤이 열리며 알켄 + 카복실산(반에스터)."
+  },
+  {
+   "id": 21,
+   "question": "[9주 · Stobbe 축합 (석시네이트 + 벤조페논)] 가려진 칸(?)에 들어갈 구조는?\n[[img:orgmech/images/w09-2-s3-r1.webp|가린 교안]]",
+   "choices": [
+    "[[img:orgmech/images/w09-2-s3.webp|정답 후보]]",
+    "[[img:orgmech/images/w09-2-s4.webp|후보]]",
+    "[[img:orgmech/images/w09-2-s2.webp|후보]]",
+    "[[img:orgmech/images/w09-2-s1.webp|후보]]"
+   ],
+   "answer": "[[img:orgmech/images/w09-2-s3.webp|정답 후보]]",
+   "explanation": "정답: 락톤이 열린 카복실산염 — α-H가 빠지며 락톤 C–O가 끊어짐(E1cb형).\n원래 교안:\n[[img:orgmech/images/w09-2-full.webp|9주 교안]]\n\n핵심: KOtBu(부피 큰 강염기)로 석시네이트 엔올레이트 → 벤조페논 첨가 → 알콕사이드가 먼 쪽 에스터를 공격해 5원 락톤(Favored) → 염기로 락톤이 열리며 알켄 + 카복실산(반에스터)."
+  },
+  {
+   "id": 22,
+   "question": "[9주 · Stobbe 축합 (석시네이트 + 벤조페논)] 가려진 칸(?)에 들어갈 구조는?\n[[img:orgmech/images/w09-2-s4-r1.webp|가린 교안]]",
+   "choices": [
+    "[[img:orgmech/images/w09-2-s4.webp|정답 후보]]",
+    "[[img:orgmech/images/w09-2-s3.webp|후보]]",
+    "[[img:orgmech/images/w09-2-s2.webp|후보]]",
+    "[[img:orgmech/images/w09-2-s1.webp|후보]]"
+   ],
+   "answer": "[[img:orgmech/images/w09-2-s4.webp|정답 후보]]",
+   "explanation": "정답: 생성물(알킬리덴 석신산 반에스터) — 산 처리로 카복실산.\n원래 교안:\n[[img:orgmech/images/w09-2-full.webp|9주 교안]]\n\n핵심: KOtBu(부피 큰 강염기)로 석시네이트 엔올레이트 → 벤조페논 첨가 → 알콕사이드가 먼 쪽 에스터를 공격해 5원 락톤(Favored) → 염기로 락톤이 열리며 알켄 + 카복실산(반에스터)."
+  },
+  {
+   "id": 23,
+   "question": "[9주 · 이름 칸] 분홍 밑줄로 강조된 고리형 에스터(가려진 이름)는?\n[[img:orgmech/images/w09-2-t5-r1.webp|가린 교안]]",
+   "explanation": "정답: lactone — 분자 내 에스터 = 락톤.\n원래 교안:\n[[img:orgmech/images/w09-2-full.webp|9주 교안]]\n\n핵심: KOtBu(부피 큰 강염기)로 석시네이트 엔올레이트 → 벤조페논 첨가 → 알콕사이드가 먼 쪽 에스터를 공격해 5원 락톤(Favored) → 염기로 락톤이 열리며 알켄 + 카복실산(반에스터).",
+   "answer": [
+    "lactone",
+    "락톤"
+   ]
+  },
+  {
+   "id": 24,
+   "question": "[9주 · 이름 칸] 이 축합 반응의 이름은?\n[[img:orgmech/images/w09-2-t6-r1.webp|가린 교안]]",
+   "explanation": "정답: stobbe — 석신산 에스터 + 알데하이드·케톤 → 알킬리덴 석신산.\n원래 교안:\n[[img:orgmech/images/w09-2-full.webp|9주 교안]]\n\n핵심: KOtBu(부피 큰 강염기)로 석시네이트 엔올레이트 → 벤조페논 첨가 → 알콕사이드가 먼 쪽 에스터를 공격해 5원 락톤(Favored) → 염기로 락톤이 열리며 알켄 + 카복실산(반에스터).",
+   "answer": [
+    "stobbe",
+    "stobbe condensation",
+    "스토베",
+    "스토브",
+    "스토베 축합",
+    "stobbe 축합"
+   ]
+  }
+ ]
+}
