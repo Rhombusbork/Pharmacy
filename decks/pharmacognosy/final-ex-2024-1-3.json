@@ -188,7 +188,7 @@
         "감초"
       ],
       "answer": "데리스근",
-      "explanation": "rotenone(rotenoid) → 데리스근. 오답 모두 콩과.\n⚠ 원문은 구조식·이름 → 생약 주관식.\n(족보에 정답이 없어 교재·요약집 기준으로 판단한 정답)"
+      "explanation": "rotenone(rotenoid) → 데리스근. 오답 모두 콩과.\n⚠ 원문은 구조식·이름 → 생약 주관식.\n\n보기 풀이\n• 데리스근 ✔ → rotenone(rotenoid) → 살충\n• 고삼 → 고삼 — matrine(quinolizidine)\n• 갈근 → 갈근 — puerarin(isoflavonoid)\n• 황기 → 황기 — astragaloside·formononetin\n• 감초 → 감초 — glycyrrhizin\n(족보에 정답이 없어 교재·요약집 기준으로 판단한 정답)"
     },
     {
       "id": 23,
@@ -201,7 +201,7 @@
         "빈랑자"
       ],
       "answer": "지황",
-      "explanation": "catalpol → 지황(차전자에도 소량 있으나 지황의 대표 성분).\n⚠ 원문은 구조식 → 생약 주관식.\n(족보에 정답이 없어 교재·요약집 기준으로 판단한 정답)"
+      "explanation": "catalpol → 지황(차전자에도 소량 있으나 지황의 대표 성분).\n⚠ 원문은 구조식 → 생약 주관식.\n\n보기 풀이\n• 지황 ✔ → catalpol(epoxide 있음)\n• 현삼 → 현삼 — harpagide(epoxide 없음)\n• 용담 → 용담 — gentiopicroside(secoiridoid)\n• 차전자 → 차전자 — aucubin, catalpol은 소량\n• 빈랑자 → 빈랑자 — arecoline\n(족보에 정답이 없어 교재·요약집 기준으로 판단한 정답)"
     },
     {
       "id": 24,

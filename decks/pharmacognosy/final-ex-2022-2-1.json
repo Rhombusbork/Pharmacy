@@ -14,7 +14,7 @@
         "ㄱ, ㄷ, ㄹ, ㅁ"
       ],
       "answer": "ㄱ, ㄷ, ㅁ",
-      "explanation": "콩과(8개): 갈근, 감초, 고삼, 데리스근, 황기, 결명자, 백편두, 카라발두\n(족보에 정답이 없어 교재·요약집 기준으로 판단한 정답)"
+      "explanation": "콩과(8개): 갈근, 감초, 고삼, 데리스근, 황기, 결명자, 백편두, 카라발두\n\n보기 풀이\n• ㄱ. 갈근 ○ → 콩과\n• ㄴ. 방풍 ✗ → 미나리과(산형과)\n• ㄷ. 고삼 ○ → 콩과\n• ㄹ. 천궁 ✗ → 미나리과(산형과)\n• ㅁ. 감초 ○ → 콩과\n(족보에 정답이 없어 교재·요약집 기준으로 판단한 정답)"
     },
     {
       "id": 2,
@@ -27,7 +27,7 @@
         "ㄱ, ㄷ"
       ],
       "answer": "ㄱ, ㄷ, ㄹ",
-      "explanation": "미나리과(7개): 강활, 당귀, 일당귀, 방풍, 백지, 시호, 천궁\n(족보에 정답이 없어 교재·요약집 기준으로 판단한 정답)"
+      "explanation": "미나리과(7개): 강활, 당귀, 일당귀, 방풍, 백지, 시호, 천궁\n\n보기 풀이\n• ㄱ. 강활 ○ → 미나리과(산형과)\n• ㄴ. 히요스엽 ✗ → 가지과\n• ㄷ. 일당귀 ○ → 미나리과(산형과)\n• ㄹ. 당귀 ○ → 미나리과(산형과)\n• ㅁ. 갈근 ✗ → 콩과\n(족보에 정답이 없어 교재·요약집 기준으로 판단한 정답)"
     },
     {
       "id": 3,
@@ -40,7 +40,7 @@
         "ㄱ, ㄴ, ㄹ"
       ],
       "answer": "ㄱ, ㄴ",
-      "explanation": "박과(2개): 괄루근, 괄루인\n(족보에 정답이 없어 교재·요약집 기준으로 판단한 정답)"
+      "explanation": "박과(2개): 괄루근, 괄루인\n\n보기 풀이\n• ㄱ. 괄루인 ○ → 박과\n• ㄴ. 괄루근 ○ → 박과\n• ㄷ. 방풍 ✗ → 미나리과(산형과)\n• ㄹ. 지모 ✗ → 백합과\n• ㅁ. 백지 ✗ → 미나리과(산형과)\n(족보에 정답이 없어 교재·요약집 기준으로 판단한 정답)"
     },
     {
       "id": 4,
@@ -53,7 +53,7 @@
         "ㄴ, ㄹ, ㅁ"
       ],
       "answer": "ㄴ, ㅁ",
-      "explanation": "용담과(2개): 용담, 겐티아나근\n(족보에 정답이 없어 교재·요약집 기준으로 판단한 정답)"
+      "explanation": "용담과(2개): 용담, 겐티아나근\n\n보기 풀이\n• ㄱ. 당귀 ✗ → 미나리과(산형과)\n• ㄴ. 용담 ○ → 용담과\n• ㄷ. 데리스근 ✗ → 콩과\n• ㄹ. 강활 ✗ → 미나리과(산형과)\n• ㅁ. 겐티아나근 ○ → 용담과\n(족보에 정답이 없어 교재·요약집 기준으로 판단한 정답)"
     },
     {
       "id": 5,
@@ -66,7 +66,7 @@
         "ㄱ, ㅁ"
       ],
       "answer": "ㄱ",
-      "explanation": "마타리과(1개): 길초근\n(족보에 정답이 없어 교재·요약집 기준으로 판단한 정답)"
+      "explanation": "마타리과(1개): 길초근\n\n보기 풀이\n• ㄱ. 길초근 ○ → 마타리과\n• ㄴ. 결명자 ✗ → 콩과\n• ㄷ. 괄루근 ✗ → 박과\n• ㄹ. 방풍 ✗ → 미나리과(산형과)\n• ㅁ. 고삼 ✗ → 콩과\n(족보에 정답이 없어 교재·요약집 기준으로 판단한 정답)"
     },
     {
       "id": 6,
@@ -79,7 +79,7 @@
         "ㄱ, ㄹ, ㅁ"
       ],
       "answer": "ㄱ, ㅁ",
-      "explanation": "꿀풀과(2개): 단삼, 황금\n(족보에 정답이 없어 교재·요약집 기준으로 판단한 정답)"
+      "explanation": "꿀풀과(2개): 단삼, 황금\n\n보기 풀이\n• ㄱ. 황금 ○ → 꿀풀과\n• ㄴ. 결명자 ✗ → 콩과\n• ㄷ. 천궁 ✗ → 미나리과(산형과)\n• ㄹ. 지모 ✗ → 백합과\n• ㅁ. 단삼 ○ → 꿀풀과\n(족보에 정답이 없어 교재·요약집 기준으로 판단한 정답)"
     },
     {
       "id": 7,
@@ -92,7 +92,7 @@
         "ㄱ, ㄷ, ㄹ, ㅁ"
       ],
       "answer": "ㄱ, ㄷ, ㅁ",
-      "explanation": "가지과(3개): 스코폴리아근, 벨라돈나근, 히요스엽\n(족보에 정답이 없어 교재·요약집 기준으로 판단한 정답)"
+      "explanation": "가지과(3개): 스코폴리아근, 벨라돈나근, 히요스엽\n\n보기 풀이\n• ㄱ. 히요스엽 ○ → 가지과\n• ㄴ. 백편두 ✗ → 콩과\n• ㄷ. 스코폴리아근 ○ → 가지과\n• ㄹ. 당귀 ✗ → 미나리과(산형과)\n• ㅁ. 벨라돈나근 ○ → 가지과\n(족보에 정답이 없어 교재·요약집 기준으로 판단한 정답)"
     },
     {
       "id": 8,
@@ -105,7 +105,7 @@
         "ㄱ, ㄹ, ㅁ"
       ],
       "answer": "ㄱ, ㅁ",
-      "explanation": "백합과(2개): 지모, 여로\n(족보에 정답이 없어 교재·요약집 기준으로 판단한 정답)"
+      "explanation": "백합과(2개): 지모, 여로\n\n보기 풀이\n• ㄱ. 여로 ○ → 백합과\n• ㄴ. 괄루근 ✗ → 박과\n• ㄷ. 결명자 ✗ → 콩과\n• ㄹ. 강활 ✗ → 미나리과(산형과)\n• ㅁ. 지모 ○ → 백합과\n(족보에 정답이 없어 교재·요약집 기준으로 판단한 정답)"
     },
     {
       "id": 9,
@@ -118,7 +118,7 @@
         "황기"
       ],
       "answer": "고삼",
-      "explanation": "\n(족보에 정답이 없어 교재·요약집 기준으로 판단한 정답)"
+      "explanation": "보기 풀이\n• 고삼 ✔ → 지표 oxymatrine + matrine 합 1.0% 이상\n• 갈근 → 지표 puerarin 2.0% 이상, daidzin 0.3% 이상\n• 감초 → 지표 glycyrrhizin 2.5%, liquiritigenin 0.7% 이상\n• 데리스근 → 약전 지표 없음(카드 기준) — 대표 homoisoflavonoid(rotenoid): rotenone\n• 황기 → 약전 지표 없음(카드 기준) — 대표 isoflavonoid: formononetin\n(족보에 정답이 없어 교재·요약집 기준으로 판단한 정답)"
     },
     {
       "id": 10,
@@ -131,7 +131,7 @@
         "전호"
       ],
       "answer": "당귀",
-      "explanation": "\n(족보에 정답이 없어 교재·요약집 기준으로 판단한 정답)"
+      "explanation": "보기 풀이\n• 당귀 ✔ → 지표 nodakenin + decursin + decursinol angelate 합 6.0% 이상\n• 일당귀 → 약전 지표 없음(카드 기준) — 대표 phthalide: ligustilide\n• 백지 → 지표 oxypeucedanin + imperatorin + isoimperatorin 합 0.7% 이상\n• 강활 → 약전 지표 없음(카드 기준) — 대표 coumarin(furanocoumarin): nodakenin(2%)\n• 전호 → 약전 지표 없음(카드 기준) — 대표 coumarin(pyranocoumarin, khellactone형): praeruptorin A·B·C·E\n(족보에 정답이 없어 교재·요약집 기준으로 판단한 정답)"
     },
     {
       "id": 11,
@@ -144,7 +144,7 @@
         "길경"
       ],
       "answer": "감초",
-      "explanation": "\n(족보에 정답이 없어 교재·요약집 기준으로 판단한 정답)"
+      "explanation": "보기 풀이\n• 감초 ✔ → 지표 glycyrrhizin 2.5%, liquiritigenin 0.7% 이상\n• 갈근 → 지표 puerarin 2.0% 이상, daidzin 0.3% 이상\n• 황기 → 약전 지표 없음(카드 기준) — 대표 isoflavonoid: formononetin\n• 고삼 → 지표 oxymatrine + matrine 합 1.0% 이상\n• 길경 → 약전 지표 없음(카드 기준) — 대표 triterpenoid saponin(약 2%): platycodin A·C·D·D₂·D₃ (aglycone = platycodigenin)\n(족보에 정답이 없어 교재·요약집 기준으로 판단한 정답)"
     },
     {
       "id": 12,
@@ -157,7 +157,7 @@
         "단삼"
       ],
       "answer": "독활",
-      "explanation": "\n(족보에 정답이 없어 교재·요약집 기준으로 판단한 정답)"
+      "explanation": "보기 풀이\n• 독활 ✔ → 지표 kaurenoic acid + continentalic acid 0.4% 이상\n• 강활 → 약전 지표 없음(카드 기준) — 대표 coumarin(furanocoumarin): nodakenin(2%)\n• 방풍 → 약전 지표 없음(카드 기준) — 대표 chromone: hamaudol\n• 백지 → 지표 oxypeucedanin + imperatorin + isoimperatorin 합 0.7% 이상\n• 단삼 → 지표 salvianolic acid 4.1% 이상\n(족보에 정답이 없어 교재·요약집 기준으로 판단한 정답)"
     },
     {
       "id": 13,
@@ -170,7 +170,7 @@
         "시호"
       ],
       "answer": "백지",
-      "explanation": "\n(족보에 정답이 없어 교재·요약집 기준으로 판단한 정답)"
+      "explanation": "보기 풀이\n• 백지 ✔ → 지표 oxypeucedanin + imperatorin + isoimperatorin 합 0.7% 이상\n• 강활 → 약전 지표 없음(카드 기준) — 대표 coumarin(furanocoumarin): nodakenin(2%)\n• 방풍 → 약전 지표 없음(카드 기준) — 대표 chromone: hamaudol\n• 당귀 → 지표 nodakenin + decursin + decursinol angelate 합 6.0% 이상\n• 시호 → 지표 saikosaponin a 0.3% 이상\n(족보에 정답이 없어 교재·요약집 기준으로 판단한 정답)"
     },
     {
       "id": 14,
@@ -183,7 +183,7 @@
         "위령선"
       ],
       "answer": "부자",
-      "explanation": "\n(족보에 정답이 없어 교재·요약집 기준으로 판단한 정답)"
+      "explanation": "보기 풀이\n• 부자 ✔ → 지표 총 alkaloid(aconitine으로서) 0.5% (천오·초오 기준과 같음)\n• 인도사목 → 지표 총 alkaloid(reserpine으로서) 0.8% 이상\n• 토근 → 지표 총 alkaloid(emetine + cephaeline) 2.0% 이상\n• 백두옹 → 약전 지표 없음(카드 기준) — 대표 lignan: deoxypodophyllotoxin\n• 위령선 → 약전 지표 없음(카드 기준) — 거풍습약·진통약\n(족보에 정답이 없어 교재·요약집 기준으로 판단한 정답)"
     },
     {
       "id": 15,
@@ -196,7 +196,7 @@
         "인삼"
       ],
       "answer": "시호",
-      "explanation": "\n(족보에 정답이 없어 교재·요약집 기준으로 판단한 정답)"
+      "explanation": "보기 풀이\n• 시호 ✔ → 지표 saikosaponin a 0.3% 이상\n• 길경 → 약전 지표 없음(카드 기준) — 대표 triterpenoid saponin(약 2%): platycodin A·C·D·D₂·D₃ (aglycone = platycodigenin)\n• 원지 → 약전 지표 없음(카드 기준) — 대표 triterpenoid saponin(4%): onjisaponin A~G\n• 세네가 → 약전 지표 없음(카드 기준) — 대표 triterpenoid saponin(6~10%): senegin I~IV\n• 인삼 → 지표 ginsenoside Rg₁ 0.10% 이상 + Rb₁ 0.20% 이상\n(족보에 정답이 없어 교재·요약집 기준으로 판단한 정답)"
     },
     {
       "id": 16,
@@ -209,7 +209,7 @@
         "시호"
       ],
       "answer": "단삼",
-      "explanation": "\n(족보에 정답이 없어 교재·요약집 기준으로 판단한 정답)"
+      "explanation": "보기 풀이\n• 단삼 ✔ → 지표 salvianolic acid 4.1% 이상\n• 황금 → 지표 baicalin + baicalein + wogonin 합 10.0% 이상\n• 당귀 → 지표 nodakenin + decursin + decursinol angelate 합 6.0% 이상\n• 독활 → 지표 kaurenoic acid + continentalic acid 0.4% 이상\n• 시호 → 지표 saikosaponin a 0.3% 이상\n(족보에 정답이 없어 교재·요약집 기준으로 판단한 정답)"
     },
     {
       "id": 17,
@@ -222,7 +222,7 @@
         "ㄱ, ㄴ, ㄹ"
       ],
       "answer": "ㄱ, ㄴ",
-      "explanation": "\n(족보에 정답이 없어 교재·요약집 기준으로 판단한 정답)"
+      "explanation": "보기 풀이\n• ㄱ. 인삼 ○ → Rg₁ 0.10% + Rb₁ 0.20%\n• ㄴ. 홍삼 ○ → 인삼과 같은 지표\n• ㄷ. 삼칠 ✗ → dammarane이지만 지표 아님(notoginsenoside R₁)\n• ㄹ. 당삼 ✗ → 초롱꽃과 — ginsenoside 없음\n(족보에 정답이 없어 교재·요약집 기준으로 판단한 정답)"
     },
     {
       "id": 18,

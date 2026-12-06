@@ -14,7 +14,7 @@
         "지유"
       ],
       "answer": "자근",
-      "explanation": "shikonin(naphthoquinone).\n⚠ 구조식 그림은 복원되지 않아 대표 성분 구조로 다시 그림.\n(족보에 정답이 없어 교재·요약집 기준으로 판단한 정답)"
+      "explanation": "shikonin(naphthoquinone).\n⚠ 구조식 그림은 복원되지 않아 대표 성분 구조로 다시 그림.\n\n보기 풀이\n• 자근 ✔ → shikonin(naphthoquinone)\n• 단삼 → 단삼 — tanshinone(diterpene quinone)\n• 대황 → 대황 — anthraquinone\n• 하수오 → 하수오 — anthraquinone·stilbene\n• 지유 → 지유 — tannin\n(족보에 정답이 없어 교재·요약집 기준으로 판단한 정답)"
     },
     {
       "id": 2,
@@ -27,7 +27,7 @@
         "길경"
       ],
       "answer": "황기",
-      "explanation": "\n⚠ 구조식 그림 미복원 — 성분 이름으로 제시.\n(족보에 정답이 없어 교재·요약집 기준으로 판단한 정답)"
+      "explanation": "\n⚠ 구조식 그림 미복원 — 성분 이름으로 제시.\n\n보기 풀이\n• 황기 ✔ → astragaloside = cycloartane형\n• 감초 → 감초 — glycyrrhizin(oleanane)\n• 인삼 → 인삼 — ginsenoside(dammarane)\n• 시호 → 시호 — saikosaponin(oleanane)\n• 길경 → 길경 — platycodin(triterpene saponin)\n(족보에 정답이 없어 교재·요약집 기준으로 판단한 정답)"
     },
     {
       "id": 3,
@@ -40,7 +40,7 @@
         "현삼"
       ],
       "answer": "한속단",
-      "explanation": "\n⚠ 구조식 그림 미복원.\n(족보에 정답이 없어 교재·요약집 기준으로 판단한 정답)"
+      "explanation": "\n⚠ 구조식 그림 미복원.\n\n보기 풀이\n• 한속단 ✔ → 꿀풀과, verbascoside(= acteoside)\n• 속단 → 산토끼꽃과(꿀풀과 아님) — iridoid·asperosaponin\n• 단삼 → 꿀풀과지만 대표는 tanshinone\n• 황금 → 꿀풀과지만 대표는 baicalin\n• 현삼 → 현삼과\n(족보에 정답이 없어 교재·요약집 기준으로 판단한 정답)"
     },
     {
       "id": 4,
@@ -53,7 +53,7 @@
         "시호"
       ],
       "answer": "원지",
-      "explanation": "\n⚠ 구조식 그림 미복원.\n(족보에 정답이 없어 교재·요약집 기준으로 판단한 정답)"
+      "explanation": "\n⚠ 구조식 그림 미복원.\n\n보기 풀이\n• 원지 ✔ → tenuifolin = 원지\n• 세네가 → 세네가 — senegin(tenuifolin이 senegic acid의 prosapogenin이라 헷갈림)\n• 길경 → 길경 — platycodin\n• 감초 → 감초 — glycyrrhizin\n• 시호 → 시호 — saikosaponin\n(족보에 정답이 없어 교재·요약집 기준으로 판단한 정답)"
     },
     {
       "id": 5,
@@ -84,7 +84,7 @@
         "ㄷ-ㄱ-ㄴ"
       ],
       "answer": "ㄷ-ㄱ-ㄴ",
-      "explanation": "메(ㄷ) > 아(ㄱ) > 하이포(ㄴ).\n(족보에 정답이 없어 교재·요약집 기준으로 판단한 정답)"
+      "explanation": "메(ㄷ) > 아(ㄱ) > 하이포(ㄴ).\n\n보기 풀이\n• ㄱ-ㄷ-ㄴ → aconitine과 mesaconitine이 뒤바뀜\n• ㄴ-ㄱ-ㄷ → 완전히 거꾸로\n• ㄴ-ㄷ-ㄱ → hypaconitine이 가장 셈 — 실제로는 가장 약함\n• ㄷ-ㄴ-ㄱ → aconitine과 hypaconitine이 뒤바뀜\n• ㄷ-ㄱ-ㄴ ✔ → 메(ㄷ) > 아(ㄱ) > 하이포(ㄴ) — 정답\n(족보에 정답이 없어 교재·요약집 기준으로 판단한 정답)"
     },
     {
       "id": 8,
@@ -97,7 +97,7 @@
         "ㄱ, ㄴ, ㄷ, ㄹ"
       ],
       "answer": "ㄱ, ㄴ, ㄷ",
-      "explanation": "\n⚠ 원형은 주관식.\n(족보에 정답이 없어 교재·요약집 기준으로 판단한 정답)"
+      "explanation": "\n⚠ 원형은 주관식.\n\n보기 풀이\n• ㄱ. 세네가 ○ → 3대 거담\n• ㄴ. 원지 ○ → 3대 거담\n• ㄷ. 길경 ○ → 3대 거담\n• ㄹ. 감초 ✗ → 완화·해독·조화 — 3대 거담 아님\n(족보에 정답이 없어 교재·요약집 기준으로 판단한 정답)"
     },
     {
       "id": 9,
@@ -131,7 +131,7 @@
         "baicalein"
       ],
       "answer": "higenamine",
-      "explanation": "\n(족보에 정답이 없어 교재·요약집 기준으로 판단한 정답)"
+      "explanation": "보기 풀이\n• acetylshikonin → 자근의 naphthoquinone 색소\n• podophyllotoxin → 전호·백두옹 계열의 lignan(deoxypodophyllotoxin)\n• higenamine ✔ → 부자의 강심 성분(benzylisoquinoline, β 작용약 유사)\n• alliin → 대산(마늘)의 황 함유 전구체 → allicin\n• baicalein → 황금의 flavone\n(족보에 정답이 없어 교재·요약집 기준으로 판단한 정답)"
     },
     {
       "id": 12,

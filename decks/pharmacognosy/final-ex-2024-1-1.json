@@ -14,7 +14,7 @@
         "lysine"
       ],
       "answer": "cysteine",
-      "explanation": "alliin = S-allyl-L-cysteine sulfoxide.\n⚠ 보기가 복원되지 않아 아미노산 보기로 재구성.\n(족보에 정답이 없어 교재·요약집 기준으로 판단한 정답)"
+      "explanation": "alliin = S-allyl-L-cysteine sulfoxide.\n⚠ 보기가 복원되지 않아 아미노산 보기로 재구성.\n\n보기 풀이\n• cysteine ✔ → alliin = S-allyl-L-cysteine sulfoxide\n• methionine → 황 함유 아미노산이지만 alliin의 뼈대가 아님\n• tryptophan → indole 알칼로이드(reserpine·physostigmine 등)의 출발 아미노산 ⓘ\n• tyrosine → isoquinoline 알칼로이드(berberine·morphine 등)의 출발 아미노산 ⓘ\n• lysine → quinolizidine 알칼로이드(matrine 등)의 출발 아미노산 ⓘ\n(ⓘ = 교재 카드에 없는 내용, 일반 지식)\n(족보에 정답이 없어 교재·요약집 기준으로 판단한 정답)"
     },
     {
       "id": 2,
@@ -27,7 +27,7 @@
         "gastrodin"
       ],
       "answer": "amygdalin",
-      "explanation": "linamarin은 아마인.\n⚠ 보기 재구성.\n(족보에 정답이 없어 교재·요약집 기준으로 판단한 정답)"
+      "explanation": "linamarin은 아마인.\n⚠ 보기 재구성.\n\n보기 풀이\n• amygdalin ✔ → 행인·고편도·도인의 청산배당체\n• linamarin → 아마인의 청산배당체\n• sinigrin → 개자 glucosinolate\n• glycyrrhizin → 감초 triterpene saponin\n• gastrodin → 천마 phenol 배당체\n(족보에 정답이 없어 교재·요약집 기준으로 판단한 정답)"
     },
     {
       "id": 3,
@@ -40,7 +40,7 @@
         "Plantaginis Semen"
       ],
       "answer": "Brassicae Semen",
-      "explanation": "\n⚠ 원문 \"개자의 중간체를 찾으시오(보기 제시됨)\" — 보기 미복원, 2025-2 같은 문항(라틴명 보기)으로 재구성.\n(족보에 정답이 없어 교재·요약집 기준으로 판단한 정답)"
+      "explanation": "\n⚠ 원문 \"개자의 중간체를 찾으시오(보기 제시됨)\" — 보기 미복원, 2025-2 같은 문항(라틴명 보기)으로 재구성.\n\n보기 풀이\n• Brassicae Semen ✔ → 개자(갓 씨)\n• Raphani Semen → 내복자(무 씨)\n• Lepidii seu Descurainiae Semen → 정력자\n• Cassiae Semen → 결명자\n• Plantaginis Semen → 차전자\n(족보에 정답이 없어 교재·요약집 기준으로 판단한 정답)"
     },
     {
       "id": 4,
@@ -53,7 +53,7 @@
         "ㄱ, ㄴ, ㄷ, ㄹ"
       ],
       "answer": "ㄱ, ㄷ",
-      "explanation": "고삼: 고미건위·소염지사, 한방 해열·이뇨·구충. 진해·거담은 아니다.\n(족보에 정답이 없어 교재·요약집 기준으로 판단한 정답)"
+      "explanation": "고삼: 고미건위·소염지사, 한방 해열·이뇨·구충. 진해·거담은 아니다.\n\n보기 풀이\n• ㄱ. 해열작용 ○ → 한방에서 해열\n• ㄴ. 진해작용 ✗ → 진해 → 백부근·절패모\n• ㄷ. 고미건위작용 ○ → 쓴맛 → 고미건위\n• ㄹ. 거담작용 ✗ → 거담 → 길경·원지·세네가\n(족보에 정답이 없어 교재·요약집 기준으로 판단한 정답)"
     },
     {
       "id": 5,
@@ -66,7 +66,7 @@
         "괄루근"
       ],
       "answer": "위령선",
-      "explanation": "위령선.\n(족보에 정답이 없어 교재·요약집 기준으로 판단한 정답)"
+      "explanation": "위령선.\n\n보기 풀이\n• 원지 → 자극성 거담\n• 감초 → 조화·해독\n• 위령선 ✔ → 식초 추출물이 생선뼈를 연화\n• 복령 → 이뇨·진정(균핵) ⓘ\n• 괄루근 → 해열·지갈\n(ⓘ = 교재 카드에 없는 내용, 일반 지식)\n(족보에 정답이 없어 교재·요약집 기준으로 판단한 정답)"
     },
     {
       "id": 6,
@@ -79,7 +79,7 @@
         "ㄴ → ㄷ → ㄱ"
       ],
       "answer": "ㄱ → ㄴ → ㄷ",
-      "explanation": "메 > 아 > 하이포.\n⚠ 순서 보기 재구성.\n(족보에 정답이 없어 교재·요약집 기준으로 판단한 정답)"
+      "explanation": "메 > 아 > 하이포.\n⚠ 순서 보기 재구성.\n\n보기 풀이\n• ㄱ → ㄴ → ㄷ ✔ → 메 > 아 > 하이포 — 정답\n• ㄴ → ㄱ → ㄷ → aconitine과 mesaconitine이 뒤바뀜\n• ㄱ → ㄷ → ㄴ → aconitine과 hypaconitine이 뒤바뀜\n• ㄷ → ㄱ → ㄴ → hypaconitine이 가장 셈 — 실제로는 가장 약함\n• ㄴ → ㄷ → ㄱ → mesaconitine이 꼴찌 — 실제로는 가장 셈\n(족보에 정답이 없어 교재·요약집 기준으로 판단한 정답)"
     },
     {
       "id": 7,
@@ -92,7 +92,7 @@
         "catalpol"
       ],
       "answer": "p-methoxycinnamic acid",
-      "explanation": "\n(족보에 정답이 없어 교재·요약집 기준으로 판단한 정답)"
+      "explanation": "보기 풀이\n• p-methoxycinnamic acid ✔ → 세네가 aromatic acid → 317 nm 흡수(현삼에도 있음)\n• gentianine → 용담·진교 알칼로이드\n• platycodin D → 길경 saponin\n• nigakilactone D → 고목(소태나무)의 쓴맛 quassinoid ⓘ\n• catalpol → 지황 iridoid\n(ⓘ = 교재 카드에 없는 내용, 일반 지식)\n(족보에 정답이 없어 교재·요약집 기준으로 판단한 정답)"
     },
     {
       "id": 8,
@@ -104,7 +104,7 @@
         "이뇨"
       ],
       "answer": "해열",
-      "explanation": "교재 부자 약리: 강심·진통·항염증·혈당강하. 부자는 몸을 덥히는 약(진무탕 등에서 이뇨·부종에 배합).\n⚠ 교재에 해열·이뇨 모두 직접 나오지 않아 확실하지 않아요(이뇨일 가능성도 있음).\n(족보에 정답이 없어 교재·요약집 기준으로 판단한 정답)"
+      "explanation": "교재 부자 약리: 강심·진통·항염증·혈당강하. 부자는 몸을 덥히는 약(진무탕 등에서 이뇨·부종에 배합).\n⚠ 교재에 해열·이뇨 모두 직접 나오지 않아 확실하지 않아요(이뇨일 가능성도 있음).\n\n보기 풀이\n• 항염 → 맞음 — aconitine류·ignavine 항염증\n• 진통 → 맞음 — mesaconitine > aconitine > hypaconitine\n• 해열 ✔ → 부자는 몸을 덥히는 약 → 해열 아님\n• 이뇨 → 교재에 직접 없음 — 진무탕 등에서 부종·이뇨에 배합 ⚠\n(족보에 정답이 없어 교재·요약집 기준으로 판단한 정답)"
     },
     {
       "id": 9,
@@ -117,7 +117,7 @@
         "ㄱ, ㄴ, ㄷ, ㄹ"
       ],
       "answer": "ㄱ, ㄴ, ㄷ, ㄹ",
-      "explanation": "saikosaponin: 해열·진통·중추억제, 간보호, 항염증(a·d), 항궤양(bupleuran).\n(족보에 정답이 없어 교재·요약집 기준으로 판단한 정답)"
+      "explanation": "saikosaponin: 해열·진통·중추억제, 간보호, 항염증(a·d), 항궤양(bupleuran).\n\n보기 풀이\n• ㄱ. 해열 ○ → 발열중추 억제\n• ㄴ. 진정, 진통 ○ → 중추 억제(saikosaponin b·c)\n• ㄷ. 항염증, 항궤양작용 ○ → saikosaponin a·d 항염증, bupleuran 항궤양\n• ㄹ. 간세포 보호작용 ○ → saikosaponin → CCl₄ 간독성 억제\n(족보에 정답이 없어 교재·요약집 기준으로 판단한 정답)"
     },
     {
       "id": 10,
@@ -130,7 +130,7 @@
         "ㄱ, ㄴ, ㄷ, ㄹ"
       ],
       "answer": "ㄱ, ㄴ, ㄷ",
-      "explanation": "glycyrrhizin = 감초.\n(족보에 정답이 없어 교재·요약집 기준으로 판단한 정답)"
+      "explanation": "glycyrrhizin = 감초.\n\n보기 풀이\n• ㄱ. daidzein ○ → 갈근 isoflavonoid\n• ㄴ. genistein ○ → 갈근 isoflavonoid\n• ㄷ. formononetin ○ → 갈근 isoflavonoid(황기·감초에도)\n• ㄹ. glycyrrhizin ✗ → 감초의 triterpene saponin\n(족보에 정답이 없어 교재·요약집 기준으로 판단한 정답)"
     },
     {
       "id": 11,
@@ -143,7 +143,7 @@
         "ㄱ, ㄴ, ㄷ, ㄹ"
       ],
       "answer": "ㄱ, ㄷ",
-      "explanation": "\n(족보에 정답이 없어 교재·요약집 기준으로 판단한 정답)"
+      "explanation": "보기 풀이\n• ㄱ. Hydrastidis Rhizoma ○ → hydrastine·berberine·canadine → protoberberine 있음\n• ㄴ. Glehniae Radix ✗ → 해방풍 — polyacetylene·furanocoumarin\n• ㄷ. Coptidis Rhizoma ○ → berberine·palmatine·coptisine → protoberberine 있음\n• ㄹ. Brassicae Semen ✗ → 개자 — glucosinolate\n(족보에 정답이 없어 교재·요약집 기준으로 판단한 정답)"
     },
     {
       "id": 12,
@@ -156,7 +156,7 @@
         "aconine"
       ],
       "answer": "aconine",
-      "explanation": "\n(족보에 정답이 없어 교재·요약집 기준으로 판단한 정답)"
+      "explanation": "보기 풀이\n• aconitine → 맹독성 원래 성분\n• mesaconitine → 맹독성(진통이 가장 셈)\n• higenamine → 부자의 강심 성분 — 법제 산물 아님\n• synephrine → 지실·진피의 교감신경 흥분 amine ⓘ\n• aconine ✔ → aconitine → benzoylaconine → aconine(독성 약 1/2000)\n(ⓘ = 교재 카드에 없는 내용, 일반 지식)\n(족보에 정답이 없어 교재·요약집 기준으로 판단한 정답)"
     },
     {
       "id": 13,
@@ -169,7 +169,7 @@
         "ㄱ, ㄴ, ㄷ, ㄹ"
       ],
       "answer": "ㄱ, ㄴ, ㄷ, ㄹ",
-      "explanation": "phthalide → 진경·진정, 혈관확장·혈압강하, 보혈·구어혈.\n(족보에 정답이 없어 교재·요약집 기준으로 판단한 정답)"
+      "explanation": "phthalide → 진경·진정, 혈관확장·혈압강하, 보혈·구어혈.\n\n보기 풀이\n• ㄱ. 진경 ○ → ligustilide·cnidilide\n• ㄴ. 진정 ○ → ligustilide·cnidilide·senkyunolide\n• ㄷ. 혈압강하 ○ → 혈관확장\n• ㄹ. 혈류개선 ○ → 보혈·구어혈\n(족보에 정답이 없어 교재·요약집 기준으로 판단한 정답)"
     },
     {
       "id": 14,
@@ -181,7 +181,7 @@
         "백출"
       ],
       "answer": "당삼",
-      "explanation": "당삼(만삼).\n(족보에 정답이 없어 교재·요약집 기준으로 판단한 정답)"
+      "explanation": "당삼(만삼).\n\n보기 풀이\n• 당삼 ✔ → 만삼 — 비위허약·설사의 강장약\n• 당귀 → 보혈 → 부인과\n• 천궁 → 진경·보혈 → 부인과\n• 백출 → 방향성 건위·이뇨·안태 — \"강장약\" 단서는 당삼\n(족보에 정답이 없어 교재·요약집 기준으로 판단한 정답)"
     },
     {
       "id": 15,
@@ -194,7 +194,7 @@
         "진정"
       ],
       "answer": "구어혈",
-      "explanation": "당귀: 보혈강장·구어혈·진정·진통.\n⚠ 교재 응용에 구어혈·자양(보혈)강장·진정이 모두 있어 한 개만 고르기 애매해요. 가장 대표인 구어혈로 판단.\n(족보에 정답이 없어 교재·요약집 기준으로 판단한 정답)"
+      "explanation": "당귀: 보혈강장·구어혈·진정·진통.\n⚠ 교재 응용에 구어혈·자양(보혈)강장·진정이 모두 있어 한 개만 고르기 애매해요. 가장 대표인 구어혈로 판단.\n\n보기 풀이\n• 협심증 → 협심증 → 단삼·갈근·삼칠\n• 구어혈 ✔ → 당귀 대표 효능\n• 구충제 → 구충 → 비자·빈랑자 등\n• 자양강장 → 당귀 보혈강장도 교재에 있음 ⚠ 애매\n• 진정 → 당귀 decursin 진정도 교재에 있음 ⚠ 애매\n(족보에 정답이 없어 교재·요약집 기준으로 판단한 정답)"
     },
     {
       "id": 16,
@@ -207,7 +207,7 @@
         "ㄱ, ㄴ, ㄷ, ㄹ"
       ],
       "answer": "ㄱ, ㄴ, ㄷ, ㄹ",
-      "explanation": "6-gingerol·6-shogaol: 진정·진통·해열·일과성 혈압강하·위운동 억제, 항염(6-shogaol).\n⚠ 교재 약리 목록에 해열·소염이 직접 나오는지 확인 못 함(진통·위운동 억제는 확실).\n(족보에 정답이 없어 교재·요약집 기준으로 판단한 정답)"
+      "explanation": "6-gingerol·6-shogaol: 진정·진통·해열·일과성 혈압강하·위운동 억제, 항염(6-shogaol).\n⚠ 교재 약리 목록에 해열·소염이 직접 나오는지 확인 못 함(진통·위운동 억제는 확실).\n\n보기 풀이\n• ㄱ. 해열 ○ → 맞음\n• ㄴ. 진통 ○ → 맞음(진정·진통)\n• ㄷ. 소염 ○ → 맞음(6-shogaol 항염)\n• ㄹ. 위운동 억제 ○ → 맞음(일과성 혈압강하·위운동 억제)\n(족보에 정답이 없어 교재·요약집 기준으로 판단한 정답)"
     },
     {
       "id": 17,
@@ -220,7 +220,7 @@
         "진정, 진통, 일과성 혈압강하 및 위운동 억제 작용이 있다"
       ],
       "answer": "건강이 생강보다 땀 배출로 인한 발한 효과가 더 크다",
-      "explanation": "발한: 생강 > 건강.\n(족보에 정답이 없어 교재·요약집 기준으로 판단한 정답)"
+      "explanation": "발한: 생강 > 건강.\n\n보기 풀이\n• 생강의 건조 과정에서 shogaol의 양이 증가한다 → 맞음 — 말리면 gingerol → shogaol\n• 건강이 생강보다 땀 배출로 인한 발한 효과가 더 크다 ✔ → 틀림 — 발한은 생강 > 건강\n• 담즙 분비 증가, 구토 억제 효과를 가지며 멀미, 수술 후나 임산부의 구토에 효과적이다 → 맞음 — 6-gingerol\n• 항암 효능을 가진다 → 맞음\n• 진정, 진통, 일과성 혈압강하 및 위운동 억제 작용이 있다 → 맞음\n(족보에 정답이 없어 교재·요약집 기준으로 판단한 정답)"
     },
     {
       "id": 18,
@@ -233,7 +233,7 @@
         "히드라스티스근"
       ],
       "answer": "향부자",
-      "explanation": "\n(족보에 정답이 없어 교재·요약집 기준으로 판단한 정답)"
+      "explanation": "보기 풀이\n• 방풍 → 방풍 — chromone\n• 해방풍 → 해방풍 — polyacetylene\n• 향부자 ✔ → 향부자 sesquiterpenoid\n• 현호색 → 현호색 — isoquinoline 알칼로이드\n• 히드라스티스근 → 히드라스티스근 — hydrastine\n(족보에 정답이 없어 교재·요약집 기준으로 판단한 정답)"
     },
     {
       "id": 19,
@@ -246,7 +246,7 @@
         "Paeonia lactiflora"
       ],
       "answer": "Scutellaria baicalensis",
-      "explanation": "황금(속썩은풀). 오답 = 한속단·목향·은시호·작약.\n(족보에 정답이 없어 교재·요약집 기준으로 판단한 정답)"
+      "explanation": "황금(속썩은풀). 오답 = 한속단·목향·은시호·작약.\n\n보기 풀이\n• Scutellaria baicalensis ✔ → 속썩은풀 → 황금(baicalin·baicalein)\n• Phlomis umbrosa → 한속단\n• Aucklandia lappa → 목향\n• Gypsophila oldhamiana → 은시호\n• Paeonia lactiflora → 작약\n(족보에 정답이 없어 교재·요약집 기준으로 판단한 정답)"
     },
     {
       "id": 20,
@@ -259,7 +259,7 @@
         "지황"
       ],
       "answer": "절패모",
-      "explanation": "\n(족보에 정답이 없어 교재·요약집 기준으로 판단한 정답)"
+      "explanation": "보기 풀이\n• 절패모 ✔ → peimine·peiminoside → 진해\n• 위령선 → 거풍습·진통\n• 자근 → shikonin\n• 승마 → chromone·cycloartane\n• 지황 → catalpol\n(족보에 정답이 없어 교재·요약집 기준으로 판단한 정답)"
     },
     {
       "id": 21,
@@ -272,7 +272,7 @@
         "Solanaceae"
       ],
       "answer": "Ranunculaceae",
-      "explanation": "\n(족보에 정답이 없어 교재·요약집 기준으로 판단한 정답)"
+      "explanation": "보기 풀이\n• Cupressaceae → 측백나무과 — 백자인\n• Ranunculaceae ✔ → 미나리아재비과 — 승마·황련·부자\n• Thymelaeaceae → 팥꽃나무과 — 침향 등 ⓘ\n• Dioscoreaceae → 마과 — 산약\n• Solanaceae → 가지과 — 스코폴리아근 등\n(ⓘ = 교재 카드에 없는 내용, 일반 지식)\n(족보에 정답이 없어 교재·요약집 기준으로 판단한 정답)"
     },
     {
       "id": 22,
@@ -285,7 +285,7 @@
         "소염, 이뇨"
       ],
       "answer": "통경, 구어혈",
-      "explanation": "\n(족보에 정답이 없어 교재·요약집 기준으로 판단한 정답)"
+      "explanation": "보기 풀이\n• 강정, 강장 → 강정·강장 → 파극천·토사자\n• 해열, 진통 → 해열·진통 → 백지·시호\n• 진해, 거담 → 진해·거담 → 길경·백합\n• 통경, 구어혈 ✔ → 삼릉 — 식초 법제하면 더 강해짐\n• 소염, 이뇨 → 소염·이뇨 → 차전자\n(족보에 정답이 없어 교재·요약집 기준으로 판단한 정답)"
     },
     {
       "id": 23,
@@ -298,7 +298,7 @@
         "ㄱ, ㄴ, ㄷ, ㄹ"
       ],
       "answer": "ㄱ, ㄴ, ㄷ, ㄹ",
-      "explanation": "hydrastine(혈관수축·지혈) + berberine(항미생물) → 자궁출혈 지혈제·살균성 고미건위제.\n(족보에 정답이 없어 교재·요약집 기준으로 판단한 정답)"
+      "explanation": "hydrastine(혈관수축·지혈) + berberine(항미생물) → 자궁출혈 지혈제·살균성 고미건위제.\n\n보기 풀이\n• ㄱ. 혈관수축작용 ○ → hydrastine(hydrastinine이 더 셈)\n• ㄴ. 자궁지혈작용 ○ → hydrastine → 자궁출혈 지혈\n• ㄷ. 항미생물작용 ○ → berberine\n• ㄹ. 고미건위작용 ○ → 살균성 고미건위제\n(족보에 정답이 없어 교재·요약집 기준으로 판단한 정답)"
     }
   ]
 }

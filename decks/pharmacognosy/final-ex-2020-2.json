@@ -14,7 +14,7 @@
         "ㄱ, ㄴ, ㄷ, ㄹ"
       ],
       "answer": "ㄱ, ㄷ",
-      "explanation": "\n(족보에 정답이 없어 교재·요약집 기준으로 판단한 정답)"
+      "explanation": "보기 풀이\n• ㄱ. Atractylodes macrocephala ○ → 백출\n• ㄴ. Atractylodes lancea ✗ → 모창출 → 창출\n• ㄷ. Atractylodes japonica ○ → 삽주 → 백출\n• ㄹ. Atractylodes chinensis ✗ → 북창출 → 창출\n(족보에 정답이 없어 교재·요약집 기준으로 판단한 정답)"
     },
     {
       "id": 2,
@@ -37,7 +37,7 @@
         "flavonoid glycoside"
       ],
       "answer": "cyanogenic glycoside",
-      "explanation": "\n⚠ 보기 재구성(원문은 답만).\n(족보에 정답이 없어 교재·요약집 기준으로 판단한 정답)"
+      "explanation": "\n⚠ 보기 재구성(원문은 답만).\n\n보기 풀이\n• cyanogenic glycoside ✔ → 가수분해 → HCN\n• cardiac glycoside → 스트로판투스·정력자\n• iridoid glycoside → 지황·현삼\n• phenol glycoside → 천마\n• flavonoid glycoside → 황금\n(족보에 정답이 없어 교재·요약집 기준으로 판단한 정답)"
     },
     {
       "id": 4,
@@ -68,7 +68,7 @@
         "소염·이뇨"
       ],
       "answer": "통경·구어혈",
-      "explanation": "\n⚠ 보기 재구성.\n(족보에 정답이 없어 교재·요약집 기준으로 판단한 정답)"
+      "explanation": "\n⚠ 보기 재구성.\n\n보기 풀이\n• 통경·구어혈 ✔ → 삼릉 — 식초 법제하면 더 강해짐\n• 강정·강장 → 파극천·토사자\n• 해열·진통 → 백지·시호\n• 진해·거담 → 길경·백합\n• 소염·이뇨 → 차전자\n(족보에 정답이 없어 교재·요약집 기준으로 판단한 정답)"
     },
     {
       "id": 7,
@@ -90,7 +90,7 @@
         "ㄱ, ㄴ, ㄷ, ㄹ"
       ],
       "answer": "ㄱ, ㄴ, ㄷ",
-      "explanation": "\n(족보에 정답이 없어 교재·요약집 기준으로 판단한 정답)"
+      "explanation": "보기 풀이\n• ㄱ. Polygonatum sibiricum ○ → 시베리아둥굴레(층층갈고리둥굴레) — 약전 황정\n• ㄴ. Polygonatum falcatum ○ → 진황정 — 약전 황정\n• ㄷ. Polygonatum kingianum ○ → 전황정 — 약전 황정\n• ㄹ. Polygonatum odoratum ✗ → 둥굴레 → 옥죽의 기원(황정 아님)\n(족보에 정답이 없어 교재·요약집 기준으로 판단한 정답)"
     },
     {
       "id": 9,
@@ -103,7 +103,7 @@
         "ㄱ, ㄴ"
       ],
       "answer": "ㄱ, ㄴ, ㄹ",
-      "explanation": "\n(족보에 정답이 없어 교재·요약집 기준으로 판단한 정답)"
+      "explanation": "보기 풀이\n• ㄱ. 초기 녹내장 ○ → physostigmine → 동공 수축\n• ㄴ. 근무력증 ○ → AChE 억제 → 근력 개선\n• ㄷ. 뇌졸중 ✗ → 카라발두 적응증 아님(족보 함정)\n• ㄹ. 수술 후 장마비 ○ → 장운동 촉진\n(족보에 정답이 없어 교재·요약집 기준으로 판단한 정답)"
     },
     {
       "id": 10,
@@ -116,7 +116,7 @@
         "anthraquinone glycoside"
       ],
       "answer": "phenol glycoside",
-      "explanation": "\n⚠ 번호 없이 복원된 문항.\n(족보에 정답이 없어 교재·요약집 기준으로 판단한 정답)"
+      "explanation": "\n⚠ 번호 없이 복원된 문항.\n\n보기 풀이\n• chromone → 방풍·승마\n• alkaloid → 천마에 없음\n• flavonoid glycoside → 황금 baicalin\n• phenol glycoside ✔ → 천마 gastrodin\n• anthraquinone glycoside → 대황 sennoside\n(족보에 정답이 없어 교재·요약집 기준으로 판단한 정답)"
     },
     {
       "id": 11,
@@ -138,7 +138,7 @@
         "히드라스티스근"
       ],
       "answer": "향부자",
-      "explanation": "\n(족보에 정답이 없어 교재·요약집 기준으로 판단한 정답)"
+      "explanation": "보기 풀이\n• 방풍 → 방풍 — chromone\n• 향부자 ✔ → 향부자\n• 해방풍 → 해방풍 — polyacetylene\n• 현호색 → 현호색 — 알칼로이드\n• 히드라스티스근 → 히드라스티스근 — 알칼로이드\n(족보에 정답이 없어 교재·요약집 기준으로 판단한 정답)"
     },
     {
       "id": 13,
@@ -171,7 +171,7 @@
         "palmitic acid"
       ],
       "answer": "palmitic acid",
-      "explanation": "\n(족보에 정답이 없어 교재·요약집 기준으로 판단한 정답)"
+      "explanation": "보기 풀이\n• hydnocarpic acid → 대풍자 지표\n• chaulmoogric acid → 대풍자 지표\n• gorlic acid → 대풍자 지표\n• palmitic acid ✔ → 흔한 포화지방산 — cyclopentenyl 아님\n(족보에 정답이 없어 교재·요약집 기준으로 판단한 정답)"
     },
     {
       "id": 16,
@@ -184,7 +184,7 @@
         "ㄱ, ㄴ, ㄷ, ㄹ"
       ],
       "answer": "ㄱ, ㄴ, ㄷ",
-      "explanation": "\n⚠ 원형은 주관식.\n(족보에 정답이 없어 교재·요약집 기준으로 판단한 정답)"
+      "explanation": "\n⚠ 원형은 주관식.\n\n보기 풀이\n• ㄱ. 세네가 ○ → 3대 거담\n• ㄴ. 원지 ○ → 3대 거담\n• ㄷ. 길경 ○ → 3대 거담\n• ㄹ. 반하 ✗ → 진토·거담이지만 3대에 안 듦\n(족보에 정답이 없어 교재·요약집 기준으로 판단한 정답)"
     },
     {
       "id": 17,
@@ -197,7 +197,7 @@
         "ㄱ, ㄴ, ㄷ"
       ],
       "answer": "ㄱ, ㄴ, ㄷ, ㄹ",
-      "explanation": "R. rhaponticum = 토대황계.\n⚠ 원형은 주관식.\n(족보에 정답이 없어 교재·요약집 기준으로 판단한 정답)"
+      "explanation": "R. rhaponticum = 토대황계.\n⚠ 원형은 주관식.\n\n보기 풀이\n• ㄱ. Rheum palmatum ○ → 장엽대황\n• ㄴ. Rheum tanguticum ○ → 탕구트대황\n• ㄷ. Rheum officinale ○ → 약용대황\n• ㄹ. Rheum coreanum ○ → 장군풀\n• ㅁ. Rheum rhaponticum ✗ → 토대황계\n(족보에 정답이 없어 교재·요약집 기준으로 판단한 정답)"
     },
     {
       "id": 18,
@@ -209,7 +209,7 @@
         "crotin"
       ],
       "answer": "phorbol ester",
-      "explanation": "phorbol ester(발암·준하). crotin도 독성 단백(용혈)이라 \"독성\"만 물으면 함께 정답일 수 있음.\n⚠ 원문 \"독성물질\" — 발암 독성 기준으로 판단.\n(족보에 정답이 없어 교재·요약집 기준으로 판단한 정답)"
+      "explanation": "phorbol ester(발암·준하). crotin도 독성 단백(용혈)이라 \"독성\"만 물으면 함께 정답일 수 있음.\n⚠ 원문 \"독성물질\" — 발암 독성 기준으로 판단.\n\n보기 풀이\n• ricinoleic acid → 피마자유 성분 ⓘ\n• sesamin → 참깨·세신 lignan\n• phorbol ester ✔ → 발암 촉진제\n• crotin → 용혈성 독성 단백 — \"독성\"만 물으면 함께 답일 수 있음 ⚠\n(ⓘ = 교재 카드에 없는 내용, 일반 지식)\n(족보에 정답이 없어 교재·요약집 기준으로 판단한 정답)"
     },
     {
       "id": 19,
@@ -222,7 +222,7 @@
         "지황"
       ],
       "answer": "절패모",
-      "explanation": "\n(족보에 정답이 없어 교재·요약집 기준으로 판단한 정답)"
+      "explanation": "보기 풀이\n• 절패모 ✔ → peimine·peiminoside → 진해\n• 위령선 → 거풍습·진통\n• 자근 → shikonin\n• 승마 → chromone·cycloartane\n• 지황 → catalpol\n(족보에 정답이 없어 교재·요약집 기준으로 판단한 정답)"
     },
     {
       "id": 20,

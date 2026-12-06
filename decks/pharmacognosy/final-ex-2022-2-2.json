@@ -14,7 +14,7 @@
         "ㄱ, ㄴ, ㄹ"
       ],
       "answer": "ㄱ, ㄴ",
-      "explanation": "\n⚠ 원형은 하나 고르기 — 정답이 둘이라 모두 고르기로 재구성.\n(족보에 정답이 없어 교재·요약집 기준으로 판단한 정답)"
+      "explanation": "\n⚠ 원형은 하나 고르기 — 정답이 둘이라 모두 고르기로 재구성.\n\n보기 풀이\n• ㄱ. Atractylodes lancea ○ → 모창출 → 창출\n• ㄴ. Atractylodes chinensis ○ → 북창출 → 창출\n• ㄷ. Atractylodes japonica ✗ → 삽주 → 백출\n• ㄹ. Atractylodes macrocephala ✗ → 백출\n(족보에 정답이 없어 교재·요약집 기준으로 판단한 정답)"
     },
     {
       "id": 2,
@@ -27,7 +27,7 @@
         "Rheum ternata"
       ],
       "answer": "Rheum ternata",
-      "explanation": "\"ternata\"는 반하(Pinellia ternata)의 종명 — 대황 기원 아님.\n⚠ R. coreanum(장군풀)도 약전 기원은 아니지만 금문계라 보기 의도상 ternata로 판단.\n(족보에 정답이 없어 교재·요약집 기준으로 판단한 정답)"
+      "explanation": "\"ternata\"는 반하(Pinellia ternata)의 종명 — 대황 기원 아님.\n⚠ R. coreanum(장군풀)도 약전 기원은 아니지만 금문계라 보기 의도상 ternata로 판단.\n\n보기 풀이\n• Rheum palmatum → 장엽대황 — 약전 기원\n• Rheum coreanum → 장군풀 — 금문계(약전 기원은 아님 ⚠)\n• Rheum tanguticum → 탕구트대황 — 약전 기원\n• Rheum officinale → 약용대황 — 약전 기원\n• Rheum ternata ✔ → \"ternata\"는 반하(Pinellia ternata)의 종명\n(족보에 정답이 없어 교재·요약집 기준으로 판단한 정답)"
     },
     {
       "id": 3,
@@ -40,7 +40,7 @@
         "Myristica fragrans"
       ],
       "answer": "Physostigma venenosum",
-      "explanation": "\n(족보에 정답이 없어 교재·요약집 기준으로 판단한 정답)"
+      "explanation": "보기 풀이\n• Coffea arabica → 커피두\n• Plantago asiatica → 차전자\n• Coix lacryma-jobi var. mayuen → 의이인\n• Physostigma venenosum ✔ → 카라발두\n• Myristica fragrans → 육두구\n(족보에 정답이 없어 교재·요약집 기준으로 판단한 정답)"
     },
     {
       "id": 4,
@@ -53,7 +53,7 @@
         "Rehmanniae Radix"
       ],
       "answer": "Euphorbiae Pekinensis Radix",
-      "explanation": "대극.\n(족보에 정답이 없어 교재·요약집 기준으로 판단한 정답)"
+      "explanation": "대극.\n\n보기 풀이\n• Euphorbiae Pekinensis Radix ✔ → 대극\n• Scutellariae Radix → 황금\n• Stemonae Radix → 백부근\n• Morindae Radix → 파극천\n• Rehmanniae Radix → 지황\n(족보에 정답이 없어 교재·요약집 기준으로 판단한 정답)"
     },
     {
       "id": 5,
@@ -66,7 +66,7 @@
         "anthraquinone glycoside"
       ],
       "answer": "phenol glycoside",
-      "explanation": "\n(족보에 정답이 없어 교재·요약집 기준으로 판단한 정답)"
+      "explanation": "보기 풀이\n• chromone → 방풍·승마\n• alkaloid → 천마에 없음\n• flavonoid glycoside → 황금 baicalin\n• phenol glycoside ✔ → 천마 gastrodin\n• anthraquinone glycoside → 대황 sennoside\n(족보에 정답이 없어 교재·요약집 기준으로 판단한 정답)"
     },
     {
       "id": 6,
@@ -79,7 +79,7 @@
         "aconitine 중독의 사망 원인은 심한 부정맥 때문이다"
       ],
       "answer": "한방에서 부자는 찬 기운으로 인한 통증이나 저림에 사용하고 오두는 양기 보충에 사용한다",
-      "explanation": "\n(족보에 정답이 없어 교재·요약집 기준으로 판단한 정답)"
+      "explanation": "보기 풀이\n• 한방에서 부자는 찬 기운으로 인한 통증이나 저림에 사용하고 오두는 양기 보충에 사용한다 ✔ → 틀림 — 거꾸로: 부자 = 양기 보충, 오두 = 찬 기운 통증·저림\n• 부자는 자근을 사용하고, 오두는 모근을 사용한다 → 맞음 — 부자 = 곁뿌리(자근), 오두(천오) = 원뿌리(모근)\n• 부자는 소금으로 장시간 법제한 뒤 몇 가지 법제 과정이 더 있고 오두는 감초와 검은콩과 함께 5시간 이상 끓인다 → 맞음 — 부자는 소금, 오두는 감초·검은콩\n• 부자, 천오, 초오 모두 Mayer 시약으로 확인 가능하다 → 맞음 — alkaloid라 Mayer 시액으로 침전\n• aconitine 중독의 사망 원인은 심한 부정맥 때문이다 → 맞음 — A-V node 부정맥으로 사망\n(족보에 정답이 없어 교재·요약집 기준으로 판단한 정답)"
     },
     {
       "id": 7,
@@ -91,7 +91,7 @@
         "reserpine"
       ],
       "answer": "aristolochic acid",
-      "explanation": "\n(족보에 정답이 없어 교재·요약집 기준으로 판단한 정답)"
+      "explanation": "보기 풀이\n• aristolochic acid ✔ → 세신 — 신장독성\n• methyl salicylate → 세네가 냄새 성분\n• ecdysterone → 우슬 ecdysteroid\n• reserpine → 인도사목 혈압강하\n(족보에 정답이 없어 교재·요약집 기준으로 판단한 정답)"
     },
     {
       "id": 8,
@@ -104,7 +104,7 @@
         "lignan"
       ],
       "answer": "phthalide",
-      "explanation": "\n⚠ 보기 일부 미복원 — 2023-2 같은 문항 보기로 채움.\n(족보에 정답이 없어 교재·요약집 기준으로 판단한 정답)"
+      "explanation": "\n⚠ 보기 일부 미복원 — 2023-2 같은 문항 보기로 채움.\n\n보기 풀이\n• alkaloid → 당귀류 구별 성분 아님\n• flavonoid → 당귀류 구별 성분 아님\n• coumarin → 참당귀 주성분(decursin)\n• phthalide ✔ → ligustilide → 일당귀·중국당귀만\n• lignan → 당귀류 구별 성분 아님\n(족보에 정답이 없어 교재·요약집 기준으로 판단한 정답)"
     },
     {
       "id": 9,
@@ -117,7 +117,7 @@
         "baicalein"
       ],
       "answer": "higenamine",
-      "explanation": "\n(족보에 정답이 없어 교재·요약집 기준으로 판단한 정답)"
+      "explanation": "보기 풀이\n• acetylshikonin → 자근의 naphthoquinone 색소\n• podophyllotoxin → 전호·백두옹 계열의 lignan(deoxypodophyllotoxin)\n• higenamine ✔ → 부자의 강심 성분(benzylisoquinoline, β 작용약 유사)\n• alliin → 대산(마늘)의 황 함유 전구체 → allicin\n• baicalein → 황금의 flavone\n(족보에 정답이 없어 교재·요약집 기준으로 판단한 정답)"
     },
     {
       "id": 10,
@@ -130,7 +130,7 @@
         "決明子"
       ],
       "answer": "牽牛子",
-      "explanation": "\n⚠ 보기 한자 미복원 — 비슷한 종자류 한자로 재구성.\n(족보에 정답이 없어 교재·요약집 기준으로 판단한 정답)"
+      "explanation": "\n⚠ 보기 한자 미복원 — 비슷한 종자류 한자로 재구성.\n\n보기 풀이\n• 牽牛子 ✔ → 견우자\n• 牛膝 → 우슬\n• 萊菔子 → 내복자\n• 菟絲子 → 토사자\n• 決明子 → 결명자\n(족보에 정답이 없어 교재·요약집 기준으로 판단한 정답)"
     },
     {
       "id": 11,
@@ -143,7 +143,7 @@
         "ㄱ, ㄴ, ㄷ, ㄹ"
       ],
       "answer": "ㄱ, ㄴ, ㄷ",
-      "explanation": "\n(족보에 정답이 없어 교재·요약집 기준으로 판단한 정답)"
+      "explanation": "보기 풀이\n• ㄱ. 초기 녹내장 치료 ○ → physostigmine → 동공 수축·안압 저하\n• ㄴ. 근무력증 ○ → AChE 억제 → 근력 개선\n• ㄷ. 수술 후의 장마비 ○ → 장운동 촉진 → 수술 후 장마비\n• ㄹ. 뇌졸중 ✗ → 카라발두 적응증 아님(족보 함정)\n(족보에 정답이 없어 교재·요약집 기준으로 판단한 정답)"
     },
     {
       "id": 12,
@@ -155,7 +155,7 @@
         "Ouabain"
       ],
       "answer": "Coixenolide",
-      "explanation": "\n(족보에 정답이 없어 교재·요약집 기준으로 판단한 정답)"
+      "explanation": "보기 풀이\n• Coix → 율무의 속명(Coix lacryma-jobi)일 뿐 성분 이름이 아님\n• Coixenolide ✔ → 의이인 지방산 ester → 항암\n• Amygdalin → 행인·도인·고편도의 청산배당체\n• Ouabain → 스트로판투스의 강심배당체\n(족보에 정답이 없어 교재·요약집 기준으로 판단한 정답)"
     },
     {
       "id": 13,
@@ -168,7 +168,7 @@
         "Gramineae"
       ],
       "answer": "Rubiaceae",
-      "explanation": "\n(족보에 정답이 없어 교재·요약집 기준으로 판단한 정답)"
+      "explanation": "보기 풀이\n• Plantaginaceae → 질경이과 — 차전자\n• Rubiaceae ✔ → 꼭두서니과 — 커피두·토근·천초근\n• Cruciferae → 십자화과 — 개자·내복자\n• Leguminosae → 콩과 — 카라발두(같은 \"콩\"이라 헷갈림)\n• Gramineae → 벼과 — 의이인·노근\n(족보에 정답이 없어 교재·요약집 기준으로 판단한 정답)"
     },
     {
       "id": 14,
@@ -181,7 +181,7 @@
         "tannin"
       ],
       "answer": "cyanogenic glycoside",
-      "explanation": "\n(족보에 정답이 없어 교재·요약집 기준으로 판단한 정답)"
+      "explanation": "보기 풀이\n• flavonoid → 아마인 대표 아님\n• iridoid → 지황·현삼·차전자\n• cyanogenic glycoside ✔ → 가수분해 → HCN\n• lignan → 아마인에도 lignan(secoisolariciresinol)이 있지만 linamarin은 아님\n• tannin → 지유 등\n(족보에 정답이 없어 교재·요약집 기준으로 판단한 정답)"
     },
     {
       "id": 15,
@@ -193,7 +193,7 @@
         "Palmae"
       ],
       "answer": "Rhamnaceae",
-      "explanation": "\n(족보에 정답이 없어 교재·요약집 기준으로 판단한 정답)"
+      "explanation": "보기 풀이\n• Apocynaceae → 협죽도과 — 인도사목·스트로판투스\n• Rhamnaceae ✔ → 갈매나무과 — 산조인\n• Linaceae → 아마과 — 아마인\n• Palmae → 야자과 — 빈랑자\n(족보에 정답이 없어 교재·요약집 기준으로 판단한 정답)"
     },
     {
       "id": 16,
@@ -206,7 +206,7 @@
         "ㄱ, ㄴ, ㄷ, ㄹ"
       ],
       "answer": "ㄱ, ㄴ, ㄷ",
-      "explanation": "\n(족보에 정답이 없어 교재·요약집 기준으로 판단한 정답)"
+      "explanation": "보기 풀이\n• ㄱ. hydnocarpin ○ → 대풍자 flavolignan\n• ㄴ. chaulmoogric acid ○ → 대풍자 cyclopentenyl 지방산\n• ㄷ. gorlic acid ○ → 대풍자 cyclopentenyl 지방산\n• ㄹ. myristicin ✗ → 육두구 환각 성분\n(족보에 정답이 없어 교재·요약집 기준으로 판단한 정답)"
     },
     {
       "id": 17,
@@ -219,7 +219,7 @@
         "항말라리아 작용"
       ],
       "answer": "멜라닌 생성 촉진",
-      "explanation": "\n(족보에 정답이 없어 교재·요약집 기준으로 판단한 정답)"
+      "explanation": "보기 풀이\n• 진해거담 → 길경·원지\n• 부교감신경 흥분작용 → 카라발두(physostigmine)·빈랑자(arecoline)\n• 멜라닌 생성 촉진 ✔ → psoralen 광감작 → 백반증\n• 신미성 건위제 → 건강(gingerol)\n• 항말라리아 작용 → 향부자\n(족보에 정답이 없어 교재·요약집 기준으로 판단한 정답)"
     },
     {
       "id": 18,
@@ -232,7 +232,7 @@
         "방기"
       ],
       "answer": "향부자",
-      "explanation": "목향도 sesquiterpene(costunolide)이지만 cyperene은 향부자.\n(족보에 정답이 없어 교재·요약집 기준으로 판단한 정답)"
+      "explanation": "목향도 sesquiterpene(costunolide)이지만 cyperene은 향부자.\n\n보기 풀이\n• 목향 → 목향 — costunolide(sesquiterpene lactone, cyperene 아님)\n• 향부자 ✔ → 향부자\n• 히드라스티스근 → 히드라스티스근 — 알칼로이드\n• 현호색 → 현호색 — 알칼로이드\n• 방기 → 방기 — 알칼로이드\n(족보에 정답이 없어 교재·요약집 기준으로 판단한 정답)"
     },
     {
       "id": 19,
@@ -245,7 +245,7 @@
         "Saposhnikoviae Radix"
       ],
       "answer": "Sophorae Radix",
-      "explanation": "고삼.\n(족보에 정답이 없어 교재·요약집 기준으로 판단한 정답)"
+      "explanation": "고삼.\n\n보기 풀이\n• Trichosanthis Radix → 괄루근\n• Sophorae Radix ✔ → 고삼 — oxymatrine + matrine(지표)\n• Angelicae Gigantis Radix → 당귀\n• Tuba Radix → 데리스근\n• Saposhnikoviae Radix → 방풍\n(족보에 정답이 없어 교재·요약집 기준으로 판단한 정답)"
     }
   ]
 }
