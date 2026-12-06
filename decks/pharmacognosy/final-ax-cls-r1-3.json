@@ -1,0 +1,384 @@
+{
+  "deckId": "pharmacognosy-final-ax-cls-r1-3",
+  "subject": "생약학",
+  "title": "🎯 축: 성분 계열 1회전 (3/4) 12~13주",
+  "questions": [
+    {
+      "id": 1,
+      "question": "[계열 · 모근] 모근(Imperatae Rhizoma)의 주성분 계열은?",
+      "choices": [
+        "diarylheptanoid",
+        "triterpenoid",
+        "isoflavonoid",
+        "monoterpene glycoside",
+        "sesquiterpene lactone"
+      ],
+      "answer": "triterpenoid",
+      "explanation": "모근: triterpenoid — cylindrin, arundoin\n\n보기 풀이\n✔ triterpenoid → 모근·삼릉·택사\n✗ sesquiterpene lactone → 목향\n✗ monoterpene glycoside → 작약\n✗ isoflavonoid → 갈근·갈화·황기\n✗ diarylheptanoid → 울금\n\n📊 족보 등급 C\n핵심: 모근 = triterpenoid (cylindrin, arundoin)"
+    },
+    {
+      "id": 2,
+      "question": "[계열 · 반하] 반하(Pinelliae Tuber)의 주성분 계열은?",
+      "choices": [
+        "secoiridoid",
+        "ecdysteroid",
+        "지방산 ester",
+        "phenol 화합물",
+        "강심배당체"
+      ],
+      "answer": "phenol 화합물",
+      "explanation": "반하: phenol 화합물 — homogentisic acid\n\n보기 풀이\n✔ phenol 화합물 → 반하\n✗ secoiridoid → 용담·겐티아나근·진교\n✗ ecdysteroid → 우슬\n✗ 강심배당체 → 스트로판투스·정력자\n✗ 지방산 ester → 의이인\n\n📊 족보 등급 A · 2년 출제\n핵심: 반하 = phenol 화합물 (homogentisic acid)"
+    },
+    {
+      "id": 3,
+      "question": "[계열 · 방기] 방기(Sinomeni Caulis et Rhizoma)의 주성분 계열은?",
+      "choices": [
+        "tropane alkaloid",
+        "triterpenoid",
+        "secoiridoid",
+        "isoquinoline alkaloid",
+        "diterpene alkaloid"
+      ],
+      "answer": "isoquinoline alkaloid",
+      "explanation": "방기: isoquinoline alkaloid — sinomenine\n(morphinan형)\n\n보기 풀이\n✔ isoquinoline alkaloid → 토근·방기·연자육\n✗ tropane alkaloid → 스코폴리아근·벨라돈나근·다투라엽\n✗ diterpene alkaloid → 부자·천오·초오\n✗ secoiridoid → 용담·겐티아나근·진교\n✗ triterpenoid → 모근·삼릉·택사\n\n📊 족보 등급 A · 3년 출제\n핵심: 방기 = isoquinoline alkaloid (sinomenine)"
+    },
+    {
+      "id": 4,
+      "question": "[계열 · 백출] 백출(Atractylodis Rhizoma Alba)의 주성분 계열은?",
+      "choices": [
+        "sesquiterpenoid",
+        "polyacetylene",
+        "pregnane glycoside",
+        "강심배당체",
+        "secoiridoid"
+      ],
+      "answer": "sesquiterpenoid",
+      "explanation": "백출: sesquiterpenoid — atractylon, atractylenolide\n\n보기 풀이\n✔ sesquiterpenoid → 길초근·오약·백출\n✗ pregnane glycoside → 백미\n✗ secoiridoid → 용담·겐티아나근·진교\n✗ polyacetylene → 해방풍\n✗ 강심배당체 → 스트로판투스·정력자\n\n📊 족보 등급 S · 4년 출제\n핵심: 백출 = sesquiterpenoid (atractylon, atractylenolide)"
+    },
+    {
+      "id": 5,
+      "question": "[계열 · 창출] 창출(Atractylodis Rhizoma)의 주성분 계열은?",
+      "choices": [
+        "steroidal saponin",
+        "수지배당체",
+        "pyridine alkaloid",
+        "sesquiterpenoid",
+        "triterpenoid saponin"
+      ],
+      "answer": "sesquiterpenoid",
+      "explanation": "창출: sesquiterpenoid — β-eudesmol, hinesol\n\n보기 풀이\n✔ sesquiterpenoid → 길초근·오약·백출\n✗ triterpenoid saponin → 감초·길경·백두옹\n✗ steroidal saponin → 맥문동·산약·지모\n✗ 수지배당체 → 견우자\n✗ pyridine alkaloid → 빈랑자\n\n📊 족보 등급 S · 4년 출제\n핵심: 창출 = sesquiterpenoid (β-eudesmol, hinesol)"
+    },
+    {
+      "id": 6,
+      "question": "[계열 · 백합] 백합(Lilii Bulbus)의 주성분 계열은?",
+      "choices": [
+        "phorbol ester",
+        "cyclopeptide alkaloid",
+        "glycerol glycoside",
+        "glucosinolate",
+        "강심배당체"
+      ],
+      "answer": "glycerol glycoside",
+      "explanation": "백합: glycerol glycoside — lilioside\n\n보기 풀이\n✔ glycerol glycoside → 백합\n✗ glucosinolate → 개자·내복자\n✗ 강심배당체 → 스트로판투스·정력자\n✗ phorbol ester → 파두\n✗ cyclopeptide alkaloid → 산조인\n\n📊 족보 등급 A · 2년 출제\n핵심: 백합 = glycerol glycoside (lilioside)"
+    },
+    {
+      "id": 7,
+      "question": "[계열 · 산약] 산약(Dioscoreae Rhizoma)의 주성분 계열은?",
+      "choices": [
+        "ecdysteroid",
+        "cyclopentenyl 지방산",
+        "protoberberine alkaloid",
+        "steroidal saponin",
+        "monoterpene glycoside"
+      ],
+      "answer": "steroidal saponin",
+      "explanation": "산약: steroidal saponin — dioscin(aglycone diosgenin)\n\n보기 풀이\n✔ steroidal saponin → 맥문동·산약·지모\n✗ ecdysteroid → 우슬\n✗ monoterpene glycoside → 작약\n✗ protoberberine alkaloid → 칼룸바·현호색·황련\n✗ cyclopentenyl 지방산 → 대풍자\n\n📊 족보 등급 A · 2년 출제\n핵심: 산약 = steroidal saponin (dioscin(aglycone diosgenin))"
+    },
+    {
+      "id": 8,
+      "question": "[계열 · 삼릉] 삼릉(Sparganii Rhizoma)의 주성분 계열은?",
+      "choices": [
+        "diterpene alkaloid",
+        "triterpenoid",
+        "diterpenoid",
+        "tropolone alkaloid",
+        "secoiridoid"
+      ],
+      "answer": "triterpenoid",
+      "explanation": "삼릉: triterpenoid — betulinic acid, betulin\n\n보기 풀이\n✔ triterpenoid → 모근·삼릉·택사\n✗ diterpenoid → 단삼·대극·독활\n✗ secoiridoid → 용담·겐티아나근·진교\n✗ diterpene alkaloid → 부자·천오·초오\n✗ tropolone alkaloid → 콜히쿰자\n\n📊 족보 등급 S · 7년 출제\n핵심: 삼릉 = triterpenoid (betulinic acid, betulin)"
+    },
+    {
+      "id": 9,
+      "question": "[계열 · 석창포] 석창포(Acori Graminei Rhizoma)의 주성분 계열은?",
+      "choices": [
+        "furanocoumarin",
+        "cyclopeptide",
+        "phenylpropene",
+        "purine alkaloid",
+        "naphthoquinone"
+      ],
+      "answer": "phenylpropene",
+      "explanation": "석창포: phenylpropene — β-asarone, α-asarone\n(정유)\n\n보기 풀이\n✔ phenylpropene → 세신·석창포·육두구\n✗ furanocoumarin → 강활·백지·보골지\n✗ naphthoquinone → 자근\n✗ purine alkaloid → 커피두\n✗ cyclopeptide → 은시호\n\n📊 족보 등급 C\n핵심: 석창포 = phenylpropene (β-asarone, α-asarone)"
+    },
+    {
+      "id": 10,
+      "question": "[계열 · 스코폴리아근] 스코폴리아근(Scopoliae Rhizoma)의 주성분 계열은?",
+      "choices": [
+        "cyclopeptide alkaloid",
+        "cyclopeptide",
+        "triterpenoid",
+        "quinolizidine alkaloid",
+        "tropane alkaloid"
+      ],
+      "answer": "tropane alkaloid",
+      "explanation": "스코폴리아근: tropane alkaloid — hyoscyamine, scopolamine\n\n보기 풀이\n✔ tropane alkaloid → 스코폴리아근·벨라돈나근·다투라엽\n✗ cyclopeptide alkaloid → 산조인\n✗ quinolizidine alkaloid → 고삼·천골\n✗ cyclopeptide → 은시호\n✗ triterpenoid → 모근·삼릉·택사\n\n📊 족보 등급 A · 2년 출제\n핵심: 스코폴리아근 = tropane alkaloid (hyoscyamine, scopolamine)"
+    },
+    {
+      "id": 11,
+      "question": "[계열 · 벨라돈나근] 벨라돈나근(Belladonnae Radix)의 주성분 계열은?",
+      "choices": [
+        "protoberberine alkaloid",
+        "diterpenoid",
+        "pregnane glycoside",
+        "tropolone alkaloid",
+        "tropane alkaloid"
+      ],
+      "answer": "tropane alkaloid",
+      "explanation": "벨라돈나근: tropane alkaloid — hyoscyamine, scopolamine\n\n보기 풀이\n✔ tropane alkaloid → 스코폴리아근·벨라돈나근·다투라엽\n✗ protoberberine alkaloid → 칼룸바·현호색·황련\n✗ tropolone alkaloid → 콜히쿰자\n✗ pregnane glycoside → 백미\n✗ diterpenoid → 단삼·대극·독활\n\n📊 족보 등급 A · 2년 출제\n핵심: 벨라돈나근 = tropane alkaloid (hyoscyamine, scopolamine)"
+    },
+    {
+      "id": 12,
+      "question": "[계열 · 다투라엽] 다투라엽(Daturae Folium)의 주성분 계열은?",
+      "choices": [
+        "rotenoid",
+        "tropane alkaloid",
+        "tropolone alkaloid",
+        "pyranocoumarin",
+        "protoberberine alkaloid"
+      ],
+      "answer": "tropane alkaloid",
+      "explanation": "다투라엽: tropane alkaloid — hyoscyamine, scopolamine\n\n보기 풀이\n✔ tropane alkaloid → 스코폴리아근·벨라돈나근·다투라엽\n✗ protoberberine alkaloid → 칼룸바·현호색·황련\n✗ tropolone alkaloid → 콜히쿰자\n✗ rotenoid → 데리스근\n✗ pyranocoumarin → 당귀·전호\n\n📊 족보 등급 A · 2년 출제\n핵심: 다투라엽 = tropane alkaloid (hyoscyamine, scopolamine)"
+    },
+    {
+      "id": 13,
+      "question": "[계열 · 승마] 승마(Cimicifugae Rhizoma)의 주성분 계열은?",
+      "choices": [
+        "phthalide",
+        "sesquiterpenoid",
+        "tropane alkaloid",
+        "chromone",
+        "pyranocoumarin"
+      ],
+      "answer": "chromone",
+      "explanation": "승마: chromone — cimifugin, visnagin\n(cycloartane triterpenoid(cimicifugoside)도 있음)\n\n보기 풀이\n✔ chromone → 방풍·승마\n✗ phthalide → 일당귀·천궁\n✗ pyranocoumarin → 당귀·전호\n✗ tropane alkaloid → 스코폴리아근·벨라돈나근·다투라엽\n✗ sesquiterpenoid → 길초근·오약·백출\n\n📊 족보 등급 A · 3년 출제\n핵심: 승마 = chromone (cimifugin, visnagin)"
+    },
+    {
+      "id": 14,
+      "question": "[계열 · 아출] 아출(Curcumae Rhizoma)의 주성분 계열은?",
+      "choices": [
+        "anthraquinone",
+        "triterpenoid",
+        "diterpene alkaloid",
+        "dammarane saponin",
+        "sesquiterpenoid"
+      ],
+      "answer": "sesquiterpenoid",
+      "explanation": "아출: sesquiterpenoid — curzerenone, curdione\n(curcuminoid도 조금)\n\n보기 풀이\n✔ sesquiterpenoid → 길초근·오약·백출\n✗ dammarane saponin → 삼칠·인삼·홍삼\n✗ triterpenoid → 모근·삼릉·택사\n✗ diterpene alkaloid → 부자·천오·초오\n✗ anthraquinone → 천초근·대황·결명자\n\n📊 족보 등급 B · 1년 출제\n핵심: 아출 = sesquiterpenoid (curzerenone, curdione)"
+    },
+    {
+      "id": 15,
+      "question": "[계열 · 여로] 여로(Veratri Rhizoma)의 주성분 계열은?",
+      "choices": [
+        "purine alkaloid",
+        "steroidal alkaloid",
+        "triterpenoid saponin",
+        "protoberberine alkaloid",
+        "secoiridoid"
+      ],
+      "answer": "steroidal alkaloid",
+      "explanation": "여로: steroidal alkaloid — jervine, veratramine\n\n보기 풀이\n✔ steroidal alkaloid → 여로·절패모\n✗ purine alkaloid → 커피두\n✗ protoberberine alkaloid → 칼룸바·현호색·황련\n✗ secoiridoid → 용담·겐티아나근·진교\n✗ triterpenoid saponin → 감초·길경·백두옹\n\n📊 족보 등급 C\n핵심: 여로 = steroidal alkaloid (jervine, veratramine)"
+    },
+    {
+      "id": 16,
+      "question": "[계열 · 절패모] 절패모(Fritillariae Thunbergii Bulbus)의 주성분 계열은?",
+      "choices": [
+        "steroidal alkaloid",
+        "quinolizidine alkaloid",
+        "iridoid",
+        "rotenoid",
+        "Stemona alkaloid"
+      ],
+      "answer": "steroidal alkaloid",
+      "explanation": "절패모: steroidal alkaloid — peimine(= verticine), peiminine\n\n보기 풀이\n✔ steroidal alkaloid → 여로·절패모\n✗ quinolizidine alkaloid → 고삼·천골\n✗ Stemona alkaloid → 백부근\n✗ iridoid → 속단·지황·숙지황\n✗ rotenoid → 데리스근\n\n📊 족보 등급 S · 5년 출제\n핵심: 절패모 = steroidal alkaloid (peimine(= verticine), peiminine)"
+    },
+    {
+      "id": 17,
+      "question": "[계열 · 지모] 지모(Anemarrhenae Rhizoma)의 주성분 계열은?",
+      "choices": [
+        "sesquiterpenoid",
+        "steroidal saponin",
+        "steroidal alkaloid",
+        "rotenoid",
+        "secoiridoid"
+      ],
+      "answer": "steroidal saponin",
+      "explanation": "지모: steroidal saponin — timosaponin A-III(aglycone sarsasapogenin)\n(xanthone(mangiferin)도 있음)\n\n보기 풀이\n✔ steroidal saponin → 맥문동·산약·지모\n✗ secoiridoid → 용담·겐티아나근·진교\n✗ sesquiterpenoid → 길초근·오약·백출\n✗ steroidal alkaloid → 여로·절패모\n✗ rotenoid → 데리스근\n\n📊 족보 등급 A · 3년 출제\n핵심: 지모 = steroidal saponin (timosaponin A-III(aglycone sarsasapogenin))"
+    },
+    {
+      "id": 18,
+      "question": "[계열 · 천골] 천골(Nupharis Rhizoma)의 주성분 계열은?",
+      "choices": [
+        "phenylethanoid glycoside",
+        "phenylpropene",
+        "quinolizidine alkaloid",
+        "purine alkaloid",
+        "diterpene alkaloid"
+      ],
+      "answer": "quinolizidine alkaloid",
+      "explanation": "천골: quinolizidine alkaloid — nupharidine\n\n보기 풀이\n✔ quinolizidine alkaloid → 고삼·천골\n✗ diterpene alkaloid → 부자·천오·초오\n✗ purine alkaloid → 커피두\n✗ phenylpropene → 세신·석창포·육두구\n✗ phenylethanoid glycoside → 한속단\n\n📊 족보 등급 A · 3년 출제\n핵심: 천골 = quinolizidine alkaloid (nupharidine)"
+    },
+    {
+      "id": 19,
+      "question": "[계열 · 천궁] 천궁(Cnidii Rhizoma)의 주성분 계열은?",
+      "choices": [
+        "secoiridoid",
+        "triterpenoid saponin",
+        "isoflavonoid",
+        "stilbene",
+        "phthalide"
+      ],
+      "answer": "phthalide",
+      "explanation": "천궁: phthalide — ligustilide, cnidilide\n\n보기 풀이\n✔ phthalide → 일당귀·천궁\n✗ stilbene → 하수오\n✗ isoflavonoid → 갈근·갈화·황기\n✗ secoiridoid → 용담·겐티아나근·진교\n✗ triterpenoid saponin → 감초·길경·백두옹\n\n📊 족보 등급 S · 4년 출제\n핵심: 천궁 = phthalide (ligustilide, cnidilide)"
+    },
+    {
+      "id": 20,
+      "question": "[계열 · 천마] 천마(Gastrodiae Rhizoma)의 주성분 계열은?",
+      "choices": [
+        "isoquinoline alkaloid",
+        "polyacetylene",
+        "phenol 배당체",
+        "tropane alkaloid",
+        "diterpene alkaloid"
+      ],
+      "answer": "phenol 배당체",
+      "explanation": "천마: phenol 배당체 — gastrodin\n\n보기 풀이\n✔ phenol 배당체 → 천마\n✗ tropane alkaloid → 스코폴리아근·벨라돈나근·다투라엽\n✗ isoquinoline alkaloid → 토근·방기·연자육\n✗ polyacetylene → 해방풍\n✗ diterpene alkaloid → 부자·천오·초오\n\n📊 족보 등급 S · 5년 출제\n핵심: 천마 = phenol 배당체 (gastrodin)"
+    },
+    {
+      "id": 21,
+      "question": "[계열 · 천문동] 천문동(Asparagi Tuber)의 주성분 계열은?",
+      "choices": [
+        "sesquiterpene lactone",
+        "tannin",
+        "steroidal saponin",
+        "sesquiterpenoid",
+        "furanocoumarin"
+      ],
+      "answer": "steroidal saponin",
+      "explanation": "천문동: steroidal saponin — asparacoside\n(furostan·spirostanol glycoside)\n\n보기 풀이\n✔ steroidal saponin → 맥문동·산약·지모\n✗ sesquiterpene lactone → 목향\n✗ sesquiterpenoid → 길초근·오약·백출\n✗ furanocoumarin → 강활·백지·보골지\n✗ tannin → 지유\n\n📊 족보 등급 C\n핵심: 천문동 = steroidal saponin (asparacoside)"
+    },
+    {
+      "id": 22,
+      "question": "[계열 · 택사] 택사(Alismatis Rhizoma)의 주성분 계열은?",
+      "choices": [
+        "diterpenoid",
+        "tropane alkaloid",
+        "triterpenoid",
+        "phorbol ester",
+        "강심배당체"
+      ],
+      "answer": "triterpenoid",
+      "explanation": "택사: triterpenoid — alisol A·B\n(protostane형)\n\n보기 풀이\n✔ triterpenoid → 모근·삼릉·택사\n✗ phorbol ester → 파두\n✗ diterpenoid → 단삼·대극·독활\n✗ 강심배당체 → 스트로판투스·정력자\n✗ tropane alkaloid → 스코폴리아근·벨라돈나근·다투라엽\n\n📊 족보 등급 B · 1년 출제\n핵심: 택사 = triterpenoid (alisol A·B)"
+    },
+    {
+      "id": 23,
+      "question": "[계열 · 토복령] 토복령(Smilacis Rhizoma)의 주성분 계열은?",
+      "choices": [
+        "steroidal saponin",
+        "dammarane saponin",
+        "anthraquinone",
+        "glucosinolate",
+        "ecdysteroid"
+      ],
+      "answer": "steroidal saponin",
+      "explanation": "토복령: steroidal saponin — smilax saponin, dioscin\n(flavonoid(astilbin)도 있음)\n\n보기 풀이\n✔ steroidal saponin → 맥문동·산약·지모\n✗ dammarane saponin → 삼칠·인삼·홍삼\n✗ ecdysteroid → 우슬\n✗ anthraquinone → 천초근·대황·결명자\n✗ glucosinolate → 개자·내복자\n\n📊 족보 등급 B · 1년 출제\n핵심: 토복령 = steroidal saponin (smilax saponin, dioscin)"
+    },
+    {
+      "id": 24,
+      "question": "[계열 · 해방풍] 해방풍(Glehniae Radix cum Rhizoma)의 주성분 계열은?",
+      "choices": [
+        "polyacetylene",
+        "phorbol ester",
+        "anthraquinone",
+        "단백질",
+        "cyclopeptide"
+      ],
+      "answer": "polyacetylene",
+      "explanation": "해방풍: polyacetylene — falcarindiol, panaxynol\n(방풍(chromone)과 구별)\n\n보기 풀이\n✔ polyacetylene → 해방풍\n✗ 단백질 → 괄루근\n✗ cyclopeptide → 은시호\n✗ anthraquinone → 천초근·대황·결명자\n✗ phorbol ester → 파두\n\n📊 족보 등급 B · 1년 출제\n핵심: 해방풍 = polyacetylene (falcarindiol, panaxynol)"
+    },
+    {
+      "id": 25,
+      "question": "[계열 · 향부자] 향부자(Cyperi Rhizoma)의 주성분 계열은?",
+      "choices": [
+        "protoberberine alkaloid",
+        "rotenoid",
+        "pregnane glycoside",
+        "steroidal saponin",
+        "sesquiterpenoid"
+      ],
+      "answer": "sesquiterpenoid",
+      "explanation": "향부자: sesquiterpenoid — cyperene, α-cyperone\n\n보기 풀이\n✔ sesquiterpenoid → 길초근·오약·백출\n✗ pregnane glycoside → 백미\n✗ steroidal saponin → 맥문동·산약·지모\n✗ protoberberine alkaloid → 칼룸바·현호색·황련\n✗ rotenoid → 데리스근\n\n📊 족보 등급 S · 5년 출제\n핵심: 향부자 = sesquiterpenoid (cyperene, α-cyperone)"
+    },
+    {
+      "id": 26,
+      "question": "[계열 · 현호색] 현호색(Corydalis Tuber)의 주성분 계열은?",
+      "choices": [
+        "pyridine alkaloid",
+        "phenylpropene",
+        "protoberberine alkaloid",
+        "flavonoid",
+        "diterpene alkaloid"
+      ],
+      "answer": "protoberberine alkaloid",
+      "explanation": "현호색: protoberberine alkaloid — corydaline, tetrahydropalmatine\n\n보기 풀이\n✔ protoberberine alkaloid → 칼룸바·현호색·황련\n✗ diterpene alkaloid → 부자·천오·초오\n✗ pyridine alkaloid → 빈랑자\n✗ flavonoid → 황금·토사자·욱리인\n✗ phenylpropene → 세신·석창포·육두구\n\n📊 족보 등급 A · 2년 출제\n핵심: 현호색 = protoberberine alkaloid (corydaline, tetrahydropalmatine)"
+    },
+    {
+      "id": 27,
+      "question": "[계열 · 황련] 황련(Coptidis Rhizoma)의 주성분 계열은?",
+      "choices": [
+        "protoberberine alkaloid",
+        "강심배당체",
+        "diterpene alkaloid",
+        "dammarane saponin",
+        "indole alkaloid"
+      ],
+      "answer": "protoberberine alkaloid",
+      "explanation": "황련: protoberberine alkaloid — berberine, coptisine\n\n보기 풀이\n✔ protoberberine alkaloid → 칼룸바·현호색·황련\n✗ diterpene alkaloid → 부자·천오·초오\n✗ indole alkaloid → 인도사목·카라발두·호미카\n✗ dammarane saponin → 삼칠·인삼·홍삼\n✗ 강심배당체 → 스트로판투스·정력자\n\n📊 족보 등급 A · 3년 출제\n핵심: 황련 = protoberberine alkaloid (berberine, coptisine)"
+    },
+    {
+      "id": 28,
+      "question": "[계열 · 황정] 황정(Polygonati Rhizoma)의 주성분 계열은?",
+      "choices": [
+        "sesquiterpenoid",
+        "steroidal saponin",
+        "pyranocoumarin",
+        "청산배당체",
+        "monoterpene glycoside"
+      ],
+      "answer": "steroidal saponin",
+      "explanation": "황정: steroidal saponin — sibiricoside, kingianoside\n\n보기 풀이\n✔ steroidal saponin → 맥문동·산약·지모\n✗ sesquiterpenoid → 길초근·오약·백출\n✗ monoterpene glycoside → 작약\n✗ 청산배당체 → 아마인·행인·고편도\n✗ pyranocoumarin → 당귀·전호\n\n📊 족보 등급 A · 3년 출제\n핵심: 황정 = steroidal saponin (sibiricoside, kingianoside)"
+    },
+    {
+      "id": 29,
+      "question": "[계열 · 히드라스티스근] 히드라스티스근(Hydrastidis Rhizoma)의 주성분 계열은?",
+      "choices": [
+        "diterpene alkaloid",
+        "purine alkaloid",
+        "청산배당체",
+        "phorbol ester",
+        "protoberberine alkaloid"
+      ],
+      "answer": "protoberberine alkaloid",
+      "explanation": "히드라스티스근: protoberberine alkaloid — berberine, canadine\n(hydrastine도 있음)\n\n보기 풀이\n✔ protoberberine alkaloid → 칼룸바·현호색·황련\n✗ diterpene alkaloid → 부자·천오·초오\n✗ purine alkaloid → 커피두\n✗ phorbol ester → 파두\n✗ 청산배당체 → 아마인·행인·고편도\n\n📊 족보 등급 A · 3년 출제\n핵심: 히드라스티스근 = protoberberine alkaloid (berberine, canadine)"
+    }
+  ]
+}

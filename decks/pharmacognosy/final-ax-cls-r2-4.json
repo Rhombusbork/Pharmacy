@@ -1,0 +1,293 @@
+{
+  "deckId": "pharmacognosy-final-ax-cls-r2-4",
+  "subject": "생약학",
+  "title": "🎯 축: 성분 계열 2회전 (4/4) 13~14주",
+  "questions": [
+    {
+      "id": 1,
+      "question": "[계열 · 황련] 주성분이 protoberberine alkaloid인 생약은?",
+      "choices": [
+        "대황",
+        "여로",
+        "황련",
+        "고삼",
+        "천골"
+      ],
+      "answer": "황련",
+      "explanation": "✔ 황련 → protoberberine alkaloid (berberine, coptisine)\n✗ 천골 → quinolizidine alkaloid (nupharidine)\n✗ 여로 → steroidal alkaloid (jervine, veratramine)\n✗ 고삼 → quinolizidine alkaloid (matrine, oxymatrine)\n✗ 대황 → anthraquinone (sennoside A, rhein, emodin)\n같은 protoberberine alkaloid: 칼룸바·현호색·히드라스티스근\n\n📊 족보 등급 A · 3년 출제\n핵심: 황련 = protoberberine alkaloid (berberine, coptisine)"
+    },
+    {
+      "id": 2,
+      "question": "[계열 · 황정] 주성분이 steroidal saponin인 생약은?",
+      "choices": [
+        "고삼",
+        "겐티아나근",
+        "백출",
+        "황정",
+        "백자인"
+      ],
+      "answer": "황정",
+      "explanation": "✔ 황정 → steroidal saponin (sibiricoside, kingianoside)\n✗ 백출 → sesquiterpenoid (atractylon, atractylenolide)\n✗ 백자인 → sesquiterpenoid (cedrol)\n✗ 고삼 → quinolizidine alkaloid (matrine, oxymatrine)\n✗ 겐티아나근 → secoiridoid (gentiopicrin)\n같은 steroidal saponin: 맥문동·산약·지모·천문동·토복령\n\n📊 족보 등급 A · 3년 출제\n핵심: 황정 = steroidal saponin (sibiricoside, kingianoside)"
+    },
+    {
+      "id": 3,
+      "question": "[계열 · 히드라스티스근] 주성분이 protoberberine alkaloid인 생약은?",
+      "choices": [
+        "인도사목",
+        "절패모",
+        "빈랑자",
+        "히드라스티스근",
+        "천오"
+      ],
+      "answer": "히드라스티스근",
+      "explanation": "✔ 히드라스티스근 → protoberberine alkaloid (berberine, canadine)\n✗ 절패모 → steroidal alkaloid (peimine(= verticine), peiminine)\n✗ 빈랑자 → pyridine alkaloid (arecoline)\n✗ 인도사목 → indole alkaloid (reserpine, ajmaline)\n✗ 천오 → diterpene alkaloid (aconitine, hypaconitine)\n같은 protoberberine alkaloid: 칼룸바·현호색·황련\n\n📊 족보 등급 A · 3년 출제\n핵심: 히드라스티스근 = protoberberine alkaloid (berberine, canadine)"
+    },
+    {
+      "id": 4,
+      "question": "[계열 · 개자] 주성분이 glucosinolate인 생약은?",
+      "choices": [
+        "견우자",
+        "도인",
+        "토근",
+        "백미",
+        "개자"
+      ],
+      "answer": "개자",
+      "explanation": "✔ 개자 → glucosinolate (sinigrin → allyl isothiocyanate)\n✗ 견우자 → 수지배당체 (pharbitin)\n✗ 도인 → 청산배당체 (amygdalin)\n✗ 토근 → isoquinoline alkaloid (emetine, cephaeline)\n✗ 백미 → pregnane glycoside (atratoside, cynatratoside)\n같은 glucosinolate: 내복자\n\n📊 족보 등급 A · 3년 출제\n핵심: 개자 = glucosinolate (sinigrin → allyl isothiocyanate)"
+    },
+    {
+      "id": 5,
+      "question": "[계열 · 견우자] 주성분이 수지배당체인 생약은?",
+      "choices": [
+        "고편도",
+        "견우자",
+        "지유",
+        "스트로판투스",
+        "천골"
+      ],
+      "answer": "견우자",
+      "explanation": "✔ 견우자 → 수지배당체 (pharbitin)\n✗ 고편도 → 청산배당체 (amygdalin)\n✗ 스트로판투스 → 강심배당체 (G-strophanthin(= ouabain))\n✗ 천골 → quinolizidine alkaloid (nupharidine)\n✗ 지유 → tannin (sanguiin H-6)\n\n📊 족보 등급 A · 3년 출제\n핵심: 견우자 = 수지배당체 (pharbitin)"
+    },
+    {
+      "id": 6,
+      "question": "[계열 · 괄루인] 주성분이 triterpenoid인 생약은?",
+      "choices": [
+        "백합",
+        "아출",
+        "정력자",
+        "괄루인",
+        "창출"
+      ],
+      "answer": "괄루인",
+      "explanation": "✔ 괄루인 → triterpenoid (karounidiol)\n✗ 아출 → sesquiterpenoid (curzerenone, curdione)\n✗ 창출 → sesquiterpenoid (β-eudesmol, hinesol)\n✗ 백합 → glycerol glycoside (lilioside)\n✗ 정력자 → 강심배당체 (helveticoside, evomonoside)\n같은 triterpenoid: 모근·삼릉·택사\n\n📊 족보 등급 S · 5년 출제\n핵심: 괄루인 = triterpenoid (karounidiol)"
+    },
+    {
+      "id": 7,
+      "question": "[계열 · 대풍자] 주성분이 cyclopentenyl 지방산인 생약은?",
+      "choices": [
+        "해방풍",
+        "대풍자",
+        "차전자",
+        "백미",
+        "황정"
+      ],
+      "answer": "대풍자",
+      "explanation": "✔ 대풍자 → cyclopentenyl 지방산 (hydnocarpic acid, chaulmoogric acid)\n✗ 차전자 → 점액질 (plantasan)\n✗ 해방풍 → polyacetylene (falcarindiol, panaxynol)\n✗ 백미 → pregnane glycoside (atratoside, cynatratoside)\n✗ 황정 → steroidal saponin (sibiricoside, kingianoside)\n\n📊 족보 등급 A · 3년 출제\n핵심: 대풍자 = cyclopentenyl 지방산 (hydnocarpic acid, chaulmoogric acid)"
+    },
+    {
+      "id": 8,
+      "question": "[계열 · 백자인] 주성분이 sesquiterpenoid인 생약은?",
+      "choices": [
+        "파두",
+        "백두옹",
+        "백자인",
+        "맥문동",
+        "시호"
+      ],
+      "answer": "백자인",
+      "explanation": "✔ 백자인 → sesquiterpenoid (cedrol)\n✗ 맥문동 → steroidal saponin (ophiopogonin D)\n✗ 파두 → phorbol ester (phorbol ester(croton resin))\n✗ 백두옹 → triterpenoid saponin (pulsatilloside A~C)\n✗ 시호 → triterpenoid saponin (saikosaponin a·d)\n같은 sesquiterpenoid: 길초근·오약·백출·창출·아출·향부자\n\n📊 족보 등급 B · 1년 출제\n핵심: 백자인 = sesquiterpenoid (cedrol)"
+    },
+    {
+      "id": 9,
+      "question": "[계열 · 보골지] 주성분이 furanocoumarin인 생약은?",
+      "choices": [
+        "결명자",
+        "승마",
+        "초오",
+        "보골지",
+        "천오"
+      ],
+      "answer": "보골지",
+      "explanation": "✔ 보골지 → furanocoumarin (psoralen, angelicin)\n✗ 결명자 → anthraquinone (chrysophanol, obtusifolin)\n✗ 승마 → chromone (cimifugin, visnagin)\n✗ 초오 → diterpene alkaloid (aconitine, mesaconitine)\n✗ 천오 → diterpene alkaloid (aconitine, hypaconitine)\n같은 furanocoumarin: 강활·백지\n\n📊 족보 등급 A · 3년 출제\n핵심: 보골지 = furanocoumarin (psoralen, angelicin)"
+    },
+    {
+      "id": 10,
+      "question": "[계열 · 빈랑자] 주성분이 pyridine alkaloid인 생약은?",
+      "choices": [
+        "황련",
+        "히드라스티스근",
+        "천마",
+        "빈랑자",
+        "욱리인"
+      ],
+      "answer": "빈랑자",
+      "explanation": "✔ 빈랑자 → pyridine alkaloid (arecoline)\n✗ 히드라스티스근 → protoberberine alkaloid (berberine, canadine)\n✗ 황련 → protoberberine alkaloid (berberine, coptisine)\n✗ 욱리인 → flavonoid (prunuside(= multiflorin A))\n✗ 천마 → phenol 배당체 (gastrodin)\n\n📊 족보 등급 B · 1년 출제\n핵심: 빈랑자 = pyridine alkaloid (arecoline)"
+    },
+    {
+      "id": 11,
+      "question": "[계열 · 산조인] 주성분이 cyclopeptide alkaloid인 생약은?",
+      "choices": [
+        "연자육",
+        "산조인",
+        "히드라스티스근",
+        "작약",
+        "절패모"
+      ],
+      "answer": "산조인",
+      "explanation": "✔ 산조인 → cyclopeptide alkaloid (sanjoinine A)\n✗ 히드라스티스근 → protoberberine alkaloid (berberine, canadine)\n✗ 연자육 → isoquinoline alkaloid (armepavine, N-methylcoclaurine)\n✗ 작약 → monoterpene glycoside (paeoniflorin, albiflorin)\n✗ 절패모 → steroidal alkaloid (peimine(= verticine), peiminine)\n\n📊 족보 등급 A · 2년 출제\n핵심: 산조인 = cyclopeptide alkaloid (sanjoinine A)"
+    },
+    {
+      "id": 12,
+      "question": "[계열 · 스트로판투스] 주성분이 강심배당체인 생약은?",
+      "choices": [
+        "행인",
+        "스트로판투스",
+        "황금",
+        "도인",
+        "길초근"
+      ],
+      "answer": "스트로판투스",
+      "explanation": "✔ 스트로판투스 → 강심배당체 (G-strophanthin(= ouabain))\n✗ 행인 → 청산배당체 (amygdalin)\n✗ 도인 → 청산배당체 (amygdalin)\n✗ 황금 → flavonoid (baicalin, wogonin)\n✗ 길초근 → sesquiterpenoid (valerenic acid, kessylglycol diacetate)\n같은 강심배당체: 정력자\n\n📊 족보 등급 B · 1년 출제\n핵심: 스트로판투스 = 강심배당체 (G-strophanthin(= ouabain))"
+    },
+    {
+      "id": 13,
+      "question": "[계열 · 아마인] 주성분이 청산배당체인 생약은?",
+      "choices": [
+        "개자",
+        "자근",
+        "견우자",
+        "아마인",
+        "토복령"
+      ],
+      "answer": "아마인",
+      "explanation": "✔ 아마인 → 청산배당체 (linamarin)\n✗ 견우자 → 수지배당체 (pharbitin)\n✗ 개자 → glucosinolate (sinigrin → allyl isothiocyanate)\n✗ 자근 → naphthoquinone (shikonin, acetylshikonin)\n✗ 토복령 → steroidal saponin (smilax saponin, dioscin)\n같은 청산배당체: 행인·고편도·도인\n\n📊 족보 등급 A · 3년 출제\n핵심: 아마인 = 청산배당체 (linamarin)"
+    },
+    {
+      "id": 14,
+      "question": "[계열 · 육두구] 주성분이 phenylpropene인 생약은?",
+      "choices": [
+        "육두구",
+        "욱리인",
+        "독활",
+        "결명자",
+        "천골"
+      ],
+      "answer": "육두구",
+      "explanation": "✔ 육두구 → phenylpropene (myristicin, safrole)\n✗ 욱리인 → flavonoid (prunuside(= multiflorin A))\n✗ 결명자 → anthraquinone (chrysophanol, obtusifolin)\n✗ 독활 → diterpenoid (kaurenoic acid, continentalic acid)\n✗ 천골 → quinolizidine alkaloid (nupharidine)\n같은 phenylpropene: 세신·석창포\n\n📊 족보 등급 A · 3년 출제\n핵심: 육두구 = phenylpropene (myristicin, safrole)"
+    },
+    {
+      "id": 15,
+      "question": "[계열 · 의이인] 주성분이 지방산 ester인 생약은?",
+      "choices": [
+        "커피두",
+        "차전자",
+        "의이인",
+        "해방풍",
+        "행인"
+      ],
+      "answer": "의이인",
+      "explanation": "✔ 의이인 → 지방산 ester (coixenolide)\n✗ 차전자 → 점액질 (plantasan)\n✗ 해방풍 → polyacetylene (falcarindiol, panaxynol)\n✗ 커피두 → purine alkaloid (caffeine)\n✗ 행인 → 청산배당체 (amygdalin)\n\n📊 족보 등급 A · 2년 출제\n핵심: 의이인 = 지방산 ester (coixenolide)"
+    },
+    {
+      "id": 16,
+      "question": "[계열 · 카라발두] 주성분이 indole alkaloid인 생약은?",
+      "choices": [
+        "산조인",
+        "의이인",
+        "괄루근",
+        "커피두",
+        "카라발두"
+      ],
+      "answer": "카라발두",
+      "explanation": "✔ 카라발두 → indole alkaloid (physostigmine(= eserine))\n✗ 산조인 → cyclopeptide alkaloid (sanjoinine A)\n✗ 커피두 → purine alkaloid (caffeine)\n✗ 의이인 → 지방산 ester (coixenolide)\n✗ 괄루근 → 단백질 (trichosanthin)\n같은 indole alkaloid: 인도사목·호미카\n\n📊 족보 등급 A · 3년 출제\n핵심: 카라발두 = indole alkaloid (physostigmine(= eserine))"
+    },
+    {
+      "id": 17,
+      "question": "[계열 · 커피두] 주성분이 purine alkaloid인 생약은?",
+      "choices": [
+        "삼릉",
+        "내복자",
+        "연자육",
+        "커피두",
+        "빈랑자"
+      ],
+      "answer": "커피두",
+      "explanation": "✔ 커피두 → purine alkaloid (caffeine)\n✗ 빈랑자 → pyridine alkaloid (arecoline)\n✗ 연자육 → isoquinoline alkaloid (armepavine, N-methylcoclaurine)\n✗ 내복자 → glucosinolate (sulphoraphene, brassinin)\n✗ 삼릉 → triterpenoid (betulinic acid, betulin)\n\n📊 족보 등급 B · 1년 출제\n핵심: 커피두 = purine alkaloid (caffeine)"
+    },
+    {
+      "id": 18,
+      "question": "[계열 · 토사자] 주성분이 flavonoid인 생약은?",
+      "choices": [
+        "결명자",
+        "천문동",
+        "육두구",
+        "토사자",
+        "세네가"
+      ],
+      "answer": "토사자",
+      "explanation": "✔ 토사자 → flavonoid (hyperoside, quercetin)\n✗ 결명자 → anthraquinone (chrysophanol, obtusifolin)\n✗ 육두구 → phenylpropene (myristicin, safrole)\n✗ 천문동 → steroidal saponin (asparacoside)\n✗ 세네가 → triterpenoid saponin (senegin I~IV)\n같은 flavonoid: 황금·욱리인\n\n📊 족보 등급 B · 1년 출제\n핵심: 토사자 = flavonoid (hyperoside, quercetin)"
+    },
+    {
+      "id": 19,
+      "question": "[계열 · 파두] 주성분이 phorbol ester인 생약은?",
+      "choices": [
+        "천마",
+        "백자인",
+        "백합",
+        "천문동",
+        "파두"
+      ],
+      "answer": "파두",
+      "explanation": "✔ 파두 → phorbol ester (phorbol ester(croton resin))\n✗ 백자인 → sesquiterpenoid (cedrol)\n✗ 천문동 → steroidal saponin (asparacoside)\n✗ 천마 → phenol 배당체 (gastrodin)\n✗ 백합 → glycerol glycoside (lilioside)\n\n📊 족보 등급 A · 3년 출제\n핵심: 파두 = phorbol ester (phorbol ester(croton resin))"
+    },
+    {
+      "id": 20,
+      "question": "[계열 · 행인] 주성분이 청산배당체인 생약은?",
+      "choices": [
+        "행인",
+        "황정",
+        "총백",
+        "스트로판투스",
+        "정력자"
+      ],
+      "answer": "행인",
+      "explanation": "✔ 행인 → 청산배당체 (amygdalin)\n✗ 정력자 → 강심배당체 (helveticoside, evomonoside)\n✗ 스트로판투스 → 강심배당체 (G-strophanthin(= ouabain))\n✗ 황정 → steroidal saponin (sibiricoside, kingianoside)\n✗ 총백 → 황 함유 화합물 (allicin)\n같은 청산배당체: 아마인·고편도·도인\n\n📊 족보 등급 B · 1년 출제\n핵심: 행인 = 청산배당체 (amygdalin)"
+    },
+    {
+      "id": 21,
+      "question": "[계열 · 고편도] 주성분이 청산배당체인 생약은?",
+      "choices": [
+        "천오",
+        "고편도",
+        "정력자",
+        "개자",
+        "여로"
+      ],
+      "answer": "고편도",
+      "explanation": "✔ 고편도 → 청산배당체 (amygdalin)\n✗ 정력자 → 강심배당체 (helveticoside, evomonoside)\n✗ 개자 → glucosinolate (sinigrin → allyl isothiocyanate)\n✗ 천오 → diterpene alkaloid (aconitine, hypaconitine)\n✗ 여로 → steroidal alkaloid (jervine, veratramine)\n같은 청산배당체: 아마인·행인·도인\n\n📊 족보 등급 B · 1년 출제\n핵심: 고편도 = 청산배당체 (amygdalin)"
+    },
+    {
+      "id": 22,
+      "question": "[계열 · 호미카] 주성분이 indole alkaloid인 생약은?",
+      "choices": [
+        "커피두",
+        "호미카",
+        "작약",
+        "현호색",
+        "여로"
+      ],
+      "answer": "호미카",
+      "explanation": "✔ 호미카 → indole alkaloid (strychnine, brucine)\n✗ 커피두 → purine alkaloid (caffeine)\n✗ 현호색 → protoberberine alkaloid (corydaline, tetrahydropalmatine)\n✗ 작약 → monoterpene glycoside (paeoniflorin, albiflorin)\n✗ 여로 → steroidal alkaloid (jervine, veratramine)\n같은 indole alkaloid: 인도사목·카라발두\n\n📊 족보 등급 A · 3년 출제\n핵심: 호미카 = indole alkaloid (strychnine, brucine)"
+    }
+  ]
+}

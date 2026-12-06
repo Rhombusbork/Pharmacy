@@ -1,0 +1,249 @@
+{
+  "deckId": "pharmacognosy-final-ax-cls-r4-3",
+  "subject": "생약학",
+  "title": "🎯 축: 성분 계열 4회전 (3/3) 9~12주",
+  "questions": [
+    {
+      "id": 1,
+      "question": "[계열 · 절패모] 절패모(Fritillariae Thunbergii Bulbus)의 주성분 계열을 쓰시오. (주관식)",
+      "answer": [
+        "steroidal alkaloid",
+        "steroid alkaloid",
+        "스테로이드 알칼로이드"
+      ],
+      "explanation": "절패모: steroidal alkaloid — peimine(= verticine), peiminine\n\n📊 족보 등급 S · 5년 출제\n핵심: 절패모 = steroidal alkaloid (peimine(= verticine), peiminine)"
+    },
+    {
+      "id": 2,
+      "question": "[계열 · 시호] 시호(Bupleuri Radix)의 주성분 계열을 쓰시오. (주관식)",
+      "answer": [
+        "triterpenoid saponin",
+        "triterpene saponin",
+        "트라이터페노이드 사포닌",
+        "트리테르펜 사포닌"
+      ],
+      "explanation": "시호: triterpenoid saponin — saikosaponin a·d\n(oleanane형)\n\n📊 족보 등급 S · 4년 출제\n핵심: 시호 = triterpenoid saponin (saikosaponin a·d)"
+    },
+    {
+      "id": 3,
+      "question": "[계열 · 단삼] 단삼(Salviae Miltiorrhizae Radix)의 주성분 계열을 쓰시오. (주관식)",
+      "answer": [
+        "diterpenoid",
+        "diterpene",
+        "다이터페노이드"
+      ],
+      "explanation": "단삼: diterpenoid — tanshinone IIA, cryptotanshinone\n(abietane형 diterpenoid quinone)\n\n📊 족보 등급 S · 5년 출제\n핵심: 단삼 = diterpenoid (tanshinone IIA, cryptotanshinone)"
+    },
+    {
+      "id": 4,
+      "question": "[계열 · 괄루근] 괄루근(Trichosanthis Radix)의 주성분 계열을 쓰시오. (주관식)",
+      "answer": [
+        "단백질",
+        "protein",
+        "ribosome inactivating protein",
+        "rip"
+      ],
+      "explanation": "괄루근: 단백질 — trichosanthin\n(임부 금기의 원인 성분)\n\n📊 족보 등급 S · 5년 출제\n핵심: 괄루근 = 단백질 (trichosanthin)"
+    },
+    {
+      "id": 5,
+      "question": "[계열 · 인삼] 인삼(Ginseng Radix)의 주성분 계열을 쓰시오. (주관식)",
+      "answer": [
+        "dammarane saponin",
+        "dammarane",
+        "ginsenoside",
+        "다마란 사포닌"
+      ],
+      "explanation": "인삼: dammarane saponin — ginsenoside Rb₁, Rg₁\n(Ro만 oleanane형)\n\n📊 족보 등급 S · 4년 출제\n핵심: 인삼 = dammarane saponin (ginsenoside Rb₁, Rg₁)"
+    },
+    {
+      "id": 6,
+      "question": "[계열 · secoiridoid] secoiridoid이(가) 주성분인 생약을 모두 고르면?\nㄱ. 맥문동\nㄴ. 용담\nㄷ. 진교\nㄹ. 겐티아나근\nㅁ. 백두옹",
+      "choices": [
+        "ㄴ, ㄷ, ㄹ",
+        "ㄱ, ㄴ, ㄷ, ㄹ",
+        "ㄴ, ㄷ",
+        "ㄷ, ㄹ",
+        "ㄴ, ㄹ"
+      ],
+      "answer": "ㄴ, ㄷ, ㄹ",
+      "explanation": "✗ ㄱ. 맥문동 → steroidal saponin (ophiopogonin D)\n○ ㄴ. 용담 → secoiridoid (gentiopicroside)\n○ ㄷ. 진교 → secoiridoid (gentiopicroside, trifloroside)\n○ ㄹ. 겐티아나근 → secoiridoid (gentiopicrin)\n✗ ㅁ. 백두옹 → triterpenoid saponin (pulsatilloside A~C)\n\nsecoiridoid 생약 전체: 용담·겐티아나근·진교\n핵심: secoiridoid = 용담·겐티아나근·진교"
+    },
+    {
+      "id": 7,
+      "question": "[계열 · 숙지황] 숙지황(Rehmanniae Radix Preparata)의 주성분 계열을 쓰시오. (주관식)",
+      "answer": [
+        "iridoid",
+        "이리도이드"
+      ],
+      "explanation": "숙지황: iridoid — catalpol\n(지표는 찔 때 생기는 5-HMF)\n\n📊 족보 등급 S · 6년 출제\n핵심: 숙지황 = iridoid (catalpol)"
+    },
+    {
+      "id": 8,
+      "question": "[계열 · 원지] 원지(Polygalae Radix)의 주성분 계열을 쓰시오. (주관식)",
+      "answer": [
+        "triterpenoid saponin",
+        "triterpene saponin",
+        "트라이터페노이드 사포닌",
+        "트리테르펜 사포닌"
+      ],
+      "explanation": "원지: triterpenoid saponin — onjisaponin, tenuifolin\n\n📊 족보 등급 S · 6년 출제\n핵심: 원지 = triterpenoid saponin (onjisaponin, tenuifolin)"
+    },
+    {
+      "id": 9,
+      "question": "[계열 · 울금] 울금(Curcumae Radix)의 주성분 계열을 쓰시오. (주관식)",
+      "answer": [
+        "diarylheptanoid",
+        "curcuminoid",
+        "다이아릴헵타노이드"
+      ],
+      "explanation": "울금: diarylheptanoid — curcumin\n(황색 색소)\n\n📊 족보 등급 S · 4년 출제\n핵심: 울금 = diarylheptanoid (curcumin)"
+    },
+    {
+      "id": 10,
+      "question": "[계열 · 갈화] 갈화(Puerariae Flos)의 주성분 계열을 쓰시오. (주관식)",
+      "answer": [
+        "isoflavonoid",
+        "isoflavone",
+        "이소플라보노이드",
+        "이소플라본"
+      ],
+      "explanation": "갈화: isoflavonoid — tectorigenin, tectoridin\n\n📊 족보 등급 S · 5년 출제\n핵심: 갈화 = isoflavonoid (tectorigenin, tectoridin)"
+    },
+    {
+      "id": 11,
+      "question": "[계열 · steroidal alkaloid] steroidal alkaloid이(가) 주성분인 생약을 모두 고르면?\nㄱ. 절패모\nㄴ. 토근\nㄷ. 천골\nㄹ. 여로\nㅁ. 천오",
+      "choices": [
+        "ㄱ, ㄹ",
+        "ㄱ, ㄴ, ㄹ",
+        "ㄹ",
+        "ㄱ, ㄷ, ㄹ",
+        "ㄱ"
+      ],
+      "answer": "ㄱ, ㄹ",
+      "explanation": "○ ㄱ. 절패모 → steroidal alkaloid (peimine(= verticine), peiminine)\n✗ ㄴ. 토근 → isoquinoline alkaloid (emetine, cephaeline)\n✗ ㄷ. 천골 → quinolizidine alkaloid (nupharidine)\n○ ㄹ. 여로 → steroidal alkaloid (jervine, veratramine)\n✗ ㅁ. 천오 → diterpene alkaloid (aconitine, hypaconitine)\n\nsteroidal alkaloid 생약 전체: 여로·절패모\n핵심: steroidal alkaloid = 여로·절패모"
+    },
+    {
+      "id": 12,
+      "question": "[계열 · tropane alkaloid] tropane alkaloid이(가) 주성분인 생약을 모두 고르면?\nㄱ. 스코폴리아근\nㄴ. 빈랑자\nㄷ. 현호색\nㄹ. 벨라돈나근\nㅁ. 다투라엽",
+      "choices": [
+        "ㄱ, ㄴ, ㄹ, ㅁ",
+        "ㄱ, ㅁ",
+        "ㄹ, ㅁ",
+        "ㄱ, ㄹ, ㅁ",
+        "ㄱ, ㄷ, ㄹ, ㅁ"
+      ],
+      "answer": "ㄱ, ㄹ, ㅁ",
+      "explanation": "○ ㄱ. 스코폴리아근 → tropane alkaloid (hyoscyamine, scopolamine)\n✗ ㄴ. 빈랑자 → pyridine alkaloid (arecoline)\n✗ ㄷ. 현호색 → protoberberine alkaloid (corydaline, tetrahydropalmatine)\n○ ㄹ. 벨라돈나근 → tropane alkaloid (hyoscyamine, scopolamine)\n○ ㅁ. 다투라엽 → tropane alkaloid (hyoscyamine, scopolamine)\n\ntropane alkaloid 생약 전체: 스코폴리아근·벨라돈나근·다투라엽\n핵심: tropane alkaloid = 스코폴리아근·벨라돈나근·다투라엽"
+    },
+    {
+      "id": 13,
+      "question": "[계열 · anthraquinone] anthraquinone이(가) 주성분인 생약을 모두 고르면?\nㄱ. 방풍\nㄴ. 백지\nㄷ. 대황\nㄹ. 천초근\nㅁ. 결명자",
+      "choices": [
+        "ㄹ, ㅁ",
+        "ㄱ, ㄷ, ㄹ, ㅁ",
+        "ㄴ, ㄷ, ㄹ, ㅁ",
+        "ㄷ, ㅁ",
+        "ㄷ, ㄹ, ㅁ"
+      ],
+      "answer": "ㄷ, ㄹ, ㅁ",
+      "explanation": "✗ ㄱ. 방풍 → chromone (hamaudol, ledebouriellol)\n✗ ㄴ. 백지 → furanocoumarin (oxypeucedanin, imperatorin)\n○ ㄷ. 대황 → anthraquinone (sennoside A, rhein, emodin)\n○ ㄹ. 천초근 → anthraquinone (alizarin, purpurin)\n○ ㅁ. 결명자 → anthraquinone (chrysophanol, obtusifolin)\n\nanthraquinone 생약 전체: 천초근·대황·결명자\n핵심: anthraquinone = 천초근·대황·결명자"
+    },
+    {
+      "id": 14,
+      "question": "[계열 · 황금] 황금(Scutellariae Radix)의 주성분 계열을 쓰시오. (주관식)",
+      "answer": [
+        "flavonoid",
+        "flavone",
+        "플라보노이드",
+        "플라본"
+      ],
+      "explanation": "황금: flavonoid — baicalin, wogonin\n\n📊 족보 등급 S · 4년 출제\n핵심: 황금 = flavonoid (baicalin, wogonin)"
+    },
+    {
+      "id": 15,
+      "question": "[계열 · diterpene alkaloid] diterpene alkaloid이(가) 주성분인 생약을 모두 고르면?\nㄱ. 부자\nㄴ. 초오\nㄷ. 다투라엽\nㄹ. 산조인\nㅁ. 천오",
+      "choices": [
+        "ㄱ, ㄴ, ㄹ, ㅁ",
+        "ㄱ, ㄴ, ㄷ, ㅁ",
+        "ㄱ, ㅁ",
+        "ㄱ, ㄴ, ㅁ",
+        "ㄴ, ㅁ"
+      ],
+      "answer": "ㄱ, ㄴ, ㅁ",
+      "explanation": "○ ㄱ. 부자 → diterpene alkaloid (aconitine, mesaconitine)\n○ ㄴ. 초오 → diterpene alkaloid (aconitine, mesaconitine)\n✗ ㄷ. 다투라엽 → tropane alkaloid (hyoscyamine, scopolamine)\n✗ ㄹ. 산조인 → cyclopeptide alkaloid (sanjoinine A)\n○ ㅁ. 천오 → diterpene alkaloid (aconitine, hypaconitine)\n\nditerpene alkaloid 생약 전체: 부자·천오·초오\n핵심: diterpene alkaloid = 부자·천오·초오"
+    },
+    {
+      "id": 16,
+      "question": "[계열 · sesquiterpenoid] sesquiterpenoid이(가) 주성분인 생약을 모두 고르면?\nㄱ. 백자인\nㄴ. 대극\nㄷ. 세네가\nㄹ. 창출\nㅁ. 오약",
+      "choices": [
+        "ㄱ, ㄷ, ㄹ, ㅁ",
+        "ㄱ, ㅁ",
+        "ㄱ, ㄴ, ㄹ, ㅁ",
+        "ㄹ, ㅁ",
+        "ㄱ, ㄹ, ㅁ"
+      ],
+      "answer": "ㄱ, ㄹ, ㅁ",
+      "explanation": "○ ㄱ. 백자인 → sesquiterpenoid (cedrol)\n✗ ㄴ. 대극 → diterpenoid (ingol, euphpekinensin)\n✗ ㄷ. 세네가 → triterpenoid saponin (senegin I~IV)\n○ ㄹ. 창출 → sesquiterpenoid (β-eudesmol, hinesol)\n○ ㅁ. 오약 → sesquiterpenoid (linderane, linderene)\n\nsesquiterpenoid 생약 전체: 길초근·오약·백출·창출·아출·향부자·백자인\n핵심: sesquiterpenoid = 길초근·오약·백출·창출·아출·향부자·백자인"
+    },
+    {
+      "id": 17,
+      "question": "[계열 · pyranocoumarin] pyranocoumarin이(가) 주성분인 생약을 모두 고르면?\nㄱ. 당귀\nㄴ. 지유\nㄷ. 육두구\nㄹ. 전호\nㅁ. 하수오",
+      "choices": [
+        "ㄱ, ㄴ, ㄹ",
+        "ㄹ",
+        "ㄱ",
+        "ㄱ, ㄷ, ㄹ",
+        "ㄱ, ㄹ"
+      ],
+      "answer": "ㄱ, ㄹ",
+      "explanation": "○ ㄱ. 당귀 → pyranocoumarin (decursin, decursinol angelate)\n✗ ㄴ. 지유 → tannin (sanguiin H-6)\n✗ ㄷ. 육두구 → phenylpropene (myristicin, safrole)\n○ ㄹ. 전호 → pyranocoumarin (praeruptorin A·B)\n✗ ㅁ. 하수오 → stilbene (2,3,5,4′-tetrahydroxystilbene glucoside(TSG))\n\npyranocoumarin 생약 전체: 당귀·전호\n핵심: pyranocoumarin = 당귀·전호"
+    },
+    {
+      "id": 18,
+      "question": "[계열 · 천궁] 천궁(Cnidii Rhizoma)의 주성분 계열을 쓰시오. (주관식)",
+      "answer": [
+        "phthalide",
+        "프탈라이드"
+      ],
+      "explanation": "천궁: phthalide — ligustilide, cnidilide\n\n📊 족보 등급 S · 4년 출제\n핵심: 천궁 = phthalide (ligustilide, cnidilide)"
+    },
+    {
+      "id": 19,
+      "question": "[계열 · glucosinolate] glucosinolate이(가) 주성분인 생약을 모두 고르면?\nㄱ. 행인\nㄴ. 백합\nㄷ. 고편도\nㄹ. 내복자\nㅁ. 개자",
+      "choices": [
+        "ㄷ, ㄹ, ㅁ",
+        "ㅁ",
+        "ㄹ, ㅁ",
+        "ㄱ, ㄹ, ㅁ",
+        "ㄴ, ㄹ, ㅁ"
+      ],
+      "answer": "ㄹ, ㅁ",
+      "explanation": "✗ ㄱ. 행인 → 청산배당체 (amygdalin)\n✗ ㄴ. 백합 → glycerol glycoside (lilioside)\n✗ ㄷ. 고편도 → 청산배당체 (amygdalin)\n○ ㄹ. 내복자 → glucosinolate (sulphoraphene, brassinin)\n○ ㅁ. 개자 → glucosinolate (sinigrin → allyl isothiocyanate)\n\nglucosinolate 생약 전체: 개자·내복자\n핵심: glucosinolate = 개자·내복자"
+    },
+    {
+      "id": 20,
+      "question": "[계열 · 황기] 황기(Astragali Radix)의 주성분 계열을 쓰시오. (주관식)",
+      "answer": [
+        "isoflavonoid",
+        "isoflavone",
+        "이소플라보노이드",
+        "이소플라본"
+      ],
+      "explanation": "황기: isoflavonoid — formononetin, calycosin\n(saponin(astragaloside)도 있음)\n\n📊 족보 등급 S · 4년 출제\n핵심: 황기 = isoflavonoid (formononetin, calycosin)"
+    },
+    {
+      "id": 21,
+      "question": "[계열 · protoberberine alkaloid] protoberberine alkaloid이(가) 주성분인 생약을 모두 고르면?\nㄱ. 황련\nㄴ. 현호색\nㄷ. 히드라스티스근\nㄹ. 인도사목\nㅁ. 스코폴리아근",
+      "choices": [
+        "ㄱ, ㄴ",
+        "ㄱ, ㄴ, ㄷ",
+        "ㄱ, ㄴ, ㄷ, ㄹ",
+        "ㄱ, ㄷ",
+        "ㄴ, ㄷ"
+      ],
+      "answer": "ㄱ, ㄴ, ㄷ",
+      "explanation": "○ ㄱ. 황련 → protoberberine alkaloid (berberine, coptisine)\n○ ㄴ. 현호색 → protoberberine alkaloid (corydaline, tetrahydropalmatine)\n○ ㄷ. 히드라스티스근 → protoberberine alkaloid (berberine, canadine)\n✗ ㄹ. 인도사목 → indole alkaloid (reserpine, ajmaline)\n✗ ㅁ. 스코폴리아근 → tropane alkaloid (hyoscyamine, scopolamine)\n\nprotoberberine alkaloid 생약 전체: 칼룸바·현호색·황련·히드라스티스근\n핵심: protoberberine alkaloid = 칼룸바·현호색·황련·히드라스티스근"
+    }
+  ]
+}

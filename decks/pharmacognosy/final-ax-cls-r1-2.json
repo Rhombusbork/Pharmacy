@@ -1,0 +1,384 @@
+{
+  "deckId": "pharmacognosy-final-ax-cls-r1-2",
+  "subject": "생약학",
+  "title": "🎯 축: 성분 계열 1회전 (2/4) 10~12주",
+  "questions": [
+    {
+      "id": 1,
+      "question": "[계열 · 오약] 오약(Linderae Radix)의 주성분 계열은?",
+      "choices": [
+        "cyclopentenyl 지방산",
+        "sesquiterpenoid",
+        "ecdysteroid",
+        "pregnane glycoside",
+        "rotenoid"
+      ],
+      "answer": "sesquiterpenoid",
+      "explanation": "오약: sesquiterpenoid — linderane, linderene\n\n보기 풀이\n✔ sesquiterpenoid → 길초근·오약·백출\n✗ pregnane glycoside → 백미\n✗ ecdysteroid → 우슬\n✗ rotenoid → 데리스근\n✗ cyclopentenyl 지방산 → 대풍자\n\n📊 족보 등급 B · 1년 출제\n핵심: 오약 = sesquiterpenoid (linderane, linderene)"
+    },
+    {
+      "id": 2,
+      "question": "[계열 · 용담] 용담(Gentianae Scabrae Radix et Rhizoma)의 주성분 계열은?",
+      "choices": [
+        "cyclopeptide",
+        "sesquiterpenoid",
+        "diterpenoid",
+        "점액질",
+        "secoiridoid"
+      ],
+      "answer": "secoiridoid",
+      "explanation": "용담: secoiridoid — gentiopicroside\n(쓴맛 성분)\n\n보기 풀이\n✔ secoiridoid → 용담·겐티아나근·진교\n✗ sesquiterpenoid → 길초근·오약·백출\n✗ diterpenoid → 단삼·대극·독활\n✗ cyclopeptide → 은시호\n✗ 점액질 → 차전자\n\n📊 족보 등급 B · 1년 출제\n핵심: 용담 = secoiridoid (gentiopicroside)"
+    },
+    {
+      "id": 3,
+      "question": "[계열 · 겐티아나근] 겐티아나근(Gentianae Luteae Radix et Rhizoma)의 주성분 계열은?",
+      "choices": [
+        "diterpenoid",
+        "점액질",
+        "ecdysteroid",
+        "tropolone alkaloid",
+        "secoiridoid"
+      ],
+      "answer": "secoiridoid",
+      "explanation": "겐티아나근: secoiridoid — gentiopicrin\n(쓴맛 성분)\n\n보기 풀이\n✔ secoiridoid → 용담·겐티아나근·진교\n✗ diterpenoid → 단삼·대극·독활\n✗ ecdysteroid → 우슬\n✗ 점액질 → 차전자\n✗ tropolone alkaloid → 콜히쿰자\n\n📊 족보 등급 C\n핵심: 겐티아나근 = secoiridoid (gentiopicrin)"
+    },
+    {
+      "id": 4,
+      "question": "[계열 · 진교] 진교(Gentianae Macrophyllae Radix)의 주성분 계열은?",
+      "choices": [
+        "tropane alkaloid",
+        "triterpenoid saponin",
+        "phorbol ester",
+        "수지배당체",
+        "secoiridoid"
+      ],
+      "answer": "secoiridoid",
+      "explanation": "진교: secoiridoid — gentiopicroside, trifloroside\n\n보기 풀이\n✔ secoiridoid → 용담·겐티아나근·진교\n✗ phorbol ester → 파두\n✗ triterpenoid saponin → 감초·길경·백두옹\n✗ 수지배당체 → 견우자\n✗ tropane alkaloid → 스코폴리아근·벨라돈나근·다투라엽\n\n📊 족보 등급 C\n핵심: 진교 = secoiridoid (gentiopicroside, trifloroside)"
+    },
+    {
+      "id": 5,
+      "question": "[계열 · 우슬] 우슬(Achyranthis Radix)의 주성분 계열은?",
+      "choices": [
+        "ecdysteroid",
+        "sesquiterpene lactone",
+        "pyranocoumarin",
+        "sesquiterpenoid",
+        "강심배당체"
+      ],
+      "answer": "ecdysteroid",
+      "explanation": "우슬: ecdysteroid — inokosterone, ecdysterone\n(곤충 탈피호르몬)\n\n보기 풀이\n✔ ecdysteroid → 우슬\n✗ sesquiterpene lactone → 목향\n✗ sesquiterpenoid → 길초근·오약·백출\n✗ 강심배당체 → 스트로판투스·정력자\n✗ pyranocoumarin → 당귀·전호\n\n📊 족보 등급 S · 4년 출제\n핵심: 우슬 = ecdysteroid (inokosterone, ecdysterone)"
+    },
+    {
+      "id": 6,
+      "question": "[계열 · 울금] 울금(Curcumae Radix)의 주성분 계열은?",
+      "choices": [
+        "flavonoid",
+        "diarylheptanoid",
+        "sesquiterpene lactone",
+        "rotenoid",
+        "dammarane saponin"
+      ],
+      "answer": "diarylheptanoid",
+      "explanation": "울금: diarylheptanoid — curcumin\n(황색 색소)\n\n보기 풀이\n✔ diarylheptanoid → 울금\n✗ flavonoid → 황금·토사자·욱리인\n✗ rotenoid → 데리스근\n✗ dammarane saponin → 삼칠·인삼·홍삼\n✗ sesquiterpene lactone → 목향\n\n📊 족보 등급 S · 4년 출제\n핵심: 울금 = diarylheptanoid (curcumin)"
+    },
+    {
+      "id": 7,
+      "question": "[계열 · 원지] 원지(Polygalae Radix)의 주성분 계열은?",
+      "choices": [
+        "protoberberine alkaloid",
+        "triterpenoid saponin",
+        "pyridine alkaloid",
+        "diterpenoid",
+        "secoiridoid"
+      ],
+      "answer": "triterpenoid saponin",
+      "explanation": "원지: triterpenoid saponin — onjisaponin, tenuifolin\n\n보기 풀이\n✔ triterpenoid saponin → 감초·길경·백두옹\n✗ secoiridoid → 용담·겐티아나근·진교\n✗ diterpenoid → 단삼·대극·독활\n✗ pyridine alkaloid → 빈랑자\n✗ protoberberine alkaloid → 칼룸바·현호색·황련\n\n📊 족보 등급 S · 6년 출제\n핵심: 원지 = triterpenoid saponin (onjisaponin, tenuifolin)"
+    },
+    {
+      "id": 8,
+      "question": "[계열 · 은시호] 은시호(Stellariae seu Gypsophilae Radix)의 주성분 계열은?",
+      "choices": [
+        "ecdysteroid",
+        "pyranocoumarin",
+        "cyclopeptide",
+        "점액질",
+        "단백질"
+      ],
+      "answer": "cyclopeptide",
+      "explanation": "은시호: cyclopeptide — dichotomin, gypsophin\n\n보기 풀이\n✔ cyclopeptide → 은시호\n✗ 단백질 → 괄루근\n✗ 점액질 → 차전자\n✗ ecdysteroid → 우슬\n✗ pyranocoumarin → 당귀·전호\n\n📊 족보 등급 A · 2년 출제\n핵심: 은시호 = cyclopeptide (dichotomin, gypsophin)"
+    },
+    {
+      "id": 9,
+      "question": "[계열 · 인도사목] 인도사목(Rauwolfiae Radix)의 주성분 계열은?",
+      "choices": [
+        "secoiridoid",
+        "phenylethanoid glycoside",
+        "quinolizidine alkaloid",
+        "indole alkaloid",
+        "steroidal alkaloid"
+      ],
+      "answer": "indole alkaloid",
+      "explanation": "인도사목: indole alkaloid — reserpine, ajmaline\n\n보기 풀이\n✔ indole alkaloid → 인도사목·카라발두·호미카\n✗ quinolizidine alkaloid → 고삼·천골\n✗ steroidal alkaloid → 여로·절패모\n✗ phenylethanoid glycoside → 한속단\n✗ secoiridoid → 용담·겐티아나근·진교\n\n📊 족보 등급 S · 6년 출제\n핵심: 인도사목 = indole alkaloid (reserpine, ajmaline)"
+    },
+    {
+      "id": 10,
+      "question": "[계열 · 인삼] 인삼(Ginseng Radix)의 주성분 계열은?",
+      "choices": [
+        "isoflavonoid",
+        "dammarane saponin",
+        "glucosinolate",
+        "diterpenoid",
+        "pregnane glycoside"
+      ],
+      "answer": "dammarane saponin",
+      "explanation": "인삼: dammarane saponin — ginsenoside Rb₁, Rg₁\n(Ro만 oleanane형)\n\n보기 풀이\n✔ dammarane saponin → 삼칠·인삼·홍삼\n✗ pregnane glycoside → 백미\n✗ diterpenoid → 단삼·대극·독활\n✗ glucosinolate → 개자·내복자\n✗ isoflavonoid → 갈근·갈화·황기\n\n📊 족보 등급 S · 4년 출제\n핵심: 인삼 = dammarane saponin (ginsenoside Rb₁, Rg₁)"
+    },
+    {
+      "id": 11,
+      "question": "[계열 · 홍삼] 홍삼(Ginseng Radix Rubra)의 주성분 계열은?",
+      "choices": [
+        "phorbol ester",
+        "sesquiterpene lactone",
+        "phthalide",
+        "cyclopentenyl 지방산",
+        "dammarane saponin"
+      ],
+      "answer": "dammarane saponin",
+      "explanation": "홍삼: dammarane saponin — ginsenoside Rg₃, Rh₂\n(찔 때 생기는 ginsenoside)\n\n보기 풀이\n✔ dammarane saponin → 삼칠·인삼·홍삼\n✗ phorbol ester → 파두\n✗ sesquiterpene lactone → 목향\n✗ phthalide → 일당귀·천궁\n✗ cyclopentenyl 지방산 → 대풍자\n\n📊 족보 등급 A · 3년 출제\n핵심: 홍삼 = dammarane saponin (ginsenoside Rg₃, Rh₂)"
+    },
+    {
+      "id": 12,
+      "question": "[계열 · 자근] 자근(Lithospermi Radix)의 주성분 계열은?",
+      "choices": [
+        "naphthoquinone",
+        "청산배당체",
+        "phthalide",
+        "phenylpropene",
+        "cyclopentenyl 지방산"
+      ],
+      "answer": "naphthoquinone",
+      "explanation": "자근: naphthoquinone — shikonin, acetylshikonin\n(적색 색소)\n\n보기 풀이\n✔ naphthoquinone → 자근\n✗ phthalide → 일당귀·천궁\n✗ phenylpropene → 세신·석창포·육두구\n✗ cyclopentenyl 지방산 → 대풍자\n✗ 청산배당체 → 아마인·행인·고편도\n\n📊 족보 등급 S · 4년 출제\n핵심: 자근 = naphthoquinone (shikonin, acetylshikonin)"
+    },
+    {
+      "id": 13,
+      "question": "[계열 · 작약] 작약(Paeoniae Radix)의 주성분 계열은?",
+      "choices": [
+        "phorbol ester",
+        "지방산 ester",
+        "dammarane saponin",
+        "monoterpene glycoside",
+        "quinolizidine alkaloid"
+      ],
+      "answer": "monoterpene glycoside",
+      "explanation": "작약: monoterpene glycoside — paeoniflorin, albiflorin\n(tannin·paeonol도 있음)\n\n보기 풀이\n✔ monoterpene glycoside → 작약\n✗ dammarane saponin → 삼칠·인삼·홍삼\n✗ phorbol ester → 파두\n✗ 지방산 ester → 의이인\n✗ quinolizidine alkaloid → 고삼·천골\n\n📊 족보 등급 A · 3년 출제\n핵심: 작약 = monoterpene glycoside (paeoniflorin, albiflorin)"
+    },
+    {
+      "id": 14,
+      "question": "[계열 · 전호] 전호(Peucedani Radix)의 주성분 계열은?",
+      "choices": [
+        "수지배당체",
+        "isoflavonoid",
+        "glucosinolate",
+        "pyranocoumarin",
+        "phenylpropene"
+      ],
+      "answer": "pyranocoumarin",
+      "explanation": "전호: pyranocoumarin — praeruptorin A·B\n(khellactone형)\n\n보기 풀이\n✔ pyranocoumarin → 당귀·전호\n✗ isoflavonoid → 갈근·갈화·황기\n✗ phenylpropene → 세신·석창포·육두구\n✗ 수지배당체 → 견우자\n✗ glucosinolate → 개자·내복자\n\n📊 족보 등급 B · 1년 출제\n핵심: 전호 = pyranocoumarin (praeruptorin A·B)"
+    },
+    {
+      "id": 15,
+      "question": "[계열 · 지유] 지유(Sanguisorbae Radix)의 주성분 계열은?",
+      "choices": [
+        "ecdysteroid",
+        "tannin",
+        "pyranocoumarin",
+        "isoquinoline alkaloid",
+        "chromone"
+      ],
+      "answer": "tannin",
+      "explanation": "지유: tannin — sanguiin H-6\n(ellagitannin)\n\n보기 풀이\n✔ tannin → 지유\n✗ pyranocoumarin → 당귀·전호\n✗ chromone → 방풍·승마\n✗ isoquinoline alkaloid → 토근·방기·연자육\n✗ ecdysteroid → 우슬\n\n📊 족보 등급 A · 3년 출제\n핵심: 지유 = tannin (sanguiin H-6)"
+    },
+    {
+      "id": 16,
+      "question": "[계열 · 지황] 지황(Rehmanniae Radix)의 주성분 계열은?",
+      "choices": [
+        "phthalide",
+        "pregnane glycoside",
+        "iridoid",
+        "tropane alkaloid",
+        "sesquiterpenoid"
+      ],
+      "answer": "iridoid",
+      "explanation": "지황: iridoid — catalpol, aucubin\n\n보기 풀이\n✔ iridoid → 속단·지황·숙지황\n✗ pregnane glycoside → 백미\n✗ sesquiterpenoid → 길초근·오약·백출\n✗ tropane alkaloid → 스코폴리아근·벨라돈나근·다투라엽\n✗ phthalide → 일당귀·천궁\n\n📊 족보 등급 S · 5년 출제\n핵심: 지황 = iridoid (catalpol, aucubin)"
+    },
+    {
+      "id": 17,
+      "question": "[계열 · 숙지황] 숙지황(Rehmanniae Radix Preparata)의 주성분 계열은?",
+      "choices": [
+        "dammarane saponin",
+        "iridoid",
+        "rotenoid",
+        "diterpene alkaloid",
+        "sesquiterpene lactone"
+      ],
+      "answer": "iridoid",
+      "explanation": "숙지황: iridoid — catalpol\n(지표는 찔 때 생기는 5-HMF)\n\n보기 풀이\n✔ iridoid → 속단·지황·숙지황\n✗ sesquiterpene lactone → 목향\n✗ dammarane saponin → 삼칠·인삼·홍삼\n✗ rotenoid → 데리스근\n✗ diterpene alkaloid → 부자·천오·초오\n\n📊 족보 등급 S · 6년 출제\n핵심: 숙지황 = iridoid (catalpol)"
+    },
+    {
+      "id": 18,
+      "question": "[계열 · 천초근] 천초근(Rubiae Radix)의 주성분 계열은?",
+      "choices": [
+        "cyclopeptide",
+        "stilbene",
+        "rotenoid",
+        "anthraquinone",
+        "단백질"
+      ],
+      "answer": "anthraquinone",
+      "explanation": "천초근: anthraquinone — alizarin, purpurin\n(붉은 색소)\n\n보기 풀이\n✔ anthraquinone → 천초근·대황·결명자\n✗ rotenoid → 데리스근\n✗ stilbene → 하수오\n✗ cyclopeptide → 은시호\n✗ 단백질 → 괄루근\n\n📊 족보 등급 B · 1년 출제\n핵심: 천초근 = anthraquinone (alizarin, purpurin)"
+    },
+    {
+      "id": 19,
+      "question": "[계열 · 칼룸바] 칼룸바(Calumbae Radix)의 주성분 계열은?",
+      "choices": [
+        "chromone",
+        "cyclopeptide alkaloid",
+        "protoberberine alkaloid",
+        "ecdysteroid",
+        "pyridine alkaloid"
+      ],
+      "answer": "protoberberine alkaloid",
+      "explanation": "칼룸바: protoberberine alkaloid — palmatine, jateorrhizine\n\n보기 풀이\n✔ protoberberine alkaloid → 칼룸바·현호색·황련\n✗ pyridine alkaloid → 빈랑자\n✗ cyclopeptide alkaloid → 산조인\n✗ chromone → 방풍·승마\n✗ ecdysteroid → 우슬\n\n📊 족보 등급 A · 3년 출제\n핵심: 칼룸바 = protoberberine alkaloid (palmatine, jateorrhizine)"
+    },
+    {
+      "id": 20,
+      "question": "[계열 · 토근] 토근(Ipecacuanhae Radix et Rhizoma)의 주성분 계열은?",
+      "choices": [
+        "tropolone alkaloid",
+        "점액질",
+        "isoquinoline alkaloid",
+        "purine alkaloid",
+        "naphthoquinone"
+      ],
+      "answer": "isoquinoline alkaloid",
+      "explanation": "토근: isoquinoline alkaloid — emetine, cephaeline\n(emetine형(protoberberine 아님))\n\n보기 풀이\n✔ isoquinoline alkaloid → 토근·방기·연자육\n✗ tropolone alkaloid → 콜히쿰자\n✗ purine alkaloid → 커피두\n✗ naphthoquinone → 자근\n✗ 점액질 → 차전자\n\n📊 족보 등급 S · 4년 출제\n핵심: 토근 = isoquinoline alkaloid (emetine, cephaeline)"
+    },
+    {
+      "id": 21,
+      "question": "[계열 · 파극천] 파극천(Morindae Radix)의 주성분 계열은?",
+      "choices": [
+        "tannin",
+        "phorbol ester",
+        "pregnane glycoside",
+        "iridoid",
+        "protoberberine alkaloid"
+      ],
+      "answer": "iridoid",
+      "explanation": "파극천: iridoid — monotropein, asperuloside\n(anthraquinone도 있음)\n\n보기 풀이\n✔ iridoid → 속단·지황·숙지황\n✗ pregnane glycoside → 백미\n✗ phorbol ester → 파두\n✗ tannin → 지유\n✗ protoberberine alkaloid → 칼룸바·현호색·황련\n\n📊 족보 등급 C\n핵심: 파극천 = iridoid (monotropein, asperuloside)"
+    },
+    {
+      "id": 22,
+      "question": "[계열 · 하수오] 하수오(Polygoni Multiflori Radix)의 주성분 계열은?",
+      "choices": [
+        "isoquinoline alkaloid",
+        "stilbene",
+        "flavonoid",
+        "chromone",
+        "Stemona alkaloid"
+      ],
+      "answer": "stilbene",
+      "explanation": "하수오: stilbene — 2,3,5,4′-tetrahydroxystilbene glucoside(TSG)\n(anthraquinone도 있음)\n\n보기 풀이\n✔ stilbene → 하수오\n✗ flavonoid → 황금·토사자·욱리인\n✗ chromone → 방풍·승마\n✗ isoquinoline alkaloid → 토근·방기·연자육\n✗ Stemona alkaloid → 백부근\n\n📊 족보 등급 S · 4년 출제\n핵심: 하수오 = stilbene (2,3,5,4′-tetrahydroxystilbene glucoside(TSG))"
+    },
+    {
+      "id": 23,
+      "question": "[계열 · 현삼] 현삼(Scrophulariae Radix)의 주성분 계열은?",
+      "choices": [
+        "diterpenoid",
+        "polyacetylene",
+        "steroidal alkaloid",
+        "iridoid",
+        "ecdysteroid"
+      ],
+      "answer": "iridoid",
+      "explanation": "현삼: iridoid — harpagide, harpagoside\n\n보기 풀이\n✔ iridoid → 속단·지황·숙지황\n✗ diterpenoid → 단삼·대극·독활\n✗ ecdysteroid → 우슬\n✗ polyacetylene → 해방풍\n✗ steroidal alkaloid → 여로·절패모\n\n📊 족보 등급 S · 5년 출제\n핵심: 현삼 = iridoid (harpagide, harpagoside)"
+    },
+    {
+      "id": 24,
+      "question": "[계열 · 황금] 황금(Scutellariae Radix)의 주성분 계열은?",
+      "choices": [
+        "diarylheptanoid",
+        "pyridine alkaloid",
+        "flavonoid",
+        "naphthoquinone",
+        "pregnane glycoside"
+      ],
+      "answer": "flavonoid",
+      "explanation": "황금: flavonoid — baicalin, wogonin\n\n보기 풀이\n✔ flavonoid → 황금·토사자·욱리인\n✗ diarylheptanoid → 울금\n✗ naphthoquinone → 자근\n✗ pyridine alkaloid → 빈랑자\n✗ pregnane glycoside → 백미\n\n📊 족보 등급 S · 4년 출제\n핵심: 황금 = flavonoid (baicalin, wogonin)"
+    },
+    {
+      "id": 25,
+      "question": "[계열 · 황기] 황기(Astragali Radix)의 주성분 계열은?",
+      "choices": [
+        "indole alkaloid",
+        "phenylethanoid glycoside",
+        "cyclopeptide alkaloid",
+        "isoflavonoid",
+        "diarylheptanoid"
+      ],
+      "answer": "isoflavonoid",
+      "explanation": "황기: isoflavonoid — formononetin, calycosin\n(saponin(astragaloside)도 있음)\n\n보기 풀이\n✔ isoflavonoid → 갈근·갈화·황기\n✗ diarylheptanoid → 울금\n✗ phenylethanoid glycoside → 한속단\n✗ cyclopeptide alkaloid → 산조인\n✗ indole alkaloid → 인도사목·카라발두·호미카\n\n📊 족보 등급 S · 4년 출제\n핵심: 황기 = isoflavonoid (formononetin, calycosin)"
+    },
+    {
+      "id": 26,
+      "question": "[계열 · 대산] 대산(Allii Bulbus)의 주성분 계열은?",
+      "choices": [
+        "diarylheptanoid",
+        "청산배당체",
+        "황 함유 화합물",
+        "수지배당체",
+        "점액질"
+      ],
+      "answer": "황 함유 화합물",
+      "explanation": "대산: 황 함유 화합물 — alliin → allicin\n\n보기 풀이\n✔ 황 함유 화합물 → 대산·총백\n✗ 청산배당체 → 아마인·행인·고편도\n✗ 수지배당체 → 견우자\n✗ 점액질 → 차전자\n✗ diarylheptanoid → 울금\n\n📊 족보 등급 A · 3년 출제\n핵심: 대산 = 황 함유 화합물 (alliin → allicin)"
+    },
+    {
+      "id": 27,
+      "question": "[계열 · 총백] 총백(Allii Fistulosi Bulbus)의 주성분 계열은?",
+      "choices": [
+        "황 함유 화합물",
+        "수지배당체",
+        "청산배당체",
+        "phenylpropene",
+        "diarylheptanoid"
+      ],
+      "answer": "황 함유 화합물",
+      "explanation": "총백: 황 함유 화합물 — allicin\n\n보기 풀이\n✔ 황 함유 화합물 → 대산·총백\n✗ 수지배당체 → 견우자\n✗ 청산배당체 → 아마인·행인·고편도\n✗ phenylpropene → 세신·석창포·육두구\n✗ diarylheptanoid → 울금\n\n📊 족보 등급 C\n핵심: 총백 = 황 함유 화합물 (allicin)"
+    },
+    {
+      "id": 28,
+      "question": "[계열 · 대황] 대황(Rhei Radix et Rhizoma)의 주성분 계열은?",
+      "choices": [
+        "phenylethanoid glycoside",
+        "iridoid",
+        "pyridine alkaloid",
+        "anthraquinone",
+        "chromone"
+      ],
+      "answer": "anthraquinone",
+      "explanation": "대황: anthraquinone — sennoside A, rhein, emodin\n(sennoside는 dianthrone 배당체)\n\n보기 풀이\n✔ anthraquinone → 천초근·대황·결명자\n✗ chromone → 방풍·승마\n✗ phenylethanoid glycoside → 한속단\n✗ iridoid → 속단·지황·숙지황\n✗ pyridine alkaloid → 빈랑자\n\n📊 족보 등급 A · 3년 출제\n핵심: 대황 = anthraquinone (sennoside A, rhein, emodin)"
+    },
+    {
+      "id": 29,
+      "question": "[계열 · 맥문동] 맥문동(Liriopis seu Ophiopogonis Tuber)의 주성분 계열은?",
+      "choices": [
+        "steroidal saponin",
+        "glucosinolate",
+        "pregnane glycoside",
+        "phenol 배당체",
+        "iridoid"
+      ],
+      "answer": "steroidal saponin",
+      "explanation": "맥문동: steroidal saponin — ophiopogonin D\n\n보기 풀이\n✔ steroidal saponin → 맥문동·산약·지모\n✗ pregnane glycoside → 백미\n✗ iridoid → 속단·지황·숙지황\n✗ glucosinolate → 개자·내복자\n✗ phenol 배당체 → 천마\n\n📊 족보 등급 B · 1년 출제\n핵심: 맥문동 = steroidal saponin (ophiopogonin D)"
+    }
+  ]
+}

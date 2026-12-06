@@ -1,0 +1,358 @@
+{
+  "deckId": "pharmacognosy-final-ax-cls-r1-4",
+  "subject": "생약학",
+  "title": "🎯 축: 성분 계열 1회전 (4/4) 13~14주",
+  "questions": [
+    {
+      "id": 1,
+      "question": "[계열 · 개자] 개자(Brassicae Semen)의 주성분 계열은?",
+      "choices": [
+        "강심배당체",
+        "triterpenoid",
+        "glucosinolate",
+        "rotenoid",
+        "수지배당체"
+      ],
+      "answer": "glucosinolate",
+      "explanation": "개자: glucosinolate — sinigrin → allyl isothiocyanate\n\n보기 풀이\n✔ glucosinolate → 개자·내복자\n✗ 수지배당체 → 견우자\n✗ 강심배당체 → 스트로판투스·정력자\n✗ rotenoid → 데리스근\n✗ triterpenoid → 모근·삼릉·택사\n\n📊 족보 등급 A · 3년 출제\n핵심: 개자 = glucosinolate (sinigrin → allyl isothiocyanate)"
+    },
+    {
+      "id": 2,
+      "question": "[계열 · 견우자] 견우자(Pharbitidis Semen)의 주성분 계열은?",
+      "choices": [
+        "강심배당체",
+        "수지배당체",
+        "청산배당체",
+        "cyclopeptide alkaloid",
+        "diterpene alkaloid"
+      ],
+      "answer": "수지배당체",
+      "explanation": "견우자: 수지배당체 — pharbitin\n\n보기 풀이\n✔ 수지배당체 → 견우자\n✗ 청산배당체 → 아마인·행인·고편도\n✗ 강심배당체 → 스트로판투스·정력자\n✗ diterpene alkaloid → 부자·천오·초오\n✗ cyclopeptide alkaloid → 산조인\n\n📊 족보 등급 A · 3년 출제\n핵심: 견우자 = 수지배당체 (pharbitin)"
+    },
+    {
+      "id": 3,
+      "question": "[계열 · 결명자] 결명자(Cassiae Semen)의 주성분 계열은?",
+      "choices": [
+        "rotenoid",
+        "phenylpropene",
+        "지방산 ester",
+        "pregnane glycoside",
+        "anthraquinone"
+      ],
+      "answer": "anthraquinone",
+      "explanation": "결명자: anthraquinone — chrysophanol, obtusifolin\n\n보기 풀이\n✔ anthraquinone → 천초근·대황·결명자\n✗ phenylpropene → 세신·석창포·육두구\n✗ rotenoid → 데리스근\n✗ pregnane glycoside → 백미\n✗ 지방산 ester → 의이인\n\n📊 족보 등급 C\n핵심: 결명자 = anthraquinone (chrysophanol, obtusifolin)"
+    },
+    {
+      "id": 4,
+      "question": "[계열 · 괄루인] 괄루인(Trichosanthis Semen)의 주성분 계열은?",
+      "choices": [
+        "purine alkaloid",
+        "triterpenoid",
+        "ecdysteroid",
+        "polyacetylene",
+        "iridoid"
+      ],
+      "answer": "triterpenoid",
+      "explanation": "괄루인: triterpenoid — karounidiol\n(multiflorane형)\n\n보기 풀이\n✔ triterpenoid → 모근·삼릉·택사\n✗ iridoid → 속단·지황·숙지황\n✗ ecdysteroid → 우슬\n✗ polyacetylene → 해방풍\n✗ purine alkaloid → 커피두\n\n📊 족보 등급 S · 5년 출제\n핵심: 괄루인 = triterpenoid (karounidiol)"
+    },
+    {
+      "id": 5,
+      "question": "[계열 · 내복자] 내복자(Raphani Semen)의 주성분 계열은?",
+      "choices": [
+        "tropolone alkaloid",
+        "수지배당체",
+        "glycerol glycoside",
+        "rotenoid",
+        "glucosinolate"
+      ],
+      "answer": "glucosinolate",
+      "explanation": "내복자: glucosinolate — sulphoraphene, brassinin\n\n보기 풀이\n✔ glucosinolate → 개자·내복자\n✗ glycerol glycoside → 백합\n✗ 수지배당체 → 견우자\n✗ rotenoid → 데리스근\n✗ tropolone alkaloid → 콜히쿰자\n\n📊 족보 등급 C\n핵심: 내복자 = glucosinolate (sulphoraphene, brassinin)"
+    },
+    {
+      "id": 6,
+      "question": "[계열 · 대풍자] 대풍자(Hydnocarpi Semen)의 주성분 계열은?",
+      "choices": [
+        "stilbene",
+        "monoterpene glycoside",
+        "polyacetylene",
+        "단백질",
+        "cyclopentenyl 지방산"
+      ],
+      "answer": "cyclopentenyl 지방산",
+      "explanation": "대풍자: cyclopentenyl 지방산 — hydnocarpic acid, chaulmoogric acid\n(대풍자유)\n\n보기 풀이\n✔ cyclopentenyl 지방산 → 대풍자\n✗ 단백질 → 괄루근\n✗ polyacetylene → 해방풍\n✗ monoterpene glycoside → 작약\n✗ stilbene → 하수오\n\n📊 족보 등급 A · 3년 출제\n핵심: 대풍자 = cyclopentenyl 지방산 (hydnocarpic acid, chaulmoogric acid)"
+    },
+    {
+      "id": 7,
+      "question": "[계열 · 백자인] 백자인(Thujae Semen)의 주성분 계열은?",
+      "choices": [
+        "quinolizidine alkaloid",
+        "isoquinoline alkaloid",
+        "ecdysteroid",
+        "sesquiterpenoid",
+        "monoterpene glycoside"
+      ],
+      "answer": "sesquiterpenoid",
+      "explanation": "백자인: sesquiterpenoid — cedrol\n\n보기 풀이\n✔ sesquiterpenoid → 길초근·오약·백출\n✗ ecdysteroid → 우슬\n✗ monoterpene glycoside → 작약\n✗ quinolizidine alkaloid → 고삼·천골\n✗ isoquinoline alkaloid → 토근·방기·연자육\n\n📊 족보 등급 B · 1년 출제\n핵심: 백자인 = sesquiterpenoid (cedrol)"
+    },
+    {
+      "id": 8,
+      "question": "[계열 · 보골지] 보골지(Psoraleae Semen)의 주성분 계열은?",
+      "choices": [
+        "chromone",
+        "furanocoumarin",
+        "polyacetylene",
+        "rotenoid",
+        "청산배당체"
+      ],
+      "answer": "furanocoumarin",
+      "explanation": "보골지: furanocoumarin — psoralen, angelicin\n\n보기 풀이\n✔ furanocoumarin → 강활·백지·보골지\n✗ rotenoid → 데리스근\n✗ chromone → 방풍·승마\n✗ 청산배당체 → 아마인·행인·고편도\n✗ polyacetylene → 해방풍\n\n📊 족보 등급 A · 3년 출제\n핵심: 보골지 = furanocoumarin (psoralen, angelicin)"
+    },
+    {
+      "id": 9,
+      "question": "[계열 · 빈랑자] 빈랑자(Arecae Semen)의 주성분 계열은?",
+      "choices": [
+        "quinolizidine alkaloid",
+        "protoberberine alkaloid",
+        "pyridine alkaloid",
+        "phthalide",
+        "flavonoid"
+      ],
+      "answer": "pyridine alkaloid",
+      "explanation": "빈랑자: pyridine alkaloid — arecoline\n\n보기 풀이\n✔ pyridine alkaloid → 빈랑자\n✗ protoberberine alkaloid → 칼룸바·현호색·황련\n✗ quinolizidine alkaloid → 고삼·천골\n✗ flavonoid → 황금·토사자·욱리인\n✗ phthalide → 일당귀·천궁\n\n📊 족보 등급 B · 1년 출제\n핵심: 빈랑자 = pyridine alkaloid (arecoline)"
+    },
+    {
+      "id": 10,
+      "question": "[계열 · 산조인] 산조인(Zizyphi Semen)의 주성분 계열은?",
+      "choices": [
+        "tropane alkaloid",
+        "cyclopeptide alkaloid",
+        "강심배당체",
+        "pyridine alkaloid",
+        "phorbol ester"
+      ],
+      "answer": "cyclopeptide alkaloid",
+      "explanation": "산조인: cyclopeptide alkaloid — sanjoinine A\n\n보기 풀이\n✔ cyclopeptide alkaloid → 산조인\n✗ tropane alkaloid → 스코폴리아근·벨라돈나근·다투라엽\n✗ pyridine alkaloid → 빈랑자\n✗ phorbol ester → 파두\n✗ 강심배당체 → 스트로판투스·정력자\n\n📊 족보 등급 A · 2년 출제\n핵심: 산조인 = cyclopeptide alkaloid (sanjoinine A)"
+    },
+    {
+      "id": 11,
+      "question": "[계열 · 스트로판투스] 스트로판투스(Strophanthi Semen)의 주성분 계열은?",
+      "choices": [
+        "glucosinolate",
+        "강심배당체",
+        "cyclopeptide alkaloid",
+        "수지배당체",
+        "phenol 배당체"
+      ],
+      "answer": "강심배당체",
+      "explanation": "스트로판투스: 강심배당체 — G-strophanthin(= ouabain)\n\n보기 풀이\n✔ 강심배당체 → 스트로판투스·정력자\n✗ 수지배당체 → 견우자\n✗ glucosinolate → 개자·내복자\n✗ phenol 배당체 → 천마\n✗ cyclopeptide alkaloid → 산조인\n\n📊 족보 등급 B · 1년 출제\n핵심: 스트로판투스 = 강심배당체 (G-strophanthin(= ouabain))"
+    },
+    {
+      "id": 12,
+      "question": "[계열 · 아마인] 아마인(Lini Semen)의 주성분 계열은?",
+      "choices": [
+        "청산배당체",
+        "glucosinolate",
+        "tropolone alkaloid",
+        "수지배당체",
+        "triterpenoid saponin"
+      ],
+      "answer": "청산배당체",
+      "explanation": "아마인: 청산배당체 — linamarin\n\n보기 풀이\n✔ 청산배당체 → 아마인·행인·고편도\n✗ 수지배당체 → 견우자\n✗ glucosinolate → 개자·내복자\n✗ triterpenoid saponin → 감초·길경·백두옹\n✗ tropolone alkaloid → 콜히쿰자\n\n📊 족보 등급 A · 3년 출제\n핵심: 아마인 = 청산배당체 (linamarin)"
+    },
+    {
+      "id": 13,
+      "question": "[계열 · 연자육] 연자육(Nelumbinis Semen)의 주성분 계열은?",
+      "choices": [
+        "steroidal alkaloid",
+        "quinolizidine alkaloid",
+        "isoquinoline alkaloid",
+        "isoflavonoid",
+        "iridoid"
+      ],
+      "answer": "isoquinoline alkaloid",
+      "explanation": "연자육: isoquinoline alkaloid — armepavine, N-methylcoclaurine\n(benzylisoquinoline·aporphine형)\n\n보기 풀이\n✔ isoquinoline alkaloid → 토근·방기·연자육\n✗ steroidal alkaloid → 여로·절패모\n✗ quinolizidine alkaloid → 고삼·천골\n✗ iridoid → 속단·지황·숙지황\n✗ isoflavonoid → 갈근·갈화·황기\n\n📊 족보 등급 C\n핵심: 연자육 = isoquinoline alkaloid (armepavine, N-methylcoclaurine)"
+    },
+    {
+      "id": 14,
+      "question": "[계열 · 육두구] 육두구(Myristicae Semen)의 주성분 계열은?",
+      "choices": [
+        "pyranocoumarin",
+        "isoquinoline alkaloid",
+        "furanocoumarin",
+        "phenylpropene",
+        "iridoid"
+      ],
+      "answer": "phenylpropene",
+      "explanation": "육두구: phenylpropene — myristicin, safrole\n\n보기 풀이\n✔ phenylpropene → 세신·석창포·육두구\n✗ pyranocoumarin → 당귀·전호\n✗ furanocoumarin → 강활·백지·보골지\n✗ isoquinoline alkaloid → 토근·방기·연자육\n✗ iridoid → 속단·지황·숙지황\n\n📊 족보 등급 A · 3년 출제\n핵심: 육두구 = phenylpropene (myristicin, safrole)"
+    },
+    {
+      "id": 15,
+      "question": "[계열 · 의이인] 의이인(Coicis Semen)의 주성분 계열은?",
+      "choices": [
+        "pyridine alkaloid",
+        "pyranocoumarin",
+        "polyacetylene",
+        "지방산 ester",
+        "cyclopeptide"
+      ],
+      "answer": "지방산 ester",
+      "explanation": "의이인: 지방산 ester — coixenolide\n\n보기 풀이\n✔ 지방산 ester → 의이인\n✗ polyacetylene → 해방풍\n✗ cyclopeptide → 은시호\n✗ pyranocoumarin → 당귀·전호\n✗ pyridine alkaloid → 빈랑자\n\n📊 족보 등급 A · 2년 출제\n핵심: 의이인 = 지방산 ester (coixenolide)"
+    },
+    {
+      "id": 16,
+      "question": "[계열 · 정력자] 정력자(Lepidii seu Descurainiae Semen)의 주성분 계열은?",
+      "choices": [
+        "강심배당체",
+        "isoflavonoid",
+        "glycerol glycoside",
+        "furanocoumarin",
+        "청산배당체"
+      ],
+      "answer": "강심배당체",
+      "explanation": "정력자: 강심배당체 — helveticoside, evomonoside\n(glucosinolate도 있음)\n\n보기 풀이\n✔ 강심배당체 → 스트로판투스·정력자\n✗ glycerol glycoside → 백합\n✗ 청산배당체 → 아마인·행인·고편도\n✗ isoflavonoid → 갈근·갈화·황기\n✗ furanocoumarin → 강활·백지·보골지\n\n📊 족보 등급 C\n핵심: 정력자 = 강심배당체 (helveticoside, evomonoside)"
+    },
+    {
+      "id": 17,
+      "question": "[계열 · 차전자] 차전자(Plantaginis Semen)의 주성분 계열은?",
+      "choices": [
+        "단백질",
+        "점액질",
+        "청산배당체",
+        "지방산 ester",
+        "pyridine alkaloid"
+      ],
+      "answer": "점액질",
+      "explanation": "차전자: 점액질 — plantasan\n(iridoid(aucubin)도 있음)\n\n보기 풀이\n✔ 점액질 → 차전자\n✗ 단백질 → 괄루근\n✗ 지방산 ester → 의이인\n✗ 청산배당체 → 아마인·행인·고편도\n✗ pyridine alkaloid → 빈랑자\n\n📊 족보 등급 C\n핵심: 차전자 = 점액질 (plantasan)"
+    },
+    {
+      "id": 18,
+      "question": "[계열 · 카라발두] 카라발두(Physostigmatis Semen)의 주성분 계열은?",
+      "choices": [
+        "diterpene alkaloid",
+        "polyacetylene",
+        "indole alkaloid",
+        "Stemona alkaloid",
+        "isoflavonoid"
+      ],
+      "answer": "indole alkaloid",
+      "explanation": "카라발두: indole alkaloid — physostigmine(= eserine)\n\n보기 풀이\n✔ indole alkaloid → 인도사목·카라발두·호미카\n✗ diterpene alkaloid → 부자·천오·초오\n✗ Stemona alkaloid → 백부근\n✗ polyacetylene → 해방풍\n✗ isoflavonoid → 갈근·갈화·황기\n\n📊 족보 등급 A · 3년 출제\n핵심: 카라발두 = indole alkaloid (physostigmine(= eserine))"
+    },
+    {
+      "id": 19,
+      "question": "[계열 · 커피두] 커피두(Coffeae Semen)의 주성분 계열은?",
+      "choices": [
+        "sesquiterpenoid",
+        "isoflavonoid",
+        "isoquinoline alkaloid",
+        "purine alkaloid",
+        "Stemona alkaloid"
+      ],
+      "answer": "purine alkaloid",
+      "explanation": "커피두: purine alkaloid — caffeine\n\n보기 풀이\n✔ purine alkaloid → 커피두\n✗ Stemona alkaloid → 백부근\n✗ isoquinoline alkaloid → 토근·방기·연자육\n✗ sesquiterpenoid → 길초근·오약·백출\n✗ isoflavonoid → 갈근·갈화·황기\n\n📊 족보 등급 B · 1년 출제\n핵심: 커피두 = purine alkaloid (caffeine)"
+    },
+    {
+      "id": 20,
+      "question": "[계열 · 콜히쿰자] 콜히쿰자(Colchici Semen)의 주성분 계열은?",
+      "choices": [
+        "flavonoid",
+        "tropolone alkaloid",
+        "Stemona alkaloid",
+        "tropane alkaloid",
+        "anthraquinone"
+      ],
+      "answer": "tropolone alkaloid",
+      "explanation": "콜히쿰자: tropolone alkaloid — colchicine\n\n보기 풀이\n✔ tropolone alkaloid → 콜히쿰자\n✗ tropane alkaloid → 스코폴리아근·벨라돈나근·다투라엽\n✗ Stemona alkaloid → 백부근\n✗ flavonoid → 황금·토사자·욱리인\n✗ anthraquinone → 천초근·대황·결명자\n\n📊 족보 등급 C\n핵심: 콜히쿰자 = tropolone alkaloid (colchicine)"
+    },
+    {
+      "id": 21,
+      "question": "[계열 · 토사자] 토사자(Cuscutae Semen)의 주성분 계열은?",
+      "choices": [
+        "황 함유 화합물",
+        "flavonoid",
+        "naphthoquinone",
+        "tropolone alkaloid",
+        "anthraquinone"
+      ],
+      "answer": "flavonoid",
+      "explanation": "토사자: flavonoid — hyperoside, quercetin\n\n보기 풀이\n✔ flavonoid → 황금·토사자·욱리인\n✗ anthraquinone → 천초근·대황·결명자\n✗ naphthoquinone → 자근\n✗ tropolone alkaloid → 콜히쿰자\n✗ 황 함유 화합물 → 대산·총백\n\n📊 족보 등급 B · 1년 출제\n핵심: 토사자 = flavonoid (hyperoside, quercetin)"
+    },
+    {
+      "id": 22,
+      "question": "[계열 · 파두] 파두(Crotonis Semen)의 주성분 계열은?",
+      "choices": [
+        "furanocoumarin",
+        "청산배당체",
+        "triterpenoid saponin",
+        "phorbol ester",
+        "ecdysteroid"
+      ],
+      "answer": "phorbol ester",
+      "explanation": "파두: phorbol ester — phorbol ester(croton resin)\n\n보기 풀이\n✔ phorbol ester → 파두\n✗ ecdysteroid → 우슬\n✗ triterpenoid saponin → 감초·길경·백두옹\n✗ furanocoumarin → 강활·백지·보골지\n✗ 청산배당체 → 아마인·행인·고편도\n\n📊 족보 등급 A · 3년 출제\n핵심: 파두 = phorbol ester (phorbol ester(croton resin))"
+    },
+    {
+      "id": 23,
+      "question": "[계열 · 행인] 행인(Armeniacae Semen)의 주성분 계열은?",
+      "choices": [
+        "청산배당체",
+        "glucosinolate",
+        "indole alkaloid",
+        "황 함유 화합물",
+        "furanocoumarin"
+      ],
+      "answer": "청산배당체",
+      "explanation": "행인: 청산배당체 — amygdalin\n\n보기 풀이\n✔ 청산배당체 → 아마인·행인·고편도\n✗ glucosinolate → 개자·내복자\n✗ 황 함유 화합물 → 대산·총백\n✗ indole alkaloid → 인도사목·카라발두·호미카\n✗ furanocoumarin → 강활·백지·보골지\n\n📊 족보 등급 B · 1년 출제\n핵심: 행인 = 청산배당체 (amygdalin)"
+    },
+    {
+      "id": 24,
+      "question": "[계열 · 고편도] 고편도(Amygdali Semen Amara)의 주성분 계열은?",
+      "choices": [
+        "청산배당체",
+        "tropolone alkaloid",
+        "cyclopentenyl 지방산",
+        "강심배당체",
+        "황 함유 화합물"
+      ],
+      "answer": "청산배당체",
+      "explanation": "고편도: 청산배당체 — amygdalin\n\n보기 풀이\n✔ 청산배당체 → 아마인·행인·고편도\n✗ 강심배당체 → 스트로판투스·정력자\n✗ 황 함유 화합물 → 대산·총백\n✗ tropolone alkaloid → 콜히쿰자\n✗ cyclopentenyl 지방산 → 대풍자\n\n📊 족보 등급 B · 1년 출제\n핵심: 고편도 = 청산배당체 (amygdalin)"
+    },
+    {
+      "id": 25,
+      "question": "[계열 · 도인] 도인(Persicae Semen)의 주성분 계열은?",
+      "choices": [
+        "tannin",
+        "황 함유 화합물",
+        "sesquiterpenoid",
+        "청산배당체",
+        "glucosinolate"
+      ],
+      "answer": "청산배당체",
+      "explanation": "도인: 청산배당체 — amygdalin\n\n보기 풀이\n✔ 청산배당체 → 아마인·행인·고편도\n✗ 황 함유 화합물 → 대산·총백\n✗ glucosinolate → 개자·내복자\n✗ sesquiterpenoid → 길초근·오약·백출\n✗ tannin → 지유\n\n📊 족보 등급 C\n핵심: 도인 = 청산배당체 (amygdalin)"
+    },
+    {
+      "id": 26,
+      "question": "[계열 · 욱리인] 욱리인(Pruni Japonicae Semen)의 주성분 계열은?",
+      "choices": [
+        "polyacetylene",
+        "flavonoid",
+        "isoquinoline alkaloid",
+        "phenylpropene",
+        "diarylheptanoid"
+      ],
+      "answer": "flavonoid",
+      "explanation": "욱리인: flavonoid — prunuside(= multiflorin A)\n(amygdalin(청산배당체)도 있음)\n\n보기 풀이\n✔ flavonoid → 황금·토사자·욱리인\n✗ phenylpropene → 세신·석창포·육두구\n✗ diarylheptanoid → 울금\n✗ polyacetylene → 해방풍\n✗ isoquinoline alkaloid → 토근·방기·연자육\n\n📊 족보 등급 C\n핵심: 욱리인 = flavonoid (prunuside(= multiflorin A))"
+    },
+    {
+      "id": 27,
+      "question": "[계열 · 호미카] 호미카(Strychni Semen)의 주성분 계열은?",
+      "choices": [
+        "sesquiterpene lactone",
+        "diterpenoid",
+        "quinolizidine alkaloid",
+        "indole alkaloid",
+        "tropane alkaloid"
+      ],
+      "answer": "indole alkaloid",
+      "explanation": "호미카: indole alkaloid — strychnine, brucine\n\n보기 풀이\n✔ indole alkaloid → 인도사목·카라발두·호미카\n✗ tropane alkaloid → 스코폴리아근·벨라돈나근·다투라엽\n✗ quinolizidine alkaloid → 고삼·천골\n✗ sesquiterpene lactone → 목향\n✗ diterpenoid → 단삼·대극·독활\n\n📊 족보 등급 A · 3년 출제\n핵심: 호미카 = indole alkaloid (strychnine, brucine)"
+    }
+  ]
+}

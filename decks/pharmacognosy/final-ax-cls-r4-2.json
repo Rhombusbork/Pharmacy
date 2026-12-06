@@ -1,0 +1,265 @@
+{
+  "deckId": "pharmacognosy-final-ax-cls-r4-2",
+  "subject": "생약학",
+  "title": "🎯 축: 성분 계열 4회전 (2/3) 9~13주",
+  "questions": [
+    {
+      "id": 1,
+      "question": "[계열 · 하수오] 하수오(Polygoni Multiflori Radix)의 주성분 계열을 쓰시오. (주관식)",
+      "answer": [
+        "stilbene",
+        "스틸벤"
+      ],
+      "explanation": "하수오: stilbene — 2,3,5,4′-tetrahydroxystilbene glucoside(TSG)\n(anthraquinone도 있음)\n\n📊 족보 등급 S · 4년 출제\n핵심: 하수오 = stilbene (2,3,5,4′-tetrahydroxystilbene glucoside(TSG))"
+    },
+    {
+      "id": 2,
+      "question": "[계열 · 청산배당체] 청산배당체이(가) 주성분인 생약을 모두 고르면?\nㄱ. 행인\nㄴ. 총백\nㄷ. 도인\nㄹ. 고편도\nㅁ. 백합",
+      "choices": [
+        "ㄱ, ㄷ, ㄹ",
+        "ㄱ, ㄷ",
+        "ㄱ, ㄴ, ㄷ, ㄹ",
+        "ㄱ, ㄹ",
+        "ㄷ, ㄹ"
+      ],
+      "answer": "ㄱ, ㄷ, ㄹ",
+      "explanation": "○ ㄱ. 행인 → 청산배당체 (amygdalin)\n✗ ㄴ. 총백 → 황 함유 화합물 (allicin)\n○ ㄷ. 도인 → 청산배당체 (amygdalin)\n○ ㄹ. 고편도 → 청산배당체 (amygdalin)\n✗ ㅁ. 백합 → glycerol glycoside (lilioside)\n\n청산배당체 생약 전체: 아마인·행인·고편도·도인\n핵심: 청산배당체 = 아마인·행인·고편도·도인"
+    },
+    {
+      "id": 3,
+      "question": "[계열 · 고삼] 고삼(Sophorae Radix)의 주성분 계열을 쓰시오. (주관식)",
+      "answer": [
+        "quinolizidine alkaloid",
+        "quinolizidine",
+        "퀴놀리지딘"
+      ],
+      "explanation": "고삼: quinolizidine alkaloid — matrine, oxymatrine\n(prenyl flavonoid(kurarinone)도 있음)\n\n📊 족보 등급 S · 4년 출제\n핵심: 고삼 = quinolizidine alkaloid (matrine, oxymatrine)"
+    },
+    {
+      "id": 4,
+      "question": "[계열 · 지황] 지황(Rehmanniae Radix)의 주성분 계열을 쓰시오. (주관식)",
+      "answer": [
+        "iridoid",
+        "이리도이드"
+      ],
+      "explanation": "지황: iridoid — catalpol, aucubin\n\n📊 족보 등급 S · 5년 출제\n핵심: 지황 = iridoid (catalpol, aucubin)"
+    },
+    {
+      "id": 5,
+      "question": "[계열 · 향부자] 향부자(Cyperi Rhizoma)의 주성분 계열을 쓰시오. (주관식)",
+      "answer": [
+        "sesquiterpenoid",
+        "sesquiterpene",
+        "세스퀴터페노이드",
+        "세스퀴테르펜"
+      ],
+      "explanation": "향부자: sesquiterpenoid — cyperene, α-cyperone\n\n📊 족보 등급 S · 5년 출제\n핵심: 향부자 = sesquiterpenoid (cyperene, α-cyperone)"
+    },
+    {
+      "id": 6,
+      "question": "[계열 · 괄루인] 괄루인(Trichosanthis Semen)의 주성분 계열을 쓰시오. (주관식)",
+      "answer": [
+        "triterpenoid",
+        "triterpene",
+        "트라이터페노이드"
+      ],
+      "explanation": "괄루인: triterpenoid — karounidiol\n(multiflorane형)\n\n📊 족보 등급 S · 5년 출제\n핵심: 괄루인 = triterpenoid (karounidiol)"
+    },
+    {
+      "id": 7,
+      "question": "[계열 · 황 함유 화합물] 황 함유 화합물이(가) 주성분인 생약을 모두 고르면?\nㄱ. 대산\nㄴ. 견우자\nㄷ. 백합\nㄹ. 총백\nㅁ. 도인",
+      "choices": [
+        "ㄹ",
+        "ㄱ, ㄹ",
+        "ㄱ, ㄴ, ㄹ",
+        "ㄱ",
+        "ㄱ, ㄷ, ㄹ"
+      ],
+      "answer": "ㄱ, ㄹ",
+      "explanation": "○ ㄱ. 대산 → 황 함유 화합물 (alliin → allicin)\n✗ ㄴ. 견우자 → 수지배당체 (pharbitin)\n✗ ㄷ. 백합 → glycerol glycoside (lilioside)\n○ ㄹ. 총백 → 황 함유 화합물 (allicin)\n✗ ㅁ. 도인 → 청산배당체 (amygdalin)\n\n황 함유 화합물 생약 전체: 대산·총백\n핵심: 황 함유 화합물 = 대산·총백"
+    },
+    {
+      "id": 8,
+      "question": "[계열 · diterpenoid] diterpenoid이(가) 주성분인 생약을 모두 고르면?\nㄱ. 독활\nㄴ. 대극\nㄷ. 단삼\nㄹ. 숙지황\nㅁ. 오약",
+      "choices": [
+        "ㄱ, ㄷ",
+        "ㄱ, ㄴ",
+        "ㄴ, ㄷ",
+        "ㄱ, ㄴ, ㄷ, ㄹ",
+        "ㄱ, ㄴ, ㄷ"
+      ],
+      "answer": "ㄱ, ㄴ, ㄷ",
+      "explanation": "○ ㄱ. 독활 → diterpenoid (kaurenoic acid, continentalic acid)\n○ ㄴ. 대극 → diterpenoid (ingol, euphpekinensin)\n○ ㄷ. 단삼 → diterpenoid (tanshinone IIA, cryptotanshinone)\n✗ ㄹ. 숙지황 → iridoid (catalpol)\n✗ ㅁ. 오약 → sesquiterpenoid (linderane, linderene)\n\nditerpenoid 생약 전체: 단삼·대극·독활\n핵심: diterpenoid = 단삼·대극·독활"
+    },
+    {
+      "id": 9,
+      "question": "[계열 · 강심배당체] 강심배당체이(가) 주성분인 생약을 모두 고르면?\nㄱ. 개자\nㄴ. 스트로판투스\nㄷ. 고편도\nㄹ. 정력자\nㅁ. 내복자",
+      "choices": [
+        "ㄴ, ㄹ",
+        "ㄹ",
+        "ㄴ",
+        "ㄱ, ㄴ, ㄹ",
+        "ㄴ, ㄷ, ㄹ"
+      ],
+      "answer": "ㄴ, ㄹ",
+      "explanation": "✗ ㄱ. 개자 → glucosinolate (sinigrin → allyl isothiocyanate)\n○ ㄴ. 스트로판투스 → 강심배당체 (G-strophanthin(= ouabain))\n✗ ㄷ. 고편도 → 청산배당체 (amygdalin)\n○ ㄹ. 정력자 → 강심배당체 (helveticoside, evomonoside)\n✗ ㅁ. 내복자 → glucosinolate (sulphoraphene, brassinin)\n\n강심배당체 생약 전체: 스트로판투스·정력자\n핵심: 강심배당체 = 스트로판투스·정력자"
+    },
+    {
+      "id": 10,
+      "question": "[계열 · furanocoumarin] furanocoumarin이(가) 주성분인 생약을 모두 고르면?\nㄱ. 보골지\nㄴ. 육두구\nㄷ. 승마\nㄹ. 백지\nㅁ. 강활",
+      "choices": [
+        "ㄹ, ㅁ",
+        "ㄱ, ㅁ",
+        "ㄱ, ㄹ, ㅁ",
+        "ㄱ, ㄷ, ㄹ, ㅁ",
+        "ㄱ, ㄴ, ㄹ, ㅁ"
+      ],
+      "answer": "ㄱ, ㄹ, ㅁ",
+      "explanation": "○ ㄱ. 보골지 → furanocoumarin (psoralen, angelicin)\n✗ ㄴ. 육두구 → phenylpropene (myristicin, safrole)\n✗ ㄷ. 승마 → chromone (cimifugin, visnagin)\n○ ㄹ. 백지 → furanocoumarin (oxypeucedanin, imperatorin)\n○ ㅁ. 강활 → furanocoumarin (nodakenin, notopterol)\n\nfuranocoumarin 생약 전체: 강활·백지·보골지\n핵심: furanocoumarin = 강활·백지·보골지"
+    },
+    {
+      "id": 11,
+      "question": "[계열 · 감초] 감초(Glycyrrhizae Radix et Rhizoma)의 주성분 계열을 쓰시오. (주관식)",
+      "answer": [
+        "triterpenoid saponin",
+        "triterpene saponin",
+        "트라이터페노이드 사포닌",
+        "트리테르펜 사포닌"
+      ],
+      "explanation": "감초: triterpenoid saponin — glycyrrhizin\n(flavonoid(liquiritin)도 있음)\n\n📊 족보 등급 S · 7년 출제\n핵심: 감초 = triterpenoid saponin (glycyrrhizin)"
+    },
+    {
+      "id": 12,
+      "question": "[계열 · dammarane saponin] dammarane saponin이(가) 주성분인 생약을 모두 고르면?\nㄱ. 용담\nㄴ. 인삼\nㄷ. 삼칠\nㄹ. 홍삼\nㅁ. 산약",
+      "choices": [
+        "ㄴ, ㄹ",
+        "ㄴ, ㄷ, ㄹ",
+        "ㄱ, ㄴ, ㄷ, ㄹ",
+        "ㄴ, ㄷ",
+        "ㄷ, ㄹ"
+      ],
+      "answer": "ㄴ, ㄷ, ㄹ",
+      "explanation": "✗ ㄱ. 용담 → secoiridoid (gentiopicroside)\n○ ㄴ. 인삼 → dammarane saponin (ginsenoside Rb₁, Rg₁)\n○ ㄷ. 삼칠 → dammarane saponin (notoginsenoside R₁, ginsenoside Rb₁)\n○ ㄹ. 홍삼 → dammarane saponin (ginsenoside Rg₃, Rh₂)\n✗ ㅁ. 산약 → steroidal saponin (dioscin(aglycone diosgenin))\n\ndammarane saponin 생약 전체: 삼칠·인삼·홍삼\n핵심: dammarane saponin = 삼칠·인삼·홍삼"
+    },
+    {
+      "id": 13,
+      "question": "[계열 · 창출] 창출(Atractylodis Rhizoma)의 주성분 계열을 쓰시오. (주관식)",
+      "answer": [
+        "sesquiterpenoid",
+        "sesquiterpene",
+        "세스퀴터페노이드",
+        "세스퀴테르펜"
+      ],
+      "explanation": "창출: sesquiterpenoid — β-eudesmol, hinesol\n\n📊 족보 등급 S · 4년 출제\n핵심: 창출 = sesquiterpenoid (β-eudesmol, hinesol)"
+    },
+    {
+      "id": 14,
+      "question": "[계열 · 속단] 속단(Dipsaci Radix)의 주성분 계열을 쓰시오. (주관식)",
+      "answer": [
+        "iridoid",
+        "이리도이드"
+      ],
+      "explanation": "속단: iridoid — loganin, sweroside\n(triterpene saponin(asperosaponin VI)도 있음)\n\n📊 족보 등급 S · 4년 출제\n핵심: 속단 = iridoid (loganin, sweroside)"
+    },
+    {
+      "id": 15,
+      "question": "[계열 · 삼릉] 삼릉(Sparganii Rhizoma)의 주성분 계열을 쓰시오. (주관식)",
+      "answer": [
+        "triterpenoid",
+        "triterpene",
+        "트라이터페노이드"
+      ],
+      "explanation": "삼릉: triterpenoid — betulinic acid, betulin\n\n📊 족보 등급 S · 7년 출제\n핵심: 삼릉 = triterpenoid (betulinic acid, betulin)"
+    },
+    {
+      "id": 16,
+      "question": "[계열 · phthalide] phthalide이(가) 주성분인 생약을 모두 고르면?\nㄱ. 육두구\nㄴ. 일당귀\nㄷ. 갈화\nㄹ. 황금\nㅁ. 천궁",
+      "choices": [
+        "ㄴ, ㅁ",
+        "ㄱ, ㄴ, ㅁ",
+        "ㄴ, ㄷ, ㅁ",
+        "ㅁ",
+        "ㄴ, ㄹ, ㅁ"
+      ],
+      "answer": "ㄴ, ㅁ",
+      "explanation": "✗ ㄱ. 육두구 → phenylpropene (myristicin, safrole)\n○ ㄴ. 일당귀 → phthalide (ligustilide, butylidenephthalide)\n✗ ㄷ. 갈화 → isoflavonoid (tectorigenin, tectoridin)\n✗ ㄹ. 황금 → flavonoid (baicalin, wogonin)\n○ ㅁ. 천궁 → phthalide (ligustilide, cnidilide)\n\nphthalide 생약 전체: 일당귀·천궁\n핵심: phthalide = 일당귀·천궁"
+    },
+    {
+      "id": 17,
+      "question": "[계열 · 삼칠] 삼칠(Notoginseng Radix et Rhizoma)의 주성분 계열을 쓰시오. (주관식)",
+      "answer": [
+        "dammarane saponin",
+        "dammarane",
+        "ginsenoside",
+        "다마란 사포닌"
+      ],
+      "explanation": "삼칠: dammarane saponin — notoginsenoside R₁, ginsenoside Rb₁\n\n📊 족보 등급 S · 4년 출제\n핵심: 삼칠 = dammarane saponin (notoginsenoside R₁, ginsenoside Rb₁)"
+    },
+    {
+      "id": 18,
+      "question": "[계열 · 현삼] 현삼(Scrophulariae Radix)의 주성분 계열을 쓰시오. (주관식)",
+      "answer": [
+        "iridoid",
+        "이리도이드"
+      ],
+      "explanation": "현삼: iridoid — harpagide, harpagoside\n\n📊 족보 등급 S · 5년 출제\n핵심: 현삼 = iridoid (harpagide, harpagoside)"
+    },
+    {
+      "id": 19,
+      "question": "[계열 · 우슬] 우슬(Achyranthis Radix)의 주성분 계열을 쓰시오. (주관식)",
+      "answer": [
+        "ecdysteroid",
+        "엑디스테로이드",
+        "탈피호르몬"
+      ],
+      "explanation": "우슬: ecdysteroid — inokosterone, ecdysterone\n(곤충 탈피호르몬)\n\n📊 족보 등급 S · 4년 출제\n핵심: 우슬 = ecdysteroid (inokosterone, ecdysterone)"
+    },
+    {
+      "id": 20,
+      "question": "[계열 · 토근] 토근(Ipecacuanhae Radix et Rhizoma)의 주성분 계열을 쓰시오. (주관식)",
+      "answer": [
+        "isoquinoline alkaloid",
+        "isoquinoline",
+        "아이소퀴놀린"
+      ],
+      "explanation": "토근: isoquinoline alkaloid — emetine, cephaeline\n(emetine형(protoberberine 아님))\n\n📊 족보 등급 S · 4년 출제\n핵심: 토근 = isoquinoline alkaloid (emetine, cephaeline)"
+    },
+    {
+      "id": 21,
+      "question": "[계열 · 백출] 백출(Atractylodis Rhizoma Alba)의 주성분 계열을 쓰시오. (주관식)",
+      "answer": [
+        "sesquiterpenoid",
+        "sesquiterpene",
+        "세스퀴터페노이드",
+        "세스퀴테르펜"
+      ],
+      "explanation": "백출: sesquiterpenoid — atractylon, atractylenolide\n\n📊 족보 등급 S · 4년 출제\n핵심: 백출 = sesquiterpenoid (atractylon, atractylenolide)"
+    },
+    {
+      "id": 22,
+      "question": "[계열 · flavonoid] flavonoid이(가) 주성분인 생약을 모두 고르면?\nㄱ. 황금\nㄴ. 욱리인\nㄷ. 천궁\nㄹ. 토사자\nㅁ. 육두구",
+      "choices": [
+        "ㄱ, ㄹ",
+        "ㄴ, ㄹ",
+        "ㄱ, ㄴ, ㄹ",
+        "ㄱ, ㄴ",
+        "ㄱ, ㄴ, ㄷ, ㄹ"
+      ],
+      "answer": "ㄱ, ㄴ, ㄹ",
+      "explanation": "○ ㄱ. 황금 → flavonoid (baicalin, wogonin)\n○ ㄴ. 욱리인 → flavonoid (prunuside(= multiflorin A))\n✗ ㄷ. 천궁 → phthalide (ligustilide, cnidilide)\n○ ㄹ. 토사자 → flavonoid (hyperoside, quercetin)\n✗ ㅁ. 육두구 → phenylpropene (myristicin, safrole)\n\nflavonoid 생약 전체: 황금·토사자·욱리인\n핵심: flavonoid = 황금·토사자·욱리인"
+    },
+    {
+      "id": 23,
+      "question": "[계열 · steroidal saponin] steroidal saponin이(가) 주성분인 생약을 모두 고르면?\nㄱ. 감초\nㄴ. 지모\nㄷ. 산약\nㄹ. 천문동\nㅁ. 백출",
+      "choices": [
+        "ㄴ, ㄷ, ㄹ",
+        "ㄴ, ㄹ",
+        "ㄴ, ㄷ",
+        "ㄷ, ㄹ",
+        "ㄱ, ㄴ, ㄷ, ㄹ"
+      ],
+      "answer": "ㄴ, ㄷ, ㄹ",
+      "explanation": "✗ ㄱ. 감초 → triterpenoid saponin (glycyrrhizin)\n○ ㄴ. 지모 → steroidal saponin (timosaponin A-III(aglycone sarsasapogenin))\n○ ㄷ. 산약 → steroidal saponin (dioscin(aglycone diosgenin))\n○ ㄹ. 천문동 → steroidal saponin (asparacoside)\n✗ ㅁ. 백출 → sesquiterpenoid (atractylon, atractylenolide)\n\nsteroidal saponin 생약 전체: 맥문동·산약·지모·천문동·토복령·황정\n핵심: steroidal saponin = 맥문동·산약·지모·천문동·토복령·황정"
+    }
+  ]
+}

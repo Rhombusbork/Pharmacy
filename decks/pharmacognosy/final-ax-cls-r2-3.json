@@ -1,0 +1,332 @@
+{
+  "deckId": "pharmacognosy-final-ax-cls-r2-3",
+  "subject": "생약학",
+  "title": "🎯 축: 성분 계열 2회전 (3/4) 11~13주",
+  "questions": [
+    {
+      "id": 1,
+      "question": "[계열 · 대산] 주성분이 황 함유 화합물인 생약은?",
+      "choices": [
+        "대산",
+        "길경",
+        "스트로판투스",
+        "고삼",
+        "백합"
+      ],
+      "answer": "대산",
+      "explanation": "✔ 대산 → 황 함유 화합물 (alliin → allicin)\n✗ 백합 → glycerol glycoside (lilioside)\n✗ 고삼 → quinolizidine alkaloid (matrine, oxymatrine)\n✗ 스트로판투스 → 강심배당체 (G-strophanthin(= ouabain))\n✗ 길경 → triterpenoid saponin (platycodin D)\n같은 황 함유 화합물: 총백\n\n📊 족보 등급 A · 3년 출제\n핵심: 대산 = 황 함유 화합물 (alliin → allicin)"
+    },
+    {
+      "id": 2,
+      "question": "[계열 · 대황] 주성분이 anthraquinone인 생약은?",
+      "choices": [
+        "목향",
+        "승마",
+        "백자인",
+        "보골지",
+        "대황"
+      ],
+      "answer": "대황",
+      "explanation": "✔ 대황 → anthraquinone (sennoside A, rhein, emodin)\n✗ 승마 → chromone (cimifugin, visnagin)\n✗ 보골지 → furanocoumarin (psoralen, angelicin)\n✗ 목향 → sesquiterpene lactone (costunolide, dehydrocostuslactone)\n✗ 백자인 → sesquiterpenoid (cedrol)\n같은 anthraquinone: 천초근·결명자\n\n📊 족보 등급 A · 3년 출제\n핵심: 대황 = anthraquinone (sennoside A, rhein, emodin)"
+    },
+    {
+      "id": 3,
+      "question": "[계열 · 맥문동] 주성분이 steroidal saponin인 생약은?",
+      "choices": [
+        "은시호",
+        "지황",
+        "아출",
+        "목향",
+        "맥문동"
+      ],
+      "answer": "맥문동",
+      "explanation": "✔ 맥문동 → steroidal saponin (ophiopogonin D)\n✗ 지황 → iridoid (catalpol, aucubin)\n✗ 아출 → sesquiterpenoid (curzerenone, curdione)\n✗ 목향 → sesquiterpene lactone (costunolide, dehydrocostuslactone)\n✗ 은시호 → cyclopeptide (dichotomin, gypsophin)\n같은 steroidal saponin: 산약·지모·천문동·토복령·황정\n\n📊 족보 등급 B · 1년 출제\n핵심: 맥문동 = steroidal saponin (ophiopogonin D)"
+    },
+    {
+      "id": 4,
+      "question": "[계열 · 반하] 주성분이 phenol 화합물인 생약은?",
+      "choices": [
+        "진교",
+        "반하",
+        "벨라돈나근",
+        "콜히쿰자",
+        "백부근"
+      ],
+      "answer": "반하",
+      "explanation": "✔ 반하 → phenol 화합물 (homogentisic acid)\n✗ 벨라돈나근 → tropane alkaloid (hyoscyamine, scopolamine)\n✗ 백부근 → Stemona alkaloid (stemonine, stemonamine)\n✗ 진교 → secoiridoid (gentiopicroside, trifloroside)\n✗ 콜히쿰자 → tropolone alkaloid (colchicine)\n\n📊 족보 등급 A · 2년 출제\n핵심: 반하 = phenol 화합물 (homogentisic acid)"
+    },
+    {
+      "id": 5,
+      "question": "[계열 · 방기] 주성분이 isoquinoline alkaloid인 생약은?",
+      "choices": [
+        "여로",
+        "방기",
+        "스코폴리아근",
+        "감초",
+        "자근"
+      ],
+      "answer": "방기",
+      "explanation": "✔ 방기 → isoquinoline alkaloid (sinomenine)\n✗ 스코폴리아근 → tropane alkaloid (hyoscyamine, scopolamine)\n✗ 여로 → steroidal alkaloid (jervine, veratramine)\n✗ 감초 → triterpenoid saponin (glycyrrhizin)\n✗ 자근 → naphthoquinone (shikonin, acetylshikonin)\n같은 isoquinoline alkaloid: 토근·연자육\n\n📊 족보 등급 A · 3년 출제\n핵심: 방기 = isoquinoline alkaloid (sinomenine)"
+    },
+    {
+      "id": 6,
+      "question": "[계열 · 백출] 주성분이 sesquiterpenoid인 생약은?",
+      "choices": [
+        "토복령",
+        "모근",
+        "백미",
+        "견우자",
+        "백출"
+      ],
+      "answer": "백출",
+      "explanation": "✔ 백출 → sesquiterpenoid (atractylon, atractylenolide)\n✗ 토복령 → steroidal saponin (smilax saponin, dioscin)\n✗ 모근 → triterpenoid (cylindrin, arundoin)\n✗ 백미 → pregnane glycoside (atratoside, cynatratoside)\n✗ 견우자 → 수지배당체 (pharbitin)\n같은 sesquiterpenoid: 길초근·오약·창출·아출·향부자·백자인\n\n📊 족보 등급 S · 4년 출제\n핵심: 백출 = sesquiterpenoid (atractylon, atractylenolide)"
+    },
+    {
+      "id": 7,
+      "question": "[계열 · 창출] 주성분이 sesquiterpenoid인 생약은?",
+      "choices": [
+        "황금",
+        "천문동",
+        "숙지황",
+        "창출",
+        "고삼"
+      ],
+      "answer": "창출",
+      "explanation": "✔ 창출 → sesquiterpenoid (β-eudesmol, hinesol)\n✗ 숙지황 → iridoid (catalpol)\n✗ 천문동 → steroidal saponin (asparacoside)\n✗ 고삼 → quinolizidine alkaloid (matrine, oxymatrine)\n✗ 황금 → flavonoid (baicalin, wogonin)\n같은 sesquiterpenoid: 길초근·오약·백출·아출·향부자·백자인\n\n📊 족보 등급 S · 4년 출제\n핵심: 창출 = sesquiterpenoid (β-eudesmol, hinesol)"
+    },
+    {
+      "id": 8,
+      "question": "[계열 · 백합] 주성분이 glycerol glycoside인 생약은?",
+      "choices": [
+        "자근",
+        "내복자",
+        "대산",
+        "대극",
+        "백합"
+      ],
+      "answer": "백합",
+      "explanation": "✔ 백합 → glycerol glycoside (lilioside)\n✗ 내복자 → glucosinolate (sulphoraphene, brassinin)\n✗ 대산 → 황 함유 화합물 (alliin → allicin)\n✗ 대극 → diterpenoid (ingol, euphpekinensin)\n✗ 자근 → naphthoquinone (shikonin, acetylshikonin)\n\n📊 족보 등급 A · 2년 출제\n핵심: 백합 = glycerol glycoside (lilioside)"
+    },
+    {
+      "id": 9,
+      "question": "[계열 · 산약] 주성분이 steroidal saponin인 생약은?",
+      "choices": [
+        "작약",
+        "천궁",
+        "다투라엽",
+        "아출",
+        "산약"
+      ],
+      "answer": "산약",
+      "explanation": "✔ 산약 → steroidal saponin (dioscin(aglycone diosgenin))\n✗ 아출 → sesquiterpenoid (curzerenone, curdione)\n✗ 작약 → monoterpene glycoside (paeoniflorin, albiflorin)\n✗ 다투라엽 → tropane alkaloid (hyoscyamine, scopolamine)\n✗ 천궁 → phthalide (ligustilide, cnidilide)\n같은 steroidal saponin: 맥문동·지모·천문동·토복령·황정\n\n📊 족보 등급 A · 2년 출제\n핵심: 산약 = steroidal saponin (dioscin(aglycone diosgenin))"
+    },
+    {
+      "id": 10,
+      "question": "[계열 · 삼릉] 주성분이 triterpenoid인 생약은?",
+      "choices": [
+        "삼릉",
+        "용담",
+        "백자인",
+        "숙지황",
+        "인도사목"
+      ],
+      "answer": "삼릉",
+      "explanation": "✔ 삼릉 → triterpenoid (betulinic acid, betulin)\n✗ 숙지황 → iridoid (catalpol)\n✗ 백자인 → sesquiterpenoid (cedrol)\n✗ 용담 → secoiridoid (gentiopicroside)\n✗ 인도사목 → indole alkaloid (reserpine, ajmaline)\n같은 triterpenoid: 모근·택사·괄루인\n\n📊 족보 등급 S · 7년 출제\n핵심: 삼릉 = triterpenoid (betulinic acid, betulin)"
+    },
+    {
+      "id": 11,
+      "question": "[계열 · 스코폴리아근] 주성분이 tropane alkaloid인 생약은?",
+      "choices": [
+        "토근",
+        "스코폴리아근",
+        "카라발두",
+        "숙지황",
+        "천골"
+      ],
+      "answer": "스코폴리아근",
+      "explanation": "✔ 스코폴리아근 → tropane alkaloid (hyoscyamine, scopolamine)\n✗ 천골 → quinolizidine alkaloid (nupharidine)\n✗ 토근 → isoquinoline alkaloid (emetine, cephaeline)\n✗ 숙지황 → iridoid (catalpol)\n✗ 카라발두 → indole alkaloid (physostigmine(= eserine))\n같은 tropane alkaloid: 벨라돈나근·다투라엽\n\n📊 족보 등급 A · 2년 출제\n핵심: 스코폴리아근 = tropane alkaloid (hyoscyamine, scopolamine)"
+    },
+    {
+      "id": 12,
+      "question": "[계열 · 벨라돈나근] 주성분이 tropane alkaloid인 생약은?",
+      "choices": [
+        "의이인",
+        "홍삼",
+        "벨라돈나근",
+        "절패모",
+        "현호색"
+      ],
+      "answer": "벨라돈나근",
+      "explanation": "✔ 벨라돈나근 → tropane alkaloid (hyoscyamine, scopolamine)\n✗ 현호색 → protoberberine alkaloid (corydaline, tetrahydropalmatine)\n✗ 절패모 → steroidal alkaloid (peimine(= verticine), peiminine)\n✗ 의이인 → 지방산 ester (coixenolide)\n✗ 홍삼 → dammarane saponin (ginsenoside Rg₃, Rh₂)\n같은 tropane alkaloid: 스코폴리아근·다투라엽\n\n📊 족보 등급 A · 2년 출제\n핵심: 벨라돈나근 = tropane alkaloid (hyoscyamine, scopolamine)"
+    },
+    {
+      "id": 13,
+      "question": "[계열 · 다투라엽] 주성분이 tropane alkaloid인 생약은?",
+      "choices": [
+        "다투라엽",
+        "칼룸바",
+        "지모",
+        "히드라스티스근",
+        "육두구"
+      ],
+      "answer": "다투라엽",
+      "explanation": "✔ 다투라엽 → tropane alkaloid (hyoscyamine, scopolamine)\n✗ 히드라스티스근 → protoberberine alkaloid (berberine, canadine)\n✗ 칼룸바 → protoberberine alkaloid (palmatine, jateorrhizine)\n✗ 육두구 → phenylpropene (myristicin, safrole)\n✗ 지모 → steroidal saponin (timosaponin A-III(aglycone sarsasapogenin))\n같은 tropane alkaloid: 스코폴리아근·벨라돈나근\n\n📊 족보 등급 A · 2년 출제\n핵심: 다투라엽 = tropane alkaloid (hyoscyamine, scopolamine)"
+    },
+    {
+      "id": 14,
+      "question": "[계열 · 승마] 주성분이 chromone인 생약은?",
+      "choices": [
+        "현삼",
+        "지유",
+        "숙지황",
+        "천초근",
+        "승마"
+      ],
+      "answer": "승마",
+      "explanation": "✔ 승마 → chromone (cimifugin, visnagin)\n✗ 천초근 → anthraquinone (alizarin, purpurin)\n✗ 지유 → tannin (sanguiin H-6)\n✗ 숙지황 → iridoid (catalpol)\n✗ 현삼 → iridoid (harpagide, harpagoside)\n같은 chromone: 방풍\n\n📊 족보 등급 A · 3년 출제\n핵심: 승마 = chromone (cimifugin, visnagin)"
+    },
+    {
+      "id": 15,
+      "question": "[계열 · 아출] 주성분이 sesquiterpenoid인 생약은?",
+      "choices": [
+        "천마",
+        "파극천",
+        "지모",
+        "토근",
+        "아출"
+      ],
+      "answer": "아출",
+      "explanation": "✔ 아출 → sesquiterpenoid (curzerenone, curdione)\n✗ 지모 → steroidal saponin (timosaponin A-III(aglycone sarsasapogenin))\n✗ 파극천 → iridoid (monotropein, asperuloside)\n✗ 토근 → isoquinoline alkaloid (emetine, cephaeline)\n✗ 천마 → phenol 배당체 (gastrodin)\n같은 sesquiterpenoid: 길초근·오약·백출·창출·향부자·백자인\n\n📊 족보 등급 B · 1년 출제\n핵심: 아출 = sesquiterpenoid (curzerenone, curdione)"
+    },
+    {
+      "id": 16,
+      "question": "[계열 · 절패모] 주성분이 steroidal alkaloid인 생약은?",
+      "choices": [
+        "벨라돈나근",
+        "절패모",
+        "모근",
+        "전호",
+        "방기"
+      ],
+      "answer": "절패모",
+      "explanation": "✔ 절패모 → steroidal alkaloid (peimine(= verticine), peiminine)\n✗ 방기 → isoquinoline alkaloid (sinomenine)\n✗ 벨라돈나근 → tropane alkaloid (hyoscyamine, scopolamine)\n✗ 전호 → pyranocoumarin (praeruptorin A·B)\n✗ 모근 → triterpenoid (cylindrin, arundoin)\n같은 steroidal alkaloid: 여로\n\n📊 족보 등급 S · 5년 출제\n핵심: 절패모 = steroidal alkaloid (peimine(= verticine), peiminine)"
+    },
+    {
+      "id": 17,
+      "question": "[계열 · 지모] 주성분이 steroidal saponin인 생약은?",
+      "choices": [
+        "길경",
+        "단삼",
+        "지모",
+        "숙지황",
+        "향부자"
+      ],
+      "answer": "지모",
+      "explanation": "✔ 지모 → steroidal saponin (timosaponin A-III(aglycone sarsasapogenin))\n✗ 숙지황 → iridoid (catalpol)\n✗ 향부자 → sesquiterpenoid (cyperene, α-cyperone)\n✗ 길경 → triterpenoid saponin (platycodin D)\n✗ 단삼 → diterpenoid (tanshinone IIA, cryptotanshinone)\n같은 steroidal saponin: 맥문동·산약·천문동·토복령·황정\n\n📊 족보 등급 A · 3년 출제\n핵심: 지모 = steroidal saponin (timosaponin A-III(aglycone sarsasapogenin))"
+    },
+    {
+      "id": 18,
+      "question": "[계열 · 천골] 주성분이 quinolizidine alkaloid인 생약은?",
+      "choices": [
+        "은시호",
+        "히드라스티스근",
+        "당귀",
+        "여로",
+        "천골"
+      ],
+      "answer": "천골",
+      "explanation": "✔ 천골 → quinolizidine alkaloid (nupharidine)\n✗ 여로 → steroidal alkaloid (jervine, veratramine)\n✗ 히드라스티스근 → protoberberine alkaloid (berberine, canadine)\n✗ 은시호 → cyclopeptide (dichotomin, gypsophin)\n✗ 당귀 → pyranocoumarin (decursin, decursinol angelate)\n같은 quinolizidine alkaloid: 고삼\n\n📊 족보 등급 A · 3년 출제\n핵심: 천골 = quinolizidine alkaloid (nupharidine)"
+    },
+    {
+      "id": 19,
+      "question": "[계열 · 천궁] 주성분이 phthalide인 생약은?",
+      "choices": [
+        "대황",
+        "황기",
+        "천궁",
+        "천오",
+        "파두"
+      ],
+      "answer": "천궁",
+      "explanation": "✔ 천궁 → phthalide (ligustilide, cnidilide)\n✗ 대황 → anthraquinone (sennoside A, rhein, emodin)\n✗ 황기 → isoflavonoid (formononetin, calycosin)\n✗ 천오 → diterpene alkaloid (aconitine, hypaconitine)\n✗ 파두 → phorbol ester (phorbol ester(croton resin))\n같은 phthalide: 일당귀\n\n📊 족보 등급 S · 4년 출제\n핵심: 천궁 = phthalide (ligustilide, cnidilide)"
+    },
+    {
+      "id": 20,
+      "question": "[계열 · 천마] 주성분이 phenol 배당체인 생약은?",
+      "choices": [
+        "천마",
+        "도인",
+        "칼룸바",
+        "내복자",
+        "지황"
+      ],
+      "answer": "천마",
+      "explanation": "✔ 천마 → phenol 배당체 (gastrodin)\n✗ 지황 → iridoid (catalpol, aucubin)\n✗ 도인 → 청산배당체 (amygdalin)\n✗ 칼룸바 → protoberberine alkaloid (palmatine, jateorrhizine)\n✗ 내복자 → glucosinolate (sulphoraphene, brassinin)\n\n📊 족보 등급 S · 5년 출제\n핵심: 천마 = phenol 배당체 (gastrodin)"
+    },
+    {
+      "id": 21,
+      "question": "[계열 · 택사] 주성분이 triterpenoid인 생약은?",
+      "choices": [
+        "백출",
+        "아출",
+        "아마인",
+        "한속단",
+        "택사"
+      ],
+      "answer": "택사",
+      "explanation": "✔ 택사 → triterpenoid (alisol A·B)\n✗ 백출 → sesquiterpenoid (atractylon, atractylenolide)\n✗ 아출 → sesquiterpenoid (curzerenone, curdione)\n✗ 한속단 → phenylethanoid glycoside (acteoside(= verbascoside))\n✗ 아마인 → 청산배당체 (linamarin)\n같은 triterpenoid: 모근·삼릉·괄루인\n\n📊 족보 등급 B · 1년 출제\n핵심: 택사 = triterpenoid (alisol A·B)"
+    },
+    {
+      "id": 22,
+      "question": "[계열 · 토복령] 주성분이 steroidal saponin인 생약은?",
+      "choices": [
+        "토복령",
+        "파두",
+        "창출",
+        "갈근",
+        "백합"
+      ],
+      "answer": "토복령",
+      "explanation": "✔ 토복령 → steroidal saponin (smilax saponin, dioscin)\n✗ 파두 → phorbol ester (phorbol ester(croton resin))\n✗ 창출 → sesquiterpenoid (β-eudesmol, hinesol)\n✗ 백합 → glycerol glycoside (lilioside)\n✗ 갈근 → isoflavonoid (puerarin, daidzin)\n같은 steroidal saponin: 맥문동·산약·지모·천문동·황정\n\n📊 족보 등급 B · 1년 출제\n핵심: 토복령 = steroidal saponin (smilax saponin, dioscin)"
+    },
+    {
+      "id": 23,
+      "question": "[계열 · 해방풍] 주성분이 polyacetylene인 생약은?",
+      "choices": [
+        "해방풍",
+        "속단",
+        "대풍자",
+        "감초",
+        "의이인"
+      ],
+      "answer": "해방풍",
+      "explanation": "✔ 해방풍 → polyacetylene (falcarindiol, panaxynol)\n✗ 대풍자 → cyclopentenyl 지방산 (hydnocarpic acid, chaulmoogric acid)\n✗ 의이인 → 지방산 ester (coixenolide)\n✗ 감초 → triterpenoid saponin (glycyrrhizin)\n✗ 속단 → iridoid (loganin, sweroside)\n\n📊 족보 등급 B · 1년 출제\n핵심: 해방풍 = polyacetylene (falcarindiol, panaxynol)"
+    },
+    {
+      "id": 24,
+      "question": "[계열 · 향부자] 주성분이 sesquiterpenoid인 생약은?",
+      "choices": [
+        "천문동",
+        "향부자",
+        "의이인",
+        "속단",
+        "산약"
+      ],
+      "answer": "향부자",
+      "explanation": "✔ 향부자 → sesquiterpenoid (cyperene, α-cyperone)\n✗ 산약 → steroidal saponin (dioscin(aglycone diosgenin))\n✗ 천문동 → steroidal saponin (asparacoside)\n✗ 의이인 → 지방산 ester (coixenolide)\n✗ 속단 → iridoid (loganin, sweroside)\n같은 sesquiterpenoid: 길초근·오약·백출·창출·아출·백자인\n\n📊 족보 등급 S · 5년 출제\n핵심: 향부자 = sesquiterpenoid (cyperene, α-cyperone)"
+    },
+    {
+      "id": 25,
+      "question": "[계열 · 현호색] 주성분이 protoberberine alkaloid인 생약은?",
+      "choices": [
+        "현호색",
+        "빈랑자",
+        "시호",
+        "여로",
+        "인삼"
+      ],
+      "answer": "현호색",
+      "explanation": "✔ 현호색 → protoberberine alkaloid (corydaline, tetrahydropalmatine)\n✗ 빈랑자 → pyridine alkaloid (arecoline)\n✗ 여로 → steroidal alkaloid (jervine, veratramine)\n✗ 시호 → triterpenoid saponin (saikosaponin a·d)\n✗ 인삼 → dammarane saponin (ginsenoside Rb₁, Rg₁)\n같은 protoberberine alkaloid: 칼룸바·황련·히드라스티스근\n\n📊 족보 등급 A · 2년 출제\n핵심: 현호색 = protoberberine alkaloid (corydaline, tetrahydropalmatine)"
+    }
+  ]
+}
