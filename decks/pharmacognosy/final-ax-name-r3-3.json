@@ -1,0 +1,358 @@
+{
+  "deckId": "pharmacognosy-final-ax-name-r3-3",
+  "subject": "생약학",
+  "title": "🎯 축: 이름 3회전 (3/3) 12~14주",
+  "questions": [
+    {
+      "id": 1,
+      "question": "[이름 · 스코폴리아근] 생약과 라틴 생약명의 연결이 틀린 것은?",
+      "choices": [
+        "지유 — Sanguisorbae Radix",
+        "스코폴리아근 — Anemarrhenae Rhizoma",
+        "용담 — Gentianae Scabrae Radix et Rhizoma",
+        "천초근 — Rubiae Radix",
+        "천남성 — Arisaematis Rhizoma"
+      ],
+      "answer": "스코폴리아근 — Anemarrhenae Rhizoma",
+      "explanation": "✗ 스코폴리아근은(는) \"Anemarrhenae Rhizoma\"가 아니라 \"Scopoliae Rhizoma\"\n✔ 천남성 — Arisaematis Rhizoma\n✔ 천초근 — Rubiae Radix\n✔ 지유 — Sanguisorbae Radix\n✔ 용담 — Gentianae Scabrae Radix et Rhizoma\n\n📊 족보 등급 A · 2년 출제\n핵심: 스코폴리아근 → Scopoliae Rhizoma"
+    },
+    {
+      "id": 2,
+      "question": "[이름 · 벨라돈나근] 생약과 라틴 생약명의 연결이 틀린 것은?",
+      "choices": [
+        "도인 — Persicae Semen",
+        "스코폴리아근 — Scopoliae Rhizoma",
+        "산조인 — Zizyphi Semen",
+        "겐티아나근 — Gentianae Luteae Radix et Rhizoma",
+        "벨라돈나근 — Achyranthis Radix"
+      ],
+      "answer": "벨라돈나근 — Achyranthis Radix",
+      "explanation": "✗ 벨라돈나근은(는) \"Achyranthis Radix\"가 아니라 \"Belladonnae Radix\"\n✔ 겐티아나근 — Gentianae Luteae Radix et Rhizoma\n✔ 도인 — Persicae Semen\n✔ 산조인 — Zizyphi Semen\n✔ 스코폴리아근 — Scopoliae Rhizoma\n\n📊 족보 등급 A · 2년 출제\n핵심: 벨라돈나근 → Belladonnae Radix"
+    },
+    {
+      "id": 3,
+      "question": "[이름 · 다투라엽] 생약과 라틴 생약명의 연결이 틀린 것은?",
+      "choices": [
+        "벨라돈나근 — Belladonnae Radix",
+        "생강 — Zingiberis Rhizoma Recens",
+        "대극 — Euphorbiae Pekinensis Radix",
+        "다투라엽 — Achyranthis Radix",
+        "보골지 — Psoraleae Semen"
+      ],
+      "answer": "다투라엽 — Achyranthis Radix",
+      "explanation": "✗ 다투라엽은(는) \"Achyranthis Radix\"가 아니라 \"Daturae Folium\"\n✔ 보골지 — Psoraleae Semen\n✔ 생강 — Zingiberis Rhizoma Recens\n✔ 대극 — Euphorbiae Pekinensis Radix\n✔ 벨라돈나근 — Belladonnae Radix\n\n📊 족보 등급 A · 2년 출제\n핵심: 다투라엽 → Daturae Folium"
+    },
+    {
+      "id": 4,
+      "question": "[이름 · 승마] 한자 이름 升麻은(는) 어느 생약인가?",
+      "choices": [
+        "아마인",
+        "백두옹",
+        "천마",
+        "당귀",
+        "승마"
+      ],
+      "answer": "승마",
+      "explanation": "✔ 升麻 = 승마\n✗ 天麻 = 천마\n✗ 亞麻仁 = 아마인\n✗ 白頭翁 = 백두옹\n✗ 當歸 = 당귀\n\n📊 족보 등급 A · 3년 출제\n핵심: 승마 = 升麻 = Cimicifugae Rhizoma"
+    },
+    {
+      "id": 5,
+      "question": "[이름 · 절패모] 한자 이름 浙貝母은(는) 어느 생약인가?",
+      "choices": [
+        "의이인",
+        "천오",
+        "절패모",
+        "지모",
+        "욱리인"
+      ],
+      "answer": "절패모",
+      "explanation": "✔ 浙貝母 = 절패모\n✗ 知母 = 지모\n✗ 川烏 = 천오\n✗ 薏苡仁 = 의이인\n✗ 郁李仁 = 욱리인\n\n📊 족보 등급 S · 5년 출제\n핵심: 절패모 = 浙貝母 = Fritillariae Thunbergii Bulbus"
+    },
+    {
+      "id": 6,
+      "question": "[이름 · 지모] 한자 이름 知母은(는) 어느 생약인가?",
+      "choices": [
+        "지모",
+        "백자인",
+        "은시호",
+        "절패모",
+        "괄루근"
+      ],
+      "answer": "지모",
+      "explanation": "✔ 知母 = 지모\n✗ 浙貝母 = 절패모\n✗ 銀柴胡 = 은시호\n✗ 柏子仁 = 백자인\n✗ 栝樓根 = 괄루근\n\n📊 족보 등급 A · 3년 출제\n핵심: 지모 = 知母 = Anemarrhenae Rhizoma"
+    },
+    {
+      "id": 7,
+      "question": "[이름 · 천골] 한자 이름 川骨은(는) 어느 생약인가?",
+      "choices": [
+        "천골",
+        "생강",
+        "천궁",
+        "보골지",
+        "천오"
+      ],
+      "answer": "천골",
+      "explanation": "✔ 川骨 = 천골\n✗ 補骨脂 = 보골지\n✗ 川烏 = 천오\n✗ 川芎 = 천궁\n✗ 生薑 = 생강\n\n📊 족보 등급 A · 3년 출제\n핵심: 천골 = 川骨 = Nupharis Rhizoma"
+    },
+    {
+      "id": 8,
+      "question": "[이름 · 천궁] 한자 이름 川芎은(는) 어느 생약인가?",
+      "choices": [
+        "천골",
+        "천오",
+        "천궁",
+        "대극",
+        "감초"
+      ],
+      "answer": "천궁",
+      "explanation": "✔ 川芎 = 천궁\n✗ 川骨 = 천골\n✗ 川烏 = 천오\n✗ 甘草 = 감초\n✗ 大戟 = 대극\n\n📊 족보 등급 S · 4년 출제\n핵심: 천궁 = 川芎 = Cnidii Rhizoma"
+    },
+    {
+      "id": 9,
+      "question": "[이름 · 천남성] 한자 이름 天南星은(는) 어느 생약인가?",
+      "choices": [
+        "천마",
+        "파극천",
+        "천남성",
+        "천문동",
+        "행인"
+      ],
+      "answer": "천남성",
+      "explanation": "✔ 天南星 = 천남성\n✗ 天門冬 = 천문동\n✗ 巴戟天 = 파극천\n✗ 天麻 = 천마\n✗ 杏仁 = 행인\n\n📊 족보 등급 S · 5년 출제\n핵심: 천남성 = 天南星 = Arisaematis Rhizoma"
+    },
+    {
+      "id": 10,
+      "question": "[이름 · 천마] 한자 이름 天麻은(는) 어느 생약인가?",
+      "choices": [
+        "파극천",
+        "아마인",
+        "천마",
+        "승마",
+        "천문동"
+      ],
+      "answer": "천마",
+      "explanation": "✔ 天麻 = 천마\n✗ 升麻 = 승마\n✗ 天門冬 = 천문동\n✗ 亞麻仁 = 아마인\n✗ 巴戟天 = 파극천\n\n📊 족보 등급 S · 5년 출제\n핵심: 천마 = 天麻 = Gastrodiae Rhizoma"
+    },
+    {
+      "id": 11,
+      "question": "[이름 · 향부자] 한자 이름 香附子은(는) 어느 생약인가?",
+      "choices": [
+        "정력자",
+        "부자",
+        "개자",
+        "향부자",
+        "백자인"
+      ],
+      "answer": "향부자",
+      "explanation": "✔ 香附子 = 향부자\n✗ 附子 = 부자\n✗ 芥子 = 개자\n✗ 葶藶子 = 정력자\n✗ 柏子仁 = 백자인\n\n📊 족보 등급 S · 5년 출제\n핵심: 향부자 = 香附子 = Cyperi Rhizoma"
+    },
+    {
+      "id": 12,
+      "question": "[이름 · 현호색] 한자 이름 玄胡索은(는) 어느 생약인가?",
+      "choices": [
+        "시호",
+        "현삼",
+        "전호",
+        "현호색",
+        "은시호"
+      ],
+      "answer": "현호색",
+      "explanation": "✔ 玄胡索 = 현호색\n✗ 銀柴胡 = 은시호\n✗ 玄蔘 = 현삼\n✗ 柴胡 = 시호\n✗ 前胡 = 전호\n\n📊 족보 등급 A · 2년 출제\n핵심: 현호색 = 玄胡索 = Corydalis Tuber"
+    },
+    {
+      "id": 13,
+      "question": "[이름 · 황련] 한자 이름 黃連은(는) 어느 생약인가?",
+      "choices": [
+        "지황",
+        "황금",
+        "황정",
+        "황련",
+        "황기"
+      ],
+      "answer": "황련",
+      "explanation": "✔ 黃連 = 황련\n✗ 黃芩 = 황금\n✗ 地黃 = 지황\n✗ 黃精 = 황정\n✗ 黃芪 = 황기\n\n📊 족보 등급 A · 3년 출제\n핵심: 황련 = 黃連 = Coptidis Rhizoma"
+    },
+    {
+      "id": 14,
+      "question": "[이름 · 황정] 한자 이름 黃精은(는) 어느 생약인가?",
+      "choices": [
+        "황기",
+        "황정",
+        "황금",
+        "숙지황",
+        "지황"
+      ],
+      "answer": "황정",
+      "explanation": "✔ 黃精 = 황정\n✗ 黃芪 = 황기\n✗ 熟地黃 = 숙지황\n✗ 黃芩 = 황금\n✗ 地黃 = 지황\n\n📊 족보 등급 A · 3년 출제\n핵심: 황정 = 黃精 = Polygonati Rhizoma"
+    },
+    {
+      "id": 15,
+      "question": "[이름 · 히드라스티스근] 생약과 라틴 생약명의 연결이 틀린 것은?",
+      "choices": [
+        "히드라스티스근 — Cimicifugae Rhizoma",
+        "데리스근 — Tuba Radix",
+        "괄루근 — Trichosanthis Radix",
+        "용담 — Gentianae Scabrae Radix et Rhizoma",
+        "초오 — Aconiti Ciliare Tuber"
+      ],
+      "answer": "히드라스티스근 — Cimicifugae Rhizoma",
+      "explanation": "✗ 히드라스티스근은(는) \"Cimicifugae Rhizoma\"가 아니라 \"Hydrastidis Rhizoma\"\n✔ 초오 — Aconiti Ciliare Tuber\n✔ 용담 — Gentianae Scabrae Radix et Rhizoma\n✔ 데리스근 — Tuba Radix\n✔ 괄루근 — Trichosanthis Radix\n\n📊 족보 등급 A · 3년 출제\n핵심: 히드라스티스근 → Hydrastidis Rhizoma"
+    },
+    {
+      "id": 16,
+      "question": "[이름 · 개자] 한자 이름 芥子은(는) 어느 생약인가?",
+      "choices": [
+        "백자인",
+        "토사자",
+        "연자육",
+        "개자",
+        "견우자"
+      ],
+      "answer": "개자",
+      "explanation": "✔ 芥子 = 개자\n✗ 柏子仁 = 백자인\n✗ 牽牛子 = 견우자\n✗ 菟絲子 = 토사자\n✗ 蓮子肉 = 연자육\n\n📊 족보 등급 A · 3년 출제\n핵심: 개자 = 芥子 = Brassicae Semen"
+    },
+    {
+      "id": 17,
+      "question": "[이름 · 견우자] 한자 이름 牽牛子은(는) 어느 생약인가?",
+      "choices": [
+        "견우자",
+        "내복자",
+        "비자",
+        "개자",
+        "토사자"
+      ],
+      "answer": "견우자",
+      "explanation": "✔ 牽牛子 = 견우자\n✗ 菟絲子 = 토사자\n✗ 榧子 = 비자\n✗ 芥子 = 개자\n✗ 萊菔子 = 내복자\n\n📊 족보 등급 A · 3년 출제\n핵심: 견우자 = 牽牛子 = Pharbitidis Semen"
+    },
+    {
+      "id": 18,
+      "question": "[이름 · 괄루인] 한자 이름 栝樓仁은(는) 어느 생약인가?",
+      "choices": [
+        "백자인",
+        "괄루인",
+        "욱리인",
+        "아마인",
+        "괄루근"
+      ],
+      "answer": "괄루인",
+      "explanation": "✔ 栝樓仁 = 괄루인\n✗ 栝樓根 = 괄루근\n✗ 柏子仁 = 백자인\n✗ 亞麻仁 = 아마인\n✗ 郁李仁 = 욱리인\n\n📊 족보 등급 S · 5년 출제\n핵심: 괄루인 = 栝樓仁 = Trichosanthis Semen"
+    },
+    {
+      "id": 19,
+      "question": "[이름 · 대풍자] 한자 이름 大風子은(는) 어느 생약인가?",
+      "choices": [
+        "내복자",
+        "대풍자",
+        "대산",
+        "대황",
+        "개자"
+      ],
+      "answer": "대풍자",
+      "explanation": "✔ 大風子 = 대풍자\n✗ 萊菔子 = 내복자\n✗ 大黃 = 대황\n✗ 芥子 = 개자\n✗ 大蒜 = 대산\n\n📊 족보 등급 A · 3년 출제\n핵심: 대풍자 = 大風子 = Hydnocarpi Semen"
+    },
+    {
+      "id": 20,
+      "question": "[이름 · 보골지] 한자 이름 補骨脂은(는) 어느 생약인가?",
+      "choices": [
+        "황금",
+        "보골지",
+        "위령선",
+        "천골",
+        "내복자"
+      ],
+      "answer": "보골지",
+      "explanation": "✔ 補骨脂 = 보골지\n✗ 川骨 = 천골\n✗ 萊菔子 = 내복자\n✗ 威靈仙 = 위령선\n✗ 黃芩 = 황금\n\n📊 족보 등급 A · 3년 출제\n핵심: 보골지 = 補骨脂 = Psoraleae Semen"
+    },
+    {
+      "id": 21,
+      "question": "[이름 · 산조인] 한자 이름 酸棗仁은(는) 어느 생약인가?",
+      "choices": [
+        "산조인",
+        "도인",
+        "욱리인",
+        "의이인",
+        "괄루인"
+      ],
+      "answer": "산조인",
+      "explanation": "✔ 酸棗仁 = 산조인\n✗ 栝樓仁 = 괄루인\n✗ 桃仁 = 도인\n✗ 薏苡仁 = 의이인\n✗ 郁李仁 = 욱리인\n\n📊 족보 등급 A · 2년 출제\n핵심: 산조인 = 酸棗仁 = Zizyphi Semen"
+    },
+    {
+      "id": 22,
+      "question": "[이름 · 아마인] 한자 이름 亞麻仁은(는) 어느 생약인가?",
+      "choices": [
+        "괄루인",
+        "행인",
+        "도인",
+        "의이인",
+        "아마인"
+      ],
+      "answer": "아마인",
+      "explanation": "✔ 亞麻仁 = 아마인\n✗ 杏仁 = 행인\n✗ 薏苡仁 = 의이인\n✗ 栝樓仁 = 괄루인\n✗ 桃仁 = 도인\n\n📊 족보 등급 A · 3년 출제\n핵심: 아마인 = 亞麻仁 = Lini Semen"
+    },
+    {
+      "id": 23,
+      "question": "[이름 · 육두구] 한자 이름 肉荳蔲은(는) 어느 생약인가?",
+      "choices": [
+        "대풍자",
+        "맥문동",
+        "연자육",
+        "육두구",
+        "시호"
+      ],
+      "answer": "육두구",
+      "explanation": "✔ 肉荳蔲 = 육두구\n✗ 蓮子肉 = 연자육\n✗ 柴胡 = 시호\n✗ 大風子 = 대풍자\n✗ 麥門冬 = 맥문동\n\n📊 족보 등급 A · 3년 출제\n핵심: 육두구 = 肉荳蔲 = Myristicae Semen"
+    },
+    {
+      "id": 24,
+      "question": "[이름 · 의이인] 한자 이름 薏苡仁은(는) 어느 생약인가?",
+      "choices": [
+        "도인",
+        "괄루인",
+        "의이인",
+        "아마인",
+        "백자인"
+      ],
+      "answer": "의이인",
+      "explanation": "✔ 薏苡仁 = 의이인\n✗ 栝樓仁 = 괄루인\n✗ 桃仁 = 도인\n✗ 柏子仁 = 백자인\n✗ 亞麻仁 = 아마인\n\n📊 족보 등급 A · 2년 출제\n핵심: 의이인 = 薏苡仁 = Coicis Semen"
+    },
+    {
+      "id": 25,
+      "question": "[이름 · 카라발두] 생약과 라틴 생약명의 연결이 틀린 것은?",
+      "choices": [
+        "전호 — Peucedani Radix",
+        "욱리인 — Pruni Japonicae Semen",
+        "길경 — Platycodi Radix",
+        "카라발두 — Strophanthi Semen",
+        "승마 — Cimicifugae Rhizoma"
+      ],
+      "answer": "카라발두 — Strophanthi Semen",
+      "explanation": "✗ 카라발두은(는) \"Strophanthi Semen\"가 아니라 \"Physostigmatis Semen\"\n✔ 전호 — Peucedani Radix\n✔ 승마 — Cimicifugae Rhizoma\n✔ 길경 — Platycodi Radix\n✔ 욱리인 — Pruni Japonicae Semen\n\n📊 족보 등급 A · 3년 출제\n핵심: 카라발두 → Physostigmatis Semen"
+    },
+    {
+      "id": 26,
+      "question": "[이름 · 파두] 한자 이름 巴豆은(는) 어느 생약인가?",
+      "choices": [
+        "파극천",
+        "정력자",
+        "강활",
+        "백편두",
+        "파두"
+      ],
+      "answer": "파두",
+      "explanation": "✔ 巴豆 = 파두\n✗ 巴戟天 = 파극천\n✗ 白扁豆 = 백편두\n✗ 羌活 = 강활\n✗ 葶藶子 = 정력자\n\n📊 족보 등급 A · 3년 출제\n핵심: 파두 = 巴豆 = Crotonis Semen"
+    },
+    {
+      "id": 27,
+      "question": "[이름 · 호미카] 생약과 라틴 생약명의 연결이 틀린 것은?",
+      "choices": [
+        "은시호 — Stellariae seu Gypsophilae Radix",
+        "산약 — Dioscoreae Rhizoma",
+        "호미카 — Strophanthi Semen",
+        "해방풍 — Glehniae Radix cum Rhizoma",
+        "갈화 — Puerariae Flos"
+      ],
+      "answer": "호미카 — Strophanthi Semen",
+      "explanation": "✗ 호미카은(는) \"Strophanthi Semen\"가 아니라 \"Strychni Semen\"\n✔ 갈화 — Puerariae Flos\n✔ 해방풍 — Glehniae Radix cum Rhizoma\n✔ 산약 — Dioscoreae Rhizoma\n✔ 은시호 — Stellariae seu Gypsophilae Radix\n\n📊 족보 등급 A · 3년 출제\n핵심: 호미카 → Strychni Semen"
+    }
+  ]
+}

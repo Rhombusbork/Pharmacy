@@ -1,0 +1,175 @@
+{
+  "deckId": "pharmacognosy-final-ax-name-r4-2",
+  "subject": "생약학",
+  "title": "🎯 축: 이름 4회전 (2/2) 주차 섞기",
+  "questions": [
+    {
+      "id": 1,
+      "question": "[이름 · 지황] Rehmanniae Radix의 우리말 생약 이름을 쓰시오. (주관식)",
+      "answer": [
+        "지황"
+      ],
+      "explanation": "지황 → Rehmanniae Radix\n\n📊 족보 등급 S · 5년 출제\n핵심: 지황 → Rehmanniae Radix"
+    },
+    {
+      "id": 2,
+      "question": "[이름 · 자근] Lithospermi Radix의 우리말 생약 이름을 쓰시오. (주관식)",
+      "answer": [
+        "자근"
+      ],
+      "explanation": "자근 → Lithospermi Radix\n\n📊 족보 등급 S · 4년 출제\n핵심: 자근 → Lithospermi Radix"
+    },
+    {
+      "id": 3,
+      "question": "[이름 · 속단] Dipsaci Radix의 우리말 생약 이름을 쓰시오. (주관식)",
+      "answer": [
+        "속단"
+      ],
+      "explanation": "속단 → Dipsaci Radix\n\n📊 족보 등급 S · 4년 출제\n핵심: 속단 → Dipsaci Radix"
+    },
+    {
+      "id": 4,
+      "question": "[이름 · 울금] Curcumae Radix의 우리말 생약 이름을 쓰시오. (주관식)",
+      "answer": [
+        "울금"
+      ],
+      "explanation": "울금 → Curcumae Radix\n\n📊 족보 등급 S · 4년 출제\n핵심: 울금 → Curcumae Radix"
+    },
+    {
+      "id": 5,
+      "question": "[이름 · 백출] Atractylodis Rhizoma Alba의 우리말 생약 이름을 쓰시오. (주관식)",
+      "answer": [
+        "백출"
+      ],
+      "explanation": "백출 → Atractylodis Rhizoma Alba\n\n📊 족보 등급 S · 4년 출제\n핵심: 백출 → Atractylodis Rhizoma Alba"
+    },
+    {
+      "id": 6,
+      "question": "[이름 · 괄루인] Trichosanthis Semen의 우리말 생약 이름을 쓰시오. (주관식)",
+      "answer": [
+        "괄루인"
+      ],
+      "explanation": "괄루인 → Trichosanthis Semen\n\n📊 족보 등급 S · 5년 출제\n핵심: 괄루인 → Trichosanthis Semen"
+    },
+    {
+      "id": 7,
+      "question": "[이름 · 천남성] Arisaematis Rhizoma의 우리말 생약 이름을 쓰시오. (주관식)",
+      "answer": [
+        "천남성"
+      ],
+      "explanation": "천남성 → Arisaematis Rhizoma\n\n📊 족보 등급 S · 5년 출제\n핵심: 천남성 → Arisaematis Rhizoma"
+    },
+    {
+      "id": 8,
+      "question": "[이름 · 당귀] Angelicae Gigantis Radix의 우리말 생약 이름을 쓰시오. (주관식)",
+      "answer": [
+        "당귀"
+      ],
+      "explanation": "당귀 → Angelicae Gigantis Radix\n\n📊 족보 등급 S · 4년 출제\n핵심: 당귀 → Angelicae Gigantis Radix"
+    },
+    {
+      "id": 9,
+      "question": "[이름 · 길경] Platycodi Radix의 우리말 생약 이름을 쓰시오. (주관식)",
+      "answer": [
+        "길경"
+      ],
+      "explanation": "길경 → Platycodi Radix\n\n📊 족보 등급 S · 5년 출제\n핵심: 길경 → Platycodi Radix"
+    },
+    {
+      "id": 10,
+      "question": "[이름 · 향부자] Cyperi Rhizoma의 우리말 생약 이름을 쓰시오. (주관식)",
+      "answer": [
+        "향부자"
+      ],
+      "explanation": "향부자 → Cyperi Rhizoma\n\n📊 족보 등급 S · 5년 출제\n핵심: 향부자 → Cyperi Rhizoma"
+    },
+    {
+      "id": 11,
+      "question": "[이름 · 인도사목] Rauwolfiae Radix의 우리말 생약 이름을 쓰시오. (주관식)",
+      "answer": [
+        "인도사목"
+      ],
+      "explanation": "인도사목 → Rauwolfiae Radix\n\n📊 족보 등급 S · 6년 출제\n핵심: 인도사목 → Rauwolfiae Radix"
+    },
+    {
+      "id": 12,
+      "question": "[이름 · 고삼] Sophorae Radix의 우리말 생약 이름을 쓰시오. (주관식)",
+      "answer": [
+        "고삼"
+      ],
+      "explanation": "고삼 → Sophorae Radix\n\n📊 족보 등급 S · 4년 출제\n핵심: 고삼 → Sophorae Radix"
+    },
+    {
+      "id": 13,
+      "question": "[이름 · 천오] Aconiti Tuber의 우리말 생약 이름을 쓰시오. (주관식)",
+      "answer": [
+        "천오"
+      ],
+      "explanation": "천오 → Aconiti Tuber\n\n📊 족보 등급 S · 6년 출제\n핵심: 천오 → Aconiti Tuber"
+    },
+    {
+      "id": 14,
+      "question": "[이름 · 우슬] Achyranthis Radix의 우리말 생약 이름을 쓰시오. (주관식)",
+      "answer": [
+        "우슬"
+      ],
+      "explanation": "우슬 → Achyranthis Radix\n\n📊 족보 등급 S · 4년 출제\n핵심: 우슬 → Achyranthis Radix"
+    },
+    {
+      "id": 15,
+      "question": "[이름 · 위령선] Clematidis Radix et Rhizoma의 우리말 생약 이름을 쓰시오. (주관식)",
+      "answer": [
+        "위령선"
+      ],
+      "explanation": "위령선 → Clematidis Radix et Rhizoma\n\n📊 족보 등급 S · 4년 출제\n핵심: 위령선 → Clematidis Radix et Rhizoma"
+    },
+    {
+      "id": 16,
+      "question": "[이름 · 창출] Atractylodis Rhizoma의 우리말 생약 이름을 쓰시오. (주관식)",
+      "answer": [
+        "창출"
+      ],
+      "explanation": "창출 → Atractylodis Rhizoma\n\n📊 족보 등급 S · 4년 출제\n핵심: 창출 → Atractylodis Rhizoma"
+    },
+    {
+      "id": 17,
+      "question": "[이름 · 현삼] Scrophulariae Radix의 우리말 생약 이름을 쓰시오. (주관식)",
+      "answer": [
+        "현삼"
+      ],
+      "explanation": "현삼 → Scrophulariae Radix\n\n📊 족보 등급 S · 5년 출제\n핵심: 현삼 → Scrophulariae Radix"
+    },
+    {
+      "id": 18,
+      "question": "[이름 · 인삼] Ginseng Radix의 우리말 생약 이름을 쓰시오. (주관식)",
+      "answer": [
+        "인삼"
+      ],
+      "explanation": "인삼 → Ginseng Radix\n\n📊 족보 등급 S · 4년 출제\n핵심: 인삼 → Ginseng Radix"
+    },
+    {
+      "id": 19,
+      "question": "[이름 · 토근] Ipecacuanhae Radix et Rhizoma의 우리말 생약 이름을 쓰시오. (주관식)",
+      "answer": [
+        "토근"
+      ],
+      "explanation": "토근 → Ipecacuanhae Radix et Rhizoma\n\n📊 족보 등급 S · 4년 출제\n핵심: 토근 → Ipecacuanhae Radix et Rhizoma"
+    },
+    {
+      "id": 20,
+      "question": "[이름 · 천마] Gastrodiae Rhizoma의 우리말 생약 이름을 쓰시오. (주관식)",
+      "answer": [
+        "천마"
+      ],
+      "explanation": "천마 → Gastrodiae Rhizoma\n\n📊 족보 등급 S · 5년 출제\n핵심: 천마 → Gastrodiae Rhizoma"
+    },
+    {
+      "id": 21,
+      "question": "[이름 · 숙지황] Rehmanniae Radix Preparata의 우리말 생약 이름을 쓰시오. (주관식)",
+      "answer": [
+        "숙지황"
+      ],
+      "explanation": "숙지황 → Rehmanniae Radix Preparata\n\n📊 족보 등급 S · 6년 출제\n핵심: 숙지황 → Rehmanniae Radix Preparata"
+    }
+  ]
+}

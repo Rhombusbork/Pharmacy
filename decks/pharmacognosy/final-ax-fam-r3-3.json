@@ -1,0 +1,306 @@
+{
+  "deckId": "pharmacognosy-final-ax-fam-r3-3",
+  "subject": "생약학",
+  "title": "🎯 축: 과 3회전 (3/4) 11~13주",
+  "questions": [
+    {
+      "id": 1,
+      "question": "[과 · 생강] 생약과 과의 연결이 틀린 것은?",
+      "choices": [
+        "생강 — 산토끼꽃과 Dipsacaceae",
+        "위령선 — 미나리아재비과 Ranunculaceae",
+        "정력자 — 십자화과 Cruciferae",
+        "고삼 — 콩과 Leguminosae",
+        "칼룸바 — 방기과 Menispermaceae"
+      ],
+      "answer": "생강 — 산토끼꽃과 Dipsacaceae",
+      "explanation": "✗ 생강은(는) \"산토끼꽃과 Dipsacaceae\"가 아니라 \"생강과 Zingiberaceae\"\n✔ 고삼 — 콩과 Leguminosae\n✔ 정력자 — 십자화과 Cruciferae\n✔ 칼룸바 — 방기과 Menispermaceae\n✔ 위령선 — 미나리아재비과 Ranunculaceae\n\n📊 족보 등급 A · 2년 출제\n핵심: 생강 → 생강과 Zingiberaceae"
+    },
+    {
+      "id": 2,
+      "question": "[과 · 대산] 생약과 과의 연결이 틀린 것은?",
+      "choices": [
+        "대풍자 — 이나무과 Flacourtiaceae",
+        "갈화 — 콩과 Leguminosae",
+        "대산 — 난초과 Orchidaceae",
+        "내복자 — 십자화과 Cruciferae",
+        "인도사목 — 협죽도과 Apocynaceae"
+      ],
+      "answer": "대산 — 난초과 Orchidaceae",
+      "explanation": "✗ 대산은(는) \"난초과 Orchidaceae\"가 아니라 \"백합과 Liliaceae\"\n✔ 대풍자 — 이나무과 Flacourtiaceae\n✔ 갈화 — 콩과 Leguminosae\n✔ 인도사목 — 협죽도과 Apocynaceae\n✔ 내복자 — 십자화과 Cruciferae\n\n📊 족보 등급 A · 3년 출제\n핵심: 대산 → 백합과 Liliaceae"
+    },
+    {
+      "id": 3,
+      "question": "[과 · 대황] 생약과 과의 연결이 틀린 것은?",
+      "choices": [
+        "대황 — 원지과 Polygalaceae",
+        "창출 — 국화과 Compositae",
+        "독활 — 두릅나무과 Araliaceae",
+        "콜히쿰자 — 백합과 Liliaceae",
+        "강활 — 산형과 Umbelliferae"
+      ],
+      "answer": "대황 — 원지과 Polygalaceae",
+      "explanation": "✗ 대황은(는) \"원지과 Polygalaceae\"가 아니라 \"마디풀과 Polygonaceae\"\n✔ 창출 — 국화과 Compositae\n✔ 강활 — 산형과 Umbelliferae\n✔ 독활 — 두릅나무과 Araliaceae\n✔ 콜히쿰자 — 백합과 Liliaceae\n\n📊 족보 등급 A · 3년 출제\n핵심: 대황 → 마디풀과 Polygonaceae"
+    },
+    {
+      "id": 4,
+      "question": "[과 · 반하] 생약과 과의 연결이 틀린 것은?",
+      "choices": [
+        "토복령 — 백합과 Liliaceae",
+        "육두구 — 육두구과 Myristicaceae",
+        "반하 — 사초과 Cyperaceae",
+        "천초근 — 꼭두서니과 Rubiaceae",
+        "창출 — 국화과 Compositae"
+      ],
+      "answer": "반하 — 사초과 Cyperaceae",
+      "explanation": "✗ 반하은(는) \"사초과 Cyperaceae\"가 아니라 \"천남성과 Araceae\"\n✔ 토복령 — 백합과 Liliaceae\n✔ 천초근 — 꼭두서니과 Rubiaceae\n✔ 육두구 — 육두구과 Myristicaceae\n✔ 창출 — 국화과 Compositae\n\n📊 족보 등급 A · 2년 출제\n핵심: 반하 → 천남성과 Araceae"
+    },
+    {
+      "id": 5,
+      "question": "[과 · 방기] 생약과 과의 연결이 틀린 것은?",
+      "choices": [
+        "강활 — 산형과 Umbelliferae",
+        "괄루근 — 박과 Cucurbitaceae",
+        "생강 — 생강과 Zingiberaceae",
+        "방기 — 십자화과 Cruciferae",
+        "천마 — 난초과 Orchidaceae"
+      ],
+      "answer": "방기 — 십자화과 Cruciferae",
+      "explanation": "✗ 방기은(는) \"십자화과 Cruciferae\"가 아니라 \"방기과 Menispermaceae\"\n✔ 강활 — 산형과 Umbelliferae\n✔ 괄루근 — 박과 Cucurbitaceae\n✔ 생강 — 생강과 Zingiberaceae\n✔ 천마 — 난초과 Orchidaceae\n\n📊 족보 등급 A · 3년 출제\n핵심: 방기 → 방기과 Menispermaceae"
+    },
+    {
+      "id": 6,
+      "question": "[과 · 백출] 생약과 과의 연결이 틀린 것은?",
+      "choices": [
+        "진교 — 용담과 Gentianaceae",
+        "현삼 — 현삼과 Scrophulariaceae",
+        "백출 — 갈매나무과 Rhamnaceae",
+        "황금 — 꿀풀과 Labiatae",
+        "방풍 — 산형과 Umbelliferae"
+      ],
+      "answer": "백출 — 갈매나무과 Rhamnaceae",
+      "explanation": "✗ 백출은(는) \"갈매나무과 Rhamnaceae\"가 아니라 \"국화과 Compositae\"\n✔ 진교 — 용담과 Gentianaceae\n✔ 황금 — 꿀풀과 Labiatae\n✔ 방풍 — 산형과 Umbelliferae\n✔ 현삼 — 현삼과 Scrophulariaceae\n\n📊 족보 등급 S · 4년 출제\n핵심: 백출 → 국화과 Compositae"
+    },
+    {
+      "id": 7,
+      "question": "[과 · 창출] 생약과 과의 연결이 틀린 것은?",
+      "choices": [
+        "내복자 — 십자화과 Cruciferae",
+        "견우자 — 메꽃과 Convolvulaceae",
+        "스코폴리아근 — 가지과 Solanaceae",
+        "창출 — 산형과 Umbelliferae",
+        "결명자 — 콩과 Leguminosae"
+      ],
+      "answer": "창출 — 산형과 Umbelliferae",
+      "explanation": "✗ 창출은(는) \"산형과 Umbelliferae\"가 아니라 \"국화과 Compositae\"\n✔ 내복자 — 십자화과 Cruciferae\n✔ 결명자 — 콩과 Leguminosae\n✔ 스코폴리아근 — 가지과 Solanaceae\n✔ 견우자 — 메꽃과 Convolvulaceae\n\n📊 족보 등급 S · 4년 출제\n핵심: 창출 → 국화과 Compositae"
+    },
+    {
+      "id": 8,
+      "question": "[과 · 백합] 생약과 과의 연결이 틀린 것은?",
+      "choices": [
+        "연자육 — 수련과 Nymphaeaceae",
+        "산조인 — 갈매나무과 Rhamnaceae",
+        "천초근 — 꼭두서니과 Rubiaceae",
+        "향부자 — 사초과 Cyperaceae",
+        "백합 — 아마과 Linaceae"
+      ],
+      "answer": "백합 — 아마과 Linaceae",
+      "explanation": "✗ 백합은(는) \"아마과 Linaceae\"가 아니라 \"백합과 Liliaceae\"\n✔ 천초근 — 꼭두서니과 Rubiaceae\n✔ 연자육 — 수련과 Nymphaeaceae\n✔ 향부자 — 사초과 Cyperaceae\n✔ 산조인 — 갈매나무과 Rhamnaceae\n\n📊 족보 등급 A · 2년 출제\n핵심: 백합 → 백합과 Liliaceae"
+    },
+    {
+      "id": 9,
+      "question": "[과 · 산약] 생약과 과의 연결이 틀린 것은?",
+      "choices": [
+        "현삼 — 현삼과 Scrophulariaceae",
+        "칼룸바 — 방기과 Menispermaceae",
+        "길경 — 초롱꽃과 Campanulaceae",
+        "석창포 — 천남성과 Araceae",
+        "산약 — 수련과 Nymphaeaceae"
+      ],
+      "answer": "산약 — 수련과 Nymphaeaceae",
+      "explanation": "✗ 산약은(는) \"수련과 Nymphaeaceae\"가 아니라 \"마과 Dioscoreaceae\"\n✔ 길경 — 초롱꽃과 Campanulaceae\n✔ 칼룸바 — 방기과 Menispermaceae\n✔ 석창포 — 천남성과 Araceae\n✔ 현삼 — 현삼과 Scrophulariaceae\n\n📊 족보 등급 A · 2년 출제\n핵심: 산약 → 마과 Dioscoreaceae"
+    },
+    {
+      "id": 10,
+      "question": "[과 · 삼릉] 생약과 과의 연결이 틀린 것은?",
+      "choices": [
+        "아출 — 생강과 Zingiberaceae",
+        "지모 — 백합과 Liliaceae",
+        "목향 — 국화과 Compositae",
+        "호미카 — 마전과 Loganiaceae",
+        "삼릉 — 가지과 Solanaceae"
+      ],
+      "answer": "삼릉 — 가지과 Solanaceae",
+      "explanation": "✗ 삼릉은(는) \"가지과 Solanaceae\"가 아니라 \"흑삼릉과 Sparganiaceae\"\n✔ 아출 — 생강과 Zingiberaceae\n✔ 목향 — 국화과 Compositae\n✔ 지모 — 백합과 Liliaceae\n✔ 호미카 — 마전과 Loganiaceae\n\n📊 족보 등급 S · 7년 출제\n핵심: 삼릉 → 흑삼릉과 Sparganiaceae"
+    },
+    {
+      "id": 11,
+      "question": "[과 · 스코폴리아근] 생약과 과의 연결이 틀린 것은?",
+      "choices": [
+        "은시호 — 석죽과 Caryophyllaceae",
+        "스코폴리아근 — 작약과 Paeoniaceae",
+        "길경 — 초롱꽃과 Campanulaceae",
+        "육두구 — 육두구과 Myristicaceae",
+        "토근 — 꼭두서니과 Rubiaceae"
+      ],
+      "answer": "스코폴리아근 — 작약과 Paeoniaceae",
+      "explanation": "✗ 스코폴리아근은(는) \"작약과 Paeoniaceae\"가 아니라 \"가지과 Solanaceae\"\n✔ 은시호 — 석죽과 Caryophyllaceae\n✔ 길경 — 초롱꽃과 Campanulaceae\n✔ 토근 — 꼭두서니과 Rubiaceae\n✔ 육두구 — 육두구과 Myristicaceae\n\n📊 족보 등급 A · 2년 출제\n핵심: 스코폴리아근 → 가지과 Solanaceae"
+    },
+    {
+      "id": 12,
+      "question": "[과 · 벨라돈나근] 생약과 과의 연결이 틀린 것은?",
+      "choices": [
+        "행인 — 장미과 Rosaceae",
+        "오약 — 녹나무과 Lauraceae",
+        "벨라돈나근 — 꿀풀과 Labiatae",
+        "비자 — 주목과 Taxaceae",
+        "천마 — 난초과 Orchidaceae"
+      ],
+      "answer": "벨라돈나근 — 꿀풀과 Labiatae",
+      "explanation": "✗ 벨라돈나근은(는) \"꿀풀과 Labiatae\"가 아니라 \"가지과 Solanaceae\"\n✔ 행인 — 장미과 Rosaceae\n✔ 천마 — 난초과 Orchidaceae\n✔ 비자 — 주목과 Taxaceae\n✔ 오약 — 녹나무과 Lauraceae\n\n📊 족보 등급 A · 2년 출제\n핵심: 벨라돈나근 → 가지과 Solanaceae"
+    },
+    {
+      "id": 13,
+      "question": "[과 · 다투라엽] 생약과 과의 연결이 틀린 것은?",
+      "choices": [
+        "연자육 — 수련과 Nymphaeaceae",
+        "다투라엽 — 생강과 Zingiberaceae",
+        "승마 — 미나리아재비과 Ranunculaceae",
+        "천궁 — 산형과 Umbelliferae",
+        "대풍자 — 이나무과 Flacourtiaceae"
+      ],
+      "answer": "다투라엽 — 생강과 Zingiberaceae",
+      "explanation": "✗ 다투라엽은(는) \"생강과 Zingiberaceae\"가 아니라 \"가지과 Solanaceae\"\n✔ 연자육 — 수련과 Nymphaeaceae\n✔ 승마 — 미나리아재비과 Ranunculaceae\n✔ 대풍자 — 이나무과 Flacourtiaceae\n✔ 천궁 — 산형과 Umbelliferae\n\n📊 족보 등급 A · 2년 출제\n핵심: 다투라엽 → 가지과 Solanaceae"
+    },
+    {
+      "id": 14,
+      "question": "[과 · 승마] 생약과 과의 연결이 틀린 것은?",
+      "choices": [
+        "한속단 — 꿀풀과 Labiatae",
+        "황기 — 콩과 Leguminosae",
+        "토사자 — 메꽃과 Convolvulaceae",
+        "파극천 — 꼭두서니과 Rubiaceae",
+        "승마 — 장미과 Rosaceae"
+      ],
+      "answer": "승마 — 장미과 Rosaceae",
+      "explanation": "✗ 승마은(는) \"장미과 Rosaceae\"가 아니라 \"미나리아재비과 Ranunculaceae\"\n✔ 한속단 — 꿀풀과 Labiatae\n✔ 황기 — 콩과 Leguminosae\n✔ 파극천 — 꼭두서니과 Rubiaceae\n✔ 토사자 — 메꽃과 Convolvulaceae\n\n📊 족보 등급 A · 3년 출제\n핵심: 승마 → 미나리아재비과 Ranunculaceae"
+    },
+    {
+      "id": 15,
+      "question": "[과 · 절패모] 생약과 과의 연결이 틀린 것은?",
+      "choices": [
+        "백출 — 국화과 Compositae",
+        "길경 — 초롱꽃과 Campanulaceae",
+        "절패모 — 작약과 Paeoniaceae",
+        "인도사목 — 협죽도과 Apocynaceae",
+        "의이인 — 벼과 Gramineae"
+      ],
+      "answer": "절패모 — 작약과 Paeoniaceae",
+      "explanation": "✗ 절패모은(는) \"작약과 Paeoniaceae\"가 아니라 \"백합과 Liliaceae\"\n✔ 의이인 — 벼과 Gramineae\n✔ 백출 — 국화과 Compositae\n✔ 인도사목 — 협죽도과 Apocynaceae\n✔ 길경 — 초롱꽃과 Campanulaceae\n\n📊 족보 등급 S · 5년 출제\n핵심: 절패모 → 백합과 Liliaceae"
+    },
+    {
+      "id": 16,
+      "question": "[과 · 지모] 생약과 과의 연결이 틀린 것은?",
+      "choices": [
+        "지모 — 아마과 Linaceae",
+        "작약 — 작약과 Paeoniaceae",
+        "의이인 — 벼과 Gramineae",
+        "반하 — 천남성과 Araceae",
+        "괄루근 — 박과 Cucurbitaceae"
+      ],
+      "answer": "지모 — 아마과 Linaceae",
+      "explanation": "✗ 지모은(는) \"아마과 Linaceae\"가 아니라 \"백합과 Liliaceae\"\n✔ 작약 — 작약과 Paeoniaceae\n✔ 괄루근 — 박과 Cucurbitaceae\n✔ 의이인 — 벼과 Gramineae\n✔ 반하 — 천남성과 Araceae\n\n📊 족보 등급 A · 3년 출제\n핵심: 지모 → 백합과 Liliaceae"
+    },
+    {
+      "id": 17,
+      "question": "[과 · 천골] 생약과 과의 연결이 틀린 것은?",
+      "choices": [
+        "개자 — 십자화과 Cruciferae",
+        "행인 — 장미과 Rosaceae",
+        "천골 — 사초과 Cyperaceae",
+        "빈랑자 — 야자과 Palmae",
+        "황금 — 꿀풀과 Labiatae"
+      ],
+      "answer": "천골 — 사초과 Cyperaceae",
+      "explanation": "✗ 천골은(는) \"사초과 Cyperaceae\"가 아니라 \"수련과 Nymphaeaceae\"\n✔ 행인 — 장미과 Rosaceae\n✔ 빈랑자 — 야자과 Palmae\n✔ 개자 — 십자화과 Cruciferae\n✔ 황금 — 꿀풀과 Labiatae\n\n📊 족보 등급 A · 3년 출제\n핵심: 천골 → 수련과 Nymphaeaceae"
+    },
+    {
+      "id": 18,
+      "question": "[과 · 천궁] 생약과 과의 연결이 틀린 것은?",
+      "choices": [
+        "백미 — 박주가리과 Asclepiadaceae",
+        "토근 — 꼭두서니과 Rubiaceae",
+        "고삼 — 콩과 Leguminosae",
+        "우슬 — 비름과 Amaranthaceae",
+        "천궁 — 두릅나무과 Araliaceae"
+      ],
+      "answer": "천궁 — 두릅나무과 Araliaceae",
+      "explanation": "✗ 천궁은(는) \"두릅나무과 Araliaceae\"가 아니라 \"산형과 Umbelliferae\"\n✔ 고삼 — 콩과 Leguminosae\n✔ 우슬 — 비름과 Amaranthaceae\n✔ 백미 — 박주가리과 Asclepiadaceae\n✔ 토근 — 꼭두서니과 Rubiaceae\n\n📊 족보 등급 S · 4년 출제\n핵심: 천궁 → 산형과 Umbelliferae"
+    },
+    {
+      "id": 19,
+      "question": "[과 · 천남성] 생약과 과의 연결이 틀린 것은?",
+      "choices": [
+        "욱리인 — 장미과 Rosaceae",
+        "향부자 — 사초과 Cyperaceae",
+        "천남성 — 주목과 Taxaceae",
+        "모근 — 벼과 Gramineae",
+        "단삼 — 꿀풀과 Labiatae"
+      ],
+      "answer": "천남성 — 주목과 Taxaceae",
+      "explanation": "✗ 천남성은(는) \"주목과 Taxaceae\"가 아니라 \"천남성과 Araceae\"\n✔ 향부자 — 사초과 Cyperaceae\n✔ 단삼 — 꿀풀과 Labiatae\n✔ 모근 — 벼과 Gramineae\n✔ 욱리인 — 장미과 Rosaceae\n\n📊 족보 등급 S · 5년 출제\n핵심: 천남성 → 천남성과 Araceae"
+    },
+    {
+      "id": 20,
+      "question": "[과 · 천마] 생약과 과의 연결이 틀린 것은?",
+      "choices": [
+        "개자 — 십자화과 Cruciferae",
+        "감초 — 콩과 Leguminosae",
+        "천마 — 사초과 Cyperaceae",
+        "고편도 — 장미과 Rosaceae",
+        "백부근 — 백부과 Stemonaceae"
+      ],
+      "answer": "천마 — 사초과 Cyperaceae",
+      "explanation": "✗ 천마은(는) \"사초과 Cyperaceae\"가 아니라 \"난초과 Orchidaceae\"\n✔ 고편도 — 장미과 Rosaceae\n✔ 백부근 — 백부과 Stemonaceae\n✔ 감초 — 콩과 Leguminosae\n✔ 개자 — 십자화과 Cruciferae\n\n📊 족보 등급 S · 5년 출제\n핵심: 천마 → 난초과 Orchidaceae"
+    },
+    {
+      "id": 21,
+      "question": "[과 · 향부자] 생약과 과의 연결이 틀린 것은?",
+      "choices": [
+        "용담 — 용담과 Gentianaceae",
+        "천오 — 미나리아재비과 Ranunculaceae",
+        "고삼 — 콩과 Leguminosae",
+        "강활 — 산형과 Umbelliferae",
+        "향부자 — 생강과 Zingiberaceae"
+      ],
+      "answer": "향부자 — 생강과 Zingiberaceae",
+      "explanation": "✗ 향부자은(는) \"생강과 Zingiberaceae\"가 아니라 \"사초과 Cyperaceae\"\n✔ 강활 — 산형과 Umbelliferae\n✔ 천오 — 미나리아재비과 Ranunculaceae\n✔ 고삼 — 콩과 Leguminosae\n✔ 용담 — 용담과 Gentianaceae\n\n📊 족보 등급 S · 5년 출제\n핵심: 향부자 → 사초과 Cyperaceae"
+    },
+    {
+      "id": 22,
+      "question": "[과 · 현호색] 생약과 과의 연결이 틀린 것은?",
+      "choices": [
+        "정력자 — 십자화과 Cruciferae",
+        "괄루인 — 박과 Cucurbitaceae",
+        "인삼 — 두릅나무과 Araliaceae",
+        "현호색 — 콩과 Leguminosae",
+        "백지 — 산형과 Umbelliferae"
+      ],
+      "answer": "현호색 — 콩과 Leguminosae",
+      "explanation": "✗ 현호색은(는) \"콩과 Leguminosae\"가 아니라 \"양귀비과 Papaveraceae\"\n✔ 백지 — 산형과 Umbelliferae\n✔ 인삼 — 두릅나무과 Araliaceae\n✔ 괄루인 — 박과 Cucurbitaceae\n✔ 정력자 — 십자화과 Cruciferae\n\n📊 족보 등급 A · 2년 출제\n핵심: 현호색 → 양귀비과 Papaveraceae"
+    },
+    {
+      "id": 23,
+      "question": "[과 · 황련] 생약과 과의 연결이 틀린 것은?",
+      "choices": [
+        "결명자 — 콩과 Leguminosae",
+        "황련 — 마디풀과 Polygonaceae",
+        "황금 — 꿀풀과 Labiatae",
+        "지모 — 백합과 Liliaceae",
+        "도인 — 장미과 Rosaceae"
+      ],
+      "answer": "황련 — 마디풀과 Polygonaceae",
+      "explanation": "✗ 황련은(는) \"마디풀과 Polygonaceae\"가 아니라 \"미나리아재비과 Ranunculaceae\"\n✔ 지모 — 백합과 Liliaceae\n✔ 도인 — 장미과 Rosaceae\n✔ 황금 — 꿀풀과 Labiatae\n✔ 결명자 — 콩과 Leguminosae\n\n📊 족보 등급 A · 3년 출제\n핵심: 황련 → 미나리아재비과 Ranunculaceae"
+    }
+  ]
+}

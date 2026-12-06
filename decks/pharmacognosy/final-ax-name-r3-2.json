@@ -1,0 +1,371 @@
+{
+  "deckId": "pharmacognosy-final-ax-name-r3-2",
+  "subject": "생약학",
+  "title": "🎯 축: 이름 3회전 (2/3) 10~12주",
+  "questions": [
+    {
+      "id": 1,
+      "question": "[이름 · 원지] 한자 이름 遠志은(는) 어느 생약인가?",
+      "choices": [
+        "한속단",
+        "내복자",
+        "원지",
+        "방풍",
+        "갈근"
+      ],
+      "answer": "원지",
+      "explanation": "✔ 遠志 = 원지\n✗ 防風 = 방풍\n✗ 萊菔子 = 내복자\n✗ 葛根 = 갈근\n✗ 韓續斷 = 한속단\n\n📊 족보 등급 S · 6년 출제\n핵심: 원지 = 遠志 = Polygalae Radix"
+    },
+    {
+      "id": 2,
+      "question": "[이름 · 위령선] 한자 이름 威靈仙은(는) 어느 생약인가?",
+      "choices": [
+        "황정",
+        "괄루근",
+        "백자인",
+        "향부자",
+        "위령선"
+      ],
+      "answer": "위령선",
+      "explanation": "✔ 威靈仙 = 위령선\n✗ 柏子仁 = 백자인\n✗ 香附子 = 향부자\n✗ 栝樓根 = 괄루근\n✗ 黃精 = 황정\n\n📊 족보 등급 S · 4년 출제\n핵심: 위령선 = 威靈仙 = Clematidis Radix et Rhizoma"
+    },
+    {
+      "id": 3,
+      "question": "[이름 · 은시호] 한자 이름 銀柴胡은(는) 어느 생약인가?",
+      "choices": [
+        "전호",
+        "길초근",
+        "은시호",
+        "현호색",
+        "시호"
+      ],
+      "answer": "은시호",
+      "explanation": "✔ 銀柴胡 = 은시호\n✗ 柴胡 = 시호\n✗ 玄胡索 = 현호색\n✗ 前胡 = 전호\n✗ 吉草根 = 길초근\n\n📊 족보 등급 A · 2년 출제\n핵심: 은시호 = 銀柴胡 = Stellariae seu Gypsophilae Radix"
+    },
+    {
+      "id": 4,
+      "question": "[이름 · 인도사목] 한자 이름 印度蛇木은(는) 어느 생약인가?",
+      "choices": [
+        "오약",
+        "인도사목",
+        "목향",
+        "백부근",
+        "욱리인"
+      ],
+      "answer": "인도사목",
+      "explanation": "✔ 印度蛇木 = 인도사목\n✗ 木香 = 목향\n✗ 郁李仁 = 욱리인\n✗ 烏藥 = 오약\n✗ 百部根 = 백부근\n\n📊 족보 등급 S · 6년 출제\n핵심: 인도사목 = 印度蛇木 = Rauwolfiae Radix"
+    },
+    {
+      "id": 5,
+      "question": "[이름 · 인삼] 한자 이름 人蔘은(는) 어느 생약인가?",
+      "choices": [
+        "단삼",
+        "인삼",
+        "고삼",
+        "홍삼",
+        "당삼"
+      ],
+      "answer": "인삼",
+      "explanation": "✔ 人蔘 = 인삼\n✗ 紅蔘 = 홍삼\n✗ 丹蔘 = 단삼\n✗ 苦蔘 = 고삼\n✗ 黨蔘 = 당삼\n\n📊 족보 등급 S · 4년 출제\n핵심: 인삼 = 人蔘 = Ginseng Radix"
+    },
+    {
+      "id": 6,
+      "question": "[이름 · 홍삼] 한자 이름 紅蔘은(는) 어느 생약인가?",
+      "choices": [
+        "단삼",
+        "홍삼",
+        "인삼",
+        "당삼",
+        "고삼"
+      ],
+      "answer": "홍삼",
+      "explanation": "✔ 紅蔘 = 홍삼\n✗ 苦蔘 = 고삼\n✗ 黨蔘 = 당삼\n✗ 丹蔘 = 단삼\n✗ 人蔘 = 인삼\n\n📊 족보 등급 A · 3년 출제\n핵심: 홍삼 = 紅蔘 = Ginseng Radix Rubra"
+    },
+    {
+      "id": 7,
+      "question": "[이름 · 자근] 한자 이름 紫根은(는) 어느 생약인가?",
+      "choices": [
+        "길초근",
+        "갈근",
+        "천초근",
+        "괄루근",
+        "자근"
+      ],
+      "answer": "자근",
+      "explanation": "✔ 紫根 = 자근\n✗ 葛根 = 갈근\n✗ 栝樓根 = 괄루근\n✗ 茜草根 = 천초근\n✗ 吉草根 = 길초근\n\n📊 족보 등급 S · 4년 출제\n핵심: 자근 = 紫根 = Lithospermi Radix"
+    },
+    {
+      "id": 8,
+      "question": "[이름 · 작약] 한자 이름 芍藥은(는) 어느 생약인가?",
+      "choices": [
+        "산약",
+        "백자인",
+        "오약",
+        "작약",
+        "우슬"
+      ],
+      "answer": "작약",
+      "explanation": "✔ 芍藥 = 작약\n✗ 山藥 = 산약\n✗ 烏藥 = 오약\n✗ 柏子仁 = 백자인\n✗ 牛膝 = 우슬\n\n📊 족보 등급 A · 3년 출제\n핵심: 작약 = 芍藥 = Paeoniae Radix"
+    },
+    {
+      "id": 9,
+      "question": "[이름 · 지유] 한자 이름 地楡은(는) 어느 생약인가?",
+      "choices": [
+        "현호색",
+        "지황",
+        "위령선",
+        "지유",
+        "숙지황"
+      ],
+      "answer": "지유",
+      "explanation": "✔ 地楡 = 지유\n✗ 地黃 = 지황\n✗ 熟地黃 = 숙지황\n✗ 威靈仙 = 위령선\n✗ 玄胡索 = 현호색\n\n📊 족보 등급 A · 3년 출제\n핵심: 지유 = 地楡 = Sanguisorbae Radix"
+    },
+    {
+      "id": 10,
+      "question": "[이름 · 지황] 한자 이름 地黃은(는) 어느 생약인가?",
+      "choices": [
+        "황금",
+        "지황",
+        "지유",
+        "황정",
+        "숙지황"
+      ],
+      "answer": "지황",
+      "explanation": "✔ 地黃 = 지황\n✗ 熟地黃 = 숙지황\n✗ 黃芩 = 황금\n✗ 黃精 = 황정\n✗ 地楡 = 지유\n\n📊 족보 등급 S · 5년 출제\n핵심: 지황 = 地黃 = Rehmanniae Radix"
+    },
+    {
+      "id": 11,
+      "question": "[이름 · 숙지황] 한자 이름 熟地黃은(는) 어느 생약인가?",
+      "choices": [
+        "대황",
+        "지황",
+        "황정",
+        "숙지황",
+        "황금"
+      ],
+      "answer": "숙지황",
+      "explanation": "✔ 熟地黃 = 숙지황\n✗ 地黃 = 지황\n✗ 黃精 = 황정\n✗ 大黃 = 대황\n✗ 黃芩 = 황금\n\n📊 족보 등급 S · 6년 출제\n핵심: 숙지황 = 熟地黃 = Rehmanniae Radix Preparata"
+    },
+    {
+      "id": 12,
+      "question": "[이름 · 칼룸바] 생약과 라틴 생약명의 연결이 틀린 것은?",
+      "choices": [
+        "당삼 — Codonopsis Pilosulae Radix",
+        "육두구 — Myristicae Semen",
+        "속단 — Dipsaci Radix",
+        "칼룸바 — Scutellariae Radix",
+        "인삼 — Ginseng Radix"
+      ],
+      "answer": "칼룸바 — Scutellariae Radix",
+      "explanation": "✗ 칼룸바은(는) \"Scutellariae Radix\"가 아니라 \"Calumbae Radix\"\n✔ 육두구 — Myristicae Semen\n✔ 인삼 — Ginseng Radix\n✔ 속단 — Dipsaci Radix\n✔ 당삼 — Codonopsis Pilosulae Radix\n\n📊 족보 등급 A · 3년 출제\n핵심: 칼룸바 → Calumbae Radix"
+    },
+    {
+      "id": 13,
+      "question": "[이름 · 토근] 한자 이름 吐根은(는) 어느 생약인가?",
+      "choices": [
+        "토근",
+        "모근",
+        "백부근",
+        "갈근",
+        "천초근"
+      ],
+      "answer": "토근",
+      "explanation": "✔ 吐根 = 토근\n✗ 茅根 = 모근\n✗ 茜草根 = 천초근\n✗ 葛根 = 갈근\n✗ 百部根 = 백부근\n\n📊 족보 등급 S · 4년 출제\n핵심: 토근 = 吐根 = Ipecacuanhae Radix et Rhizoma"
+    },
+    {
+      "id": 14,
+      "question": "[이름 · 하수오] 한자 이름 何首烏은(는) 어느 생약인가?",
+      "choices": [
+        "욱리인",
+        "초오",
+        "오약",
+        "하수오",
+        "천오"
+      ],
+      "answer": "하수오",
+      "explanation": "✔ 何首烏 = 하수오\n✗ 烏藥 = 오약\n✗ 川烏 = 천오\n✗ 草烏 = 초오\n✗ 郁李仁 = 욱리인\n\n📊 족보 등급 S · 4년 출제\n핵심: 하수오 = 何首烏 = Polygoni Multiflori Radix"
+    },
+    {
+      "id": 15,
+      "question": "[이름 · 현삼] 한자 이름 玄蔘은(는) 어느 생약인가?",
+      "choices": [
+        "홍삼",
+        "현삼",
+        "현호색",
+        "당삼",
+        "인삼"
+      ],
+      "answer": "현삼",
+      "explanation": "✔ 玄蔘 = 현삼\n✗ 玄胡索 = 현호색\n✗ 紅蔘 = 홍삼\n✗ 人蔘 = 인삼\n✗ 黨蔘 = 당삼\n\n📊 족보 등급 S · 5년 출제\n핵심: 현삼 = 玄蔘 = Scrophulariae Radix"
+    },
+    {
+      "id": 16,
+      "question": "[이름 · 황금] 한자 이름 黃芩은(는) 어느 생약인가?",
+      "choices": [
+        "황금",
+        "황련",
+        "대황",
+        "황정",
+        "숙지황"
+      ],
+      "answer": "황금",
+      "explanation": "✔ 黃芩 = 황금\n✗ 熟地黃 = 숙지황\n✗ 黃精 = 황정\n✗ 黃連 = 황련\n✗ 大黃 = 대황\n\n📊 족보 등급 S · 4년 출제\n핵심: 황금 = 黃芩 = Scutellariae Radix"
+    },
+    {
+      "id": 17,
+      "question": "[이름 · 황기] 한자 이름 黃芪은(는) 어느 생약인가?",
+      "choices": [
+        "황정",
+        "대황",
+        "황기",
+        "황금",
+        "숙지황"
+      ],
+      "answer": "황기",
+      "explanation": "✔ 黃芪 = 황기\n✗ 黃芩 = 황금\n✗ 熟地黃 = 숙지황\n✗ 黃精 = 황정\n✗ 大黃 = 대황\n\n📊 족보 등급 S · 4년 출제\n핵심: 황기 = 黃芪 = Astragali Radix"
+    },
+    {
+      "id": 18,
+      "question": "[이름 · 건강] 한자 이름 乾薑은(는) 어느 생약인가?",
+      "choices": [
+        "건강",
+        "대극",
+        "연자육",
+        "백지",
+        "생강"
+      ],
+      "answer": "건강",
+      "explanation": "✔ 乾薑 = 건강\n✗ 生薑 = 생강\n✗ 大戟 = 대극\n✗ 白芷 = 백지\n✗ 蓮子肉 = 연자육\n\n📊 족보 등급 A · 3년 출제\n핵심: 건강 = 乾薑 = Zingiberis Rhizoma"
+    },
+    {
+      "id": 19,
+      "question": "[이름 · 생강] 한자 이름 生薑은(는) 어느 생약인가?",
+      "choices": [
+        "건강",
+        "생강",
+        "지황",
+        "인삼",
+        "개자"
+      ],
+      "answer": "생강",
+      "explanation": "✔ 生薑 = 생강\n✗ 乾薑 = 건강\n✗ 芥子 = 개자\n✗ 地黃 = 지황\n✗ 人蔘 = 인삼\n\n📊 족보 등급 A · 2년 출제\n핵심: 생강 = 生薑 = Zingiberis Rhizoma Recens"
+    },
+    {
+      "id": 20,
+      "question": "[이름 · 대산] 한자 이름 大蒜은(는) 어느 생약인가?",
+      "choices": [
+        "대풍자",
+        "백자인",
+        "대황",
+        "대산",
+        "대극"
+      ],
+      "answer": "대산",
+      "explanation": "✔ 大蒜 = 대산\n✗ 大黃 = 대황\n✗ 大戟 = 대극\n✗ 大風子 = 대풍자\n✗ 柏子仁 = 백자인\n\n📊 족보 등급 A · 3년 출제\n핵심: 대산 = 大蒜 = Allii Bulbus"
+    },
+    {
+      "id": 21,
+      "question": "[이름 · 대황] 한자 이름 大黃은(는) 어느 생약인가?",
+      "choices": [
+        "황금",
+        "대극",
+        "대황",
+        "황련",
+        "황정"
+      ],
+      "answer": "대황",
+      "explanation": "✔ 大黃 = 대황\n✗ 黃芩 = 황금\n✗ 大戟 = 대극\n✗ 黃連 = 황련\n✗ 黃精 = 황정\n\n📊 족보 등급 A · 3년 출제\n핵심: 대황 = 大黃 = Rhei Radix et Rhizoma"
+    },
+    {
+      "id": 22,
+      "question": "[이름 · 반하] 한자 이름 半夏은(는) 어느 생약인가?",
+      "choices": [
+        "육두구",
+        "창출",
+        "백부근",
+        "반하",
+        "내복자"
+      ],
+      "answer": "반하",
+      "explanation": "✔ 半夏 = 반하\n✗ 蒼朮 = 창출\n✗ 萊菔子 = 내복자\n✗ 百部根 = 백부근\n✗ 肉荳蔲 = 육두구\n\n📊 족보 등급 A · 2년 출제\n핵심: 반하 = 半夏 = Pinelliae Tuber"
+    },
+    {
+      "id": 23,
+      "question": "[이름 · 방기] 한자 이름 防己은(는) 어느 생약인가?",
+      "choices": [
+        "방풍",
+        "해방풍",
+        "방기",
+        "결명자",
+        "택사"
+      ],
+      "answer": "방기",
+      "explanation": "✔ 防己 = 방기\n✗ 海防風 = 해방풍\n✗ 防風 = 방풍\n✗ 澤瀉 = 택사\n✗ 決明子 = 결명자\n\n📊 족보 등급 A · 3년 출제\n핵심: 방기 = 防己 = Sinomeni Caulis et Rhizoma"
+    },
+    {
+      "id": 24,
+      "question": "[이름 · 백출] 한자 이름 白朮은(는) 어느 생약인가?",
+      "choices": [
+        "아출",
+        "백지",
+        "백미",
+        "총백",
+        "백출"
+      ],
+      "answer": "백출",
+      "explanation": "✔ 白朮 = 백출\n✗ 白芷 = 백지\n✗ 莪朮 = 아출\n✗ 白薇 = 백미\n✗ 蔥白 = 총백\n\n📊 족보 등급 S · 4년 출제\n핵심: 백출 = 白朮 = Atractylodis Rhizoma Alba"
+    },
+    {
+      "id": 25,
+      "question": "[이름 · 창출] 한자 이름 蒼朮은(는) 어느 생약인가?",
+      "choices": [
+        "행인",
+        "견우자",
+        "아출",
+        "창출",
+        "백출"
+      ],
+      "answer": "창출",
+      "explanation": "✔ 蒼朮 = 창출\n✗ 白朮 = 백출\n✗ 莪朮 = 아출\n✗ 杏仁 = 행인\n✗ 牽牛子 = 견우자\n\n📊 족보 등급 S · 4년 출제\n핵심: 창출 = 蒼朮 = Atractylodis Rhizoma"
+    },
+    {
+      "id": 26,
+      "question": "[이름 · 백합] 한자 이름 百合은(는) 어느 생약인가?",
+      "choices": [
+        "백합",
+        "대극",
+        "숙지황",
+        "당귀",
+        "백부근"
+      ],
+      "answer": "백합",
+      "explanation": "✔ 百合 = 백합\n✗ 百部根 = 백부근\n✗ 熟地黃 = 숙지황\n✗ 當歸 = 당귀\n✗ 大戟 = 대극\n\n📊 족보 등급 A · 2년 출제\n핵심: 백합 = 百合 = Lilii Bulbus"
+    },
+    {
+      "id": 27,
+      "question": "[이름 · 산약] 한자 이름 山藥은(는) 어느 생약인가?",
+      "choices": [
+        "총백",
+        "오약",
+        "작약",
+        "황기",
+        "산약"
+      ],
+      "answer": "산약",
+      "explanation": "✔ 山藥 = 산약\n✗ 芍藥 = 작약\n✗ 烏藥 = 오약\n✗ 黃芪 = 황기\n✗ 蔥白 = 총백\n\n📊 족보 등급 A · 2년 출제\n핵심: 산약 = 山藥 = Dioscoreae Rhizoma"
+    },
+    {
+      "id": 28,
+      "question": "[이름 · 삼릉] 한자 이름 三稜은(는) 어느 생약인가?",
+      "choices": [
+        "천남성",
+        "삼릉",
+        "목향",
+        "삼칠",
+        "천궁"
+      ],
+      "answer": "삼릉",
+      "explanation": "✔ 三稜 = 삼릉\n✗ 三七 = 삼칠\n✗ 木香 = 목향\n✗ 天南星 = 천남성\n✗ 川芎 = 천궁\n\n📊 족보 등급 S · 7년 출제\n핵심: 삼릉 = 三稜 = Sparganii Rhizoma"
+    }
+  ]
+}

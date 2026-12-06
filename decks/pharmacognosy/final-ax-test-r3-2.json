@@ -1,0 +1,345 @@
+{
+  "deckId": "pharmacognosy-final-ax-test-r3-2",
+  "subject": "생약학",
+  "title": "🎯 축: 확인시험 3회전 (2/2) 11~14주",
+  "questions": [
+    {
+      "id": 1,
+      "question": "[확인시험 · 건강] 생약과 확인시험의 연결이 틀린 것은?",
+      "choices": [
+        "여로 — Mayer 시액 → 황백색 침전",
+        "백두옹 — acetone 침전 → HOAc + H₂SO₄ 홍색 윤대",
+        "천남성 — 기포 시험(흔들면 지속성 거품)",
+        "단삼 — EtOH 여액 + H₂SO₄·Zn 가루 → 황색",
+        "건강 — ether 침출액 → UV에서 강한 형광"
+      ],
+      "answer": "건강 — ether 침출액 → UV에서 강한 형광",
+      "explanation": "✗ 건강은(는) \"ether 침출액 → UV에서 강한 형광\"가 아니라 \"2,4-DNPH → 다갈색 반점(6-gingerol)\"\n✔ 단삼 — EtOH 여액 + H₂SO₄·Zn 가루 → 황색\n✔ 여로 — Mayer 시액 → 황백색 침전\n✔ 천남성 — 기포 시험(흔들면 지속성 거품)\n✔ 백두옹 — acetone 침전 → HOAc + H₂SO₄ 홍색 윤대\n\n📊 족보 등급 A · 3년 출제\n핵심: 건강 → 2,4-DNPH → 다갈색 반점(6-gingerol)"
+    },
+    {
+      "id": 2,
+      "question": "[확인시험 · 대황] 생약과 확인시험의 연결이 틀린 것은?",
+      "choices": [
+        "빈랑자 — Dragendorff 시액 → 황적색 침전",
+        "스트로판투스 — 절편 + 80% H₂SO₄ → 진한 녹색",
+        "전호 — ether 침출액 → UV에서 청색 형광",
+        "천남성 — 기포 시험(흔들면 지속성 거품)",
+        "대황 — Mayer 시액 → 황백색 침전"
+      ],
+      "answer": "대황 — Mayer 시액 → 황백색 침전",
+      "explanation": "✗ 대황은(는) \"Mayer 시액 → 황백색 침전\"가 아니라 \"Bornträger 반응(알칼리 → 적색)\"\n(10% KOH → 적색(anthraquinone), 승화 시험 황색 결정)\n✔ 전호 — ether 침출액 → UV에서 청색 형광\n✔ 빈랑자 — Dragendorff 시액 → 황적색 침전\n✔ 천남성 — 기포 시험(흔들면 지속성 거품)\n✔ 스트로판투스 — 절편 + 80% H₂SO₄ → 진한 녹색\n\n📊 족보 등급 A · 3년 출제\n핵심: 대황 → Bornträger 반응(알칼리 → 적색)"
+    },
+    {
+      "id": 3,
+      "question": "[확인시험 · 맥문동] 생약과 확인시험의 연결이 틀린 것은?",
+      "choices": [
+        "단삼 — EtOH 여액 + H₂SO₄·Zn 가루 → 황색",
+        "황련 — HCl + H₂O₂ → 적자색",
+        "대황 — Bornträger 반응(알칼리 → 적색)",
+        "맥문동 — Fehling 시액 → 적갈색 침전(환원당)",
+        "산조인 — ether 잔류물 + HOAc + H₂SO₄ → 적자색"
+      ],
+      "answer": "맥문동 — Fehling 시액 → 적갈색 침전(환원당)",
+      "explanation": "✗ 맥문동은(는) \"Fehling 시액 → 적갈색 침전(환원당)\"가 아니라 \"Liebermann-Burchard 반응\"\n(saponin 기포 시험 + LB)\n✔ 대황 — Bornträger 반응(알칼리 → 적색)\n✔ 산조인 — ether 잔류물 + HOAc + H₂SO₄ → 적자색\n✔ 단삼 — EtOH 여액 + H₂SO₄·Zn 가루 → 황색\n✔ 황련 — HCl + H₂O₂ → 적자색\n\n📊 족보 등급 B · 1년 출제\n핵심: 맥문동 → Liebermann-Burchard 반응"
+    },
+    {
+      "id": 4,
+      "question": "[확인시험 · 방기] 생약과 확인시험의 연결이 틀린 것은?",
+      "choices": [
+        "행인 — 빻으면 benzaldehyde 냄새·HCN 시험지 청색",
+        "현삼 — Fehling 시액 → 적갈색 침전(환원당)",
+        "전호 — ether 침출액 → UV에서 청색 형광",
+        "단삼 — EtOH 여액 + H₂SO₄·Zn 가루 → 황색",
+        "방기 — Bornträger 반응(알칼리 → 적색)"
+      ],
+      "answer": "방기 — Bornträger 반응(알칼리 → 적색)",
+      "explanation": "✗ 방기은(는) \"Bornträger 반응(알칼리 → 적색)\"가 아니라 \"Dragendorff 시액 → 황적색 침전\"\n(Dragendorff 황적색 + Mayer 회갈색)\n✔ 현삼 — Fehling 시액 → 적갈색 침전(환원당)\n✔ 전호 — ether 침출액 → UV에서 청색 형광\n✔ 행인 — 빻으면 benzaldehyde 냄새·HCN 시험지 청색\n✔ 단삼 — EtOH 여액 + H₂SO₄·Zn 가루 → 황색\n\n📊 족보 등급 A · 3년 출제\n핵심: 방기 → Dragendorff 시액 → 황적색 침전"
+    },
+    {
+      "id": 5,
+      "question": "[확인시험 · 백출] 생약과 확인시험의 연결이 틀린 것은?",
+      "choices": [
+        "오약 — Mayer 시액 → 황백색 침전",
+        "호미카 — HNO₃·K₂Cr₂O₇ 정색(brucine·strychnine)",
+        "황련 — HCl + H₂O₂ → 적자색",
+        "백출 — vanillin·HCl → 적색 안 나타남",
+        "토근 — Snelling 반응(표백분 → 적색)"
+      ],
+      "answer": "백출 — vanillin·HCl → 적색 안 나타남",
+      "explanation": "✗ 백출은(는) \"vanillin·HCl → 적색 안 나타남\"가 아니라 \"vanillin·HCl → 홍색(지속)\"\n(창출은 1분 안에 적색이 안 나타남)\n✔ 오약 — Mayer 시액 → 황백색 침전\n✔ 호미카 — HNO₃·K₂Cr₂O₇ 정색(brucine·strychnine)\n✔ 황련 — HCl + H₂O₂ → 적자색\n✔ 토근 — Snelling 반응(표백분 → 적색)\n\n📊 족보 등급 S · 4년 출제\n핵심: 백출 → vanillin·HCl → 홍색(지속)"
+    },
+    {
+      "id": 6,
+      "question": "[확인시험 · 창출] 생약과 확인시험의 연결이 틀린 것은?",
+      "choices": [
+        "하수오 — Bornträger 반응(알칼리 → 적색)",
+        "빈랑자 — Dragendorff 시액 → 황적색 침전",
+        "길경 — Liebermann-Burchard 반응",
+        "창출 — 가열 → 붉은 증기·적갈색 기름방울",
+        "절패모 — Mayer 시액 → 황백색 침전"
+      ],
+      "answer": "창출 — 가열 → 붉은 증기·적갈색 기름방울",
+      "explanation": "✗ 창출은(는) \"가열 → 붉은 증기·적갈색 기름방울\"가 아니라 \"vanillin·HCl → 적색 안 나타남\"\n(백출(홍색)과 구별)\n✔ 하수오 — Bornträger 반응(알칼리 → 적색)\n✔ 빈랑자 — Dragendorff 시액 → 황적색 침전\n✔ 절패모 — Mayer 시액 → 황백색 침전\n✔ 길경 — Liebermann-Burchard 반응\n\n📊 족보 등급 S · 4년 출제\n핵심: 창출 → vanillin·HCl → 적색 안 나타남"
+    },
+    {
+      "id": 7,
+      "question": "[확인시험 · 산약] 생약과 확인시험의 연결이 틀린 것은?",
+      "choices": [
+        "산약 — Fehling 시액 → 적갈색 침전(환원당)",
+        "강활 — ether 침출액 → UV에서 강한 형광",
+        "호미카 — HNO₃·K₂Cr₂O₇ 정색(brucine·strychnine)",
+        "스코폴리아근 — Vitali 반응(발연질산 → 적자색)",
+        "산조인 — ether 잔류물 + HOAc + H₂SO₄ → 적자색"
+      ],
+      "answer": "산약 — Fehling 시액 → 적갈색 침전(환원당)",
+      "explanation": "✗ 산약은(는) \"Fehling 시액 → 적갈색 침전(환원당)\"가 아니라 \"Liebermann-Burchard 반응\"\n(steroidal saponin → LB)\n✔ 스코폴리아근 — Vitali 반응(발연질산 → 적자색)\n✔ 강활 — ether 침출액 → UV에서 강한 형광\n✔ 호미카 — HNO₃·K₂Cr₂O₇ 정색(brucine·strychnine)\n✔ 산조인 — ether 잔류물 + HOAc + H₂SO₄ → 적자색\n\n📊 족보 등급 A · 2년 출제\n핵심: 산약 → Liebermann-Burchard 반응"
+    },
+    {
+      "id": 8,
+      "question": "[확인시험 · 스코폴리아근] 생약과 확인시험의 연결이 틀린 것은?",
+      "choices": [
+        "하수오 — Bornträger 반응(알칼리 → 적색)",
+        "스코폴리아근 — Liebermann-Burchard 반응",
+        "토근 — Snelling 반응(표백분 → 적색)",
+        "백두옹 — acetone 침전 → HOAc + H₂SO₄ 홍색 윤대",
+        "숙지황 — Fehling 시액 → 적갈색 침전(환원당)"
+      ],
+      "answer": "스코폴리아근 — Liebermann-Burchard 반응",
+      "explanation": "✗ 스코폴리아근은(는) \"Liebermann-Burchard 반응\"가 아니라 \"Vitali 반응(발연질산 → 적자색)\"\n(개량 Vitali(tropic acid) — tropane alkaloid)\n✔ 토근 — Snelling 반응(표백분 → 적색)\n✔ 백두옹 — acetone 침전 → HOAc + H₂SO₄ 홍색 윤대\n✔ 숙지황 — Fehling 시액 → 적갈색 침전(환원당)\n✔ 하수오 — Bornträger 반응(알칼리 → 적색)\n\n📊 족보 등급 A · 2년 출제\n핵심: 스코폴리아근 → Vitali 반응(발연질산 → 적자색)"
+    },
+    {
+      "id": 9,
+      "question": "[확인시험 · 벨라돈나근] 생약과 확인시험의 연결이 틀린 것은?",
+      "choices": [
+        "건강 — 2,4-DNPH → 다갈색 반점(6-gingerol)",
+        "당삼 — 기포 시험(흔들면 지속성 거품)",
+        "개자 — 자극성 냄새 + phenylhydrazine 침상 결정",
+        "숙지황 — Fehling 시액 → 적갈색 침전(환원당)",
+        "벨라돈나근 — Bornträger 반응(알칼리 → 적색)"
+      ],
+      "answer": "벨라돈나근 — Bornträger 반응(알칼리 → 적색)",
+      "explanation": "✗ 벨라돈나근은(는) \"Bornträger 반응(알칼리 → 적색)\"가 아니라 \"Vitali 반응(발연질산 → 적자색)\"\n(tropane alkaloid)\n✔ 개자 — 자극성 냄새 + phenylhydrazine 침상 결정\n✔ 당삼 — 기포 시험(흔들면 지속성 거품)\n✔ 건강 — 2,4-DNPH → 다갈색 반점(6-gingerol)\n✔ 숙지황 — Fehling 시액 → 적갈색 침전(환원당)\n\n📊 족보 등급 A · 2년 출제\n핵심: 벨라돈나근 → Vitali 반응(발연질산 → 적자색)"
+    },
+    {
+      "id": 10,
+      "question": "[확인시험 · 다투라엽] 생약과 확인시험의 연결이 틀린 것은?",
+      "choices": [
+        "칼룸바 — H₂SO₄ + 염소 시액 → 접계면 적색",
+        "우슬 — 기포 시험(흔들면 지속성 거품)",
+        "다투라엽 — Fehling 시액 → 적갈색 침전(환원당)",
+        "호미카 — HNO₃·K₂Cr₂O₇ 정색(brucine·strychnine)",
+        "인삼 — 요오드 시액 → 청색(전분)"
+      ],
+      "answer": "다투라엽 — Fehling 시액 → 적갈색 침전(환원당)",
+      "explanation": "✗ 다투라엽은(는) \"Fehling 시액 → 적갈색 침전(환원당)\"가 아니라 \"Vitali 반응(발연질산 → 적자색)\"\n(tropane alkaloid)\n✔ 인삼 — 요오드 시액 → 청색(전분)\n✔ 칼룸바 — H₂SO₄ + 염소 시액 → 접계면 적색\n✔ 우슬 — 기포 시험(흔들면 지속성 거품)\n✔ 호미카 — HNO₃·K₂Cr₂O₇ 정색(brucine·strychnine)\n\n📊 족보 등급 A · 2년 출제\n핵심: 다투라엽 → Vitali 반응(발연질산 → 적자색)"
+    },
+    {
+      "id": 11,
+      "question": "[확인시험 · 절패모] 생약과 확인시험의 연결이 틀린 것은?",
+      "choices": [
+        "자근 — 가열 → 붉은 증기·적갈색 기름방울",
+        "절패모 — FeCl₃ → 청자색(페놀·탄닌)",
+        "스트로판투스 — 절편 + 80% H₂SO₄ → 진한 녹색",
+        "목향 — EtOH 여액 + 염산 → 보라색",
+        "창출 — vanillin·HCl → 적색 안 나타남"
+      ],
+      "answer": "절패모 — FeCl₃ → 청자색(페놀·탄닌)",
+      "explanation": "✗ 절패모은(는) \"FeCl₃ → 청자색(페놀·탄닌)\"가 아니라 \"Mayer 시액 → 황백색 침전\"\n(LB + Mayer 흰색 + Dragendorff 황적색)\n✔ 창출 — vanillin·HCl → 적색 안 나타남\n✔ 스트로판투스 — 절편 + 80% H₂SO₄ → 진한 녹색\n✔ 자근 — 가열 → 붉은 증기·적갈색 기름방울\n✔ 목향 — EtOH 여액 + 염산 → 보라색\n\n📊 족보 등급 S · 5년 출제\n핵심: 절패모 → Mayer 시액 → 황백색 침전"
+    },
+    {
+      "id": 12,
+      "question": "[확인시험 · 지모] 생약과 확인시험의 연결이 틀린 것은?",
+      "choices": [
+        "자근 — 가열 → 붉은 증기·적갈색 기름방울",
+        "차전자 — 온탕 → 종피 점액·팽화 시험",
+        "벨라돈나근 — Vitali 반응(발연질산 → 적자색)",
+        "오약 — Mayer 시액 → 황백색 침전",
+        "지모 — FeCl₃ → 청자색(페놀·탄닌)"
+      ],
+      "answer": "지모 — FeCl₃ → 청자색(페놀·탄닌)",
+      "explanation": "✗ 지모은(는) \"FeCl₃ → 청자색(페놀·탄닌)\"가 아니라 \"기포 시험(흔들면 지속성 거품)\"\n(saponin 기포 시험 + LB)\n✔ 차전자 — 온탕 → 종피 점액·팽화 시험\n✔ 벨라돈나근 — Vitali 반응(발연질산 → 적자색)\n✔ 오약 — Mayer 시액 → 황백색 침전\n✔ 자근 — 가열 → 붉은 증기·적갈색 기름방울\n\n📊 족보 등급 A · 3년 출제\n핵심: 지모 → 기포 시험(흔들면 지속성 거품)"
+    },
+    {
+      "id": 13,
+      "question": "[확인시험 · 천남성] 생약과 확인시험의 연결이 틀린 것은?",
+      "choices": [
+        "천남성 — FeCl₃ → 청자색(페놀·탄닌)",
+        "목향 — EtOH 여액 + 염산 → 보라색",
+        "빈랑자 — Dragendorff 시액 → 황적색 침전",
+        "스코폴리아근 — Vitali 반응(발연질산 → 적자색)",
+        "오약 — Mayer 시액 → 황백색 침전"
+      ],
+      "answer": "천남성 — FeCl₃ → 청자색(페놀·탄닌)",
+      "explanation": "✗ 천남성은(는) \"FeCl₃ → 청자색(페놀·탄닌)\"가 아니라 \"기포 시험(흔들면 지속성 거품)\"\n(거품 + LB(옅은 갈색) + 요오드(청자색))\n✔ 오약 — Mayer 시액 → 황백색 침전\n✔ 빈랑자 — Dragendorff 시액 → 황적색 침전\n✔ 목향 — EtOH 여액 + 염산 → 보라색\n✔ 스코폴리아근 — Vitali 반응(발연질산 → 적자색)\n\n📊 족보 등급 S · 5년 출제\n핵심: 천남성 → 기포 시험(흔들면 지속성 거품)"
+    },
+    {
+      "id": 14,
+      "question": "[확인시험 · 택사] 생약과 확인시험의 연결이 틀린 것은?",
+      "choices": [
+        "숙지황 — Fehling 시액 → 적갈색 침전(환원당)",
+        "택사 — Bornträger 반응(알칼리 → 적색)",
+        "산조인 — ether 잔류물 + HOAc + H₂SO₄ → 적자색",
+        "토근 — Snelling 반응(표백분 → 적색)",
+        "벨라돈나근 — Vitali 반응(발연질산 → 적자색)"
+      ],
+      "answer": "택사 — Bornträger 반응(알칼리 → 적색)",
+      "explanation": "✗ 택사은(는) \"Bornträger 반응(알칼리 → 적색)\"가 아니라 \"Liebermann-Burchard 반응\"\n(triterpenoid → LB)\n✔ 숙지황 — Fehling 시액 → 적갈색 침전(환원당)\n✔ 토근 — Snelling 반응(표백분 → 적색)\n✔ 벨라돈나근 — Vitali 반응(발연질산 → 적자색)\n✔ 산조인 — ether 잔류물 + HOAc + H₂SO₄ → 적자색\n\n📊 족보 등급 B · 1년 출제\n핵심: 택사 → Liebermann-Burchard 반응"
+    },
+    {
+      "id": 15,
+      "question": "[확인시험 · 현호색] 생약과 확인시험의 연결이 틀린 것은?",
+      "choices": [
+        "개자 — 자극성 냄새 + phenylhydrazine 침상 결정",
+        "대황 — Bornträger 반응(알칼리 → 적색)",
+        "길경 — Liebermann-Burchard 반응",
+        "현호색 — Fehling 시액 → 적갈색 침전(환원당)",
+        "세네가 — 흡수극대 317 nm"
+      ],
+      "answer": "현호색 — Fehling 시액 → 적갈색 침전(환원당)",
+      "explanation": "✗ 현호색은(는) \"Fehling 시액 → 적갈색 침전(환원당)\"가 아니라 \"Mayer 시액 → 황백색 침전\"\n(Mayer → 황갈색 솜 모양 침전)\n✔ 대황 — Bornträger 반응(알칼리 → 적색)\n✔ 세네가 — 흡수극대 317 nm\n✔ 개자 — 자극성 냄새 + phenylhydrazine 침상 결정\n✔ 길경 — Liebermann-Burchard 반응\n\n📊 족보 등급 A · 2년 출제\n핵심: 현호색 → Mayer 시액 → 황백색 침전"
+    },
+    {
+      "id": 16,
+      "question": "[확인시험 · 황련] 생약과 확인시험의 연결이 틀린 것은?",
+      "choices": [
+        "산조인 — ether 잔류물 + HOAc + H₂SO₄ → 적자색",
+        "택사 — Liebermann-Burchard 반응",
+        "황련 — vanillin·HCl → 적색 안 나타남",
+        "천문동 — Fehling 시액 → 적갈색 침전(환원당)",
+        "지유 — FeCl₃ → 청자색(페놀·탄닌)"
+      ],
+      "answer": "황련 — vanillin·HCl → 적색 안 나타남",
+      "explanation": "✗ 황련은(는) \"vanillin·HCl → 적색 안 나타남\"가 아니라 \"HCl + H₂O₂ → 적자색\"\n(berberine 확인)\n✔ 택사 — Liebermann-Burchard 반응\n✔ 지유 — FeCl₃ → 청자색(페놀·탄닌)\n✔ 산조인 — ether 잔류물 + HOAc + H₂SO₄ → 적자색\n✔ 천문동 — Fehling 시액 → 적갈색 침전(환원당)\n\n📊 족보 등급 A · 3년 출제\n핵심: 황련 → HCl + H₂O₂ → 적자색"
+    },
+    {
+      "id": 17,
+      "question": "[확인시험 · 개자] 생약과 확인시험의 연결이 틀린 것은?",
+      "choices": [
+        "개자 — ether 침출액 → UV에서 강한 형광",
+        "전호 — ether 침출액 → UV에서 청색 형광",
+        "백출 — vanillin·HCl → 홍색(지속)",
+        "산약 — Liebermann-Burchard 반응",
+        "빈랑자 — Dragendorff 시액 → 황적색 침전"
+      ],
+      "answer": "개자 — ether 침출액 → UV에서 강한 형광",
+      "explanation": "✗ 개자은(는) \"ether 침출액 → UV에서 강한 형광\"가 아니라 \"자극성 냄새 + phenylhydrazine 침상 결정\"\n(allyl isothiocyanate)\n✔ 빈랑자 — Dragendorff 시액 → 황적색 침전\n✔ 산약 — Liebermann-Burchard 반응\n✔ 전호 — ether 침출액 → UV에서 청색 형광\n✔ 백출 — vanillin·HCl → 홍색(지속)\n\n📊 족보 등급 A · 3년 출제\n핵심: 개자 → 자극성 냄새 + phenylhydrazine 침상 결정"
+    },
+    {
+      "id": 18,
+      "question": "[확인시험 · 빈랑자] 생약과 확인시험의 연결이 틀린 것은?",
+      "choices": [
+        "차전자 — 온탕 → 종피 점액·팽화 시험",
+        "강활 — ether 침출액 → UV에서 강한 형광",
+        "하수오 — Bornträger 반응(알칼리 → 적색)",
+        "백출 — vanillin·HCl → 홍색(지속)",
+        "빈랑자 — FeCl₃ → 청자색(페놀·탄닌)"
+      ],
+      "answer": "빈랑자 — FeCl₃ → 청자색(페놀·탄닌)",
+      "explanation": "✗ 빈랑자은(는) \"FeCl₃ → 청자색(페놀·탄닌)\"가 아니라 \"Dragendorff 시액 → 황적색 침전\"\n(arecoline → Dragendorff 황적색)\n✔ 백출 — vanillin·HCl → 홍색(지속)\n✔ 강활 — ether 침출액 → UV에서 강한 형광\n✔ 차전자 — 온탕 → 종피 점액·팽화 시험\n✔ 하수오 — Bornträger 반응(알칼리 → 적색)\n\n📊 족보 등급 B · 1년 출제\n핵심: 빈랑자 → Dragendorff 시액 → 황적색 침전"
+    },
+    {
+      "id": 19,
+      "question": "[확인시험 · 산조인] 생약과 확인시험의 연결이 틀린 것은?",
+      "choices": [
+        "백출 — vanillin·HCl → 홍색(지속)",
+        "산조인 — H₂SO₄ + 염소 시액 → 접계면 적색",
+        "세네가 — 흡수극대 317 nm",
+        "독활 — Liebermann-Burchard 반응",
+        "삼칠 — 기포 시험(흔들면 지속성 거품)"
+      ],
+      "answer": "산조인 — H₂SO₄ + 염소 시액 → 접계면 적색",
+      "explanation": "✗ 산조인은(는) \"H₂SO₄ + 염소 시액 → 접계면 적색\"가 아니라 \"ether 잔류물 + HOAc + H₂SO₄ → 적자색\"\n✔ 삼칠 — 기포 시험(흔들면 지속성 거품)\n✔ 독활 — Liebermann-Burchard 반응\n✔ 백출 — vanillin·HCl → 홍색(지속)\n✔ 세네가 — 흡수극대 317 nm\n\n📊 족보 등급 A · 2년 출제\n핵심: 산조인 → ether 잔류물 + HOAc + H₂SO₄ → 적자색"
+    },
+    {
+      "id": 20,
+      "question": "[확인시험 · 스트로판투스] 생약과 확인시험의 연결이 틀린 것은?",
+      "choices": [
+        "맥문동 — Liebermann-Burchard 반응",
+        "인삼 — 요오드 시액 → 청색(전분)",
+        "스트로판투스 — EtOH 여액 + 염산 → 보라색",
+        "칼룸바 — H₂SO₄ + 염소 시액 → 접계면 적색",
+        "원지 — 기포 시험(흔들면 지속성 거품)"
+      ],
+      "answer": "스트로판투스 — EtOH 여액 + 염산 → 보라색",
+      "explanation": "✗ 스트로판투스은(는) \"EtOH 여액 + 염산 → 보라색\"가 아니라 \"절편 + 80% H₂SO₄ → 진한 녹색\"\n✔ 인삼 — 요오드 시액 → 청색(전분)\n✔ 칼룸바 — H₂SO₄ + 염소 시액 → 접계면 적색\n✔ 원지 — 기포 시험(흔들면 지속성 거품)\n✔ 맥문동 — Liebermann-Burchard 반응\n\n📊 족보 등급 B · 1년 출제\n핵심: 스트로판투스 → 절편 + 80% H₂SO₄ → 진한 녹색"
+    },
+    {
+      "id": 21,
+      "question": "[확인시험 · 행인] 생약과 확인시험의 연결이 틀린 것은?",
+      "choices": [
+        "택사 — Liebermann-Burchard 반응",
+        "행인 — Snelling 반응(표백분 → 적색)",
+        "오약 — Mayer 시액 → 황백색 침전",
+        "벨라돈나근 — Vitali 반응(발연질산 → 적자색)",
+        "현삼 — Fehling 시액 → 적갈색 침전(환원당)"
+      ],
+      "answer": "행인 — Snelling 반응(표백분 → 적색)",
+      "explanation": "✗ 행인은(는) \"Snelling 반응(표백분 → 적색)\"가 아니라 \"빻으면 benzaldehyde 냄새·HCN 시험지 청색\"\n(amygdalin 분해)\n✔ 현삼 — Fehling 시액 → 적갈색 침전(환원당)\n✔ 택사 — Liebermann-Burchard 반응\n✔ 오약 — Mayer 시액 → 황백색 침전\n✔ 벨라돈나근 — Vitali 반응(발연질산 → 적자색)\n\n📊 족보 등급 B · 1년 출제\n핵심: 행인 → 빻으면 benzaldehyde 냄새·HCN 시험지 청색"
+    },
+    {
+      "id": 22,
+      "question": "[확인시험 · 호미카] 생약과 확인시험의 연결이 틀린 것은?",
+      "choices": [
+        "작약 — FeCl₃ → 청자색(페놀·탄닌)",
+        "창출 — vanillin·HCl → 적색 안 나타남",
+        "벨라돈나근 — Vitali 반응(발연질산 → 적자색)",
+        "천문동 — Fehling 시액 → 적갈색 침전(환원당)",
+        "호미카 — H₂SO₄ + 염소 시액 → 접계면 적색"
+      ],
+      "answer": "호미카 — H₂SO₄ + 염소 시액 → 접계면 적색",
+      "explanation": "✗ 호미카은(는) \"H₂SO₄ + 염소 시액 → 접계면 적색\"가 아니라 \"HNO₃·K₂Cr₂O₇ 정색(brucine·strychnine)\"\n✔ 천문동 — Fehling 시액 → 적갈색 침전(환원당)\n✔ 작약 — FeCl₃ → 청자색(페놀·탄닌)\n✔ 벨라돈나근 — Vitali 반응(발연질산 → 적자색)\n✔ 창출 — vanillin·HCl → 적색 안 나타남\n\n📊 족보 등급 A · 3년 출제\n핵심: 호미카 → HNO₃·K₂Cr₂O₇ 정색(brucine·strychnine)"
+    },
+    {
+      "id": 23,
+      "question": "[확인시험 · Dragendorff 시액 → 황적색 침전] \"Dragendorff 시액 → 황적색 침전\"로 확인하는 생약이 아닌 것은?",
+      "choices": [
+        "우슬",
+        "고삼",
+        "절패모",
+        "빈랑자",
+        "스코폴리아근"
+      ],
+      "answer": "우슬",
+      "explanation": "✔ 우슬 → 기포 시험(흔들면 지속성 거품)\n✗ 빈랑자 → Dragendorff 시액 → 황적색 침전\n✗ 절패모 → Dragendorff 시액 → 황적색 침전\n✗ 스코폴리아근 → Dragendorff 시액 → 황적색 침전\n✗ 고삼 → Dragendorff 시액 → 황적색 침전\n\n\"Dragendorff 시액 → 황적색 침전\" 생약 전체: 고삼·방기·스코폴리아근·절패모·빈랑자\n핵심: Dragendorff 시액 → 황적색 침전 → 고삼·방기·스코폴리아근·절패모·빈랑자"
+    },
+    {
+      "id": 24,
+      "question": "[확인시험 · Liebermann-Burchard 반응] \"Liebermann-Burchard 반응\"로 확인하는 생약이 아닌 것은?",
+      "choices": [
+        "현삼",
+        "천남성",
+        "독활",
+        "천오",
+        "택사"
+      ],
+      "answer": "천오",
+      "explanation": "✔ 천오 → Mayer 시액 → 황백색 침전\n✗ 현삼 → Liebermann-Burchard 반응\n✗ 택사 → Liebermann-Burchard 반응\n✗ 독활 → Liebermann-Burchard 반응\n✗ 천남성 → Liebermann-Burchard 반응\n\n\"Liebermann-Burchard 반응\" 생약 전체: 길경·독활·원지·현삼·맥문동·산약·절패모·지모·천남성·택사\n핵심: Liebermann-Burchard 반응 → 길경·독활·원지·현삼·맥문동·산약·절패모·지모·천남성·택사"
+    },
+    {
+      "id": 25,
+      "question": "[확인시험 · Mayer 시액 → 황백색 침전] \"Mayer 시액 → 황백색 침전\"로 확인하는 생약이 아닌 것은?",
+      "choices": [
+        "현호색",
+        "절패모",
+        "숙지황",
+        "오약",
+        "여로"
+      ],
+      "answer": "숙지황",
+      "explanation": "✔ 숙지황 → Fehling 시액 → 적갈색 침전(환원당)\n✗ 오약 → Mayer 시액 → 황백색 침전\n✗ 절패모 → Mayer 시액 → 황백색 침전\n✗ 여로 → Mayer 시액 → 황백색 침전\n✗ 현호색 → Mayer 시액 → 황백색 침전\n\n\"Mayer 시액 → 황백색 침전\" 생약 전체: 천오·초오·오약·방기·여로·절패모·현호색\n핵심: Mayer 시액 → 황백색 침전 → 천오·초오·오약·방기·여로·절패모·현호색"
+    },
+    {
+      "id": 26,
+      "question": "[확인시험 · 기포 시험(흔들면 지속성 거품)] \"기포 시험(흔들면 지속성 거품)\"로 확인하는 생약이 아닌 것은?",
+      "choices": [
+        "택사",
+        "지모",
+        "지유",
+        "우슬",
+        "세네가"
+      ],
+      "answer": "택사",
+      "explanation": "✔ 택사 → Liebermann-Burchard 반응\n✗ 지모 → 기포 시험(흔들면 지속성 거품)\n✗ 지유 → 기포 시험(흔들면 지속성 거품)\n✗ 세네가 → 기포 시험(흔들면 지속성 거품)\n✗ 우슬 → 기포 시험(흔들면 지속성 거품)\n\n\"기포 시험(흔들면 지속성 거품)\" 생약 전체: 길경·당삼·삼칠·세네가·우슬·원지·인삼·지유·맥문동·지모·천남성\n핵심: 기포 시험(흔들면 지속성 거품) → 길경·당삼·삼칠·세네가·우슬·원지·인삼·지유·맥문동·지모·천남성"
+    }
+  ]
+}

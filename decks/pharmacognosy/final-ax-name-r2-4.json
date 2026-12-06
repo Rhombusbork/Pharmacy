@@ -1,0 +1,319 @@
+{
+  "deckId": "pharmacognosy-final-ax-name-r2-4",
+  "subject": "생약학",
+  "title": "🎯 축: 이름 2회전 (4/4) 13~14주",
+  "questions": [
+    {
+      "id": 1,
+      "question": "[이름 · 향부자] Cyperi Rhizoma은(는) 어느 생약인가?",
+      "choices": [
+        "대황",
+        "향부자",
+        "천마",
+        "지모",
+        "해방풍"
+      ],
+      "answer": "향부자",
+      "explanation": "✔ 향부자 → Cyperi Rhizoma\n✗ 지모 → Anemarrhenae Rhizoma\n✗ 천마 → Gastrodiae Rhizoma\n✗ 해방풍 → Glehniae Radix cum Rhizoma\n✗ 대황 → Rhei Radix et Rhizoma\n\n📊 족보 등급 S · 5년 출제\n핵심: 향부자 → Cyperi Rhizoma"
+    },
+    {
+      "id": 2,
+      "question": "[이름 · 현호색] Corydalis Tuber은(는) 어느 생약인가?",
+      "choices": [
+        "맥문동",
+        "현호색",
+        "천문동",
+        "반하",
+        "백합"
+      ],
+      "answer": "현호색",
+      "explanation": "✔ 현호색 → Corydalis Tuber\n✗ 천문동 → Asparagi Tuber\n✗ 맥문동 → Liriopis seu Ophiopogonis Tuber\n✗ 반하 → Pinelliae Tuber\n✗ 백합 → Lilii Bulbus\n\n📊 족보 등급 A · 2년 출제\n핵심: 현호색 → Corydalis Tuber"
+    },
+    {
+      "id": 3,
+      "question": "[이름 · 황련] Coptidis Rhizoma은(는) 어느 생약인가?",
+      "choices": [
+        "대황",
+        "황련",
+        "히드라스티스근",
+        "향부자",
+        "삼릉"
+      ],
+      "answer": "황련",
+      "explanation": "✔ 황련 → Coptidis Rhizoma\n✗ 삼릉 → Sparganii Rhizoma\n✗ 대황 → Rhei Radix et Rhizoma\n✗ 히드라스티스근 → Hydrastidis Rhizoma\n✗ 향부자 → Cyperi Rhizoma\n\n📊 족보 등급 A · 3년 출제\n핵심: 황련 → Coptidis Rhizoma"
+    },
+    {
+      "id": 4,
+      "question": "[이름 · 황정] Polygonati Rhizoma은(는) 어느 생약인가?",
+      "choices": [
+        "지모",
+        "해방풍",
+        "대황",
+        "여로",
+        "황정"
+      ],
+      "answer": "황정",
+      "explanation": "✔ 황정 → Polygonati Rhizoma\n✗ 지모 → Anemarrhenae Rhizoma\n✗ 여로 → Veratri Rhizoma\n✗ 대황 → Rhei Radix et Rhizoma\n✗ 해방풍 → Glehniae Radix cum Rhizoma\n\n📊 족보 등급 A · 3년 출제\n핵심: 황정 → Polygonati Rhizoma"
+    },
+    {
+      "id": 5,
+      "question": "[이름 · 히드라스티스근] Hydrastidis Rhizoma은(는) 어느 생약인가?",
+      "choices": [
+        "토복령",
+        "히드라스티스근",
+        "택사",
+        "천궁",
+        "스코폴리아근"
+      ],
+      "answer": "히드라스티스근",
+      "explanation": "✔ 히드라스티스근 → Hydrastidis Rhizoma\n✗ 토복령 → Smilacis Rhizoma\n✗ 택사 → Alismatis Rhizoma\n✗ 스코폴리아근 → Scopoliae Rhizoma\n✗ 천궁 → Cnidii Rhizoma\n\n📊 족보 등급 A · 3년 출제\n핵심: 히드라스티스근 → Hydrastidis Rhizoma"
+    },
+    {
+      "id": 6,
+      "question": "[이름 · 개자] Brassicae Semen은(는) 어느 생약인가?",
+      "choices": [
+        "의이인",
+        "개자",
+        "스트로판투스",
+        "토사자",
+        "커피두"
+      ],
+      "answer": "개자",
+      "explanation": "✔ 개자 → Brassicae Semen\n✗ 의이인 → Coicis Semen\n✗ 토사자 → Cuscutae Semen\n✗ 스트로판투스 → Strophanthi Semen\n✗ 커피두 → Coffeae Semen\n\n📊 족보 등급 A · 3년 출제\n핵심: 개자 → Brassicae Semen"
+    },
+    {
+      "id": 7,
+      "question": "[이름 · 견우자] Pharbitidis Semen은(는) 어느 생약인가?",
+      "choices": [
+        "의이인",
+        "차전자",
+        "견우자",
+        "백편두",
+        "토사자"
+      ],
+      "answer": "견우자",
+      "explanation": "✔ 견우자 → Pharbitidis Semen\n✗ 차전자 → Plantaginis Semen\n✗ 백편두 → Dolichos Semen\n✗ 토사자 → Cuscutae Semen\n✗ 의이인 → Coicis Semen\n\n📊 족보 등급 A · 3년 출제\n핵심: 견우자 → Pharbitidis Semen"
+    },
+    {
+      "id": 8,
+      "question": "[이름 · 괄루인] Trichosanthis Semen은(는) 어느 생약인가?",
+      "choices": [
+        "산조인",
+        "정력자",
+        "콜히쿰자",
+        "보골지",
+        "괄루인"
+      ],
+      "answer": "괄루인",
+      "explanation": "✔ 괄루인 → Trichosanthis Semen\n✗ 정력자 → Lepidii seu Descurainiae Semen\n✗ 콜히쿰자 → Colchici Semen\n✗ 산조인 → Zizyphi Semen\n✗ 보골지 → Psoraleae Semen\n\n📊 족보 등급 S · 5년 출제\n핵심: 괄루인 → Trichosanthis Semen"
+    },
+    {
+      "id": 9,
+      "question": "[이름 · 대풍자] Hydnocarpi Semen은(는) 어느 생약인가?",
+      "choices": [
+        "콜히쿰자",
+        "의이인",
+        "연자육",
+        "대풍자",
+        "도인"
+      ],
+      "answer": "대풍자",
+      "explanation": "✔ 대풍자 → Hydnocarpi Semen\n✗ 도인 → Persicae Semen\n✗ 콜히쿰자 → Colchici Semen\n✗ 연자육 → Nelumbinis Semen\n✗ 의이인 → Coicis Semen\n\n📊 족보 등급 A · 3년 출제\n핵심: 대풍자 → Hydnocarpi Semen"
+    },
+    {
+      "id": 10,
+      "question": "[이름 · 백자인] Thujae Semen은(는) 어느 생약인가?",
+      "choices": [
+        "콜히쿰자",
+        "백자인",
+        "비자",
+        "파두",
+        "연자육"
+      ],
+      "answer": "백자인",
+      "explanation": "✔ 백자인 → Thujae Semen\n✗ 연자육 → Nelumbinis Semen\n✗ 파두 → Crotonis Semen\n✗ 비자 → Torreyae Semen\n✗ 콜히쿰자 → Colchici Semen\n\n📊 족보 등급 B · 1년 출제\n핵심: 백자인 → Thujae Semen"
+    },
+    {
+      "id": 11,
+      "question": "[이름 · 보골지] Psoraleae Semen은(는) 어느 생약인가?",
+      "choices": [
+        "괄루인",
+        "대풍자",
+        "보골지",
+        "백편두",
+        "카라발두"
+      ],
+      "answer": "보골지",
+      "explanation": "✔ 보골지 → Psoraleae Semen\n✗ 괄루인 → Trichosanthis Semen\n✗ 대풍자 → Hydnocarpi Semen\n✗ 백편두 → Dolichos Semen\n✗ 카라발두 → Physostigmatis Semen\n\n📊 족보 등급 A · 3년 출제\n핵심: 보골지 → Psoraleae Semen"
+    },
+    {
+      "id": 12,
+      "question": "[이름 · 빈랑자] Arecae Semen은(는) 어느 생약인가?",
+      "choices": [
+        "정력자",
+        "빈랑자",
+        "견우자",
+        "콜히쿰자",
+        "비자"
+      ],
+      "answer": "빈랑자",
+      "explanation": "✔ 빈랑자 → Arecae Semen\n✗ 비자 → Torreyae Semen\n✗ 견우자 → Pharbitidis Semen\n✗ 콜히쿰자 → Colchici Semen\n✗ 정력자 → Lepidii seu Descurainiae Semen\n\n📊 족보 등급 B · 1년 출제\n핵심: 빈랑자 → Arecae Semen"
+    },
+    {
+      "id": 13,
+      "question": "[이름 · 산조인] Zizyphi Semen은(는) 어느 생약인가?",
+      "choices": [
+        "개자",
+        "빈랑자",
+        "비자",
+        "육두구",
+        "산조인"
+      ],
+      "answer": "산조인",
+      "explanation": "✔ 산조인 → Zizyphi Semen\n✗ 비자 → Torreyae Semen\n✗ 빈랑자 → Arecae Semen\n✗ 육두구 → Myristicae Semen\n✗ 개자 → Brassicae Semen\n\n📊 족보 등급 A · 2년 출제\n핵심: 산조인 → Zizyphi Semen"
+    },
+    {
+      "id": 14,
+      "question": "[이름 · 스트로판투스] Strophanthi Semen은(는) 어느 생약인가?",
+      "choices": [
+        "내복자",
+        "호미카",
+        "커피두",
+        "스트로판투스",
+        "연자육"
+      ],
+      "answer": "스트로판투스",
+      "explanation": "✔ 스트로판투스 → Strophanthi Semen\n✗ 호미카 → Strychni Semen\n✗ 내복자 → Raphani Semen\n✗ 연자육 → Nelumbinis Semen\n✗ 커피두 → Coffeae Semen\n\n📊 족보 등급 B · 1년 출제\n핵심: 스트로판투스 → Strophanthi Semen"
+    },
+    {
+      "id": 15,
+      "question": "[이름 · 아마인] Lini Semen은(는) 어느 생약인가?",
+      "choices": [
+        "행인",
+        "의이인",
+        "욱리인",
+        "아마인",
+        "산조인"
+      ],
+      "answer": "아마인",
+      "explanation": "✔ 아마인 → Lini Semen\n✗ 욱리인 → Pruni Japonicae Semen\n✗ 의이인 → Coicis Semen\n✗ 산조인 → Zizyphi Semen\n✗ 행인 → Armeniacae Semen\n\n📊 족보 등급 A · 3년 출제\n핵심: 아마인 → Lini Semen"
+    },
+    {
+      "id": 16,
+      "question": "[이름 · 육두구] Myristicae Semen은(는) 어느 생약인가?",
+      "choices": [
+        "카라발두",
+        "콜히쿰자",
+        "육두구",
+        "스트로판투스",
+        "백자인"
+      ],
+      "answer": "육두구",
+      "explanation": "✔ 육두구 → Myristicae Semen\n✗ 콜히쿰자 → Colchici Semen\n✗ 스트로판투스 → Strophanthi Semen\n✗ 백자인 → Thujae Semen\n✗ 카라발두 → Physostigmatis Semen\n\n📊 족보 등급 A · 3년 출제\n핵심: 육두구 → Myristicae Semen"
+    },
+    {
+      "id": 17,
+      "question": "[이름 · 의이인] Coicis Semen은(는) 어느 생약인가?",
+      "choices": [
+        "토사자",
+        "견우자",
+        "호미카",
+        "의이인",
+        "결명자"
+      ],
+      "answer": "의이인",
+      "explanation": "✔ 의이인 → Coicis Semen\n✗ 견우자 → Pharbitidis Semen\n✗ 토사자 → Cuscutae Semen\n✗ 결명자 → Cassiae Semen\n✗ 호미카 → Strychni Semen\n\n📊 족보 등급 A · 2년 출제\n핵심: 의이인 → Coicis Semen"
+    },
+    {
+      "id": 18,
+      "question": "[이름 · 카라발두] Physostigmatis Semen은(는) 어느 생약인가?",
+      "choices": [
+        "차전자",
+        "빈랑자",
+        "아마인",
+        "개자",
+        "카라발두"
+      ],
+      "answer": "카라발두",
+      "explanation": "✔ 카라발두 → Physostigmatis Semen\n✗ 개자 → Brassicae Semen\n✗ 아마인 → Lini Semen\n✗ 빈랑자 → Arecae Semen\n✗ 차전자 → Plantaginis Semen\n\n📊 족보 등급 A · 3년 출제\n핵심: 카라발두 → Physostigmatis Semen"
+    },
+    {
+      "id": 19,
+      "question": "[이름 · 커피두] Coffeae Semen은(는) 어느 생약인가?",
+      "choices": [
+        "커피두",
+        "욱리인",
+        "차전자",
+        "보골지",
+        "괄루인"
+      ],
+      "answer": "커피두",
+      "explanation": "✔ 커피두 → Coffeae Semen\n✗ 욱리인 → Pruni Japonicae Semen\n✗ 차전자 → Plantaginis Semen\n✗ 괄루인 → Trichosanthis Semen\n✗ 보골지 → Psoraleae Semen\n\n📊 족보 등급 B · 1년 출제\n핵심: 커피두 → Coffeae Semen"
+    },
+    {
+      "id": 20,
+      "question": "[이름 · 토사자] Cuscutae Semen은(는) 어느 생약인가?",
+      "choices": [
+        "토사자",
+        "의이인",
+        "백편두",
+        "차전자",
+        "정력자"
+      ],
+      "answer": "토사자",
+      "explanation": "✔ 토사자 → Cuscutae Semen\n✗ 백편두 → Dolichos Semen\n✗ 차전자 → Plantaginis Semen\n✗ 정력자 → Lepidii seu Descurainiae Semen\n✗ 의이인 → Coicis Semen\n\n📊 족보 등급 B · 1년 출제\n핵심: 토사자 → Cuscutae Semen"
+    },
+    {
+      "id": 21,
+      "question": "[이름 · 파두] Crotonis Semen은(는) 어느 생약인가?",
+      "choices": [
+        "대풍자",
+        "콜히쿰자",
+        "토사자",
+        "카라발두",
+        "파두"
+      ],
+      "answer": "파두",
+      "explanation": "✔ 파두 → Crotonis Semen\n✗ 카라발두 → Physostigmatis Semen\n✗ 콜히쿰자 → Colchici Semen\n✗ 대풍자 → Hydnocarpi Semen\n✗ 토사자 → Cuscutae Semen\n\n📊 족보 등급 A · 3년 출제\n핵심: 파두 → Crotonis Semen"
+    },
+    {
+      "id": 22,
+      "question": "[이름 · 행인] Armeniacae Semen은(는) 어느 생약인가?",
+      "choices": [
+        "호미카",
+        "내복자",
+        "정력자",
+        "견우자",
+        "행인"
+      ],
+      "answer": "행인",
+      "explanation": "✔ 행인 → Armeniacae Semen\n✗ 호미카 → Strychni Semen\n✗ 견우자 → Pharbitidis Semen\n✗ 내복자 → Raphani Semen\n✗ 정력자 → Lepidii seu Descurainiae Semen\n\n📊 족보 등급 B · 1년 출제\n핵심: 행인 → Armeniacae Semen"
+    },
+    {
+      "id": 23,
+      "question": "[이름 · 고편도] Amygdali Semen Amara은(는) 어느 생약인가?",
+      "choices": [
+        "현호색",
+        "괄루인",
+        "고편도",
+        "토사자",
+        "천마"
+      ],
+      "answer": "고편도",
+      "explanation": "✔ 고편도 → Amygdali Semen Amara\n✗ 천마 → Gastrodiae Rhizoma\n✗ 현호색 → Corydalis Tuber\n✗ 토사자 → Cuscutae Semen\n✗ 괄루인 → Trichosanthis Semen\n\n📊 족보 등급 B · 1년 출제\n핵심: 고편도 → Amygdali Semen Amara"
+    },
+    {
+      "id": 24,
+      "question": "[이름 · 호미카] Strychni Semen은(는) 어느 생약인가?",
+      "choices": [
+        "스트로판투스",
+        "내복자",
+        "호미카",
+        "연자육",
+        "백편두"
+      ],
+      "answer": "호미카",
+      "explanation": "✔ 호미카 → Strychni Semen\n✗ 스트로판투스 → Strophanthi Semen\n✗ 내복자 → Raphani Semen\n✗ 백편두 → Dolichos Semen\n✗ 연자육 → Nelumbinis Semen\n\n📊 족보 등급 A · 3년 출제\n핵심: 호미카 → Strychni Semen"
+    }
+  ]
+}

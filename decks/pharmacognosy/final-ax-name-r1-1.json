@@ -1,0 +1,332 @@
+{
+  "deckId": "pharmacognosy-final-ax-name-r1-1",
+  "subject": "생약학",
+  "title": "🎯 축: 이름 1회전 (1/5) 9~10주",
+  "questions": [
+    {
+      "id": 1,
+      "question": "[이름 · 갈근] 갈근의 라틴 생약명은?",
+      "choices": [
+        "Bupleuri Radix",
+        "Pulsatillae Radix",
+        "Rehmanniae Radix",
+        "Puerariae Radix",
+        "Trichosanthis Radix"
+      ],
+      "answer": "Puerariae Radix",
+      "explanation": "갈근 → Puerariae Radix\n\n보기 풀이\n✔ Puerariae Radix → 갈근\n✗ Bupleuri Radix → 시호\n✗ Trichosanthis Radix → 괄루근\n✗ Rehmanniae Radix → 지황\n✗ Pulsatillae Radix → 백두옹\n\n📊 족보 등급 A · 3년 출제\n핵심: 갈근 → Puerariae Radix"
+    },
+    {
+      "id": 2,
+      "question": "[이름 · 갈화] 갈화의 라틴 생약명은?",
+      "choices": [
+        "Puerariae Radix",
+        "Lilii Bulbus",
+        "Peucedani Radix",
+        "Puerariae Flos",
+        "Colchici Semen"
+      ],
+      "answer": "Puerariae Flos",
+      "explanation": "갈화 → Puerariae Flos\n\n보기 풀이\n✔ Puerariae Flos → 갈화\n✗ Puerariae Radix → 갈근\n✗ Peucedani Radix → 전호\n✗ Colchici Semen → 콜히쿰자\n✗ Lilii Bulbus → 백합\n\n📊 족보 등급 S · 5년 출제\n핵심: 갈화 → Puerariae Flos"
+    },
+    {
+      "id": 3,
+      "question": "[이름 · 감초] 감초의 라틴 생약명은?",
+      "choices": [
+        "Glycyrrhizae Radix et Rhizoma",
+        "Notoginseng Radix et Rhizoma",
+        "Sinomeni Caulis et Rhizoma",
+        "Gentianae Luteae Radix et Rhizoma",
+        "Valerianae Radix et Rhizoma"
+      ],
+      "answer": "Glycyrrhizae Radix et Rhizoma",
+      "explanation": "감초 → Glycyrrhizae Radix et Rhizoma\n\n보기 풀이\n✔ Glycyrrhizae Radix et Rhizoma → 감초\n✗ Sinomeni Caulis et Rhizoma → 방기\n✗ Valerianae Radix et Rhizoma → 길초근\n✗ Gentianae Luteae Radix et Rhizoma → 겐티아나근\n✗ Notoginseng Radix et Rhizoma → 삼칠\n\n📊 족보 등급 S · 7년 출제\n핵심: 감초 → Glycyrrhizae Radix et Rhizoma"
+    },
+    {
+      "id": 4,
+      "question": "[이름 · 강활] 강활의 라틴 생약명은?",
+      "choices": [
+        "Gentianae Scabrae Radix et Rhizoma",
+        "Gentianae Luteae Radix et Rhizoma",
+        "Osterici seu Notopterygii Radix et Rhizoma",
+        "Glycyrrhizae Radix et Rhizoma",
+        "Ipecacuanhae Radix et Rhizoma"
+      ],
+      "answer": "Osterici seu Notopterygii Radix et Rhizoma",
+      "explanation": "강활 → Osterici seu Notopterygii Radix et Rhizoma\n\n보기 풀이\n✔ Osterici seu Notopterygii Radix et Rhizoma → 강활\n✗ Gentianae Scabrae Radix et Rhizoma → 용담\n✗ Gentianae Luteae Radix et Rhizoma → 겐티아나근\n✗ Glycyrrhizae Radix et Rhizoma → 감초\n✗ Ipecacuanhae Radix et Rhizoma → 토근\n\n📊 족보 등급 S · 4년 출제\n핵심: 강활 → Osterici seu Notopterygii Radix et Rhizoma"
+    },
+    {
+      "id": 5,
+      "question": "[이름 · 고삼] 고삼의 라틴 생약명은?",
+      "choices": [
+        "Achyranthis Radix",
+        "Rauwolfiae Radix",
+        "Platycodi Radix",
+        "Sophorae Radix",
+        "Pulsatillae Radix"
+      ],
+      "answer": "Sophorae Radix",
+      "explanation": "고삼 → Sophorae Radix\n\n보기 풀이\n✔ Sophorae Radix → 고삼\n✗ Rauwolfiae Radix → 인도사목\n✗ Platycodi Radix → 길경\n✗ Achyranthis Radix → 우슬\n✗ Pulsatillae Radix → 백두옹\n\n📊 족보 등급 S · 4년 출제\n핵심: 고삼 → Sophorae Radix"
+    },
+    {
+      "id": 6,
+      "question": "[이름 · 괄루근] 괄루근의 라틴 생약명은?",
+      "choices": [
+        "Saposhnikoviae Radix",
+        "Phlomidis Radix",
+        "Trichosanthis Radix",
+        "Achyranthis Radix",
+        "Pulsatillae Radix"
+      ],
+      "answer": "Trichosanthis Radix",
+      "explanation": "괄루근 → Trichosanthis Radix\n\n보기 풀이\n✔ Trichosanthis Radix → 괄루근\n✗ Pulsatillae Radix → 백두옹\n✗ Saposhnikoviae Radix → 방풍\n✗ Phlomidis Radix → 한속단\n✗ Achyranthis Radix → 우슬\n\n📊 족보 등급 S · 5년 출제\n핵심: 괄루근 → Trichosanthis Radix"
+    },
+    {
+      "id": 7,
+      "question": "[이름 · 길경] 길경의 라틴 생약명은?",
+      "choices": [
+        "Platycodi Radix",
+        "Curcumae Radix",
+        "Rehmanniae Radix",
+        "Stemonae Radix",
+        "Peucedani Radix"
+      ],
+      "answer": "Platycodi Radix",
+      "explanation": "길경 → Platycodi Radix\n\n보기 풀이\n✔ Platycodi Radix → 길경\n✗ Rehmanniae Radix → 지황\n✗ Curcumae Radix → 울금\n✗ Stemonae Radix → 백부근\n✗ Peucedani Radix → 전호\n\n📊 족보 등급 S · 5년 출제\n핵심: 길경 → Platycodi Radix"
+    },
+    {
+      "id": 8,
+      "question": "[이름 · 길초근] 길초근의 라틴 생약명은?",
+      "choices": [
+        "Ipecacuanhae Radix et Rhizoma",
+        "Sinomeni Caulis et Rhizoma",
+        "Valerianae Radix et Rhizoma",
+        "Notoginseng Radix et Rhizoma",
+        "Clematidis Radix et Rhizoma"
+      ],
+      "answer": "Valerianae Radix et Rhizoma",
+      "explanation": "길초근 → Valerianae Radix et Rhizoma\n\n보기 풀이\n✔ Valerianae Radix et Rhizoma → 길초근\n✗ Ipecacuanhae Radix et Rhizoma → 토근\n✗ Sinomeni Caulis et Rhizoma → 방기\n✗ Notoginseng Radix et Rhizoma → 삼칠\n✗ Clematidis Radix et Rhizoma → 위령선\n\n📊 족보 등급 A · 3년 출제\n핵심: 길초근 → Valerianae Radix et Rhizoma"
+    },
+    {
+      "id": 9,
+      "question": "[이름 · 단삼] 단삼의 라틴 생약명은?",
+      "choices": [
+        "Angelicae Gigantis Radix",
+        "Gentianae Macrophyllae Radix",
+        "Codonopsis Pilosulae Radix",
+        "Araliae Continentalis Radix",
+        "Salviae Miltiorrhizae Radix"
+      ],
+      "answer": "Salviae Miltiorrhizae Radix",
+      "explanation": "단삼 → Salviae Miltiorrhizae Radix\n\n보기 풀이\n✔ Salviae Miltiorrhizae Radix → 단삼\n✗ Codonopsis Pilosulae Radix → 당삼\n✗ Gentianae Macrophyllae Radix → 진교\n✗ Angelicae Gigantis Radix → 당귀\n✗ Araliae Continentalis Radix → 독활\n\n📊 족보 등급 S · 5년 출제\n핵심: 단삼 → Salviae Miltiorrhizae Radix"
+    },
+    {
+      "id": 10,
+      "question": "[이름 · 당귀] 당귀의 라틴 생약명은?",
+      "choices": [
+        "Angelicae Gigantis Radix",
+        "Japonicae Angelicae Radix",
+        "Angelicae Dahuricae Radix",
+        "Araliae Continentalis Radix",
+        "Codonopsis Pilosulae Radix"
+      ],
+      "answer": "Angelicae Gigantis Radix",
+      "explanation": "당귀 → Angelicae Gigantis Radix\n\n보기 풀이\n✔ Angelicae Gigantis Radix → 당귀\n✗ Angelicae Dahuricae Radix → 백지\n✗ Codonopsis Pilosulae Radix → 당삼\n✗ Japonicae Angelicae Radix → 일당귀\n✗ Araliae Continentalis Radix → 독활\n\n📊 족보 등급 S · 4년 출제\n핵심: 당귀 → Angelicae Gigantis Radix"
+    },
+    {
+      "id": 11,
+      "question": "[이름 · 일당귀] 일당귀의 라틴 생약명은?",
+      "choices": [
+        "Angelicae Dahuricae Radix",
+        "Japonicae Angelicae Radix",
+        "Polygoni Multiflori Radix",
+        "Gentianae Macrophyllae Radix",
+        "Araliae Continentalis Radix"
+      ],
+      "answer": "Japonicae Angelicae Radix",
+      "explanation": "일당귀 → Japonicae Angelicae Radix\n\n보기 풀이\n✔ Japonicae Angelicae Radix → 일당귀\n✗ Polygoni Multiflori Radix → 하수오\n✗ Araliae Continentalis Radix → 독활\n✗ Gentianae Macrophyllae Radix → 진교\n✗ Angelicae Dahuricae Radix → 백지\n\n📊 족보 등급 S · 5년 출제\n핵심: 일당귀 → Japonicae Angelicae Radix"
+    },
+    {
+      "id": 12,
+      "question": "[이름 · 당삼] 당삼의 라틴 생약명은?",
+      "choices": [
+        "Araliae Continentalis Radix",
+        "Polygoni Multiflori Radix",
+        "Codonopsis Pilosulae Radix",
+        "Japonicae Angelicae Radix",
+        "Gentianae Macrophyllae Radix"
+      ],
+      "answer": "Codonopsis Pilosulae Radix",
+      "explanation": "당삼 → Codonopsis Pilosulae Radix\n\n보기 풀이\n✔ Codonopsis Pilosulae Radix → 당삼\n✗ Araliae Continentalis Radix → 독활\n✗ Japonicae Angelicae Radix → 일당귀\n✗ Polygoni Multiflori Radix → 하수오\n✗ Gentianae Macrophyllae Radix → 진교\n\n📊 족보 등급 S · 4년 출제\n핵심: 당삼 → Codonopsis Pilosulae Radix"
+    },
+    {
+      "id": 13,
+      "question": "[이름 · 대극] 대극의 라틴 생약명은?",
+      "choices": [
+        "Japonicae Angelicae Radix",
+        "Polygoni Multiflori Radix",
+        "Codonopsis Pilosulae Radix",
+        "Angelicae Gigantis Radix",
+        "Euphorbiae Pekinensis Radix"
+      ],
+      "answer": "Euphorbiae Pekinensis Radix",
+      "explanation": "대극 → Euphorbiae Pekinensis Radix\n\n보기 풀이\n✔ Euphorbiae Pekinensis Radix → 대극\n✗ Codonopsis Pilosulae Radix → 당삼\n✗ Angelicae Gigantis Radix → 당귀\n✗ Japonicae Angelicae Radix → 일당귀\n✗ Polygoni Multiflori Radix → 하수오\n\n📊 족보 등급 A · 3년 출제\n핵심: 대극 → Euphorbiae Pekinensis Radix"
+    },
+    {
+      "id": 14,
+      "question": "[이름 · 데리스근] 데리스근의 라틴 생약명은?",
+      "choices": [
+        "Calumbae Radix",
+        "Linderae Radix",
+        "Paeoniae Radix",
+        "Rubiae Radix",
+        "Tuba Radix"
+      ],
+      "answer": "Tuba Radix",
+      "explanation": "데리스근 → Tuba Radix\n\n보기 풀이\n✔ Tuba Radix → 데리스근\n✗ Paeoniae Radix → 작약\n✗ Linderae Radix → 오약\n✗ Rubiae Radix → 천초근\n✗ Calumbae Radix → 칼룸바\n\n📊 족보 등급 S · 5년 출제\n핵심: 데리스근 → Tuba Radix"
+    },
+    {
+      "id": 15,
+      "question": "[이름 · 독활] 독활의 라틴 생약명은?",
+      "choices": [
+        "Araliae Continentalis Radix",
+        "Codonopsis Pilosulae Radix",
+        "Angelicae Gigantis Radix",
+        "Euphorbiae Pekinensis Radix",
+        "Japonicae Angelicae Radix"
+      ],
+      "answer": "Araliae Continentalis Radix",
+      "explanation": "독활 → Araliae Continentalis Radix\n\n보기 풀이\n✔ Araliae Continentalis Radix → 독활\n✗ Codonopsis Pilosulae Radix → 당삼\n✗ Euphorbiae Pekinensis Radix → 대극\n✗ Japonicae Angelicae Radix → 일당귀\n✗ Angelicae Gigantis Radix → 당귀\n\n📊 족보 등급 S · 4년 출제\n핵심: 독활 → Araliae Continentalis Radix"
+    },
+    {
+      "id": 16,
+      "question": "[이름 · 목향] 목향의 라틴 생약명은?",
+      "choices": [
+        "Calumbae Radix",
+        "Pulsatillae Radix",
+        "Sophorae Radix",
+        "Aucklandiae Radix",
+        "Sanguisorbae Radix"
+      ],
+      "answer": "Aucklandiae Radix",
+      "explanation": "목향 → Aucklandiae Radix\n\n보기 풀이\n✔ Aucklandiae Radix → 목향\n✗ Sophorae Radix → 고삼\n✗ Calumbae Radix → 칼룸바\n✗ Pulsatillae Radix → 백두옹\n✗ Sanguisorbae Radix → 지유\n\n📊 족보 등급 B · 1년 출제\n핵심: 목향 → Aucklandiae Radix"
+    },
+    {
+      "id": 17,
+      "question": "[이름 · 방풍] 방풍의 라틴 생약명은?",
+      "choices": [
+        "Saposhnikoviae Radix",
+        "Achyranthis Radix",
+        "Rauwolfiae Radix",
+        "Lithospermi Radix",
+        "Angelicae Gigantis Radix"
+      ],
+      "answer": "Saposhnikoviae Radix",
+      "explanation": "방풍 → Saposhnikoviae Radix\n\n보기 풀이\n✔ Saposhnikoviae Radix → 방풍\n✗ Angelicae Gigantis Radix → 당귀\n✗ Achyranthis Radix → 우슬\n✗ Rauwolfiae Radix → 인도사목\n✗ Lithospermi Radix → 자근\n\n📊 족보 등급 S · 5년 출제\n핵심: 방풍 → Saposhnikoviae Radix"
+    },
+    {
+      "id": 18,
+      "question": "[이름 · 백두옹] 백두옹의 라틴 생약명은?",
+      "choices": [
+        "Pulsatillae Radix",
+        "Curcumae Radix",
+        "Linderae Radix",
+        "Phlomidis Radix",
+        "Scrophulariae Radix"
+      ],
+      "answer": "Pulsatillae Radix",
+      "explanation": "백두옹 → Pulsatillae Radix\n\n보기 풀이\n✔ Pulsatillae Radix → 백두옹\n✗ Scrophulariae Radix → 현삼\n✗ Curcumae Radix → 울금\n✗ Phlomidis Radix → 한속단\n✗ Linderae Radix → 오약\n\n📊 족보 등급 A · 2년 출제\n핵심: 백두옹 → Pulsatillae Radix"
+    },
+    {
+      "id": 19,
+      "question": "[이름 · 백미] 백미의 라틴 생약명은?",
+      "choices": [
+        "Gentianae Luteae Radix et Rhizoma",
+        "Gentianae Scabrae Radix et Rhizoma",
+        "Cynanchi Atrati Radix et Rhizoma",
+        "Glycyrrhizae Radix et Rhizoma",
+        "Ipecacuanhae Radix et Rhizoma"
+      ],
+      "answer": "Cynanchi Atrati Radix et Rhizoma",
+      "explanation": "백미 → Cynanchi Atrati Radix et Rhizoma\n\n보기 풀이\n✔ Cynanchi Atrati Radix et Rhizoma → 백미\n✗ Glycyrrhizae Radix et Rhizoma → 감초\n✗ Ipecacuanhae Radix et Rhizoma → 토근\n✗ Gentianae Scabrae Radix et Rhizoma → 용담\n✗ Gentianae Luteae Radix et Rhizoma → 겐티아나근\n\n📊 족보 등급 B · 1년 출제\n핵심: 백미 → Cynanchi Atrati Radix et Rhizoma"
+    },
+    {
+      "id": 20,
+      "question": "[이름 · 백부근] 백부근의 라틴 생약명은?",
+      "choices": [
+        "Calumbae Radix",
+        "Stellariae seu Gypsophilae Radix",
+        "Sanguisorbae Radix",
+        "Stemonae Radix",
+        "Senegae Radix"
+      ],
+      "answer": "Stemonae Radix",
+      "explanation": "백부근 → Stemonae Radix\n\n보기 풀이\n✔ Stemonae Radix → 백부근\n✗ Stellariae seu Gypsophilae Radix → 은시호\n✗ Senegae Radix → 세네가\n✗ Sanguisorbae Radix → 지유\n✗ Calumbae Radix → 칼룸바\n\n📊 족보 등급 C\n핵심: 백부근 → Stemonae Radix"
+    },
+    {
+      "id": 21,
+      "question": "[이름 · 백지] 백지의 라틴 생약명은?",
+      "choices": [
+        "Angelicae Gigantis Radix",
+        "Angelicae Dahuricae Radix",
+        "Salviae Miltiorrhizae Radix",
+        "Japonicae Angelicae Radix",
+        "Araliae Continentalis Radix"
+      ],
+      "answer": "Angelicae Dahuricae Radix",
+      "explanation": "백지 → Angelicae Dahuricae Radix\n\n보기 풀이\n✔ Angelicae Dahuricae Radix → 백지\n✗ Angelicae Gigantis Radix → 당귀\n✗ Japonicae Angelicae Radix → 일당귀\n✗ Araliae Continentalis Radix → 독활\n✗ Salviae Miltiorrhizae Radix → 단삼\n\n📊 족보 등급 A · 3년 출제\n핵심: 백지 → Angelicae Dahuricae Radix"
+    },
+    {
+      "id": 22,
+      "question": "[이름 · 부자] 부자의 라틴 생약명은?",
+      "choices": [
+        "Aconiti Ciliare Tuber",
+        "Aconiti Lateralis Radix Preparata",
+        "Acori Graminei Rhizoma",
+        "Rehmanniae Radix Preparata",
+        "Aconiti Tuber"
+      ],
+      "answer": "Aconiti Lateralis Radix Preparata",
+      "explanation": "부자 → Aconiti Lateralis Radix Preparata\n\n보기 풀이\n✔ Aconiti Lateralis Radix Preparata → 부자\n✗ Rehmanniae Radix Preparata → 숙지황\n✗ Acori Graminei Rhizoma → 석창포\n✗ Aconiti Ciliare Tuber → 초오\n✗ Aconiti Tuber → 천오\n\n📊 족보 등급 S · 7년 출제\n핵심: 부자 → Aconiti Lateralis Radix Preparata"
+    },
+    {
+      "id": 23,
+      "question": "[이름 · 천오] 천오의 라틴 생약명은?",
+      "choices": [
+        "Aconiti Tuber",
+        "Pinelliae Tuber",
+        "Corydalis Tuber",
+        "Asparagi Tuber",
+        "Aconiti Ciliare Tuber"
+      ],
+      "answer": "Aconiti Tuber",
+      "explanation": "천오 → Aconiti Tuber\n\n보기 풀이\n✔ Aconiti Tuber → 천오\n✗ Aconiti Ciliare Tuber → 초오\n✗ Pinelliae Tuber → 반하\n✗ Corydalis Tuber → 현호색\n✗ Asparagi Tuber → 천문동\n\n📊 족보 등급 S · 6년 출제\n핵심: 천오 → Aconiti Tuber"
+    },
+    {
+      "id": 24,
+      "question": "[이름 · 초오] 초오의 라틴 생약명은?",
+      "choices": [
+        "Acori Graminei Rhizoma",
+        "Asparagi Tuber",
+        "Aconiti Tuber",
+        "Corydalis Tuber",
+        "Aconiti Ciliare Tuber"
+      ],
+      "answer": "Aconiti Ciliare Tuber",
+      "explanation": "초오 → Aconiti Ciliare Tuber\n\n보기 풀이\n✔ Aconiti Ciliare Tuber → 초오\n✗ Aconiti Tuber → 천오\n✗ Acori Graminei Rhizoma → 석창포\n✗ Asparagi Tuber → 천문동\n✗ Corydalis Tuber → 현호색\n\n📊 족보 등급 A · 2년 출제\n핵심: 초오 → Aconiti Ciliare Tuber"
+    },
+    {
+      "id": 25,
+      "question": "[이름 · 삼칠] 삼칠의 라틴 생약명은?",
+      "choices": [
+        "Cynanchi Atrati Radix et Rhizoma",
+        "Ipecacuanhae Radix et Rhizoma",
+        "Notoginseng Radix et Rhizoma",
+        "Glycyrrhizae Radix et Rhizoma",
+        "Sinomeni Caulis et Rhizoma"
+      ],
+      "answer": "Notoginseng Radix et Rhizoma",
+      "explanation": "삼칠 → Notoginseng Radix et Rhizoma\n\n보기 풀이\n✔ Notoginseng Radix et Rhizoma → 삼칠\n✗ Glycyrrhizae Radix et Rhizoma → 감초\n✗ Ipecacuanhae Radix et Rhizoma → 토근\n✗ Cynanchi Atrati Radix et Rhizoma → 백미\n✗ Sinomeni Caulis et Rhizoma → 방기\n\n📊 족보 등급 S · 4년 출제\n핵심: 삼칠 → Notoginseng Radix et Rhizoma"
+    }
+  ]
+}

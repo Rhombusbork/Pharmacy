@@ -1,0 +1,332 @@
+{
+  "deckId": "pharmacognosy-final-ax-comp-r2-3",
+  "subject": "생약학",
+  "title": "🎯 축: 대표 성분 2회전 (3/4) 11~13주",
+  "questions": [
+    {
+      "id": 1,
+      "question": "[대표 성분 · 건강] 6-shogaol을(를) 함유한 생약은?",
+      "choices": [
+        "토근",
+        "건강",
+        "우슬",
+        "승마",
+        "대황"
+      ],
+      "answer": "건강",
+      "explanation": "✔ 건강 → 6-shogaol\n✗ 승마 → cimifugin\n✗ 토근 → emetine\n✗ 대황 → sennoside A\n✗ 우슬 → inokosterone\n(\"6-shogaol\"인 다른 생약: 생강)\n\n📊 족보 등급 A · 3년 출제\n핵심: 건강 → 6-shogaol"
+    },
+    {
+      "id": 2,
+      "question": "[대표 성분 · 생강] 6-gingerol을(를) 함유한 생약은?",
+      "choices": [
+        "현삼",
+        "한속단",
+        "생강",
+        "백지",
+        "천궁"
+      ],
+      "answer": "생강",
+      "explanation": "✔ 생강 → 6-gingerol\n✗ 천궁 → ligustilide\n✗ 한속단 → acteoside\n✗ 백지 → oxypeucedanin\n✗ 현삼 → harpagide\n(\"6-gingerol\"인 다른 생약: 건강)\n\n📊 족보 등급 A · 2년 출제\n핵심: 생강 → 6-gingerol"
+    },
+    {
+      "id": 3,
+      "question": "[대표 성분 · 대산] alliin을(를) 함유한 생약은?",
+      "choices": [
+        "백지",
+        "대산",
+        "천골",
+        "파극천",
+        "총백"
+      ],
+      "answer": "대산",
+      "explanation": "✔ 대산 → alliin\n✗ 총백 → allicin\n✗ 파극천 → monotropein\n✗ 백지 → oxypeucedanin\n✗ 천골 → nupharidine\n\n📊 족보 등급 A · 3년 출제\n핵심: 대산 → alliin"
+    },
+    {
+      "id": 4,
+      "question": "[대표 성분 · 대황] sennoside A을(를) 함유한 생약은?",
+      "choices": [
+        "천초근",
+        "결명자",
+        "대황",
+        "내복자",
+        "맥문동"
+      ],
+      "answer": "대황",
+      "explanation": "✔ 대황 → sennoside A\n✗ 결명자 → chrysophanol\n✗ 천초근 → alizarin\n✗ 맥문동 → ophiopogonin D\n✗ 내복자 → sulphoraphene\n\n📊 족보 등급 A · 3년 출제\n핵심: 대황 → sennoside A"
+    },
+    {
+      "id": 5,
+      "question": "[대표 성분 · 맥문동] ophiopogonin D을(를) 함유한 생약은?",
+      "choices": [
+        "맥문동",
+        "천문동",
+        "토복령",
+        "지모",
+        "황정"
+      ],
+      "answer": "맥문동",
+      "explanation": "✔ 맥문동 → ophiopogonin D\n✗ 천문동 → asparacoside\n✗ 지모 → timosaponin A-III\n✗ 토복령 → smilax saponin\n✗ 황정 → sibiricoside\n\n📊 족보 등급 B · 1년 출제\n핵심: 맥문동 → ophiopogonin D"
+    },
+    {
+      "id": 6,
+      "question": "[대표 성분 · 반하] homogentisic acid을(를) 함유한 생약은?",
+      "choices": [
+        "히드라스티스근",
+        "벨라돈나근",
+        "전호",
+        "백합",
+        "반하"
+      ],
+      "answer": "반하",
+      "explanation": "✔ 반하 → homogentisic acid\n✗ 히드라스티스근 → berberine\n✗ 전호 → praeruptorin A·B\n✗ 백합 → lilioside\n✗ 벨라돈나근 → hyoscyamine\n\n📊 족보 등급 A · 2년 출제\n핵심: 반하 → homogentisic acid"
+    },
+    {
+      "id": 7,
+      "question": "[대표 성분 · 방기] sinomenine을(를) 함유한 생약은?",
+      "choices": [
+        "방기",
+        "총백",
+        "지유",
+        "대산",
+        "토근"
+      ],
+      "answer": "방기",
+      "explanation": "✔ 방기 → sinomenine\n✗ 토근 → emetine\n✗ 지유 → sanguiin H-6\n✗ 총백 → allicin\n✗ 대산 → alliin\n\n📊 족보 등급 A · 3년 출제\n핵심: 방기 → sinomenine"
+    },
+    {
+      "id": 8,
+      "question": "[대표 성분 · 백출] atractylon을(를) 함유한 생약은?",
+      "choices": [
+        "아출",
+        "벨라돈나근",
+        "백출",
+        "향부자",
+        "백자인"
+      ],
+      "answer": "백출",
+      "explanation": "✔ 백출 → atractylon\n✗ 백자인 → cedrol\n✗ 아출 → curzerenone\n✗ 향부자 → cyperene\n✗ 벨라돈나근 → hyoscyamine\n(\"atractylon\"인 다른 생약: 창출)\n\n📊 족보 등급 S · 4년 출제\n핵심: 백출 → atractylon"
+    },
+    {
+      "id": 9,
+      "question": "[대표 성분 · 창출] β-eudesmol을(를) 함유한 생약은?",
+      "choices": [
+        "아출",
+        "백자인",
+        "백출",
+        "향부자",
+        "창출"
+      ],
+      "answer": "창출",
+      "explanation": "✔ 창출 → β-eudesmol\n✗ 백자인 → cedrol\n✗ 향부자 → cyperene\n✗ 아출 → curzerenone\n✗ 백출 → atractylon\n\n📊 족보 등급 S · 4년 출제\n핵심: 창출 → β-eudesmol"
+    },
+    {
+      "id": 10,
+      "question": "[대표 성분 · 백합] lilioside을(를) 함유한 생약은?",
+      "choices": [
+        "천궁",
+        "전호",
+        "방기",
+        "삼릉",
+        "백합"
+      ],
+      "answer": "백합",
+      "explanation": "✔ 백합 → lilioside\n✗ 삼릉 → betulinic acid\n✗ 방기 → sinomenine\n✗ 전호 → praeruptorin A·B\n✗ 천궁 → ligustilide\n\n📊 족보 등급 A · 2년 출제\n핵심: 백합 → lilioside"
+    },
+    {
+      "id": 11,
+      "question": "[대표 성분 · 산약] dioscin을(를) 함유한 생약은?",
+      "choices": [
+        "산약",
+        "지모",
+        "황정",
+        "맥문동",
+        "천문동"
+      ],
+      "answer": "산약",
+      "explanation": "✔ 산약 → dioscin\n✗ 지모 → timosaponin A-III\n✗ 맥문동 → ophiopogonin D\n✗ 천문동 → asparacoside\n✗ 황정 → sibiricoside\n(\"dioscin\"인 다른 생약: 토복령)\n\n📊 족보 등급 A · 2년 출제\n핵심: 산약 → dioscin"
+    },
+    {
+      "id": 12,
+      "question": "[대표 성분 · 삼릉] betulinic acid을(를) 함유한 생약은?",
+      "choices": [
+        "괄루인",
+        "모근",
+        "삼릉",
+        "생강",
+        "택사"
+      ],
+      "answer": "삼릉",
+      "explanation": "✔ 삼릉 → betulinic acid\n✗ 택사 → alisol A·B\n✗ 모근 → cylindrin\n✗ 괄루인 → karounidiol\n✗ 생강 → 6-gingerol\n\n📊 족보 등급 S · 7년 출제\n핵심: 삼릉 → betulinic acid"
+    },
+    {
+      "id": 13,
+      "question": "[대표 성분 · 스코폴리아근] hyoscyamine을(를) 함유한 생약은?",
+      "choices": [
+        "결명자",
+        "작약",
+        "스코폴리아근",
+        "황금",
+        "숙지황"
+      ],
+      "answer": "스코폴리아근",
+      "explanation": "✔ 스코폴리아근 → hyoscyamine\n✗ 결명자 → chrysophanol\n✗ 황금 → baicalin\n✗ 숙지황 → catalpol\n✗ 작약 → paeoniflorin\n(\"hyoscyamine\"인 다른 생약: 벨라돈나근·다투라엽)\n\n📊 족보 등급 A · 2년 출제\n핵심: 스코폴리아근 → hyoscyamine"
+    },
+    {
+      "id": 14,
+      "question": "[대표 성분 · 벨라돈나근] hyoscyamine을(를) 함유한 생약은?",
+      "choices": [
+        "벨라돈나근",
+        "대풍자",
+        "대황",
+        "자근",
+        "방기"
+      ],
+      "answer": "벨라돈나근",
+      "explanation": "✔ 벨라돈나근 → hyoscyamine\n✗ 대풍자 → hydnocarpic acid\n✗ 자근 → shikonin\n✗ 대황 → sennoside A\n✗ 방기 → sinomenine\n(\"hyoscyamine\"인 다른 생약: 스코폴리아근·다투라엽)\n\n📊 족보 등급 A · 2년 출제\n핵심: 벨라돈나근 → hyoscyamine"
+    },
+    {
+      "id": 15,
+      "question": "[대표 성분 · 다투라엽] hyoscyamine을(를) 함유한 생약은?",
+      "choices": [
+        "백자인",
+        "황련",
+        "방기",
+        "생강",
+        "다투라엽"
+      ],
+      "answer": "다투라엽",
+      "explanation": "✔ 다투라엽 → hyoscyamine\n✗ 황련 → berberine\n✗ 생강 → 6-gingerol\n✗ 백자인 → cedrol\n✗ 방기 → sinomenine\n(\"hyoscyamine\"인 다른 생약: 스코폴리아근·벨라돈나근)\n\n📊 족보 등급 A · 2년 출제\n핵심: 다투라엽 → hyoscyamine"
+    },
+    {
+      "id": 16,
+      "question": "[대표 성분 · 승마] cimifugin을(를) 함유한 생약은?",
+      "choices": [
+        "승마",
+        "아출",
+        "백자인",
+        "방기",
+        "생강"
+      ],
+      "answer": "승마",
+      "explanation": "✔ 승마 → cimifugin\n✗ 아출 → curzerenone\n✗ 생강 → 6-gingerol\n✗ 방기 → sinomenine\n✗ 백자인 → cedrol\n(\"cimifugin\"인 다른 생약: 방풍)\n\n📊 족보 등급 A · 3년 출제\n핵심: 승마 → cimifugin"
+    },
+    {
+      "id": 17,
+      "question": "[대표 성분 · 아출] curzerenone을(를) 함유한 생약은?",
+      "choices": [
+        "향부자",
+        "창출",
+        "백자인",
+        "아출",
+        "백출"
+      ],
+      "answer": "아출",
+      "explanation": "✔ 아출 → curzerenone\n✗ 백자인 → cedrol\n✗ 향부자 → cyperene\n✗ 백출 → atractylon\n✗ 창출 → β-eudesmol\n\n📊 족보 등급 B · 1년 출제\n핵심: 아출 → curzerenone"
+    },
+    {
+      "id": 18,
+      "question": "[대표 성분 · 절패모] peimine을(를) 함유한 생약은?",
+      "choices": [
+        "여로",
+        "현호색",
+        "반하",
+        "천마",
+        "절패모"
+      ],
+      "answer": "절패모",
+      "explanation": "✔ 절패모 → peimine\n✗ 여로 → jervine\n✗ 현호색 → corydaline\n✗ 반하 → homogentisic acid\n✗ 천마 → gastrodin\n\n📊 족보 등급 S · 5년 출제\n핵심: 절패모 → peimine"
+    },
+    {
+      "id": 19,
+      "question": "[대표 성분 · 지모] timosaponin A-III을(를) 함유한 생약은?",
+      "choices": [
+        "토복령",
+        "천문동",
+        "지모",
+        "산약",
+        "황정"
+      ],
+      "answer": "지모",
+      "explanation": "✔ 지모 → timosaponin A-III\n✗ 토복령 → smilax saponin\n✗ 천문동 → asparacoside\n✗ 산약 → dioscin\n✗ 황정 → sibiricoside\n\n📊 족보 등급 A · 3년 출제\n핵심: 지모 → timosaponin A-III"
+    },
+    {
+      "id": 20,
+      "question": "[대표 성분 · 천골] nupharidine을(를) 함유한 생약은?",
+      "choices": [
+        "히드라스티스근",
+        "견우자",
+        "벨라돈나근",
+        "천골",
+        "다투라엽"
+      ],
+      "answer": "천골",
+      "explanation": "✔ 천골 → nupharidine\n✗ 벨라돈나근 → hyoscyamine\n✗ 히드라스티스근 → berberine\n✗ 견우자 → pharbitin\n✗ 다투라엽 → hyoscyamine\n\n📊 족보 등급 A · 3년 출제\n핵심: 천골 → nupharidine"
+    },
+    {
+      "id": 21,
+      "question": "[대표 성분 · 천궁] ligustilide을(를) 함유한 생약은?",
+      "choices": [
+        "건강",
+        "백합",
+        "천궁",
+        "백자인",
+        "황금"
+      ],
+      "answer": "천궁",
+      "explanation": "✔ 천궁 → ligustilide\n✗ 백자인 → cedrol\n✗ 건강 → 6-shogaol\n✗ 백합 → lilioside\n✗ 황금 → baicalin\n(\"ligustilide\"인 다른 생약: 일당귀·하수오)\n\n📊 족보 등급 S · 4년 출제\n핵심: 천궁 → ligustilide"
+    },
+    {
+      "id": 22,
+      "question": "[대표 성분 · 천마] gastrodin을(를) 함유한 생약은?",
+      "choices": [
+        "천궁",
+        "천마",
+        "도인",
+        "고편도",
+        "빈랑자"
+      ],
+      "answer": "천마",
+      "explanation": "✔ 천마 → gastrodin\n✗ 천궁 → ligustilide\n✗ 고편도 → amygdalin\n✗ 도인 → amygdalin\n✗ 빈랑자 → arecoline\n\n📊 족보 등급 S · 5년 출제\n핵심: 천마 → gastrodin"
+    },
+    {
+      "id": 23,
+      "question": "[대표 성분 · 택사] alisol A·B을(를) 함유한 생약은?",
+      "choices": [
+        "삼릉",
+        "택사",
+        "파두",
+        "모근",
+        "괄루인"
+      ],
+      "answer": "택사",
+      "explanation": "✔ 택사 → alisol A·B\n✗ 삼릉 → betulinic acid\n✗ 모근 → cylindrin\n✗ 괄루인 → karounidiol\n✗ 파두 → phorbol ester\n\n📊 족보 등급 B · 1년 출제\n핵심: 택사 → alisol A·B"
+    },
+    {
+      "id": 24,
+      "question": "[대표 성분 · 토복령] smilax saponin을(를) 함유한 생약은?",
+      "choices": [
+        "맥문동",
+        "산약",
+        "천문동",
+        "지모",
+        "토복령"
+      ],
+      "answer": "토복령",
+      "explanation": "✔ 토복령 → smilax saponin\n✗ 산약 → dioscin\n✗ 지모 → timosaponin A-III\n✗ 맥문동 → ophiopogonin D\n✗ 천문동 → asparacoside\n\n📊 족보 등급 B · 1년 출제\n핵심: 토복령 → smilax saponin"
+    },
+    {
+      "id": 25,
+      "question": "[대표 성분 · 해방풍] falcarindiol을(를) 함유한 생약은?",
+      "choices": [
+        "내복자",
+        "산조인",
+        "카라발두",
+        "해방풍",
+        "파두"
+      ],
+      "answer": "해방풍",
+      "explanation": "✔ 해방풍 → falcarindiol\n✗ 카라발두 → physostigmine\n✗ 산조인 → sanjoinine A\n✗ 내복자 → sulphoraphene\n✗ 파두 → phorbol ester\n(\"falcarindiol\"인 다른 생약: 강활·일당귀·전호·천궁)\n\n📊 족보 등급 B · 1년 출제\n핵심: 해방풍 → falcarindiol"
+    }
+  ]
+}

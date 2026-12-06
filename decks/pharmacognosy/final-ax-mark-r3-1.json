@@ -1,0 +1,319 @@
+{
+  "deckId": "pharmacognosy-final-ax-mark-r3-1",
+  "subject": "생약학",
+  "title": "🎯 축: 지표성분 3회전 (1/1) 9~12주",
+  "questions": [
+    {
+      "id": 1,
+      "question": "[지표성분 · 갈근] 생약과 약전 지표성분의 연결이 틀린 것은?",
+      "choices": [
+        "토근 — 총 alkaloid(emetine + cephaeline)",
+        "갈근 — albiflorin + paeoniflorin",
+        "인삼 — ginsenoside Rg₁ · Rb₁",
+        "지모 — mangiferin",
+        "단삼 — salvianolic acid"
+      ],
+      "answer": "갈근 — albiflorin + paeoniflorin",
+      "explanation": "✗ 갈근은(는) \"albiflorin + paeoniflorin\"가 아니라 \"puerarin · daidzin\"\n(puerarin 2.0%↑, daidzin 0.3%↑)\n✔ 지모 — mangiferin\n✔ 토근 — 총 alkaloid(emetine + cephaeline)\n✔ 인삼 — ginsenoside Rg₁ · Rb₁\n✔ 단삼 — salvianolic acid\n\n📊 족보 등급 A · 3년 출제\n핵심: 갈근 → puerarin · daidzin"
+    },
+    {
+      "id": 2,
+      "question": "[지표성분 · 감초] 생약과 약전 지표성분의 연결이 틀린 것은?",
+      "choices": [
+        "단삼 — salvianolic acid",
+        "우슬 — ecdysterone(20-hydroxyecdysone)",
+        "감초 — sennoside A + anthraquinone",
+        "인삼 — ginsenoside Rg₁ · Rb₁",
+        "독활 — kaurenoic acid + continentalic acid"
+      ],
+      "answer": "감초 — sennoside A + anthraquinone",
+      "explanation": "✗ 감초은(는) \"sennoside A + anthraquinone\"가 아니라 \"glycyrrhizin · liquiritigenin\"\n(glycyrrhizin 2.5%↑, liquiritigenin 0.7%↑)\n✔ 단삼 — salvianolic acid\n✔ 인삼 — ginsenoside Rg₁ · Rb₁\n✔ 우슬 — ecdysterone(20-hydroxyecdysone)\n✔ 독활 — kaurenoic acid + continentalic acid\n\n📊 족보 등급 S · 7년 출제\n핵심: 감초 → glycyrrhizin · liquiritigenin"
+    },
+    {
+      "id": 3,
+      "question": "[지표성분 · 고삼] 생약과 약전 지표성분의 연결이 틀린 것은?",
+      "choices": [
+        "천오 — 총 alkaloid(aconitine으로서)",
+        "황금 — baicalin + baicalein + wogonin",
+        "당귀 — nodakenin + decursin + decursinol angelate",
+        "고삼 — glycyrrhizin · liquiritigenin",
+        "하수오 — tetrahydroxystilbene glucoside · emodin"
+      ],
+      "answer": "고삼 — glycyrrhizin · liquiritigenin",
+      "explanation": "✗ 고삼은(는) \"glycyrrhizin · liquiritigenin\"가 아니라 \"oxymatrine + matrine\"\n(합 1.0%↑)\n✔ 하수오 — tetrahydroxystilbene glucoside · emodin\n✔ 천오 — 총 alkaloid(aconitine으로서)\n✔ 당귀 — nodakenin + decursin + decursinol angelate\n✔ 황금 — baicalin + baicalein + wogonin\n\n📊 족보 등급 S · 4년 출제\n핵심: 고삼 → oxymatrine + matrine"
+    },
+    {
+      "id": 4,
+      "question": "[지표성분 · 단삼] 생약과 약전 지표성분의 연결이 틀린 것은?",
+      "choices": [
+        "건강 — 6-gingerol",
+        "단삼 — hyoscyamine + scopolamine",
+        "갈근 — puerarin · daidzin",
+        "토근 — 총 alkaloid(emetine + cephaeline)",
+        "인도사목 — 총 alkaloid(reserpine으로서)"
+      ],
+      "answer": "단삼 — hyoscyamine + scopolamine",
+      "explanation": "✗ 단삼은(는) \"hyoscyamine + scopolamine\"가 아니라 \"salvianolic acid\"\n(4.1%↑)\n✔ 인도사목 — 총 alkaloid(reserpine으로서)\n✔ 갈근 — puerarin · daidzin\n✔ 건강 — 6-gingerol\n✔ 토근 — 총 alkaloid(emetine + cephaeline)\n\n📊 족보 등급 S · 5년 출제\n핵심: 단삼 → salvianolic acid"
+    },
+    {
+      "id": 5,
+      "question": "[지표성분 · 당귀] 생약과 약전 지표성분의 연결이 틀린 것은?",
+      "choices": [
+        "백지 — oxypeucedanin + imperatorin + isoimperatorin",
+        "초오 — 총 alkaloid(aconitine으로서)",
+        "갈근 — puerarin · daidzin",
+        "건강 — 6-gingerol",
+        "당귀 — kaurenoic acid + continentalic acid"
+      ],
+      "answer": "당귀 — kaurenoic acid + continentalic acid",
+      "explanation": "✗ 당귀은(는) \"kaurenoic acid + continentalic acid\"가 아니라 \"nodakenin + decursin + decursinol angelate\"\n(합 6.0%↑)\n✔ 초오 — 총 alkaloid(aconitine으로서)\n✔ 백지 — oxypeucedanin + imperatorin + isoimperatorin\n✔ 갈근 — puerarin · daidzin\n✔ 건강 — 6-gingerol\n\n📊 족보 등급 S · 4년 출제\n핵심: 당귀 → nodakenin + decursin + decursinol angelate"
+    },
+    {
+      "id": 6,
+      "question": "[지표성분 · 독활] 생약과 약전 지표성분의 연결이 틀린 것은?",
+      "choices": [
+        "독활 — sennoside A + anthraquinone",
+        "단삼 — salvianolic acid",
+        "인도사목 — 총 alkaloid(reserpine으로서)",
+        "홍삼 — ginsenoside Rg₁ · Rb₁",
+        "건강 — 6-gingerol"
+      ],
+      "answer": "독활 — sennoside A + anthraquinone",
+      "explanation": "✗ 독활은(는) \"sennoside A + anthraquinone\"가 아니라 \"kaurenoic acid + continentalic acid\"\n(0.4%↑)\n✔ 인도사목 — 총 alkaloid(reserpine으로서)\n✔ 단삼 — salvianolic acid\n✔ 홍삼 — ginsenoside Rg₁ · Rb₁\n✔ 건강 — 6-gingerol\n\n📊 족보 등급 S · 4년 출제\n핵심: 독활 → kaurenoic acid + continentalic acid"
+    },
+    {
+      "id": 7,
+      "question": "[지표성분 · 백지] 생약과 약전 지표성분의 연결이 틀린 것은?",
+      "choices": [
+        "백지 — sennoside A + anthraquinone",
+        "스코폴리아근 — hyoscyamine + scopolamine",
+        "시호 — saikosaponin a",
+        "부자 — 총 alkaloid(aconitine으로서)",
+        "지모 — mangiferin"
+      ],
+      "answer": "백지 — sennoside A + anthraquinone",
+      "explanation": "✗ 백지은(는) \"sennoside A + anthraquinone\"가 아니라 \"oxypeucedanin + imperatorin + isoimperatorin\"\n(합 0.7%↑)\n✔ 스코폴리아근 — hyoscyamine + scopolamine\n✔ 지모 — mangiferin\n✔ 부자 — 총 alkaloid(aconitine으로서)\n✔ 시호 — saikosaponin a\n\n📊 족보 등급 A · 3년 출제\n핵심: 백지 → oxypeucedanin + imperatorin + isoimperatorin"
+    },
+    {
+      "id": 8,
+      "question": "[지표성분 · 부자] 생약과 약전 지표성분의 연결이 틀린 것은?",
+      "choices": [
+        "고삼 — oxymatrine + matrine",
+        "우슬 — ecdysterone(20-hydroxyecdysone)",
+        "독활 — kaurenoic acid + continentalic acid",
+        "부자 — glycyrrhizin · liquiritigenin",
+        "대황 — sennoside A + anthraquinone"
+      ],
+      "answer": "부자 — glycyrrhizin · liquiritigenin",
+      "explanation": "✗ 부자은(는) \"glycyrrhizin · liquiritigenin\"가 아니라 \"총 alkaloid(aconitine으로서)\"\n(0.5% — 천오·초오와 같음)\n✔ 고삼 — oxymatrine + matrine\n✔ 대황 — sennoside A + anthraquinone\n✔ 독활 — kaurenoic acid + continentalic acid\n✔ 우슬 — ecdysterone(20-hydroxyecdysone)\n\n📊 족보 등급 S · 7년 출제\n핵심: 부자 → 총 alkaloid(aconitine으로서)"
+    },
+    {
+      "id": 9,
+      "question": "[지표성분 · 천오] 생약과 약전 지표성분의 연결이 틀린 것은?",
+      "choices": [
+        "우슬 — ecdysterone(20-hydroxyecdysone)",
+        "천오 — 총 alkaloid(emetine + cephaeline)",
+        "작약 — albiflorin + paeoniflorin",
+        "대황 — sennoside A + anthraquinone",
+        "백지 — oxypeucedanin + imperatorin + isoimperatorin"
+      ],
+      "answer": "천오 — 총 alkaloid(emetine + cephaeline)",
+      "explanation": "✗ 천오은(는) \"총 alkaloid(emetine + cephaeline)\"가 아니라 \"총 alkaloid(aconitine으로서)\"\n(0.5%↑)\n✔ 작약 — albiflorin + paeoniflorin\n✔ 우슬 — ecdysterone(20-hydroxyecdysone)\n✔ 대황 — sennoside A + anthraquinone\n✔ 백지 — oxypeucedanin + imperatorin + isoimperatorin\n\n📊 족보 등급 S · 6년 출제\n핵심: 천오 → 총 alkaloid(aconitine으로서)"
+    },
+    {
+      "id": 10,
+      "question": "[지표성분 · 초오] 생약과 약전 지표성분의 연결이 틀린 것은?",
+      "choices": [
+        "토근 — 총 alkaloid(emetine + cephaeline)",
+        "홍삼 — ginsenoside Rg₁ · Rb₁",
+        "초오 — baicalin + baicalein + wogonin",
+        "시호 — saikosaponin a",
+        "숙지황 — 5-HMF(5-hydroxymethyl-2-furaldehyde)"
+      ],
+      "answer": "초오 — baicalin + baicalein + wogonin",
+      "explanation": "✗ 초오은(는) \"baicalin + baicalein + wogonin\"가 아니라 \"총 alkaloid(aconitine으로서)\"\n(0.5%↑)\n✔ 홍삼 — ginsenoside Rg₁ · Rb₁\n✔ 시호 — saikosaponin a\n✔ 숙지황 — 5-HMF(5-hydroxymethyl-2-furaldehyde)\n✔ 토근 — 총 alkaloid(emetine + cephaeline)\n\n📊 족보 등급 A · 2년 출제\n핵심: 초오 → 총 alkaloid(aconitine으로서)"
+    },
+    {
+      "id": 11,
+      "question": "[지표성분 · 시호] 생약과 약전 지표성분의 연결이 틀린 것은?",
+      "choices": [
+        "초오 — 총 alkaloid(aconitine으로서)",
+        "인도사목 — 총 alkaloid(reserpine으로서)",
+        "갈근 — puerarin · daidzin",
+        "토근 — 총 alkaloid(emetine + cephaeline)",
+        "시호 — hyoscyamine + scopolamine"
+      ],
+      "answer": "시호 — hyoscyamine + scopolamine",
+      "explanation": "✗ 시호은(는) \"hyoscyamine + scopolamine\"가 아니라 \"saikosaponin a\"\n(0.3%↑)\n✔ 갈근 — puerarin · daidzin\n✔ 토근 — 총 alkaloid(emetine + cephaeline)\n✔ 초오 — 총 alkaloid(aconitine으로서)\n✔ 인도사목 — 총 alkaloid(reserpine으로서)\n\n📊 족보 등급 S · 4년 출제\n핵심: 시호 → saikosaponin a"
+    },
+    {
+      "id": 12,
+      "question": "[지표성분 · 우슬] 생약과 약전 지표성분의 연결이 틀린 것은?",
+      "choices": [
+        "인삼 — ginsenoside Rg₁ · Rb₁",
+        "하수오 — tetrahydroxystilbene glucoside · emodin",
+        "우슬 — baicalin + baicalein + wogonin",
+        "토근 — 총 alkaloid(emetine + cephaeline)",
+        "부자 — 총 alkaloid(aconitine으로서)"
+      ],
+      "answer": "우슬 — baicalin + baicalein + wogonin",
+      "explanation": "✗ 우슬은(는) \"baicalin + baicalein + wogonin\"가 아니라 \"ecdysterone(20-hydroxyecdysone)\"\n(족보: 우슬 지표성분 = ecdysterone)\n✔ 부자 — 총 alkaloid(aconitine으로서)\n✔ 하수오 — tetrahydroxystilbene glucoside · emodin\n✔ 인삼 — ginsenoside Rg₁ · Rb₁\n✔ 토근 — 총 alkaloid(emetine + cephaeline)\n\n📊 족보 등급 S · 4년 출제\n핵심: 우슬 → ecdysterone(20-hydroxyecdysone)"
+    },
+    {
+      "id": 13,
+      "question": "[지표성분 · 인도사목] 생약과 약전 지표성분의 연결이 틀린 것은?",
+      "choices": [
+        "인도사목 — baicalin + baicalein + wogonin",
+        "백지 — oxypeucedanin + imperatorin + isoimperatorin",
+        "인삼 — ginsenoside Rg₁ · Rb₁",
+        "독활 — kaurenoic acid + continentalic acid",
+        "숙지황 — 5-HMF(5-hydroxymethyl-2-furaldehyde)"
+      ],
+      "answer": "인도사목 — baicalin + baicalein + wogonin",
+      "explanation": "✗ 인도사목은(는) \"baicalin + baicalein + wogonin\"가 아니라 \"총 alkaloid(reserpine으로서)\"\n(0.8%↑)\n✔ 인삼 — ginsenoside Rg₁ · Rb₁\n✔ 백지 — oxypeucedanin + imperatorin + isoimperatorin\n✔ 독활 — kaurenoic acid + continentalic acid\n✔ 숙지황 — 5-HMF(5-hydroxymethyl-2-furaldehyde)\n\n📊 족보 등급 S · 6년 출제\n핵심: 인도사목 → 총 alkaloid(reserpine으로서)"
+    },
+    {
+      "id": 14,
+      "question": "[지표성분 · 인삼] 생약과 약전 지표성분의 연결이 틀린 것은?",
+      "choices": [
+        "당귀 — nodakenin + decursin + decursinol angelate",
+        "숙지황 — 5-HMF(5-hydroxymethyl-2-furaldehyde)",
+        "백지 — oxypeucedanin + imperatorin + isoimperatorin",
+        "인삼 — baicalin + baicalein + wogonin",
+        "하수오 — tetrahydroxystilbene glucoside · emodin"
+      ],
+      "answer": "인삼 — baicalin + baicalein + wogonin",
+      "explanation": "✗ 인삼은(는) \"baicalin + baicalein + wogonin\"가 아니라 \"ginsenoside Rg₁ · Rb₁\"\n(Rg₁ 0.10%↑ + Rb₁ 0.20%↑ — 홍삼과 같음)\n✔ 하수오 — tetrahydroxystilbene glucoside · emodin\n✔ 숙지황 — 5-HMF(5-hydroxymethyl-2-furaldehyde)\n✔ 당귀 — nodakenin + decursin + decursinol angelate\n✔ 백지 — oxypeucedanin + imperatorin + isoimperatorin\n\n📊 족보 등급 S · 4년 출제\n핵심: 인삼 → ginsenoside Rg₁ · Rb₁"
+    },
+    {
+      "id": 15,
+      "question": "[지표성분 · 홍삼] 생약과 약전 지표성분의 연결이 틀린 것은?",
+      "choices": [
+        "하수오 — tetrahydroxystilbene glucoside · emodin",
+        "건강 — 6-gingerol",
+        "홍삼 — albiflorin + paeoniflorin",
+        "갈근 — puerarin · daidzin",
+        "대황 — sennoside A + anthraquinone"
+      ],
+      "answer": "홍삼 — albiflorin + paeoniflorin",
+      "explanation": "✗ 홍삼은(는) \"albiflorin + paeoniflorin\"가 아니라 \"ginsenoside Rg₁ · Rb₁\"\n(인삼과 같음)\n✔ 하수오 — tetrahydroxystilbene glucoside · emodin\n✔ 대황 — sennoside A + anthraquinone\n✔ 건강 — 6-gingerol\n✔ 갈근 — puerarin · daidzin\n\n📊 족보 등급 A · 3년 출제\n핵심: 홍삼 → ginsenoside Rg₁ · Rb₁"
+    },
+    {
+      "id": 16,
+      "question": "[지표성분 · 작약] 생약과 약전 지표성분의 연결이 틀린 것은?",
+      "choices": [
+        "고삼 — oxymatrine + matrine",
+        "대황 — sennoside A + anthraquinone",
+        "작약 — ginsenoside Rg₁ · Rb₁",
+        "천오 — 총 alkaloid(aconitine으로서)",
+        "스코폴리아근 — hyoscyamine + scopolamine"
+      ],
+      "answer": "작약 — ginsenoside Rg₁ · Rb₁",
+      "explanation": "✗ 작약은(는) \"ginsenoside Rg₁ · Rb₁\"가 아니라 \"albiflorin + paeoniflorin\"\n(2.3%↑)\n✔ 스코폴리아근 — hyoscyamine + scopolamine\n✔ 천오 — 총 alkaloid(aconitine으로서)\n✔ 고삼 — oxymatrine + matrine\n✔ 대황 — sennoside A + anthraquinone\n\n📊 족보 등급 A · 3년 출제\n핵심: 작약 → albiflorin + paeoniflorin"
+    },
+    {
+      "id": 17,
+      "question": "[지표성분 · 숙지황] 생약과 약전 지표성분의 연결이 틀린 것은?",
+      "choices": [
+        "숙지황 — sennoside A + anthraquinone",
+        "황금 — baicalin + baicalein + wogonin",
+        "초오 — 총 alkaloid(aconitine으로서)",
+        "홍삼 — ginsenoside Rg₁ · Rb₁",
+        "토근 — 총 alkaloid(emetine + cephaeline)"
+      ],
+      "answer": "숙지황 — sennoside A + anthraquinone",
+      "explanation": "✗ 숙지황은(는) \"sennoside A + anthraquinone\"가 아니라 \"5-HMF(5-hydroxymethyl-2-furaldehyde)\"\n(0.1%↑ — 찔 때 생김)\n✔ 초오 — 총 alkaloid(aconitine으로서)\n✔ 홍삼 — ginsenoside Rg₁ · Rb₁\n✔ 황금 — baicalin + baicalein + wogonin\n✔ 토근 — 총 alkaloid(emetine + cephaeline)\n\n📊 족보 등급 S · 6년 출제\n핵심: 숙지황 → 5-HMF(5-hydroxymethyl-2-furaldehyde)"
+    },
+    {
+      "id": 18,
+      "question": "[지표성분 · 토근] 생약과 약전 지표성분의 연결이 틀린 것은?",
+      "choices": [
+        "인도사목 — 총 alkaloid(reserpine으로서)",
+        "대황 — sennoside A + anthraquinone",
+        "백지 — oxypeucedanin + imperatorin + isoimperatorin",
+        "토근 — kaurenoic acid + continentalic acid",
+        "단삼 — salvianolic acid"
+      ],
+      "answer": "토근 — kaurenoic acid + continentalic acid",
+      "explanation": "✗ 토근은(는) \"kaurenoic acid + continentalic acid\"가 아니라 \"총 alkaloid(emetine + cephaeline)\"\n(2.0%↑)\n✔ 대황 — sennoside A + anthraquinone\n✔ 인도사목 — 총 alkaloid(reserpine으로서)\n✔ 단삼 — salvianolic acid\n✔ 백지 — oxypeucedanin + imperatorin + isoimperatorin\n\n📊 족보 등급 S · 4년 출제\n핵심: 토근 → 총 alkaloid(emetine + cephaeline)"
+    },
+    {
+      "id": 19,
+      "question": "[지표성분 · 하수오] 생약과 약전 지표성분의 연결이 틀린 것은?",
+      "choices": [
+        "스코폴리아근 — hyoscyamine + scopolamine",
+        "하수오 — sennoside A + anthraquinone",
+        "부자 — 총 alkaloid(aconitine으로서)",
+        "작약 — albiflorin + paeoniflorin",
+        "건강 — 6-gingerol"
+      ],
+      "answer": "하수오 — sennoside A + anthraquinone",
+      "explanation": "✗ 하수오은(는) \"sennoside A + anthraquinone\"가 아니라 \"tetrahydroxystilbene glucoside · emodin\"\n(stilbene glucoside 0.75%↑ + emodin·physcion 0.10%↑)\n✔ 부자 — 총 alkaloid(aconitine으로서)\n✔ 건강 — 6-gingerol\n✔ 작약 — albiflorin + paeoniflorin\n✔ 스코폴리아근 — hyoscyamine + scopolamine\n\n📊 족보 등급 S · 4년 출제\n핵심: 하수오 → tetrahydroxystilbene glucoside · emodin"
+    },
+    {
+      "id": 20,
+      "question": "[지표성분 · 황금] 생약과 약전 지표성분의 연결이 틀린 것은?",
+      "choices": [
+        "부자 — 총 alkaloid(aconitine으로서)",
+        "우슬 — ecdysterone(20-hydroxyecdysone)",
+        "홍삼 — ginsenoside Rg₁ · Rb₁",
+        "작약 — albiflorin + paeoniflorin",
+        "황금 — hyoscyamine + scopolamine"
+      ],
+      "answer": "황금 — hyoscyamine + scopolamine",
+      "explanation": "✗ 황금은(는) \"hyoscyamine + scopolamine\"가 아니라 \"baicalin + baicalein + wogonin\"\n(합 10.0%↑)\n✔ 부자 — 총 alkaloid(aconitine으로서)\n✔ 홍삼 — ginsenoside Rg₁ · Rb₁\n✔ 우슬 — ecdysterone(20-hydroxyecdysone)\n✔ 작약 — albiflorin + paeoniflorin\n\n📊 족보 등급 S · 4년 출제\n핵심: 황금 → baicalin + baicalein + wogonin"
+    },
+    {
+      "id": 21,
+      "question": "[지표성분 · 건강] 생약과 약전 지표성분의 연결이 틀린 것은?",
+      "choices": [
+        "고삼 — oxymatrine + matrine",
+        "건강 — 총 alkaloid(aconitine으로서)",
+        "토근 — 총 alkaloid(emetine + cephaeline)",
+        "작약 — albiflorin + paeoniflorin",
+        "인도사목 — 총 alkaloid(reserpine으로서)"
+      ],
+      "answer": "건강 — 총 alkaloid(aconitine으로서)",
+      "explanation": "✗ 건강은(는) \"총 alkaloid(aconitine으로서)\"가 아니라 \"6-gingerol\"\n(0.4%↑)\n✔ 작약 — albiflorin + paeoniflorin\n✔ 인도사목 — 총 alkaloid(reserpine으로서)\n✔ 고삼 — oxymatrine + matrine\n✔ 토근 — 총 alkaloid(emetine + cephaeline)\n\n📊 족보 등급 A · 3년 출제\n핵심: 건강 → 6-gingerol"
+    },
+    {
+      "id": 22,
+      "question": "[지표성분 · 대황] 생약과 약전 지표성분의 연결이 틀린 것은?",
+      "choices": [
+        "하수오 — tetrahydroxystilbene glucoside · emodin",
+        "감초 — glycyrrhizin · liquiritigenin",
+        "대황 — kaurenoic acid + continentalic acid",
+        "초오 — 총 alkaloid(aconitine으로서)",
+        "백지 — oxypeucedanin + imperatorin + isoimperatorin"
+      ],
+      "answer": "대황 — kaurenoic acid + continentalic acid",
+      "explanation": "✗ 대황은(는) \"kaurenoic acid + continentalic acid\"가 아니라 \"sennoside A + anthraquinone\"\n(합 1.5%↑)\n✔ 초오 — 총 alkaloid(aconitine으로서)\n✔ 하수오 — tetrahydroxystilbene glucoside · emodin\n✔ 감초 — glycyrrhizin · liquiritigenin\n✔ 백지 — oxypeucedanin + imperatorin + isoimperatorin\n\n📊 족보 등급 A · 3년 출제\n핵심: 대황 → sennoside A + anthraquinone"
+    },
+    {
+      "id": 23,
+      "question": "[지표성분 · 스코폴리아근] 생약과 약전 지표성분의 연결이 틀린 것은?",
+      "choices": [
+        "스코폴리아근 — albiflorin + paeoniflorin",
+        "단삼 — salvianolic acid",
+        "우슬 — ecdysterone(20-hydroxyecdysone)",
+        "대황 — sennoside A + anthraquinone",
+        "부자 — 총 alkaloid(aconitine으로서)"
+      ],
+      "answer": "스코폴리아근 — albiflorin + paeoniflorin",
+      "explanation": "✗ 스코폴리아근은(는) \"albiflorin + paeoniflorin\"가 아니라 \"hyoscyamine + scopolamine\"\n(0.29%↑(족보 0.3%))\n✔ 단삼 — salvianolic acid\n✔ 우슬 — ecdysterone(20-hydroxyecdysone)\n✔ 부자 — 총 alkaloid(aconitine으로서)\n✔ 대황 — sennoside A + anthraquinone\n\n📊 족보 등급 A · 2년 출제\n핵심: 스코폴리아근 → hyoscyamine + scopolamine"
+    },
+    {
+      "id": 24,
+      "question": "[지표성분 · 지모] 생약과 약전 지표성분의 연결이 틀린 것은?",
+      "choices": [
+        "건강 — 6-gingerol",
+        "천오 — 총 alkaloid(aconitine으로서)",
+        "지모 — ginsenoside Rg₁ · Rb₁",
+        "갈근 — puerarin · daidzin",
+        "고삼 — oxymatrine + matrine"
+      ],
+      "answer": "지모 — ginsenoside Rg₁ · Rb₁",
+      "explanation": "✗ 지모은(는) \"ginsenoside Rg₁ · Rb₁\"가 아니라 \"mangiferin\"\n(0.7%↑)\n✔ 천오 — 총 alkaloid(aconitine으로서)\n✔ 갈근 — puerarin · daidzin\n✔ 고삼 — oxymatrine + matrine\n✔ 건강 — 6-gingerol\n\n📊 족보 등급 A · 3년 출제\n핵심: 지모 → mangiferin"
+    }
+  ]
+}

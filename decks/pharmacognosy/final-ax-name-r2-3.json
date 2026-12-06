@@ -1,0 +1,345 @@
+{
+  "deckId": "pharmacognosy-final-ax-name-r2-3",
+  "subject": "생약학",
+  "title": "🎯 축: 이름 2회전 (3/4) 11~13주",
+  "questions": [
+    {
+      "id": 1,
+      "question": "[이름 · 건강] Zingiberis Rhizoma은(는) 어느 생약인가?",
+      "choices": [
+        "삼릉",
+        "승마",
+        "토근",
+        "건강",
+        "위령선"
+      ],
+      "answer": "건강",
+      "explanation": "✔ 건강 → Zingiberis Rhizoma\n✗ 승마 → Cimicifugae Rhizoma\n✗ 삼릉 → Sparganii Rhizoma\n✗ 위령선 → Clematidis Radix et Rhizoma\n✗ 토근 → Ipecacuanhae Radix et Rhizoma\n\n📊 족보 등급 A · 3년 출제\n핵심: 건강 → Zingiberis Rhizoma"
+    },
+    {
+      "id": 2,
+      "question": "[이름 · 생강] Zingiberis Rhizoma Recens은(는) 어느 생약인가?",
+      "choices": [
+        "생강",
+        "건강",
+        "속단",
+        "노근",
+        "백지"
+      ],
+      "answer": "생강",
+      "explanation": "✔ 생강 → Zingiberis Rhizoma Recens\n✗ 건강 → Zingiberis Rhizoma\n✗ 백지 → Angelicae Dahuricae Radix\n✗ 속단 → Dipsaci Radix\n✗ 노근 → Phragmitis Rhizoma\n\n📊 족보 등급 A · 2년 출제\n핵심: 생강 → Zingiberis Rhizoma Recens"
+    },
+    {
+      "id": 3,
+      "question": "[이름 · 대산] Allii Bulbus은(는) 어느 생약인가?",
+      "choices": [
+        "총백",
+        "대산",
+        "백합",
+        "절패모",
+        "세네가"
+      ],
+      "answer": "대산",
+      "explanation": "✔ 대산 → Allii Bulbus\n✗ 총백 → Allii Fistulosi Bulbus\n✗ 절패모 → Fritillariae Thunbergii Bulbus\n✗ 백합 → Lilii Bulbus\n✗ 세네가 → Senegae Radix\n\n📊 족보 등급 A · 3년 출제\n핵심: 대산 → Allii Bulbus"
+    },
+    {
+      "id": 4,
+      "question": "[이름 · 대황] Rhei Radix et Rhizoma은(는) 어느 생약인가?",
+      "choices": [
+        "산약",
+        "대황",
+        "천궁",
+        "천골",
+        "황정"
+      ],
+      "answer": "대황",
+      "explanation": "✔ 대황 → Rhei Radix et Rhizoma\n✗ 산약 → Dioscoreae Rhizoma\n✗ 천골 → Nupharis Rhizoma\n✗ 황정 → Polygonati Rhizoma\n✗ 천궁 → Cnidii Rhizoma\n\n📊 족보 등급 A · 3년 출제\n핵심: 대황 → Rhei Radix et Rhizoma"
+    },
+    {
+      "id": 5,
+      "question": "[이름 · 맥문동] Liriopis seu Ophiopogonis Tuber은(는) 어느 생약인가?",
+      "choices": [
+        "반하",
+        "현호색",
+        "여로",
+        "천문동",
+        "맥문동"
+      ],
+      "answer": "맥문동",
+      "explanation": "✔ 맥문동 → Liriopis seu Ophiopogonis Tuber\n✗ 현호색 → Corydalis Tuber\n✗ 천문동 → Asparagi Tuber\n✗ 반하 → Pinelliae Tuber\n✗ 여로 → Veratri Rhizoma\n\n📊 족보 등급 B · 1년 출제\n핵심: 맥문동 → Liriopis seu Ophiopogonis Tuber"
+    },
+    {
+      "id": 6,
+      "question": "[이름 · 반하] Pinelliae Tuber은(는) 어느 생약인가?",
+      "choices": [
+        "지황",
+        "맥문동",
+        "현호색",
+        "천문동",
+        "반하"
+      ],
+      "answer": "반하",
+      "explanation": "✔ 반하 → Pinelliae Tuber\n✗ 맥문동 → Liriopis seu Ophiopogonis Tuber\n✗ 천문동 → Asparagi Tuber\n✗ 현호색 → Corydalis Tuber\n✗ 지황 → Rehmanniae Radix\n\n📊 족보 등급 A · 2년 출제\n핵심: 반하 → Pinelliae Tuber"
+    },
+    {
+      "id": 7,
+      "question": "[이름 · 방기] Sinomeni Caulis et Rhizoma은(는) 어느 생약인가?",
+      "choices": [
+        "모근",
+        "노근",
+        "황정",
+        "방기",
+        "대황"
+      ],
+      "answer": "방기",
+      "explanation": "✔ 방기 → Sinomeni Caulis et Rhizoma\n✗ 노근 → Phragmitis Rhizoma\n✗ 대황 → Rhei Radix et Rhizoma\n✗ 황정 → Polygonati Rhizoma\n✗ 모근 → Imperatae Rhizoma\n\n📊 족보 등급 A · 3년 출제\n핵심: 방기 → Sinomeni Caulis et Rhizoma"
+    },
+    {
+      "id": 8,
+      "question": "[이름 · 백출] Atractylodis Rhizoma Alba은(는) 어느 생약인가?",
+      "choices": [
+        "천문동",
+        "천마",
+        "황금",
+        "백출",
+        "창출"
+      ],
+      "answer": "백출",
+      "explanation": "✔ 백출 → Atractylodis Rhizoma Alba\n✗ 창출 → Atractylodis Rhizoma\n✗ 천문동 → Asparagi Tuber\n✗ 황금 → Scutellariae Radix\n✗ 천마 → Gastrodiae Rhizoma\n\n📊 족보 등급 S · 4년 출제\n핵심: 백출 → Atractylodis Rhizoma Alba"
+    },
+    {
+      "id": 9,
+      "question": "[이름 · 창출] Atractylodis Rhizoma은(는) 어느 생약인가?",
+      "choices": [
+        "창출",
+        "스코폴리아근",
+        "건강",
+        "토근",
+        "석창포"
+      ],
+      "answer": "창출",
+      "explanation": "✔ 창출 → Atractylodis Rhizoma\n✗ 석창포 → Acori Graminei Rhizoma\n✗ 건강 → Zingiberis Rhizoma\n✗ 토근 → Ipecacuanhae Radix et Rhizoma\n✗ 스코폴리아근 → Scopoliae Rhizoma\n\n📊 족보 등급 S · 4년 출제\n핵심: 창출 → Atractylodis Rhizoma"
+    },
+    {
+      "id": 10,
+      "question": "[이름 · 백합] Lilii Bulbus은(는) 어느 생약인가?",
+      "choices": [
+        "총백",
+        "대산",
+        "절패모",
+        "백합",
+        "노근"
+      ],
+      "answer": "백합",
+      "explanation": "✔ 백합 → Lilii Bulbus\n✗ 절패모 → Fritillariae Thunbergii Bulbus\n✗ 대산 → Allii Bulbus\n✗ 총백 → Allii Fistulosi Bulbus\n✗ 노근 → Phragmitis Rhizoma\n\n📊 족보 등급 A · 2년 출제\n핵심: 백합 → Lilii Bulbus"
+    },
+    {
+      "id": 11,
+      "question": "[이름 · 산약] Dioscoreae Rhizoma은(는) 어느 생약인가?",
+      "choices": [
+        "해방풍",
+        "천골",
+        "산약",
+        "석창포",
+        "토근"
+      ],
+      "answer": "산약",
+      "explanation": "✔ 산약 → Dioscoreae Rhizoma\n✗ 해방풍 → Glehniae Radix cum Rhizoma\n✗ 석창포 → Acori Graminei Rhizoma\n✗ 토근 → Ipecacuanhae Radix et Rhizoma\n✗ 천골 → Nupharis Rhizoma\n\n📊 족보 등급 A · 2년 출제\n핵심: 산약 → Dioscoreae Rhizoma"
+    },
+    {
+      "id": 12,
+      "question": "[이름 · 삼릉] Sparganii Rhizoma은(는) 어느 생약인가?",
+      "choices": [
+        "건강",
+        "택사",
+        "향부자",
+        "삼릉",
+        "지모"
+      ],
+      "answer": "삼릉",
+      "explanation": "✔ 삼릉 → Sparganii Rhizoma\n✗ 건강 → Zingiberis Rhizoma\n✗ 택사 → Alismatis Rhizoma\n✗ 향부자 → Cyperi Rhizoma\n✗ 지모 → Anemarrhenae Rhizoma\n\n📊 족보 등급 S · 7년 출제\n핵심: 삼릉 → Sparganii Rhizoma"
+    },
+    {
+      "id": 13,
+      "question": "[이름 · 스코폴리아근] Scopoliae Rhizoma은(는) 어느 생약인가?",
+      "choices": [
+        "삼릉",
+        "황련",
+        "스코폴리아근",
+        "건강",
+        "여로"
+      ],
+      "answer": "스코폴리아근",
+      "explanation": "✔ 스코폴리아근 → Scopoliae Rhizoma\n✗ 여로 → Veratri Rhizoma\n✗ 건강 → Zingiberis Rhizoma\n✗ 삼릉 → Sparganii Rhizoma\n✗ 황련 → Coptidis Rhizoma\n\n📊 족보 등급 A · 2년 출제\n핵심: 스코폴리아근 → Scopoliae Rhizoma"
+    },
+    {
+      "id": 14,
+      "question": "[이름 · 벨라돈나근] Belladonnae Radix은(는) 어느 생약인가?",
+      "choices": [
+        "전호",
+        "칼룸바",
+        "자근",
+        "벨라돈나근",
+        "하수오"
+      ],
+      "answer": "벨라돈나근",
+      "explanation": "✔ 벨라돈나근 → Belladonnae Radix\n✗ 전호 → Peucedani Radix\n✗ 칼룸바 → Calumbae Radix\n✗ 자근 → Lithospermi Radix\n✗ 하수오 → Polygoni Multiflori Radix\n\n📊 족보 등급 A · 2년 출제\n핵심: 벨라돈나근 → Belladonnae Radix"
+    },
+    {
+      "id": 15,
+      "question": "[이름 · 다투라엽] Daturae Folium은(는) 어느 생약인가?",
+      "choices": [
+        "황련",
+        "개자",
+        "모근",
+        "다투라엽",
+        "대산"
+      ],
+      "answer": "다투라엽",
+      "explanation": "✔ 다투라엽 → Daturae Folium\n✗ 황련 → Coptidis Rhizoma\n✗ 대산 → Allii Bulbus\n✗ 개자 → Brassicae Semen\n✗ 모근 → Imperatae Rhizoma\n\n📊 족보 등급 A · 2년 출제\n핵심: 다투라엽 → Daturae Folium"
+    },
+    {
+      "id": 16,
+      "question": "[이름 · 승마] Cimicifugae Rhizoma은(는) 어느 생약인가?",
+      "choices": [
+        "창출",
+        "노근",
+        "대황",
+        "택사",
+        "승마"
+      ],
+      "answer": "승마",
+      "explanation": "✔ 승마 → Cimicifugae Rhizoma\n✗ 대황 → Rhei Radix et Rhizoma\n✗ 창출 → Atractylodis Rhizoma\n✗ 노근 → Phragmitis Rhizoma\n✗ 택사 → Alismatis Rhizoma\n\n📊 족보 등급 A · 3년 출제\n핵심: 승마 → Cimicifugae Rhizoma"
+    },
+    {
+      "id": 17,
+      "question": "[이름 · 아출] Curcumae Rhizoma은(는) 어느 생약인가?",
+      "choices": [
+        "히드라스티스근",
+        "아출",
+        "천마",
+        "지모",
+        "천남성"
+      ],
+      "answer": "아출",
+      "explanation": "✔ 아출 → Curcumae Rhizoma\n✗ 히드라스티스근 → Hydrastidis Rhizoma\n✗ 천남성 → Arisaematis Rhizoma\n✗ 지모 → Anemarrhenae Rhizoma\n✗ 천마 → Gastrodiae Rhizoma\n\n📊 족보 등급 B · 1년 출제\n핵심: 아출 → Curcumae Rhizoma"
+    },
+    {
+      "id": 18,
+      "question": "[이름 · 절패모] Fritillariae Thunbergii Bulbus은(는) 어느 생약인가?",
+      "choices": [
+        "절패모",
+        "내복자",
+        "대산",
+        "백합",
+        "총백"
+      ],
+      "answer": "절패모",
+      "explanation": "✔ 절패모 → Fritillariae Thunbergii Bulbus\n✗ 백합 → Lilii Bulbus\n✗ 대산 → Allii Bulbus\n✗ 총백 → Allii Fistulosi Bulbus\n✗ 내복자 → Raphani Semen\n\n📊 족보 등급 S · 5년 출제\n핵심: 절패모 → Fritillariae Thunbergii Bulbus"
+    },
+    {
+      "id": 19,
+      "question": "[이름 · 지모] Anemarrhenae Rhizoma은(는) 어느 생약인가?",
+      "choices": [
+        "승마",
+        "지모",
+        "모근",
+        "여로",
+        "토복령"
+      ],
+      "answer": "지모",
+      "explanation": "✔ 지모 → Anemarrhenae Rhizoma\n✗ 승마 → Cimicifugae Rhizoma\n✗ 여로 → Veratri Rhizoma\n✗ 토복령 → Smilacis Rhizoma\n✗ 모근 → Imperatae Rhizoma\n\n📊 족보 등급 A · 3년 출제\n핵심: 지모 → Anemarrhenae Rhizoma"
+    },
+    {
+      "id": 20,
+      "question": "[이름 · 천골] Nupharis Rhizoma은(는) 어느 생약인가?",
+      "choices": [
+        "지모",
+        "천궁",
+        "향부자",
+        "황련",
+        "천골"
+      ],
+      "answer": "천골",
+      "explanation": "✔ 천골 → Nupharis Rhizoma\n✗ 향부자 → Cyperi Rhizoma\n✗ 황련 → Coptidis Rhizoma\n✗ 천궁 → Cnidii Rhizoma\n✗ 지모 → Anemarrhenae Rhizoma\n\n📊 족보 등급 A · 3년 출제\n핵심: 천골 → Nupharis Rhizoma"
+    },
+    {
+      "id": 21,
+      "question": "[이름 · 천궁] Cnidii Rhizoma은(는) 어느 생약인가?",
+      "choices": [
+        "천궁",
+        "토복령",
+        "석창포",
+        "천골",
+        "삼릉"
+      ],
+      "answer": "천궁",
+      "explanation": "✔ 천궁 → Cnidii Rhizoma\n✗ 토복령 → Smilacis Rhizoma\n✗ 석창포 → Acori Graminei Rhizoma\n✗ 삼릉 → Sparganii Rhizoma\n✗ 천골 → Nupharis Rhizoma\n\n📊 족보 등급 S · 4년 출제\n핵심: 천궁 → Cnidii Rhizoma"
+    },
+    {
+      "id": 22,
+      "question": "[이름 · 천남성] Arisaematis Rhizoma은(는) 어느 생약인가?",
+      "choices": [
+        "해방풍",
+        "건강",
+        "천남성",
+        "토복령",
+        "노근"
+      ],
+      "answer": "천남성",
+      "explanation": "✔ 천남성 → Arisaematis Rhizoma\n✗ 토복령 → Smilacis Rhizoma\n✗ 건강 → Zingiberis Rhizoma\n✗ 노근 → Phragmitis Rhizoma\n✗ 해방풍 → Glehniae Radix cum Rhizoma\n\n📊 족보 등급 S · 5년 출제\n핵심: 천남성 → Arisaematis Rhizoma"
+    },
+    {
+      "id": 23,
+      "question": "[이름 · 천마] Gastrodiae Rhizoma은(는) 어느 생약인가?",
+      "choices": [
+        "천마",
+        "천남성",
+        "향부자",
+        "아출",
+        "해방풍"
+      ],
+      "answer": "천마",
+      "explanation": "✔ 천마 → Gastrodiae Rhizoma\n✗ 향부자 → Cyperi Rhizoma\n✗ 아출 → Curcumae Rhizoma\n✗ 해방풍 → Glehniae Radix cum Rhizoma\n✗ 천남성 → Arisaematis Rhizoma\n\n📊 족보 등급 S · 5년 출제\n핵심: 천마 → Gastrodiae Rhizoma"
+    },
+    {
+      "id": 24,
+      "question": "[이름 · 택사] Alismatis Rhizoma은(는) 어느 생약인가?",
+      "choices": [
+        "아출",
+        "해방풍",
+        "향부자",
+        "스코폴리아근",
+        "택사"
+      ],
+      "answer": "택사",
+      "explanation": "✔ 택사 → Alismatis Rhizoma\n✗ 아출 → Curcumae Rhizoma\n✗ 향부자 → Cyperi Rhizoma\n✗ 스코폴리아근 → Scopoliae Rhizoma\n✗ 해방풍 → Glehniae Radix cum Rhizoma\n\n📊 족보 등급 B · 1년 출제\n핵심: 택사 → Alismatis Rhizoma"
+    },
+    {
+      "id": 25,
+      "question": "[이름 · 토복령] Smilacis Rhizoma은(는) 어느 생약인가?",
+      "choices": [
+        "방기",
+        "산약",
+        "토복령",
+        "히드라스티스근",
+        "천남성"
+      ],
+      "answer": "토복령",
+      "explanation": "✔ 토복령 → Smilacis Rhizoma\n✗ 히드라스티스근 → Hydrastidis Rhizoma\n✗ 산약 → Dioscoreae Rhizoma\n✗ 방기 → Sinomeni Caulis et Rhizoma\n✗ 천남성 → Arisaematis Rhizoma\n\n📊 족보 등급 B · 1년 출제\n핵심: 토복령 → Smilacis Rhizoma"
+    },
+    {
+      "id": 26,
+      "question": "[이름 · 해방풍] Glehniae Radix cum Rhizoma은(는) 어느 생약인가?",
+      "choices": [
+        "황련",
+        "해방풍",
+        "천골",
+        "천마",
+        "지모"
+      ],
+      "answer": "해방풍",
+      "explanation": "✔ 해방풍 → Glehniae Radix cum Rhizoma\n✗ 지모 → Anemarrhenae Rhizoma\n✗ 천마 → Gastrodiae Rhizoma\n✗ 황련 → Coptidis Rhizoma\n✗ 천골 → Nupharis Rhizoma\n\n📊 족보 등급 B · 1년 출제\n핵심: 해방풍 → Glehniae Radix cum Rhizoma"
+    }
+  ]
+}

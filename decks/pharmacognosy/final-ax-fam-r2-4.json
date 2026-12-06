@@ -1,0 +1,319 @@
+{
+  "deckId": "pharmacognosy-final-ax-fam-r2-4",
+  "subject": "생약학",
+  "title": "🎯 축: 과 2회전 (4/4) 13~14주",
+  "questions": [
+    {
+      "id": 1,
+      "question": "[과 · 향부자] 사초과 Cyperaceae에 속하는 생약은?",
+      "choices": [
+        "보골지",
+        "향부자",
+        "빈랑자",
+        "욱리인",
+        "백자인"
+      ],
+      "answer": "향부자",
+      "explanation": "✔ 향부자 → 사초과 Cyperaceae\n✗ 보골지 → 콩과 Leguminosae\n✗ 욱리인 → 장미과 Rosaceae\n✗ 빈랑자 → 야자과 Palmae\n✗ 백자인 → 측백나무과 Cupressaceae\n\n📊 족보 등급 S · 5년 출제\n핵심: 향부자 → 사초과 Cyperaceae"
+    },
+    {
+      "id": 2,
+      "question": "[과 · 현호색] 양귀비과 Papaveraceae에 속하는 생약은?",
+      "choices": [
+        "개자",
+        "현호색",
+        "절패모",
+        "택사",
+        "행인"
+      ],
+      "answer": "현호색",
+      "explanation": "✔ 현호색 → 양귀비과 Papaveraceae\n✗ 행인 → 장미과 Rosaceae\n✗ 택사 → 택사과 Alismataceae\n✗ 절패모 → 백합과 Liliaceae\n✗ 개자 → 십자화과 Cruciferae\n\n📊 족보 등급 A · 2년 출제\n핵심: 현호색 → 양귀비과 Papaveraceae"
+    },
+    {
+      "id": 3,
+      "question": "[과 · 황련] 미나리아재비과 Ranunculaceae에 속하는 생약은?",
+      "choices": [
+        "고편도",
+        "행인",
+        "욱리인",
+        "도인",
+        "황련"
+      ],
+      "answer": "황련",
+      "explanation": "✔ 황련 → 미나리아재비과 Ranunculaceae\n✗ 고편도 → 장미과 Rosaceae\n✗ 행인 → 장미과 Rosaceae\n✗ 욱리인 → 장미과 Rosaceae\n✗ 도인 → 장미과 Rosaceae\n(\"미나리아재비과 Ranunculaceae\"인 다른 생약: 백두옹·부자·천오·초오·위령선·승마·히드라스티스근)\n\n📊 족보 등급 A · 3년 출제\n핵심: 황련 → 미나리아재비과 Ranunculaceae"
+    },
+    {
+      "id": 4,
+      "question": "[과 · 황정] 백합과 Liliaceae에 속하는 생약은?",
+      "choices": [
+        "현호색",
+        "황정",
+        "카라발두",
+        "석창포",
+        "아마인"
+      ],
+      "answer": "황정",
+      "explanation": "✔ 황정 → 백합과 Liliaceae\n✗ 아마인 → 아마과 Linaceae\n✗ 현호색 → 양귀비과 Papaveraceae\n✗ 카라발두 → 콩과 Leguminosae\n✗ 석창포 → 천남성과 Araceae\n(\"백합과 Liliaceae\"인 다른 생약: 대산·총백·맥문동·백합·여로·절패모·지모·천문동·토복령·콜히쿰자)\n\n📊 족보 등급 A · 3년 출제\n핵심: 황정 → 백합과 Liliaceae"
+    },
+    {
+      "id": 5,
+      "question": "[과 · 히드라스티스근] 미나리아재비과 Ranunculaceae에 속하는 생약은?",
+      "choices": [
+        "히드라스티스근",
+        "도인",
+        "고편도",
+        "욱리인",
+        "행인"
+      ],
+      "answer": "히드라스티스근",
+      "explanation": "✔ 히드라스티스근 → 미나리아재비과 Ranunculaceae\n✗ 행인 → 장미과 Rosaceae\n✗ 도인 → 장미과 Rosaceae\n✗ 고편도 → 장미과 Rosaceae\n✗ 욱리인 → 장미과 Rosaceae\n(\"미나리아재비과 Ranunculaceae\"인 다른 생약: 백두옹·부자·천오·초오·위령선·승마·황련)\n\n📊 족보 등급 A · 3년 출제\n핵심: 히드라스티스근 → 미나리아재비과 Ranunculaceae"
+    },
+    {
+      "id": 6,
+      "question": "[과 · 개자] 십자화과 Cruciferae에 속하는 생약은?",
+      "choices": [
+        "개자",
+        "보골지",
+        "괄루인",
+        "다투라엽",
+        "괄루근"
+      ],
+      "answer": "개자",
+      "explanation": "✔ 개자 → 십자화과 Cruciferae\n✗ 괄루인 → 박과 Cucurbitaceae\n✗ 괄루근 → 박과 Cucurbitaceae\n✗ 보골지 → 콩과 Leguminosae\n✗ 다투라엽 → 가지과 Solanaceae\n(\"십자화과 Cruciferae\"인 다른 생약: 내복자·정력자)\n\n📊 족보 등급 A · 3년 출제\n핵심: 개자 → 십자화과 Cruciferae"
+    },
+    {
+      "id": 7,
+      "question": "[과 · 견우자] 메꽃과 Convolvulaceae에 속하는 생약은?",
+      "choices": [
+        "의이인",
+        "삼릉",
+        "창출",
+        "보골지",
+        "견우자"
+      ],
+      "answer": "견우자",
+      "explanation": "✔ 견우자 → 메꽃과 Convolvulaceae\n✗ 의이인 → 벼과 Gramineae\n✗ 창출 → 국화과 Compositae\n✗ 보골지 → 콩과 Leguminosae\n✗ 삼릉 → 흑삼릉과 Sparganiaceae\n(\"메꽃과 Convolvulaceae\"인 다른 생약: 토사자)\n\n📊 족보 등급 A · 3년 출제\n핵심: 견우자 → 메꽃과 Convolvulaceae"
+    },
+    {
+      "id": 8,
+      "question": "[과 · 괄루인] 박과 Cucurbitaceae에 속하는 생약은?",
+      "choices": [
+        "개자",
+        "내복자",
+        "정력자",
+        "괄루인",
+        "석창포"
+      ],
+      "answer": "괄루인",
+      "explanation": "✔ 괄루인 → 박과 Cucurbitaceae\n✗ 정력자 → 십자화과 Cruciferae\n✗ 개자 → 십자화과 Cruciferae\n✗ 내복자 → 십자화과 Cruciferae\n✗ 석창포 → 천남성과 Araceae\n(\"박과 Cucurbitaceae\"인 다른 생약: 괄루근)\n\n📊 족보 등급 S · 5년 출제\n핵심: 괄루인 → 박과 Cucurbitaceae"
+    },
+    {
+      "id": 9,
+      "question": "[과 · 대풍자] 이나무과 Flacourtiaceae에 속하는 생약은?",
+      "choices": [
+        "택사",
+        "천남성",
+        "육두구",
+        "천골",
+        "대풍자"
+      ],
+      "answer": "대풍자",
+      "explanation": "✔ 대풍자 → 이나무과 Flacourtiaceae\n✗ 천남성 → 천남성과 Araceae\n✗ 택사 → 택사과 Alismataceae\n✗ 육두구 → 육두구과 Myristicaceae\n✗ 천골 → 수련과 Nymphaeaceae\n\n📊 족보 등급 A · 3년 출제\n핵심: 대풍자 → 이나무과 Flacourtiaceae"
+    },
+    {
+      "id": 10,
+      "question": "[과 · 백자인] 측백나무과 Cupressaceae에 속하는 생약은?",
+      "choices": [
+        "산조인",
+        "보골지",
+        "연자육",
+        "카라발두",
+        "백자인"
+      ],
+      "answer": "백자인",
+      "explanation": "✔ 백자인 → 측백나무과 Cupressaceae\n✗ 보골지 → 콩과 Leguminosae\n✗ 산조인 → 갈매나무과 Rhamnaceae\n✗ 카라발두 → 콩과 Leguminosae\n✗ 연자육 → 수련과 Nymphaeaceae\n\n📊 족보 등급 B · 1년 출제\n핵심: 백자인 → 측백나무과 Cupressaceae"
+    },
+    {
+      "id": 11,
+      "question": "[과 · 보골지] 콩과 Leguminosae에 속하는 생약은?",
+      "choices": [
+        "보골지",
+        "창출",
+        "천궁",
+        "백출",
+        "해방풍"
+      ],
+      "answer": "보골지",
+      "explanation": "✔ 보골지 → 콩과 Leguminosae\n✗ 창출 → 국화과 Compositae\n✗ 해방풍 → 산형과 Umbelliferae\n✗ 백출 → 국화과 Compositae\n✗ 천궁 → 산형과 Umbelliferae\n(\"콩과 Leguminosae\"인 다른 생약: 갈근·갈화·감초·고삼·데리스근·황기·결명자·백편두·카라발두)\n\n📊 족보 등급 A · 3년 출제\n핵심: 보골지 → 콩과 Leguminosae"
+    },
+    {
+      "id": 12,
+      "question": "[과 · 빈랑자] 야자과 Palmae에 속하는 생약은?",
+      "choices": [
+        "빈랑자",
+        "스트로판투스",
+        "콜히쿰자",
+        "대풍자",
+        "히드라스티스근"
+      ],
+      "answer": "빈랑자",
+      "explanation": "✔ 빈랑자 → 야자과 Palmae\n✗ 대풍자 → 이나무과 Flacourtiaceae\n✗ 히드라스티스근 → 미나리아재비과 Ranunculaceae\n✗ 콜히쿰자 → 백합과 Liliaceae\n✗ 스트로판투스 → 협죽도과 Apocynaceae\n\n📊 족보 등급 B · 1년 출제\n핵심: 빈랑자 → 야자과 Palmae"
+    },
+    {
+      "id": 13,
+      "question": "[과 · 산조인] 갈매나무과 Rhamnaceae에 속하는 생약은?",
+      "choices": [
+        "백편두",
+        "산조인",
+        "견우자",
+        "차전자",
+        "비자"
+      ],
+      "answer": "산조인",
+      "explanation": "✔ 산조인 → 갈매나무과 Rhamnaceae\n✗ 비자 → 주목과 Taxaceae\n✗ 견우자 → 메꽃과 Convolvulaceae\n✗ 차전자 → 질경이과 Plantaginaceae\n✗ 백편두 → 콩과 Leguminosae\n\n📊 족보 등급 A · 2년 출제\n핵심: 산조인 → 갈매나무과 Rhamnaceae"
+    },
+    {
+      "id": 14,
+      "question": "[과 · 스트로판투스] 협죽도과 Apocynaceae에 속하는 생약은?",
+      "choices": [
+        "해방풍",
+        "황련",
+        "택사",
+        "스트로판투스",
+        "토사자"
+      ],
+      "answer": "스트로판투스",
+      "explanation": "✔ 스트로판투스 → 협죽도과 Apocynaceae\n✗ 택사 → 택사과 Alismataceae\n✗ 토사자 → 메꽃과 Convolvulaceae\n✗ 황련 → 미나리아재비과 Ranunculaceae\n✗ 해방풍 → 산형과 Umbelliferae\n(\"협죽도과 Apocynaceae\"인 다른 생약: 인도사목)\n\n📊 족보 등급 B · 1년 출제\n핵심: 스트로판투스 → 협죽도과 Apocynaceae"
+    },
+    {
+      "id": 15,
+      "question": "[과 · 아마인] 아마과 Linaceae에 속하는 생약은?",
+      "choices": [
+        "아마인",
+        "토복령",
+        "황정",
+        "콜히쿰자",
+        "천문동"
+      ],
+      "answer": "아마인",
+      "explanation": "✔ 아마인 → 아마과 Linaceae\n✗ 천문동 → 백합과 Liliaceae\n✗ 토복령 → 백합과 Liliaceae\n✗ 황정 → 백합과 Liliaceae\n✗ 콜히쿰자 → 백합과 Liliaceae\n\n📊 족보 등급 A · 3년 출제\n핵심: 아마인 → 아마과 Linaceae"
+    },
+    {
+      "id": 16,
+      "question": "[과 · 육두구] 육두구과 Myristicaceae에 속하는 생약은?",
+      "choices": [
+        "칼룸바",
+        "방기",
+        "육두구",
+        "콜히쿰자",
+        "도인"
+      ],
+      "answer": "육두구",
+      "explanation": "✔ 육두구 → 육두구과 Myristicaceae\n✗ 방기 → 방기과 Menispermaceae\n✗ 칼룸바 → 방기과 Menispermaceae\n✗ 도인 → 장미과 Rosaceae\n✗ 콜히쿰자 → 백합과 Liliaceae\n\n📊 족보 등급 A · 3년 출제\n핵심: 육두구 → 육두구과 Myristicaceae"
+    },
+    {
+      "id": 17,
+      "question": "[과 · 의이인] 벼과 Gramineae에 속하는 생약은?",
+      "choices": [
+        "용담",
+        "겐티아나근",
+        "진교",
+        "의이인",
+        "호미카"
+      ],
+      "answer": "의이인",
+      "explanation": "✔ 의이인 → 벼과 Gramineae\n✗ 용담 → 용담과 Gentianaceae\n✗ 진교 → 용담과 Gentianaceae\n✗ 겐티아나근 → 용담과 Gentianaceae\n✗ 호미카 → 마전과 Loganiaceae\n(\"벼과 Gramineae\"인 다른 생약: 노근·모근)\n\n📊 족보 등급 A · 2년 출제\n핵심: 의이인 → 벼과 Gramineae"
+    },
+    {
+      "id": 18,
+      "question": "[과 · 카라발두] 콩과 Leguminosae에 속하는 생약은?",
+      "choices": [
+        "카라발두",
+        "해방풍",
+        "한속단",
+        "창출",
+        "백출"
+      ],
+      "answer": "카라발두",
+      "explanation": "✔ 카라발두 → 콩과 Leguminosae\n✗ 해방풍 → 산형과 Umbelliferae\n✗ 창출 → 국화과 Compositae\n✗ 백출 → 국화과 Compositae\n✗ 한속단 → 꿀풀과 Labiatae\n(\"콩과 Leguminosae\"인 다른 생약: 갈근·갈화·감초·고삼·데리스근·황기·결명자·백편두·보골지)\n\n📊 족보 등급 A · 3년 출제\n핵심: 카라발두 → 콩과 Leguminosae"
+    },
+    {
+      "id": 19,
+      "question": "[과 · 커피두] 꼭두서니과 Rubiaceae에 속하는 생약은?",
+      "choices": [
+        "정력자",
+        "황련",
+        "천마",
+        "호미카",
+        "커피두"
+      ],
+      "answer": "커피두",
+      "explanation": "✔ 커피두 → 꼭두서니과 Rubiaceae\n✗ 호미카 → 마전과 Loganiaceae\n✗ 천마 → 난초과 Orchidaceae\n✗ 정력자 → 십자화과 Cruciferae\n✗ 황련 → 미나리아재비과 Ranunculaceae\n(\"꼭두서니과 Rubiaceae\"인 다른 생약: 천초근·토근·파극천)\n\n📊 족보 등급 B · 1년 출제\n핵심: 커피두 → 꼭두서니과 Rubiaceae"
+    },
+    {
+      "id": 20,
+      "question": "[과 · 토사자] 메꽃과 Convolvulaceae에 속하는 생약은?",
+      "choices": [
+        "토사자",
+        "파두",
+        "히드라스티스근",
+        "황정",
+        "연자육"
+      ],
+      "answer": "토사자",
+      "explanation": "✔ 토사자 → 메꽃과 Convolvulaceae\n✗ 황정 → 백합과 Liliaceae\n✗ 연자육 → 수련과 Nymphaeaceae\n✗ 파두 → 대극과 Euphorbiaceae\n✗ 히드라스티스근 → 미나리아재비과 Ranunculaceae\n(\"메꽃과 Convolvulaceae\"인 다른 생약: 견우자)\n\n📊 족보 등급 B · 1년 출제\n핵심: 토사자 → 메꽃과 Convolvulaceae"
+    },
+    {
+      "id": 21,
+      "question": "[과 · 파두] 대극과 Euphorbiaceae에 속하는 생약은?",
+      "choices": [
+        "행인",
+        "커피두",
+        "파두",
+        "비자",
+        "히드라스티스근"
+      ],
+      "answer": "파두",
+      "explanation": "✔ 파두 → 대극과 Euphorbiaceae\n✗ 행인 → 장미과 Rosaceae\n✗ 히드라스티스근 → 미나리아재비과 Ranunculaceae\n✗ 비자 → 주목과 Taxaceae\n✗ 커피두 → 꼭두서니과 Rubiaceae\n(\"대극과 Euphorbiaceae\"인 다른 생약: 대극)\n\n📊 족보 등급 A · 3년 출제\n핵심: 파두 → 대극과 Euphorbiaceae"
+    },
+    {
+      "id": 22,
+      "question": "[과 · 행인] 장미과 Rosaceae에 속하는 생약은?",
+      "choices": [
+        "황련",
+        "히드라스티스근",
+        "위령선",
+        "행인",
+        "백두옹"
+      ],
+      "answer": "행인",
+      "explanation": "✔ 행인 → 장미과 Rosaceae\n✗ 히드라스티스근 → 미나리아재비과 Ranunculaceae\n✗ 황련 → 미나리아재비과 Ranunculaceae\n✗ 위령선 → 미나리아재비과 Ranunculaceae\n✗ 백두옹 → 미나리아재비과 Ranunculaceae\n(\"장미과 Rosaceae\"인 다른 생약: 지유·고편도·도인·욱리인)\n\n📊 족보 등급 B · 1년 출제\n핵심: 행인 → 장미과 Rosaceae"
+    },
+    {
+      "id": 23,
+      "question": "[과 · 고편도] 장미과 Rosaceae에 속하는 생약은?",
+      "choices": [
+        "히드라스티스근",
+        "승마",
+        "황련",
+        "고편도",
+        "천오"
+      ],
+      "answer": "고편도",
+      "explanation": "✔ 고편도 → 장미과 Rosaceae\n✗ 히드라스티스근 → 미나리아재비과 Ranunculaceae\n✗ 황련 → 미나리아재비과 Ranunculaceae\n✗ 천오 → 미나리아재비과 Ranunculaceae\n✗ 승마 → 미나리아재비과 Ranunculaceae\n(\"장미과 Rosaceae\"인 다른 생약: 지유·행인·도인·욱리인)\n\n📊 족보 등급 B · 1년 출제\n핵심: 고편도 → 장미과 Rosaceae"
+    },
+    {
+      "id": 24,
+      "question": "[과 · 호미카] 마전과 Loganiaceae에 속하는 생약은?",
+      "choices": [
+        "향부자",
+        "택사",
+        "고편도",
+        "호미카",
+        "정력자"
+      ],
+      "answer": "호미카",
+      "explanation": "✔ 호미카 → 마전과 Loganiaceae\n✗ 고편도 → 장미과 Rosaceae\n✗ 정력자 → 십자화과 Cruciferae\n✗ 향부자 → 사초과 Cyperaceae\n✗ 택사 → 택사과 Alismataceae\n\n📊 족보 등급 A · 3년 출제\n핵심: 호미카 → 마전과 Loganiaceae"
+    }
+  ]
+}

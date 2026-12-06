@@ -1,0 +1,269 @@
+{
+  "deckId": "pharmacognosy-final-ax-comp-r4-2",
+  "subject": "생약학",
+  "title": "🎯 축: 대표 성분 4회전 (2/3) 주차 섞기",
+  "questions": [
+    {
+      "id": 1,
+      "question": "[대표 성분 · 토근] emetine을(를) 함유한 생약을 쓰시오. (주관식)",
+      "answer": [
+        "토근"
+      ],
+      "explanation": "토근 → emetine\n\n📊 족보 등급 S · 4년 출제\n핵심: 토근 → emetine"
+    },
+    {
+      "id": 2,
+      "question": "[대표 성분 · 천마] gastrodin을(를) 함유한 생약을 쓰시오. (주관식)",
+      "answer": [
+        "천마"
+      ],
+      "explanation": "천마 → gastrodin\n\n📊 족보 등급 S · 5년 출제\n핵심: 천마 → gastrodin"
+    },
+    {
+      "id": 3,
+      "question": "[대표 성분 · 감초] glycyrrhizin을(를) 함유한 생약을 쓰시오. (주관식)",
+      "answer": [
+        "감초"
+      ],
+      "explanation": "감초 → glycyrrhizin\n\n📊 족보 등급 S · 7년 출제\n핵심: 감초 → glycyrrhizin"
+    },
+    {
+      "id": 4,
+      "question": "[대표 성분 · gentiopicroside] gentiopicroside을(를) 함유한 생약을 모두 고르면?\nㄱ. 진교\nㄴ. 결명자\nㄷ. 겐티아나근\nㄹ. 용담\nㅁ. 독활",
+      "choices": [
+        "ㄱ, ㄷ, ㄹ",
+        "ㄱ",
+        "ㄱ, ㄴ, ㄹ",
+        "ㄱ, ㄹ",
+        "ㄹ"
+      ],
+      "answer": "ㄱ, ㄹ",
+      "explanation": "○ ㄱ. 진교 → gentiopicroside\n✗ ㄴ. 결명자 → chrysophanol\n✗ ㄷ. 겐티아나근 → gentiopicrin\n○ ㄹ. 용담 → gentiopicroside\n✗ ㅁ. 독활 → kaurenoic acid\n\n\"gentiopicroside\" 생약 전체: 용담·진교\n핵심: gentiopicroside → 용담·진교"
+    },
+    {
+      "id": 5,
+      "question": "[대표 성분 · 지황] catalpol을(를) 함유한 생약을 쓰시오. (주관식)",
+      "answer": [
+        "지황",
+        "숙지황",
+        "차전자"
+      ],
+      "explanation": "지황 → catalpol\n\n📊 족보 등급 S · 5년 출제\n핵심: 지황 → catalpol"
+    },
+    {
+      "id": 6,
+      "question": "[대표 성분 · ligustilide] ligustilide을(를) 함유한 생약을 모두 고르면?\nㄱ. 길경\nㄴ. 천궁\nㄷ. 커피두\nㄹ. 하수오\nㅁ. 일당귀",
+      "choices": [
+        "ㄴ, ㅁ",
+        "ㄹ, ㅁ",
+        "ㄴ, ㄹ, ㅁ",
+        "ㄴ, ㄷ, ㄹ, ㅁ",
+        "ㄱ, ㄴ, ㄹ, ㅁ"
+      ],
+      "answer": "ㄴ, ㄹ, ㅁ",
+      "explanation": "✗ ㄱ. 길경 → platycodin D\n○ ㄴ. 천궁 → ligustilide\n✗ ㄷ. 커피두 → caffeine\n○ ㄹ. 하수오 → 2\n○ ㅁ. 일당귀 → ligustilide\n\n\"ligustilide\" 생약 전체: 일당귀·하수오·천궁\n핵심: ligustilide → 일당귀·하수오·천궁"
+    },
+    {
+      "id": 7,
+      "question": "[대표 성분 · 절패모] peimine을(를) 함유한 생약을 쓰시오. (주관식)",
+      "answer": [
+        "절패모"
+      ],
+      "explanation": "절패모 → peimine\n\n📊 족보 등급 S · 5년 출제\n핵심: 절패모 → peimine"
+    },
+    {
+      "id": 8,
+      "question": "[대표 성분 · 삼칠] notoginsenoside R₁을(를) 함유한 생약을 쓰시오. (주관식)",
+      "answer": [
+        "삼칠"
+      ],
+      "explanation": "삼칠 → notoginsenoside R₁\n\n📊 족보 등급 S · 4년 출제\n핵심: 삼칠 → notoginsenoside R₁"
+    },
+    {
+      "id": 9,
+      "question": "[대표 성분 · 괄루인] karounidiol을(를) 함유한 생약을 쓰시오. (주관식)",
+      "answer": [
+        "괄루인"
+      ],
+      "explanation": "괄루인 → karounidiol\n\n📊 족보 등급 S · 5년 출제\n핵심: 괄루인 → karounidiol"
+    },
+    {
+      "id": 10,
+      "question": "[대표 성분 · 방풍] hamaudol을(를) 함유한 생약을 쓰시오. (주관식)",
+      "answer": [
+        "방풍"
+      ],
+      "explanation": "방풍 → hamaudol\n\n📊 족보 등급 S · 5년 출제\n핵심: 방풍 → hamaudol"
+    },
+    {
+      "id": 11,
+      "question": "[대표 성분 · palmatine] palmatine을(를) 함유한 생약을 모두 고르면?\nㄱ. 황련\nㄴ. 백출\nㄷ. 칼룸바\nㄹ. 현호색\nㅁ. 히드라스티스근",
+      "choices": [
+        "ㄱ, ㄴ, ㄷ, ㄹ",
+        "ㄱ, ㄹ",
+        "ㄱ, ㄷ",
+        "ㄷ, ㄹ",
+        "ㄱ, ㄷ, ㄹ"
+      ],
+      "answer": "ㄱ, ㄷ, ㄹ",
+      "explanation": "○ ㄱ. 황련 → berberine\n✗ ㄴ. 백출 → atractylon\n○ ㄷ. 칼룸바 → palmatine\n○ ㄹ. 현호색 → corydaline\n✗ ㅁ. 히드라스티스근 → berberine\n\n\"palmatine\" 생약 전체: 칼룸바·현호색·황련\n핵심: palmatine → 칼룸바·현호색·황련"
+    },
+    {
+      "id": 12,
+      "question": "[대표 성분 · loganin] loganin을(를) 함유한 생약을 모두 고르면?\nㄱ. 속단\nㄴ. 지황\nㄷ. 파극천\nㄹ. 현삼\nㅁ. 호미카",
+      "choices": [
+        "ㄱ, ㄷ, ㅁ",
+        "ㄱ, ㄹ, ㅁ",
+        "ㄱ, ㄴ, ㅁ",
+        "ㄱ, ㅁ",
+        "ㅁ"
+      ],
+      "answer": "ㄱ, ㅁ",
+      "explanation": "○ ㄱ. 속단 → loganin\n✗ ㄴ. 지황 → catalpol\n✗ ㄷ. 파극천 → monotropein\n✗ ㄹ. 현삼 → harpagide\n○ ㅁ. 호미카 → strychnine\n\n\"loganin\" 생약 전체: 속단·호미카\n핵심: loganin → 속단·호미카"
+    },
+    {
+      "id": 13,
+      "question": "[대표 성분 · aconitine] aconitine을(를) 함유한 생약을 모두 고르면?\nㄱ. 초오\nㄴ. 천오\nㄷ. 도인\nㄹ. 부자\nㅁ. 천초근",
+      "choices": [
+        "ㄱ, ㄴ",
+        "ㄱ, ㄴ, ㄹ",
+        "ㄱ, ㄴ, ㄷ, ㄹ",
+        "ㄴ, ㄹ",
+        "ㄱ, ㄹ"
+      ],
+      "answer": "ㄱ, ㄴ, ㄹ",
+      "explanation": "○ ㄱ. 초오 → aconitine\n○ ㄴ. 천오 → aconitine\n✗ ㄷ. 도인 → amygdalin\n○ ㄹ. 부자 → aconitine\n✗ ㅁ. 천초근 → alizarin\n\n\"aconitine\" 생약 전체: 부자·천오·초오\n핵심: aconitine → 부자·천오·초오"
+    },
+    {
+      "id": 14,
+      "question": "[대표 성분 · dioscin] dioscin을(를) 함유한 생약을 모두 고르면?\nㄱ. 토복령\nㄴ. 천문동\nㄷ. 산약\nㄹ. 황정\nㅁ. 맥문동",
+      "choices": [
+        "ㄱ",
+        "ㄷ",
+        "ㄱ, ㄷ",
+        "ㄱ, ㄷ, ㄹ",
+        "ㄱ, ㄴ, ㄷ"
+      ],
+      "answer": "ㄱ, ㄷ",
+      "explanation": "○ ㄱ. 토복령 → smilax saponin\n✗ ㄴ. 천문동 → asparacoside\n○ ㄷ. 산약 → dioscin\n✗ ㄹ. 황정 → sibiricoside\n✗ ㅁ. 맥문동 → ophiopogonin D\n\n\"dioscin\" 생약 전체: 산약·토복령\n핵심: dioscin → 산약·토복령"
+    },
+    {
+      "id": 15,
+      "question": "[대표 성분 · sinigrin] sinigrin을(를) 함유한 생약을 모두 고르면?\nㄱ. 개자\nㄴ. 내복자\nㄷ. 고편도\nㄹ. 초오\nㅁ. 정력자",
+      "choices": [
+        "ㄱ, ㄴ, ㅁ",
+        "ㄱ, ㄹ, ㅁ",
+        "ㅁ",
+        "ㄱ, ㄷ, ㅁ",
+        "ㄱ, ㅁ"
+      ],
+      "answer": "ㄱ, ㅁ",
+      "explanation": "○ ㄱ. 개자 → sinigrin\n✗ ㄴ. 내복자 → sulphoraphene\n✗ ㄷ. 고편도 → amygdalin\n✗ ㄹ. 초오 → aconitine\n○ ㅁ. 정력자 → helveticoside\n\n\"sinigrin\" 생약 전체: 개자·정력자\n핵심: sinigrin → 개자·정력자"
+    },
+    {
+      "id": 16,
+      "question": "[대표 성분 · curcumin] curcumin을(를) 함유한 생약을 모두 고르면?\nㄱ. 아출\nㄴ. 백미\nㄷ. 콜히쿰자\nㄹ. 개자\nㅁ. 울금",
+      "choices": [
+        "ㄱ, ㄴ, ㅁ",
+        "ㄱ, ㅁ",
+        "ㄱ, ㄷ, ㅁ",
+        "ㄱ, ㄹ, ㅁ",
+        "ㅁ"
+      ],
+      "answer": "ㄱ, ㅁ",
+      "explanation": "○ ㄱ. 아출 → curzerenone\n✗ ㄴ. 백미 → atratoside\n✗ ㄷ. 콜히쿰자 → colchicine\n✗ ㄹ. 개자 → sinigrin\n○ ㅁ. 울금 → curcumin\n\n\"curcumin\" 생약 전체: 울금·아출\n핵심: curcumin → 울금·아출"
+    },
+    {
+      "id": 17,
+      "question": "[대표 성분 · amygdalin] amygdalin을(를) 함유한 생약을 모두 고르면?\nㄱ. 행인\nㄴ. 고편도\nㄷ. 도인\nㄹ. 백두옹\nㅁ. 아마인",
+      "choices": [
+        "ㄱ, ㄴ",
+        "ㄴ, ㄷ",
+        "ㄱ, ㄴ, ㄷ",
+        "ㄱ, ㄷ",
+        "ㄱ, ㄴ, ㄷ, ㄹ"
+      ],
+      "answer": "ㄱ, ㄴ, ㄷ",
+      "explanation": "○ ㄱ. 행인 → amygdalin\n○ ㄴ. 고편도 → amygdalin\n○ ㄷ. 도인 → amygdalin\n✗ ㄹ. 백두옹 → pulsatilloside A~C\n✗ ㅁ. 아마인 → linamarin\n\n\"amygdalin\" 생약 전체: 행인·고편도·도인·욱리인\n핵심: amygdalin → 행인·고편도·도인·욱리인"
+    },
+    {
+      "id": 18,
+      "question": "[대표 성분 · allicin] allicin을(를) 함유한 생약을 모두 고르면?\nㄱ. 대산\nㄴ. 일당귀\nㄷ. 괄루근\nㄹ. 총백\nㅁ. 방풍",
+      "choices": [
+        "ㄱ, ㄷ, ㄹ",
+        "ㄱ",
+        "ㄱ, ㄹ",
+        "ㄹ",
+        "ㄱ, ㄴ, ㄹ"
+      ],
+      "answer": "ㄱ, ㄹ",
+      "explanation": "○ ㄱ. 대산 → alliin\n✗ ㄴ. 일당귀 → ligustilide\n✗ ㄷ. 괄루근 → trichosanthin\n○ ㄹ. 총백 → allicin\n✗ ㅁ. 방풍 → hamaudol\n\n\"allicin\" 생약 전체: 대산·총백\n핵심: allicin → 대산·총백"
+    },
+    {
+      "id": 19,
+      "question": "[대표 성분 · 창출] β-eudesmol을(를) 함유한 생약을 쓰시오. (주관식)",
+      "answer": [
+        "창출"
+      ],
+      "explanation": "창출 → β-eudesmol\n\n📊 족보 등급 S · 4년 출제\n핵심: 창출 → β-eudesmol"
+    },
+    {
+      "id": 20,
+      "question": "[대표 성분 · berberine] berberine을(를) 함유한 생약을 모두 고르면?\nㄱ. 현호색\nㄴ. 히드라스티스근\nㄷ. 목향\nㄹ. 향부자\nㅁ. 칼룸바",
+      "choices": [
+        "ㄱ, ㄴ, ㄹ, ㅁ",
+        "ㄴ, ㅁ",
+        "ㄱ, ㄴ, ㅁ",
+        "ㄱ, ㅁ",
+        "ㄱ, ㄴ, ㄷ, ㅁ"
+      ],
+      "answer": "ㄱ, ㄴ, ㅁ",
+      "explanation": "○ ㄱ. 현호색 → corydaline\n○ ㄴ. 히드라스티스근 → berberine\n✗ ㄷ. 목향 → costunolide\n✗ ㄹ. 향부자 → cyperene\n○ ㅁ. 칼룸바 → palmatine\n\n\"berberine\" 생약 전체: 칼룸바·현호색·황련·히드라스티스근\n핵심: berberine → 칼룸바·현호색·황련·히드라스티스근"
+    },
+    {
+      "id": 21,
+      "question": "[대표 성분 · acteoside] acteoside을(를) 함유한 생약을 모두 고르면?\nㄱ. 황기\nㄴ. 한속단\nㄷ. 지황\nㄹ. 차전자\nㅁ. 토근",
+      "choices": [
+        "ㄱ, ㄴ, ㄷ, ㄹ",
+        "ㄷ, ㄹ",
+        "ㄴ, ㄷ, ㄹ",
+        "ㄴ, ㄹ",
+        "ㄴ, ㄷ"
+      ],
+      "answer": "ㄴ, ㄷ, ㄹ",
+      "explanation": "✗ ㄱ. 황기 → formononetin\n○ ㄴ. 한속단 → acteoside\n○ ㄷ. 지황 → catalpol\n○ ㄹ. 차전자 → plantasan\n✗ ㅁ. 토근 → emetine\n\n\"acteoside\" 생약 전체: 한속단·지황·차전자\n핵심: acteoside → 한속단·지황·차전자"
+    },
+    {
+      "id": 22,
+      "question": "[대표 성분 · 황기] formononetin을(를) 함유한 생약을 쓰시오. (주관식)",
+      "answer": [
+        "갈근",
+        "감초",
+        "황기"
+      ],
+      "explanation": "황기 → formononetin\n\n📊 족보 등급 S · 4년 출제\n핵심: 황기 → formononetin"
+    },
+    {
+      "id": 23,
+      "question": "[대표 성분 · 백출] atractylon을(를) 함유한 생약을 쓰시오. (주관식)",
+      "answer": [
+        "백출",
+        "창출"
+      ],
+      "explanation": "백출 → atractylon\n\n📊 족보 등급 S · 4년 출제\n핵심: 백출 → atractylon"
+    },
+    {
+      "id": 24,
+      "question": "[대표 성분 · alizarin] alizarin을(를) 함유한 생약을 모두 고르면?\nㄱ. 대황\nㄴ. 파극천\nㄷ. 천초근\nㄹ. 결명자\nㅁ. 당귀",
+      "choices": [
+        "ㄴ, ㄷ",
+        "ㄴ",
+        "ㄷ",
+        "ㄴ, ㄷ, ㄹ",
+        "ㄱ, ㄴ, ㄷ"
+      ],
+      "answer": "ㄴ, ㄷ",
+      "explanation": "✗ ㄱ. 대황 → sennoside A\n○ ㄴ. 파극천 → monotropein\n○ ㄷ. 천초근 → alizarin\n✗ ㄹ. 결명자 → chrysophanol\n✗ ㅁ. 당귀 → decursin\n\n\"alizarin\" 생약 전체: 천초근·파극천\n핵심: alizarin → 천초근·파극천"
+    }
+  ]
+}

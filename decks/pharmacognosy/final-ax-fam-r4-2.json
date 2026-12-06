@@ -1,0 +1,289 @@
+{
+  "deckId": "pharmacognosy-final-ax-fam-r4-2",
+  "subject": "생약학",
+  "title": "🎯 축: 과 4회전 (2/3) 주차 섞기",
+  "questions": [
+    {
+      "id": 1,
+      "question": "[과 · 초롱꽃과 Campanulaceae] 초롱꽃과 Campanulaceae에 속하는 생약을 모두 고르면?\nㄱ. 길경\nㄴ. 당삼\nㄷ. 향부자\nㄹ. 토복령\nㅁ. 위령선",
+      "choices": [
+        "ㄴ",
+        "ㄱ, ㄴ, ㄷ",
+        "ㄱ, ㄴ",
+        "ㄱ",
+        "ㄱ, ㄴ, ㄹ"
+      ],
+      "answer": "ㄱ, ㄴ",
+      "explanation": "○ ㄱ. 길경 → 초롱꽃과 Campanulaceae\n○ ㄴ. 당삼 → 초롱꽃과 Campanulaceae\n✗ ㄷ. 향부자 → 사초과 Cyperaceae\n✗ ㄹ. 토복령 → 백합과 Liliaceae\n✗ ㅁ. 위령선 → 미나리아재비과 Ranunculaceae\n\n\"초롱꽃과 Campanulaceae\" 생약 전체: 길경·당삼\n핵심: 초롱꽃과 Campanulaceae → 길경·당삼"
+    },
+    {
+      "id": 2,
+      "question": "[과 · 당귀] 당귀의 과명을 쓰시오(한글 또는 라틴). (주관식)",
+      "answer": [
+        "산형과",
+        "Umbelliferae",
+        "산형과 Umbelliferae",
+        "산형과(미나리과)",
+        "미나리과",
+        "apiaceae",
+        "미나리과"
+      ],
+      "explanation": "당귀 → 산형과 Umbelliferae\n\n📊 족보 등급 S · 4년 출제\n핵심: 당귀 → 산형과 Umbelliferae"
+    },
+    {
+      "id": 3,
+      "question": "[과 · 백합과 Liliaceae] 백합과 Liliaceae에 속하는 생약을 모두 고르면?\nㄱ. 아마인\nㄴ. 콜히쿰자\nㄷ. 대산\nㄹ. 향부자\nㅁ. 총백",
+      "choices": [
+        "ㄷ, ㅁ",
+        "ㄱ, ㄴ, ㄷ, ㅁ",
+        "ㄴ, ㄷ, ㄹ, ㅁ",
+        "ㄴ, ㅁ",
+        "ㄴ, ㄷ, ㅁ"
+      ],
+      "answer": "ㄴ, ㄷ, ㅁ",
+      "explanation": "✗ ㄱ. 아마인 → 아마과 Linaceae\n○ ㄴ. 콜히쿰자 → 백합과 Liliaceae\n○ ㄷ. 대산 → 백합과 Liliaceae\n✗ ㄹ. 향부자 → 사초과 Cyperaceae\n○ ㅁ. 총백 → 백합과 Liliaceae\n\n\"백합과 Liliaceae\" 생약 전체: 대산·총백·맥문동·백합·여로·절패모·지모·천문동·토복령·황정·콜히쿰자\n핵심: 백합과 Liliaceae → 대산·총백·맥문동·백합·여로·절패모·지모·천문동·토복령·황정·콜히쿰자"
+    },
+    {
+      "id": 4,
+      "question": "[과 · 부자] 부자의 과명을 쓰시오(한글 또는 라틴). (주관식)",
+      "answer": [
+        "미나리아재비과",
+        "Ranunculaceae",
+        "미나리아재비과 Ranunculaceae",
+        "미나리아재비과"
+      ],
+      "explanation": "부자 → 미나리아재비과 Ranunculaceae\n\n📊 족보 등급 S · 7년 출제\n핵심: 부자 → 미나리아재비과 Ranunculaceae"
+    },
+    {
+      "id": 5,
+      "question": "[과 · 가지과 Solanaceae] 가지과 Solanaceae에 속하는 생약을 모두 고르면?\nㄱ. 숙지황\nㄴ. 다투라엽\nㄷ. 스코폴리아근\nㄹ. 벨라돈나근\nㅁ. 지황",
+      "choices": [
+        "ㄴ, ㄷ",
+        "ㄴ, ㄷ, ㄹ",
+        "ㄱ, ㄴ, ㄷ, ㄹ",
+        "ㄷ, ㄹ",
+        "ㄴ, ㄹ"
+      ],
+      "answer": "ㄴ, ㄷ, ㄹ",
+      "explanation": "✗ ㄱ. 숙지황 → 현삼과 Scrophulariaceae\n○ ㄴ. 다투라엽 → 가지과 Solanaceae\n○ ㄷ. 스코폴리아근 → 가지과 Solanaceae\n○ ㄹ. 벨라돈나근 → 가지과 Solanaceae\n✗ ㅁ. 지황 → 현삼과 Scrophulariaceae\n\n\"가지과 Solanaceae\" 생약 전체: 스코폴리아근·벨라돈나근·다투라엽\n핵심: 가지과 Solanaceae → 스코폴리아근·벨라돈나근·다투라엽"
+    },
+    {
+      "id": 6,
+      "question": "[과 · 생강과 Zingiberaceae] 생강과 Zingiberaceae에 속하는 생약을 모두 고르면?\nㄱ. 맥문동\nㄴ. 생강\nㄷ. 천오\nㄹ. 건강\nㅁ. 울금",
+      "choices": [
+        "ㄱ, ㄴ, ㄹ, ㅁ",
+        "ㄹ, ㅁ",
+        "ㄴ, ㄹ, ㅁ",
+        "ㄴ, ㄷ, ㄹ, ㅁ",
+        "ㄴ, ㅁ"
+      ],
+      "answer": "ㄴ, ㄹ, ㅁ",
+      "explanation": "✗ ㄱ. 맥문동 → 백합과 Liliaceae\n○ ㄴ. 생강 → 생강과 Zingiberaceae\n✗ ㄷ. 천오 → 미나리아재비과 Ranunculaceae\n○ ㄹ. 건강 → 생강과 Zingiberaceae\n○ ㅁ. 울금 → 생강과 Zingiberaceae\n\n\"생강과 Zingiberaceae\" 생약 전체: 울금·건강·생강·아출\n핵심: 생강과 Zingiberaceae → 울금·건강·생강·아출"
+    },
+    {
+      "id": 7,
+      "question": "[과 · 갈화] 갈화의 과명을 쓰시오(한글 또는 라틴). (주관식)",
+      "answer": [
+        "콩과",
+        "Leguminosae",
+        "콩과 Leguminosae",
+        "콩과",
+        "fabaceae"
+      ],
+      "explanation": "갈화 → 콩과 Leguminosae\n\n📊 족보 등급 S · 5년 출제\n핵심: 갈화 → 콩과 Leguminosae"
+    },
+    {
+      "id": 8,
+      "question": "[과 · 메꽃과 Convolvulaceae] 메꽃과 Convolvulaceae에 속하는 생약을 모두 고르면?\nㄱ. 토사자\nㄴ. 견우자\nㄷ. 초오\nㄹ. 모근\nㅁ. 독활",
+      "choices": [
+        "ㄱ",
+        "ㄱ, ㄴ, ㄷ",
+        "ㄱ, ㄴ, ㄹ",
+        "ㄴ",
+        "ㄱ, ㄴ"
+      ],
+      "answer": "ㄱ, ㄴ",
+      "explanation": "○ ㄱ. 토사자 → 메꽃과 Convolvulaceae\n○ ㄴ. 견우자 → 메꽃과 Convolvulaceae\n✗ ㄷ. 초오 → 미나리아재비과 Ranunculaceae\n✗ ㄹ. 모근 → 벼과 Gramineae\n✗ ㅁ. 독활 → 두릅나무과 Araliaceae\n\n\"메꽃과 Convolvulaceae\" 생약 전체: 견우자·토사자\n핵심: 메꽃과 Convolvulaceae → 견우자·토사자"
+    },
+    {
+      "id": 9,
+      "question": "[과 · 산형과 Umbelliferae] 산형과 Umbelliferae에 속하는 생약을 모두 고르면?\nㄱ. 백출\nㄴ. 시호\nㄷ. 해방풍\nㄹ. 감초\nㅁ. 강활",
+      "choices": [
+        "ㄴ, ㄷ, ㅁ",
+        "ㄱ, ㄴ, ㄷ, ㅁ",
+        "ㄷ, ㅁ",
+        "ㄴ, ㅁ",
+        "ㄴ, ㄷ, ㄹ, ㅁ"
+      ],
+      "answer": "ㄴ, ㄷ, ㅁ",
+      "explanation": "✗ ㄱ. 백출 → 국화과 Compositae\n○ ㄴ. 시호 → 산형과 Umbelliferae\n○ ㄷ. 해방풍 → 산형과 Umbelliferae\n✗ ㄹ. 감초 → 콩과 Leguminosae\n○ ㅁ. 강활 → 산형과 Umbelliferae\n\n\"산형과 Umbelliferae\" 생약 전체: 강활·당귀·일당귀·방풍·백지·시호·전호·천궁·해방풍\n핵심: 산형과 Umbelliferae → 강활·당귀·일당귀·방풍·백지·시호·전호·천궁·해방풍"
+    },
+    {
+      "id": 10,
+      "question": "[과 · 위령선] 위령선의 과명을 쓰시오(한글 또는 라틴). (주관식)",
+      "answer": [
+        "미나리아재비과",
+        "Ranunculaceae",
+        "미나리아재비과 Ranunculaceae",
+        "미나리아재비과"
+      ],
+      "explanation": "위령선 → 미나리아재비과 Ranunculaceae\n\n📊 족보 등급 S · 4년 출제\n핵심: 위령선 → 미나리아재비과 Ranunculaceae"
+    },
+    {
+      "id": 11,
+      "question": "[과 · 시호] 시호의 과명을 쓰시오(한글 또는 라틴). (주관식)",
+      "answer": [
+        "산형과",
+        "Umbelliferae",
+        "산형과 Umbelliferae",
+        "산형과(미나리과)",
+        "미나리과",
+        "apiaceae",
+        "미나리과"
+      ],
+      "explanation": "시호 → 산형과 Umbelliferae\n\n📊 족보 등급 S · 4년 출제\n핵심: 시호 → 산형과 Umbelliferae"
+    },
+    {
+      "id": 12,
+      "question": "[과 · 삼릉] 삼릉의 과명을 쓰시오(한글 또는 라틴). (주관식)",
+      "answer": [
+        "흑삼릉과",
+        "Sparganiaceae",
+        "흑삼릉과 Sparganiaceae",
+        "흑삼릉과"
+      ],
+      "explanation": "삼릉 → 흑삼릉과 Sparganiaceae\n\n📊 족보 등급 S · 7년 출제\n핵심: 삼릉 → 흑삼릉과 Sparganiaceae"
+    },
+    {
+      "id": 13,
+      "question": "[과 · 원지] 원지의 과명을 쓰시오(한글 또는 라틴). (주관식)",
+      "answer": [
+        "원지과",
+        "Polygalaceae",
+        "원지과 Polygalaceae",
+        "원지과"
+      ],
+      "explanation": "원지 → 원지과 Polygalaceae\n\n📊 족보 등급 S · 6년 출제\n핵심: 원지 → 원지과 Polygalaceae"
+    },
+    {
+      "id": 14,
+      "question": "[과 · 대극과 Euphorbiaceae] 대극과 Euphorbiaceae에 속하는 생약을 모두 고르면?\nㄱ. 대극\nㄴ. 당삼\nㄷ. 파극천\nㄹ. 파두\nㅁ. 비자",
+      "choices": [
+        "ㄱ, ㄷ, ㄹ",
+        "ㄱ, ㄴ, ㄹ",
+        "ㄹ",
+        "ㄱ, ㄹ",
+        "ㄱ"
+      ],
+      "answer": "ㄱ, ㄹ",
+      "explanation": "○ ㄱ. 대극 → 대극과 Euphorbiaceae\n✗ ㄴ. 당삼 → 초롱꽃과 Campanulaceae\n✗ ㄷ. 파극천 → 꼭두서니과 Rubiaceae\n○ ㄹ. 파두 → 대극과 Euphorbiaceae\n✗ ㅁ. 비자 → 주목과 Taxaceae\n\n\"대극과 Euphorbiaceae\" 생약 전체: 대극·파두\n핵심: 대극과 Euphorbiaceae → 대극·파두"
+    },
+    {
+      "id": 15,
+      "question": "[과 · 천남성] 천남성의 과명을 쓰시오(한글 또는 라틴). (주관식)",
+      "answer": [
+        "천남성과",
+        "Araceae",
+        "천남성과 Araceae",
+        "천남성과"
+      ],
+      "explanation": "천남성 → 천남성과 Araceae\n\n📊 족보 등급 S · 5년 출제\n핵심: 천남성 → 천남성과 Araceae"
+    },
+    {
+      "id": 16,
+      "question": "[과 · 황금] 황금의 과명을 쓰시오(한글 또는 라틴). (주관식)",
+      "answer": [
+        "꿀풀과",
+        "Labiatae",
+        "꿀풀과 Labiatae",
+        "꿀풀과",
+        "lamiaceae"
+      ],
+      "explanation": "황금 → 꿀풀과 Labiatae\n\n📊 족보 등급 S · 4년 출제\n핵심: 황금 → 꿀풀과 Labiatae"
+    },
+    {
+      "id": 17,
+      "question": "[과 · 백출] 백출의 과명을 쓰시오(한글 또는 라틴). (주관식)",
+      "answer": [
+        "국화과",
+        "Compositae",
+        "국화과 Compositae",
+        "국화과",
+        "asteraceae"
+      ],
+      "explanation": "백출 → 국화과 Compositae\n\n📊 족보 등급 S · 4년 출제\n핵심: 백출 → 국화과 Compositae"
+    },
+    {
+      "id": 18,
+      "question": "[과 · 속단] 속단의 과명을 쓰시오(한글 또는 라틴). (주관식)",
+      "answer": [
+        "산토끼꽃과",
+        "Dipsacaceae",
+        "산토끼꽃과 Dipsacaceae",
+        "산토끼꽃과"
+      ],
+      "explanation": "속단 → 산토끼꽃과 Dipsacaceae\n\n📊 족보 등급 S · 4년 출제\n핵심: 속단 → 산토끼꽃과 Dipsacaceae"
+    },
+    {
+      "id": 19,
+      "question": "[과 · 감초] 감초의 과명을 쓰시오(한글 또는 라틴). (주관식)",
+      "answer": [
+        "콩과",
+        "Leguminosae",
+        "콩과 Leguminosae",
+        "콩과",
+        "fabaceae"
+      ],
+      "explanation": "감초 → 콩과 Leguminosae\n\n📊 족보 등급 S · 7년 출제\n핵심: 감초 → 콩과 Leguminosae"
+    },
+    {
+      "id": 20,
+      "question": "[과 · 고삼] 고삼의 과명을 쓰시오(한글 또는 라틴). (주관식)",
+      "answer": [
+        "콩과",
+        "Leguminosae",
+        "콩과 Leguminosae",
+        "콩과",
+        "fabaceae"
+      ],
+      "explanation": "고삼 → 콩과 Leguminosae\n\n📊 족보 등급 S · 4년 출제\n핵심: 고삼 → 콩과 Leguminosae"
+    },
+    {
+      "id": 21,
+      "question": "[과 · 수련과 Nymphaeaceae] 수련과 Nymphaeaceae에 속하는 생약을 모두 고르면?\nㄱ. 산약\nㄴ. 천골\nㄷ. 연자육\nㄹ. 천초근\nㅁ. 단삼",
+      "choices": [
+        "ㄴ, ㄷ",
+        "ㄴ, ㄷ, ㄹ",
+        "ㄴ",
+        "ㄱ, ㄴ, ㄷ",
+        "ㄷ"
+      ],
+      "answer": "ㄴ, ㄷ",
+      "explanation": "✗ ㄱ. 산약 → 마과 Dioscoreaceae\n○ ㄴ. 천골 → 수련과 Nymphaeaceae\n○ ㄷ. 연자육 → 수련과 Nymphaeaceae\n✗ ㄹ. 천초근 → 꼭두서니과 Rubiaceae\n✗ ㅁ. 단삼 → 꿀풀과 Labiatae\n\n\"수련과 Nymphaeaceae\" 생약 전체: 천골·연자육\n핵심: 수련과 Nymphaeaceae → 천골·연자육"
+    },
+    {
+      "id": 22,
+      "question": "[과 · 세신] 세신의 과명을 쓰시오(한글 또는 라틴). (주관식)",
+      "answer": [
+        "쥐방울덩굴과",
+        "Aristolochiaceae",
+        "쥐방울덩굴과 Aristolochiaceae",
+        "쥐방울덩굴과"
+      ],
+      "explanation": "세신 → 쥐방울덩굴과 Aristolochiaceae\n\n📊 족보 등급 S · 5년 출제\n핵심: 세신 → 쥐방울덩굴과 Aristolochiaceae"
+    },
+    {
+      "id": 23,
+      "question": "[과 · 협죽도과 Apocynaceae] 협죽도과 Apocynaceae에 속하는 생약을 모두 고르면?\nㄱ. 스트로판투스\nㄴ. 인도사목\nㄷ. 당삼\nㄹ. 초오\nㅁ. 한속단",
+      "choices": [
+        "ㄱ, ㄴ, ㄷ",
+        "ㄱ, ㄴ",
+        "ㄱ",
+        "ㄱ, ㄴ, ㄹ",
+        "ㄴ"
+      ],
+      "answer": "ㄱ, ㄴ",
+      "explanation": "○ ㄱ. 스트로판투스 → 협죽도과 Apocynaceae\n○ ㄴ. 인도사목 → 협죽도과 Apocynaceae\n✗ ㄷ. 당삼 → 초롱꽃과 Campanulaceae\n✗ ㄹ. 초오 → 미나리아재비과 Ranunculaceae\n✗ ㅁ. 한속단 → 꿀풀과 Labiatae\n\n\"협죽도과 Apocynaceae\" 생약 전체: 인도사목·스트로판투스\n핵심: 협죽도과 Apocynaceae → 인도사목·스트로판투스"
+    }
+  ]
+}

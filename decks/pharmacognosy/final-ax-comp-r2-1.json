@@ -1,0 +1,332 @@
+{
+  "deckId": "pharmacognosy-final-ax-comp-r2-1",
+  "subject": "생약학",
+  "title": "🎯 축: 대표 성분 2회전 (1/4) 9~10주",
+  "questions": [
+    {
+      "id": 1,
+      "question": "[대표 성분 · 갈근] puerarin을(를) 함유한 생약은?",
+      "choices": [
+        "고삼",
+        "겐티아나근",
+        "갈화",
+        "갈근",
+        "세네가"
+      ],
+      "answer": "갈근",
+      "explanation": "✔ 갈근 → puerarin\n✗ 갈화 → tectorigenin\n✗ 겐티아나근 → gentiopicrin\n✗ 세네가 → senegin I~IV\n✗ 고삼 → matrine\n\n📊 족보 등급 A · 3년 출제\n핵심: 갈근 → puerarin"
+    },
+    {
+      "id": 2,
+      "question": "[대표 성분 · 갈화] tectorigenin을(를) 함유한 생약은?",
+      "choices": [
+        "원지",
+        "길초근",
+        "겐티아나근",
+        "갈근",
+        "갈화"
+      ],
+      "answer": "갈화",
+      "explanation": "✔ 갈화 → tectorigenin\n✗ 갈근 → puerarin\n✗ 겐티아나근 → gentiopicrin\n✗ 길초근 → valerenic acid\n✗ 원지 → onjisaponin\n\n📊 족보 등급 S · 5년 출제\n핵심: 갈화 → tectorigenin"
+    },
+    {
+      "id": 3,
+      "question": "[대표 성분 · 감초] glycyrrhizin을(를) 함유한 생약은?",
+      "choices": [
+        "세네가",
+        "백두옹",
+        "감초",
+        "원지",
+        "시호"
+      ],
+      "answer": "감초",
+      "explanation": "✔ 감초 → glycyrrhizin\n✗ 세네가 → senegin I~IV\n✗ 백두옹 → pulsatilloside A~C\n✗ 원지 → onjisaponin\n✗ 시호 → saikosaponin a·d\n\n📊 족보 등급 S · 7년 출제\n핵심: 감초 → glycyrrhizin"
+    },
+    {
+      "id": 4,
+      "question": "[대표 성분 · 강활] nodakenin을(를) 함유한 생약은?",
+      "choices": [
+        "속단",
+        "백지",
+        "강활",
+        "부자",
+        "세신"
+      ],
+      "answer": "강활",
+      "explanation": "✔ 강활 → nodakenin\n✗ 백지 → oxypeucedanin\n✗ 속단 → loganin\n✗ 세신 → methyleugenol\n✗ 부자 → aconitine\n(\"nodakenin\"인 다른 생약: 당귀·전호)\n\n📊 족보 등급 S · 4년 출제\n핵심: 강활 → nodakenin"
+    },
+    {
+      "id": 5,
+      "question": "[대표 성분 · 고삼] matrine을(를) 함유한 생약은?",
+      "choices": [
+        "고삼",
+        "강활",
+        "초오",
+        "백두옹",
+        "감초"
+      ],
+      "answer": "고삼",
+      "explanation": "✔ 고삼 → matrine\n✗ 백두옹 → pulsatilloside A~C\n✗ 강활 → nodakenin\n✗ 초오 → aconitine\n✗ 감초 → glycyrrhizin\n\n📊 족보 등급 S · 4년 출제\n핵심: 고삼 → matrine"
+    },
+    {
+      "id": 6,
+      "question": "[대표 성분 · 괄루근] trichosanthin을(를) 함유한 생약은?",
+      "choices": [
+        "용담",
+        "시호",
+        "괄루근",
+        "진교",
+        "초오"
+      ],
+      "answer": "괄루근",
+      "explanation": "✔ 괄루근 → trichosanthin\n✗ 초오 → aconitine\n✗ 용담 → gentiopicroside\n✗ 진교 → gentiopicroside\n✗ 시호 → saikosaponin a·d\n\n📊 족보 등급 S · 5년 출제\n핵심: 괄루근 → trichosanthin"
+    },
+    {
+      "id": 7,
+      "question": "[대표 성분 · 길경] platycodin D을(를) 함유한 생약은?",
+      "choices": [
+        "세네가",
+        "감초",
+        "길경",
+        "시호",
+        "원지"
+      ],
+      "answer": "길경",
+      "explanation": "✔ 길경 → platycodin D\n✗ 감초 → glycyrrhizin\n✗ 시호 → saikosaponin a·d\n✗ 원지 → onjisaponin\n✗ 세네가 → senegin I~IV\n\n📊 족보 등급 S · 5년 출제\n핵심: 길경 → platycodin D"
+    },
+    {
+      "id": 8,
+      "question": "[대표 성분 · 길초근] valerenic acid을(를) 함유한 생약은?",
+      "choices": [
+        "길초근",
+        "한속단",
+        "괄루근",
+        "길경",
+        "오약"
+      ],
+      "answer": "길초근",
+      "explanation": "✔ 길초근 → valerenic acid\n✗ 오약 → linderane\n✗ 길경 → platycodin D\n✗ 한속단 → acteoside\n✗ 괄루근 → trichosanthin\n\n📊 족보 등급 A · 3년 출제\n핵심: 길초근 → valerenic acid"
+    },
+    {
+      "id": 9,
+      "question": "[대표 성분 · 단삼] tanshinone IIA을(를) 함유한 생약은?",
+      "choices": [
+        "시호",
+        "독활",
+        "대극",
+        "단삼",
+        "우슬"
+      ],
+      "answer": "단삼",
+      "explanation": "✔ 단삼 → tanshinone IIA\n✗ 대극 → ingol\n✗ 독활 → kaurenoic acid\n✗ 시호 → saikosaponin a·d\n✗ 우슬 → inokosterone\n\n📊 족보 등급 S · 5년 출제\n핵심: 단삼 → tanshinone IIA"
+    },
+    {
+      "id": 10,
+      "question": "[대표 성분 · 당귀] decursin을(를) 함유한 생약은?",
+      "choices": [
+        "대극",
+        "당귀",
+        "세신",
+        "괄루근",
+        "백부근"
+      ],
+      "answer": "당귀",
+      "explanation": "✔ 당귀 → decursin\n✗ 백부근 → stemonine\n✗ 세신 → methyleugenol\n✗ 대극 → ingol\n✗ 괄루근 → trichosanthin\n(\"decursin\"인 다른 생약: 전호)\n\n📊 족보 등급 S · 4년 출제\n핵심: 당귀 → decursin"
+    },
+    {
+      "id": 11,
+      "question": "[대표 성분 · 일당귀] ligustilide을(를) 함유한 생약은?",
+      "choices": [
+        "갈화",
+        "백부근",
+        "독활",
+        "일당귀",
+        "시호"
+      ],
+      "answer": "일당귀",
+      "explanation": "✔ 일당귀 → ligustilide\n✗ 시호 → saikosaponin a·d\n✗ 백부근 → stemonine\n✗ 갈화 → tectorigenin\n✗ 독활 → kaurenoic acid\n(\"ligustilide\"인 다른 생약: 하수오·천궁)\n\n📊 족보 등급 S · 5년 출제\n핵심: 일당귀 → ligustilide"
+    },
+    {
+      "id": 12,
+      "question": "[대표 성분 · 대극] ingol을(를) 함유한 생약은?",
+      "choices": [
+        "대극",
+        "괄루근",
+        "독활",
+        "단삼",
+        "천오"
+      ],
+      "answer": "대극",
+      "explanation": "✔ 대극 → ingol\n✗ 독활 → kaurenoic acid\n✗ 단삼 → tanshinone IIA\n✗ 천오 → aconitine\n✗ 괄루근 → trichosanthin\n\n📊 족보 등급 A · 3년 출제\n핵심: 대극 → ingol"
+    },
+    {
+      "id": 13,
+      "question": "[대표 성분 · 데리스근] rotenone을(를) 함유한 생약은?",
+      "choices": [
+        "세네가",
+        "방풍",
+        "백부근",
+        "은시호",
+        "데리스근"
+      ],
+      "answer": "데리스근",
+      "explanation": "✔ 데리스근 → rotenone\n✗ 방풍 → hamaudol\n✗ 백부근 → stemonine\n✗ 세네가 → senegin I~IV\n✗ 은시호 → dichotomin\n\n📊 족보 등급 S · 5년 출제\n핵심: 데리스근 → rotenone"
+    },
+    {
+      "id": 14,
+      "question": "[대표 성분 · 독활] kaurenoic acid을(를) 함유한 생약은?",
+      "choices": [
+        "백부근",
+        "독활",
+        "단삼",
+        "대극",
+        "방풍"
+      ],
+      "answer": "독활",
+      "explanation": "✔ 독활 → kaurenoic acid\n✗ 단삼 → tanshinone IIA\n✗ 대극 → ingol\n✗ 방풍 → hamaudol\n✗ 백부근 → stemonine\n\n📊 족보 등급 S · 4년 출제\n핵심: 독활 → kaurenoic acid"
+    },
+    {
+      "id": 15,
+      "question": "[대표 성분 · 목향] costunolide을(를) 함유한 생약은?",
+      "choices": [
+        "원지",
+        "독활",
+        "천오",
+        "백지",
+        "목향"
+      ],
+      "answer": "목향",
+      "explanation": "✔ 목향 → costunolide\n✗ 천오 → aconitine\n✗ 원지 → onjisaponin\n✗ 백지 → oxypeucedanin\n✗ 독활 → kaurenoic acid\n\n📊 족보 등급 B · 1년 출제\n핵심: 목향 → costunolide"
+    },
+    {
+      "id": 16,
+      "question": "[대표 성분 · 방풍] hamaudol을(를) 함유한 생약은?",
+      "choices": [
+        "단삼",
+        "당귀",
+        "백지",
+        "백두옹",
+        "방풍"
+      ],
+      "answer": "방풍",
+      "explanation": "✔ 방풍 → hamaudol\n✗ 당귀 → decursin\n✗ 백두옹 → pulsatilloside A~C\n✗ 백지 → oxypeucedanin\n✗ 단삼 → tanshinone IIA\n\n📊 족보 등급 S · 5년 출제\n핵심: 방풍 → hamaudol"
+    },
+    {
+      "id": 17,
+      "question": "[대표 성분 · 백두옹] pulsatilloside A~C을(를) 함유한 생약은?",
+      "choices": [
+        "백두옹",
+        "길경",
+        "시호",
+        "감초",
+        "원지"
+      ],
+      "answer": "백두옹",
+      "explanation": "✔ 백두옹 → pulsatilloside A~C\n✗ 길경 → platycodin D\n✗ 감초 → glycyrrhizin\n✗ 시호 → saikosaponin a·d\n✗ 원지 → onjisaponin\n\n📊 족보 등급 A · 2년 출제\n핵심: 백두옹 → pulsatilloside A~C"
+    },
+    {
+      "id": 18,
+      "question": "[대표 성분 · 백미] atratoside을(를) 함유한 생약은?",
+      "choices": [
+        "은시호",
+        "오약",
+        "강활",
+        "백미",
+        "천오"
+      ],
+      "answer": "백미",
+      "explanation": "✔ 백미 → atratoside\n✗ 은시호 → dichotomin\n✗ 오약 → linderane\n✗ 천오 → aconitine\n✗ 강활 → nodakenin\n\n📊 족보 등급 B · 1년 출제\n핵심: 백미 → atratoside"
+    },
+    {
+      "id": 19,
+      "question": "[대표 성분 · 백지] oxypeucedanin을(를) 함유한 생약은?",
+      "choices": [
+        "백지",
+        "단삼",
+        "자근",
+        "백부근",
+        "원지"
+      ],
+      "answer": "백지",
+      "explanation": "✔ 백지 → oxypeucedanin\n✗ 원지 → onjisaponin\n✗ 자근 → shikonin\n✗ 백부근 → stemonine\n✗ 단삼 → tanshinone IIA\n(\"oxypeucedanin\"인 다른 생약: 강활)\n\n📊 족보 등급 A · 3년 출제\n핵심: 백지 → oxypeucedanin"
+    },
+    {
+      "id": 20,
+      "question": "[대표 성분 · 부자] aconitine을(를) 함유한 생약은?",
+      "choices": [
+        "감초",
+        "부자",
+        "데리스근",
+        "황금",
+        "일당귀"
+      ],
+      "answer": "부자",
+      "explanation": "✔ 부자 → aconitine\n✗ 데리스근 → rotenone\n✗ 일당귀 → ligustilide\n✗ 감초 → glycyrrhizin\n✗ 황금 → baicalin\n(\"aconitine\"인 다른 생약: 천오·초오)\n\n📊 족보 등급 S · 7년 출제\n핵심: 부자 → aconitine"
+    },
+    {
+      "id": 21,
+      "question": "[대표 성분 · 천오] aconitine을(를) 함유한 생약은?",
+      "choices": [
+        "용담",
+        "천오",
+        "오약",
+        "괄루근",
+        "백미"
+      ],
+      "answer": "천오",
+      "explanation": "✔ 천오 → aconitine\n✗ 오약 → linderane\n✗ 용담 → gentiopicroside\n✗ 백미 → atratoside\n✗ 괄루근 → trichosanthin\n(\"aconitine\"인 다른 생약: 부자·초오)\n\n📊 족보 등급 S · 6년 출제\n핵심: 천오 → aconitine"
+    },
+    {
+      "id": 22,
+      "question": "[대표 성분 · 초오] aconitine을(를) 함유한 생약은?",
+      "choices": [
+        "천초근",
+        "겐티아나근",
+        "대극",
+        "초오",
+        "지황"
+      ],
+      "answer": "초오",
+      "explanation": "✔ 초오 → aconitine\n✗ 천초근 → alizarin\n✗ 지황 → catalpol\n✗ 겐티아나근 → gentiopicrin\n✗ 대극 → ingol\n(\"aconitine\"인 다른 생약: 부자·천오)\n\n📊 족보 등급 A · 2년 출제\n핵심: 초오 → aconitine"
+    },
+    {
+      "id": 23,
+      "question": "[대표 성분 · 삼칠] notoginsenoside R₁을(를) 함유한 생약은?",
+      "choices": [
+        "삼칠",
+        "홍삼",
+        "자근",
+        "인삼",
+        "천초근"
+      ],
+      "answer": "삼칠",
+      "explanation": "✔ 삼칠 → notoginsenoside R₁\n✗ 홍삼 → ginsenoside Rg₃\n✗ 인삼 → ginsenoside Rb₁\n✗ 자근 → shikonin\n✗ 천초근 → alizarin\n\n📊 족보 등급 S · 4년 출제\n핵심: 삼칠 → notoginsenoside R₁"
+    },
+    {
+      "id": 24,
+      "question": "[대표 성분 · 세네가] senegin I~IV을(를) 함유한 생약은?",
+      "choices": [
+        "세네가",
+        "감초",
+        "길경",
+        "백두옹",
+        "시호"
+      ],
+      "answer": "세네가",
+      "explanation": "✔ 세네가 → senegin I~IV\n✗ 백두옹 → pulsatilloside A~C\n✗ 시호 → saikosaponin a·d\n✗ 감초 → glycyrrhizin\n✗ 길경 → platycodin D\n\n📊 족보 등급 S · 7년 출제\n핵심: 세네가 → senegin I~IV"
+    },
+    {
+      "id": 25,
+      "question": "[대표 성분 · 세신] methyleugenol을(를) 함유한 생약은?",
+      "choices": [
+        "세신",
+        "데리스근",
+        "일당귀",
+        "황기",
+        "우슬"
+      ],
+      "answer": "세신",
+      "explanation": "✔ 세신 → methyleugenol\n✗ 우슬 → inokosterone\n✗ 황기 → formononetin\n✗ 데리스근 → rotenone\n✗ 일당귀 → ligustilide\n(\"methyleugenol\"인 다른 생약: 석창포)\n\n📊 족보 등급 S · 5년 출제\n핵심: 세신 → methyleugenol"
+    }
+  ]
+}

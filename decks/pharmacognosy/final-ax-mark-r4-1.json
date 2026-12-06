@@ -1,0 +1,245 @@
+{
+  "deckId": "pharmacognosy-final-ax-mark-r4-1",
+  "subject": "생약학",
+  "title": "🎯 축: 지표성분 4회전 (1/1) 주차 섞기",
+  "questions": [
+    {
+      "id": 1,
+      "question": "[지표성분 · 인삼] 인삼의 약전 지표성분을 하나 쓰시오. (주관식)",
+      "answer": [
+        "ginsenoside rg1",
+        "ginsenoside rb1",
+        "rg1",
+        "rb1",
+        "ginsenoside"
+      ],
+      "explanation": "인삼 → ginsenoside Rg₁ · Rb₁\n(Rg₁ 0.10%↑ + Rb₁ 0.20%↑ — 홍삼과 같음)\n\n📊 족보 등급 S · 4년 출제\n핵심: 인삼 → ginsenoside Rg₁ · Rb₁"
+    },
+    {
+      "id": 2,
+      "question": "[지표성분 · 단삼] 단삼의 약전 지표성분을 하나 쓰시오. (주관식)",
+      "answer": [
+        "salvianolic acid"
+      ],
+      "explanation": "단삼 → salvianolic acid\n(4.1%↑)\n\n📊 족보 등급 S · 5년 출제\n핵심: 단삼 → salvianolic acid"
+    },
+    {
+      "id": 3,
+      "question": "[지표성분 · 총 alkaloid(aconitine으로서)] 약전 지표성분이 총 alkaloid(aconitine으로서)인 생약을 모두 고르면?\nㄱ. 시호\nㄴ. 부자\nㄷ. 천오\nㄹ. 초오\nㅁ. 대황",
+      "choices": [
+        "ㄴ, ㄷ",
+        "ㄷ, ㄹ",
+        "ㄱ, ㄴ, ㄷ, ㄹ",
+        "ㄴ, ㄹ",
+        "ㄴ, ㄷ, ㄹ"
+      ],
+      "answer": "ㄴ, ㄷ, ㄹ",
+      "explanation": "✗ ㄱ. 시호 → saikosaponin a\n○ ㄴ. 부자 → 총 alkaloid(aconitine으로서)\n○ ㄷ. 천오 → 총 alkaloid(aconitine으로서)\n○ ㄹ. 초오 → 총 alkaloid(aconitine으로서)\n✗ ㅁ. 대황 → sennoside A + anthraquinone\n\n\"총 alkaloid(aconitine으로서)\" 생약 전체: 부자·천오·초오\n핵심: 총 alkaloid(aconitine으로서) → 부자·천오·초오"
+    },
+    {
+      "id": 4,
+      "question": "[지표성분 · 초오] 초오의 약전 지표성분을 하나 쓰시오. (주관식)",
+      "answer": [
+        "aconitine"
+      ],
+      "explanation": "초오 → 총 alkaloid(aconitine으로서)\n(0.5%↑)\n\n📊 족보 등급 A · 2년 출제\n핵심: 초오 → 총 alkaloid(aconitine으로서)"
+    },
+    {
+      "id": 5,
+      "question": "[지표성분 · 대황] 대황의 약전 지표성분을 하나 쓰시오. (주관식)",
+      "answer": [
+        "sennoside a",
+        "sennoside"
+      ],
+      "explanation": "대황 → sennoside A + anthraquinone\n(합 1.5%↑)\n\n📊 족보 등급 A · 3년 출제\n핵심: 대황 → sennoside A + anthraquinone"
+    },
+    {
+      "id": 6,
+      "question": "[지표성분 · 백지] 백지의 약전 지표성분을 하나 쓰시오. (주관식)",
+      "answer": [
+        "oxypeucedanin",
+        "imperatorin"
+      ],
+      "explanation": "백지 → oxypeucedanin + imperatorin + isoimperatorin\n(합 0.7%↑)\n\n📊 족보 등급 A · 3년 출제\n핵심: 백지 → oxypeucedanin + imperatorin + isoimperatorin"
+    },
+    {
+      "id": 7,
+      "question": "[지표성분 · 시호] 시호의 약전 지표성분을 하나 쓰시오. (주관식)",
+      "answer": [
+        "saikosaponin a",
+        "saikosaponin"
+      ],
+      "explanation": "시호 → saikosaponin a\n(0.3%↑)\n\n📊 족보 등급 S · 4년 출제\n핵심: 시호 → saikosaponin a"
+    },
+    {
+      "id": 8,
+      "question": "[지표성분 · 독활] 독활의 약전 지표성분을 하나 쓰시오. (주관식)",
+      "answer": [
+        "kaurenoic acid",
+        "continentalic acid"
+      ],
+      "explanation": "독활 → kaurenoic acid + continentalic acid\n(0.4%↑)\n\n📊 족보 등급 S · 4년 출제\n핵심: 독활 → kaurenoic acid + continentalic acid"
+    },
+    {
+      "id": 9,
+      "question": "[지표성분 · 하수오] 하수오의 약전 지표성분을 하나 쓰시오. (주관식)",
+      "answer": [
+        "stilbene glucoside",
+        "tetrahydroxystilbene glucoside"
+      ],
+      "explanation": "하수오 → tetrahydroxystilbene glucoside · emodin\n(stilbene glucoside 0.75%↑ + emodin·physcion 0.10%↑)\n\n📊 족보 등급 S · 4년 출제\n핵심: 하수오 → tetrahydroxystilbene glucoside · emodin"
+    },
+    {
+      "id": 10,
+      "question": "[지표성분 · 고삼] 고삼의 약전 지표성분을 하나 쓰시오. (주관식)",
+      "answer": [
+        "oxymatrine",
+        "matrine"
+      ],
+      "explanation": "고삼 → oxymatrine + matrine\n(합 1.0%↑)\n\n📊 족보 등급 S · 4년 출제\n핵심: 고삼 → oxymatrine + matrine"
+    },
+    {
+      "id": 11,
+      "question": "[지표성분 · 홍삼] 홍삼의 약전 지표성분을 하나 쓰시오. (주관식)",
+      "answer": [
+        "ginsenoside rg1",
+        "rg1",
+        "ginsenoside"
+      ],
+      "explanation": "홍삼 → ginsenoside Rg₁ · Rb₁\n(인삼과 같음)\n\n📊 족보 등급 A · 3년 출제\n핵심: 홍삼 → ginsenoside Rg₁ · Rb₁"
+    },
+    {
+      "id": 12,
+      "question": "[지표성분 · 건강] 건강의 약전 지표성분을 하나 쓰시오. (주관식)",
+      "answer": [
+        "6-gingerol",
+        "gingerol"
+      ],
+      "explanation": "건강 → 6-gingerol\n(0.4%↑)\n\n📊 족보 등급 A · 3년 출제\n핵심: 건강 → 6-gingerol"
+    },
+    {
+      "id": 13,
+      "question": "[지표성분 · 인도사목] 인도사목의 약전 지표성분을 하나 쓰시오. (주관식)",
+      "answer": [
+        "reserpine"
+      ],
+      "explanation": "인도사목 → 총 alkaloid(reserpine으로서)\n(0.8%↑)\n\n📊 족보 등급 S · 6년 출제\n핵심: 인도사목 → 총 alkaloid(reserpine으로서)"
+    },
+    {
+      "id": 14,
+      "question": "[지표성분 · 당귀] 당귀의 약전 지표성분을 하나 쓰시오. (주관식)",
+      "answer": [
+        "decursin",
+        "nodakenin"
+      ],
+      "explanation": "당귀 → nodakenin + decursin + decursinol angelate\n(합 6.0%↑)\n\n📊 족보 등급 S · 4년 출제\n핵심: 당귀 → nodakenin + decursin + decursinol angelate"
+    },
+    {
+      "id": 15,
+      "question": "[지표성분 · 부자] 부자의 약전 지표성분을 하나 쓰시오. (주관식)",
+      "answer": [
+        "aconitine"
+      ],
+      "explanation": "부자 → 총 alkaloid(aconitine으로서)\n(0.5% — 천오·초오와 같음)\n\n📊 족보 등급 S · 7년 출제\n핵심: 부자 → 총 alkaloid(aconitine으로서)"
+    },
+    {
+      "id": 16,
+      "question": "[지표성분 · 지모] 지모의 약전 지표성분을 하나 쓰시오. (주관식)",
+      "answer": [
+        "mangiferin"
+      ],
+      "explanation": "지모 → mangiferin\n(0.7%↑)\n\n📊 족보 등급 A · 3년 출제\n핵심: 지모 → mangiferin"
+    },
+    {
+      "id": 17,
+      "question": "[지표성분 · 토근] 토근의 약전 지표성분을 하나 쓰시오. (주관식)",
+      "answer": [
+        "emetine",
+        "cephaeline"
+      ],
+      "explanation": "토근 → 총 alkaloid(emetine + cephaeline)\n(2.0%↑)\n\n📊 족보 등급 S · 4년 출제\n핵심: 토근 → 총 alkaloid(emetine + cephaeline)"
+    },
+    {
+      "id": 18,
+      "question": "[지표성분 · 갈근] 갈근의 약전 지표성분을 하나 쓰시오. (주관식)",
+      "answer": [
+        "puerarin"
+      ],
+      "explanation": "갈근 → puerarin · daidzin\n(puerarin 2.0%↑, daidzin 0.3%↑)\n\n📊 족보 등급 A · 3년 출제\n핵심: 갈근 → puerarin · daidzin"
+    },
+    {
+      "id": 19,
+      "question": "[지표성분 · 우슬] 우슬의 약전 지표성분을 하나 쓰시오. (주관식)",
+      "answer": [
+        "ecdysterone",
+        "20-hydroxyecdysone"
+      ],
+      "explanation": "우슬 → ecdysterone(20-hydroxyecdysone)\n(족보: 우슬 지표성분 = ecdysterone)\n\n📊 족보 등급 S · 4년 출제\n핵심: 우슬 → ecdysterone(20-hydroxyecdysone)"
+    },
+    {
+      "id": 20,
+      "question": "[지표성분 · 작약] 작약의 약전 지표성분을 하나 쓰시오. (주관식)",
+      "answer": [
+        "paeoniflorin",
+        "albiflorin"
+      ],
+      "explanation": "작약 → albiflorin + paeoniflorin\n(2.3%↑)\n\n📊 족보 등급 A · 3년 출제\n핵심: 작약 → albiflorin + paeoniflorin"
+    },
+    {
+      "id": 21,
+      "question": "[지표성분 · 천오] 천오의 약전 지표성분을 하나 쓰시오. (주관식)",
+      "answer": [
+        "aconitine"
+      ],
+      "explanation": "천오 → 총 alkaloid(aconitine으로서)\n(0.5%↑)\n\n📊 족보 등급 S · 6년 출제\n핵심: 천오 → 총 alkaloid(aconitine으로서)"
+    },
+    {
+      "id": 22,
+      "question": "[지표성분 · 스코폴리아근] 스코폴리아근의 약전 지표성분을 하나 쓰시오. (주관식)",
+      "answer": [
+        "hyoscyamine",
+        "scopolamine"
+      ],
+      "explanation": "스코폴리아근 → hyoscyamine + scopolamine\n(0.29%↑(족보 0.3%))\n\n📊 족보 등급 A · 2년 출제\n핵심: 스코폴리아근 → hyoscyamine + scopolamine"
+    },
+    {
+      "id": 23,
+      "question": "[지표성분 · 감초] 감초의 약전 지표성분을 하나 쓰시오. (주관식)",
+      "answer": [
+        "glycyrrhizin"
+      ],
+      "explanation": "감초 → glycyrrhizin · liquiritigenin\n(glycyrrhizin 2.5%↑, liquiritigenin 0.7%↑)\n\n📊 족보 등급 S · 7년 출제\n핵심: 감초 → glycyrrhizin · liquiritigenin"
+    },
+    {
+      "id": 24,
+      "question": "[지표성분 · ginsenoside Rg₁ · Rb₁] 약전 지표성분이 ginsenoside Rg₁ · Rb₁인 생약을 모두 고르면?\nㄱ. 홍삼\nㄴ. 독활\nㄷ. 초오\nㄹ. 스코폴리아근\nㅁ. 인삼",
+      "choices": [
+        "ㅁ",
+        "ㄱ, ㄹ, ㅁ",
+        "ㄱ, ㅁ",
+        "ㄱ, ㄷ, ㅁ",
+        "ㄱ, ㄴ, ㅁ"
+      ],
+      "answer": "ㄱ, ㅁ",
+      "explanation": "○ ㄱ. 홍삼 → ginsenoside Rg₁ · Rb₁\n✗ ㄴ. 독활 → kaurenoic acid + continentalic acid\n✗ ㄷ. 초오 → 총 alkaloid(aconitine으로서)\n✗ ㄹ. 스코폴리아근 → hyoscyamine + scopolamine\n○ ㅁ. 인삼 → ginsenoside Rg₁ · Rb₁\n\n\"ginsenoside Rg₁ · Rb₁\" 생약 전체: 인삼·홍삼\n핵심: ginsenoside Rg₁ · Rb₁ → 인삼·홍삼"
+    },
+    {
+      "id": 25,
+      "question": "[지표성분 · 황금] 황금의 약전 지표성분을 하나 쓰시오. (주관식)",
+      "answer": [
+        "baicalin"
+      ],
+      "explanation": "황금 → baicalin + baicalein + wogonin\n(합 10.0%↑)\n\n📊 족보 등급 S · 4년 출제\n핵심: 황금 → baicalin + baicalein + wogonin"
+    },
+    {
+      "id": 26,
+      "question": "[지표성분 · 숙지황] 숙지황의 약전 지표성분을 하나 쓰시오. (주관식)",
+      "answer": [
+        "5-hmf",
+        "5hmf",
+        "5-hydroxymethyl-2-furaldehyde"
+      ],
+      "explanation": "숙지황 → 5-HMF(5-hydroxymethyl-2-furaldehyde)\n(0.1%↑ — 찔 때 생김)\n\n📊 족보 등급 S · 6년 출제\n핵심: 숙지황 → 5-HMF(5-hydroxymethyl-2-furaldehyde)"
+    }
+  ]
+}

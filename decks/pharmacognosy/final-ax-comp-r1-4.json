@@ -1,0 +1,384 @@
+{
+  "deckId": "pharmacognosy-final-ax-comp-r1-4",
+  "subject": "생약학",
+  "title": "🎯 축: 대표 성분 1회전 (4/4) 13~14주",
+  "questions": [
+    {
+      "id": 1,
+      "question": "[대표 성분 · 황정] 황정의 대표 성분은?",
+      "choices": [
+        "timosaponin A-III",
+        "ophiopogonin D",
+        "sibiricoside",
+        "asparacoside",
+        "smilax saponin"
+      ],
+      "answer": "sibiricoside",
+      "explanation": "황정 → sibiricoside\n\n보기 풀이\n✔ sibiricoside → 황정\n✗ asparacoside → 천문동\n✗ ophiopogonin D → 맥문동\n✗ smilax saponin → 토복령\n✗ timosaponin A-III → 지모\n\n📊 족보 등급 A · 3년 출제\n핵심: 황정 → sibiricoside"
+    },
+    {
+      "id": 2,
+      "question": "[대표 성분 · 히드라스티스근] 히드라스티스근의 대표 성분은?",
+      "choices": [
+        "berberine",
+        "corydaline",
+        "palmatine",
+        "emetine",
+        "strychnine"
+      ],
+      "answer": "berberine",
+      "explanation": "히드라스티스근 → berberine\n\n보기 풀이\n✔ berberine → 칼룸바·현호색·황련·히드라스티스근\n✗ palmatine → 칼룸바·현호색·황련\n✗ corydaline → 현호색\n✗ emetine → 토근\n✗ strychnine → 호미카\n\n📊 족보 등급 A · 3년 출제\n핵심: 히드라스티스근 → berberine"
+    },
+    {
+      "id": 3,
+      "question": "[대표 성분 · 개자] 개자의 대표 성분은?",
+      "choices": [
+        "allicin",
+        "sulphoraphene",
+        "sennoside A",
+        "sinigrin",
+        "linderane"
+      ],
+      "answer": "sinigrin",
+      "explanation": "개자 → sinigrin\n\n보기 풀이\n✔ sinigrin → 개자·정력자\n✗ sulphoraphene → 내복자\n✗ sennoside A → 대황\n✗ allicin → 대산·총백\n✗ linderane → 오약\n\n📊 족보 등급 A · 3년 출제\n핵심: 개자 → sinigrin"
+    },
+    {
+      "id": 4,
+      "question": "[대표 성분 · 견우자] 견우자의 대표 성분은?",
+      "choices": [
+        "hyoscyamine",
+        "linderane",
+        "pharbitin",
+        "lilioside",
+        "atratoside"
+      ],
+      "answer": "pharbitin",
+      "explanation": "견우자 → pharbitin\n\n보기 풀이\n✔ pharbitin → 견우자\n✗ atratoside → 백미\n✗ hyoscyamine → 스코폴리아근·벨라돈나근·다투라엽\n✗ lilioside → 백합\n✗ linderane → 오약\n\n📊 족보 등급 A · 3년 출제\n핵심: 견우자 → pharbitin"
+    },
+    {
+      "id": 5,
+      "question": "[대표 성분 · 결명자] 결명자의 대표 성분은?",
+      "choices": [
+        "sennoside A",
+        "alizarin",
+        "atractylon",
+        "onjisaponin",
+        "chrysophanol"
+      ],
+      "answer": "chrysophanol",
+      "explanation": "결명자 → chrysophanol\n\n보기 풀이\n✔ chrysophanol → 하수오·대황·결명자\n✗ alizarin → 천초근·파극천\n✗ sennoside A → 대황\n✗ onjisaponin → 원지\n✗ atractylon → 백출·창출\n\n📊 족보 등급 C\n핵심: 결명자 → chrysophanol"
+    },
+    {
+      "id": 6,
+      "question": "[대표 성분 · 괄루인] 괄루인의 대표 성분은?",
+      "choices": [
+        "betulinic acid",
+        "alisol A·B",
+        "karounidiol",
+        "stemonine",
+        "cylindrin"
+      ],
+      "answer": "karounidiol",
+      "explanation": "괄루인 → karounidiol\n\n보기 풀이\n✔ karounidiol → 괄루인\n✗ betulinic acid → 삼릉\n✗ alisol A·B → 택사\n✗ cylindrin → 모근\n✗ stemonine → 백부근\n\n📊 족보 등급 S · 5년 출제\n핵심: 괄루인 → karounidiol"
+    },
+    {
+      "id": 7,
+      "question": "[대표 성분 · 내복자] 내복자의 대표 성분은?",
+      "choices": [
+        "sinigrin",
+        "sulphoraphene",
+        "gentiopicroside",
+        "hyperoside",
+        "berberine"
+      ],
+      "answer": "sulphoraphene",
+      "explanation": "내복자 → sulphoraphene\n\n보기 풀이\n✔ sulphoraphene → 내복자\n✗ sinigrin → 개자·정력자\n✗ hyperoside → 토사자\n✗ berberine → 칼룸바·현호색·황련·히드라스티스근\n✗ gentiopicroside → 용담·진교\n\n📊 족보 등급 C\n핵심: 내복자 → sulphoraphene"
+    },
+    {
+      "id": 8,
+      "question": "[대표 성분 · 대풍자] 대풍자의 대표 성분은?",
+      "choices": [
+        "sulphoraphene",
+        "hydnocarpic acid",
+        "smilax saponin",
+        "tanshinone IIA",
+        "phorbol ester"
+      ],
+      "answer": "hydnocarpic acid",
+      "explanation": "대풍자 → hydnocarpic acid\n\n보기 풀이\n✔ hydnocarpic acid → 대풍자\n✗ sulphoraphene → 내복자\n✗ tanshinone IIA → 단삼\n✗ phorbol ester → 파두\n✗ smilax saponin → 토복령\n\n📊 족보 등급 A · 3년 출제\n핵심: 대풍자 → hydnocarpic acid"
+    },
+    {
+      "id": 9,
+      "question": "[대표 성분 · 백자인] 백자인의 대표 성분은?",
+      "choices": [
+        "cedrol",
+        "atractylon",
+        "cyperene",
+        "linderane",
+        "β-eudesmol"
+      ],
+      "answer": "cedrol",
+      "explanation": "백자인 → cedrol\n\n보기 풀이\n✔ cedrol → 백자인\n✗ cyperene → 향부자\n✗ linderane → 오약\n✗ atractylon → 백출·창출\n✗ β-eudesmol → 창출\n\n📊 족보 등급 B · 1년 출제\n핵심: 백자인 → cedrol"
+    },
+    {
+      "id": 10,
+      "question": "[대표 성분 · 보골지] 보골지의 대표 성분은?",
+      "choices": [
+        "psoralen",
+        "baicalin",
+        "paeoniflorin",
+        "nodakenin",
+        "oxypeucedanin"
+      ],
+      "answer": "psoralen",
+      "explanation": "보골지 → psoralen\n\n보기 풀이\n✔ psoralen → 방풍·백지·해방풍·보골지\n✗ nodakenin → 강활·당귀·전호\n✗ oxypeucedanin → 강활·백지\n✗ paeoniflorin → 작약\n✗ baicalin → 황금\n\n📊 족보 등급 A · 3년 출제\n핵심: 보골지 → psoralen"
+    },
+    {
+      "id": 11,
+      "question": "[대표 성분 · 빈랑자] 빈랑자의 대표 성분은?",
+      "choices": [
+        "arecoline",
+        "nodakenin",
+        "tectorigenin",
+        "prunuside",
+        "paeoniflorin"
+      ],
+      "answer": "arecoline",
+      "explanation": "빈랑자 → arecoline\n\n보기 풀이\n✔ arecoline → 빈랑자\n✗ prunuside → 욱리인\n✗ nodakenin → 강활·당귀·전호\n✗ paeoniflorin → 작약\n✗ tectorigenin → 갈화\n\n📊 족보 등급 B · 1년 출제\n핵심: 빈랑자 → arecoline"
+    },
+    {
+      "id": 12,
+      "question": "[대표 성분 · 산조인] 산조인의 대표 성분은?",
+      "choices": [
+        "sanjoinine A",
+        "β-asarone",
+        "amygdalin",
+        "falcarindiol",
+        "palmatine"
+      ],
+      "answer": "sanjoinine A",
+      "explanation": "산조인 → sanjoinine A\n\n보기 풀이\n✔ sanjoinine A → 산조인\n✗ palmatine → 칼룸바·현호색·황련\n✗ falcarindiol → 강활·일당귀·전호·천궁\n✗ β-asarone → 석창포\n✗ amygdalin → 행인·고편도·도인·욱리인\n\n📊 족보 등급 A · 2년 출제\n핵심: 산조인 → sanjoinine A"
+    },
+    {
+      "id": 13,
+      "question": "[대표 성분 · 스트로판투스] 스트로판투스의 대표 성분은?",
+      "choices": [
+        "phorbol ester",
+        "helveticoside",
+        "paeoniflorin",
+        "G-strophanthin",
+        "corydaline"
+      ],
+      "answer": "G-strophanthin",
+      "explanation": "스트로판투스 → G-strophanthin\n\n보기 풀이\n✔ G-strophanthin → 스트로판투스\n✗ helveticoside → 정력자\n✗ paeoniflorin → 작약\n✗ phorbol ester → 파두\n✗ corydaline → 현호색\n\n📊 족보 등급 B · 1년 출제\n핵심: 스트로판투스 → G-strophanthin"
+    },
+    {
+      "id": 14,
+      "question": "[대표 성분 · 아마인] 아마인의 대표 성분은?",
+      "choices": [
+        "amygdalin",
+        "helveticoside",
+        "sinigrin",
+        "linamarin",
+        "atractylon"
+      ],
+      "answer": "linamarin",
+      "explanation": "아마인 → linamarin\n\n보기 풀이\n✔ linamarin → 아마인\n✗ amygdalin → 행인·고편도·도인·욱리인\n✗ atractylon → 백출·창출\n✗ sinigrin → 개자·정력자\n✗ helveticoside → 정력자\n\n📊 족보 등급 A · 3년 출제\n핵심: 아마인 → linamarin"
+    },
+    {
+      "id": 15,
+      "question": "[대표 성분 · 연자육] 연자육의 대표 성분은?",
+      "choices": [
+        "jervine",
+        "sinomenine",
+        "armepavine",
+        "emetine",
+        "aconitine"
+      ],
+      "answer": "armepavine",
+      "explanation": "연자육 → armepavine\n\n보기 풀이\n✔ armepavine → 연자육\n✗ emetine → 토근\n✗ sinomenine → 방기\n✗ jervine → 여로\n✗ aconitine → 부자·천오·초오\n\n📊 족보 등급 C\n핵심: 연자육 → armepavine"
+    },
+    {
+      "id": 16,
+      "question": "[대표 성분 · 육두구] 육두구의 대표 성분은?",
+      "choices": [
+        "alisol A·B",
+        "methyleugenol",
+        "myristicin",
+        "β-asarone",
+        "colchicine"
+      ],
+      "answer": "myristicin",
+      "explanation": "육두구 → myristicin\n\n보기 풀이\n✔ myristicin → 육두구\n✗ methyleugenol → 세신·석창포\n✗ β-asarone → 석창포\n✗ alisol A·B → 택사\n✗ colchicine → 콜히쿰자\n\n📊 족보 등급 A · 3년 출제\n핵심: 육두구 → myristicin"
+    },
+    {
+      "id": 17,
+      "question": "[대표 성분 · 의이인] 의이인의 대표 성분은?",
+      "choices": [
+        "sulphoraphene",
+        "falcarindiol",
+        "matrine",
+        "chrysophanol",
+        "coixenolide"
+      ],
+      "answer": "coixenolide",
+      "explanation": "의이인 → coixenolide\n\n보기 풀이\n✔ coixenolide → 의이인\n✗ falcarindiol → 강활·일당귀·전호·천궁\n✗ matrine → 고삼\n✗ chrysophanol → 하수오·대황·결명자\n✗ sulphoraphene → 내복자\n\n📊 족보 등급 A · 2년 출제\n핵심: 의이인 → coixenolide"
+    },
+    {
+      "id": 18,
+      "question": "[대표 성분 · 정력자] 정력자의 대표 성분은?",
+      "choices": [
+        "corydaline",
+        "helveticoside",
+        "G-strophanthin",
+        "berberine",
+        "dichotomin"
+      ],
+      "answer": "helveticoside",
+      "explanation": "정력자 → helveticoside\n\n보기 풀이\n✔ helveticoside → 정력자\n✗ G-strophanthin → 스트로판투스\n✗ corydaline → 현호색\n✗ dichotomin → 은시호\n✗ berberine → 칼룸바·현호색·황련·히드라스티스근\n\n📊 족보 등급 C\n핵심: 정력자 → helveticoside"
+    },
+    {
+      "id": 19,
+      "question": "[대표 성분 · 차전자] 차전자의 대표 성분은?",
+      "choices": [
+        "stemonine",
+        "plantasan",
+        "loganin",
+        "sibiricoside",
+        "amygdalin"
+      ],
+      "answer": "plantasan",
+      "explanation": "차전자 → plantasan\n\n보기 풀이\n✔ plantasan → 차전자\n✗ sibiricoside → 황정\n✗ loganin → 속단·호미카\n✗ stemonine → 백부근\n✗ amygdalin → 행인·고편도·도인·욱리인\n\n📊 족보 등급 C\n핵심: 차전자 → plantasan"
+    },
+    {
+      "id": 20,
+      "question": "[대표 성분 · 카라발두] 카라발두의 대표 성분은?",
+      "choices": [
+        "strychnine",
+        "gastrodin",
+        "physostigmine",
+        "reserpine",
+        "myristicin"
+      ],
+      "answer": "physostigmine",
+      "explanation": "카라발두 → physostigmine\n\n보기 풀이\n✔ physostigmine → 카라발두\n✗ reserpine → 인도사목\n✗ strychnine → 호미카\n✗ myristicin → 육두구\n✗ gastrodin → 천마\n\n📊 족보 등급 A · 3년 출제\n핵심: 카라발두 → physostigmine"
+    },
+    {
+      "id": 21,
+      "question": "[대표 성분 · 커피두] 커피두의 대표 성분은?",
+      "choices": [
+        "gentiopicrin",
+        "shikonin",
+        "caffeine",
+        "monotropein",
+        "reserpine"
+      ],
+      "answer": "caffeine",
+      "explanation": "커피두 → caffeine\n\n보기 풀이\n✔ caffeine → 커피두\n✗ gentiopicrin → 용담·겐티아나근\n✗ monotropein → 파극천\n✗ shikonin → 자근\n✗ reserpine → 인도사목\n\n📊 족보 등급 B · 1년 출제\n핵심: 커피두 → caffeine"
+    },
+    {
+      "id": 22,
+      "question": "[대표 성분 · 콜히쿰자] 콜히쿰자의 대표 성분은?",
+      "choices": [
+        "betulinic acid",
+        "asparacoside",
+        "colchicine",
+        "shikonin",
+        "emetine"
+      ],
+      "answer": "colchicine",
+      "explanation": "콜히쿰자 → colchicine\n\n보기 풀이\n✔ colchicine → 콜히쿰자\n✗ emetine → 토근\n✗ betulinic acid → 삼릉\n✗ shikonin → 자근\n✗ asparacoside → 천문동\n\n📊 족보 등급 C\n핵심: 콜히쿰자 → colchicine"
+    },
+    {
+      "id": 23,
+      "question": "[대표 성분 · 토사자] 토사자의 대표 성분은?",
+      "choices": [
+        "hyoscyamine",
+        "hyperoside",
+        "prunuside",
+        "baicalin",
+        "lilioside"
+      ],
+      "answer": "hyperoside",
+      "explanation": "토사자 → hyperoside\n\n보기 풀이\n✔ hyperoside → 토사자\n✗ baicalin → 황금\n✗ prunuside → 욱리인\n✗ lilioside → 백합\n✗ hyoscyamine → 스코폴리아근·벨라돈나근·다투라엽\n\n📊 족보 등급 B · 1년 출제\n핵심: 토사자 → hyperoside"
+    },
+    {
+      "id": 24,
+      "question": "[대표 성분 · 파두] 파두의 대표 성분은?",
+      "choices": [
+        "phorbol ester",
+        "praeruptorin A·B",
+        "acteoside",
+        "linamarin",
+        "harpagide"
+      ],
+      "answer": "phorbol ester",
+      "explanation": "파두 → phorbol ester\n\n보기 풀이\n✔ phorbol ester → 파두\n✗ harpagide → 현삼\n✗ acteoside → 한속단·지황·차전자\n✗ linamarin → 아마인\n✗ praeruptorin A·B → 전호\n\n📊 족보 등급 A · 3년 출제\n핵심: 파두 → phorbol ester"
+    },
+    {
+      "id": 25,
+      "question": "[대표 성분 · 행인] 행인의 대표 성분은?",
+      "choices": [
+        "linamarin",
+        "rotenone",
+        "amygdalin",
+        "shikonin",
+        "berberine"
+      ],
+      "answer": "amygdalin",
+      "explanation": "행인 → amygdalin\n\n보기 풀이\n✔ amygdalin → 행인·고편도·도인·욱리인\n✗ linamarin → 아마인\n✗ berberine → 칼룸바·현호색·황련·히드라스티스근\n✗ shikonin → 자근\n✗ rotenone → 데리스근\n\n📊 족보 등급 B · 1년 출제\n핵심: 행인 → amygdalin"
+    },
+    {
+      "id": 26,
+      "question": "[대표 성분 · 고편도] 고편도의 대표 성분은?",
+      "choices": [
+        "nupharidine",
+        "lilioside",
+        "linamarin",
+        "sibiricoside",
+        "amygdalin"
+      ],
+      "answer": "amygdalin",
+      "explanation": "고편도 → amygdalin\n\n보기 풀이\n✔ amygdalin → 행인·고편도·도인·욱리인\n✗ linamarin → 아마인\n✗ sibiricoside → 황정\n✗ nupharidine → 천골\n✗ lilioside → 백합\n\n📊 족보 등급 B · 1년 출제\n핵심: 고편도 → amygdalin"
+    },
+    {
+      "id": 27,
+      "question": "[대표 성분 · 도인] 도인의 대표 성분은?",
+      "choices": [
+        "curzerenone",
+        "dioscin",
+        "cyperene",
+        "linamarin",
+        "amygdalin"
+      ],
+      "answer": "amygdalin",
+      "explanation": "도인 → amygdalin\n\n보기 풀이\n✔ amygdalin → 행인·고편도·도인·욱리인\n✗ linamarin → 아마인\n✗ dioscin → 산약·토복령\n✗ curzerenone → 아출\n✗ cyperene → 향부자\n\n📊 족보 등급 C\n핵심: 도인 → amygdalin"
+    },
+    {
+      "id": 28,
+      "question": "[대표 성분 · 욱리인] 욱리인의 대표 성분은?",
+      "choices": [
+        "prunuside",
+        "baicalin",
+        "dioscin",
+        "hyperoside",
+        "allicin"
+      ],
+      "answer": "prunuside",
+      "explanation": "욱리인 → prunuside\n\n보기 풀이\n✔ prunuside → 욱리인\n✗ baicalin → 황금\n✗ hyperoside → 토사자\n✗ dioscin → 산약·토복령\n✗ allicin → 대산·총백\n\n📊 족보 등급 C\n핵심: 욱리인 → prunuside"
+    },
+    {
+      "id": 29,
+      "question": "[대표 성분 · 호미카] 호미카의 대표 성분은?",
+      "choices": [
+        "colchicine",
+        "arecoline",
+        "physostigmine",
+        "strychnine",
+        "reserpine"
+      ],
+      "answer": "strychnine",
+      "explanation": "호미카 → strychnine\n\n보기 풀이\n✔ strychnine → 호미카\n✗ reserpine → 인도사목\n✗ physostigmine → 카라발두\n✗ arecoline → 빈랑자\n✗ colchicine → 콜히쿰자\n\n📊 족보 등급 A · 3년 출제\n핵심: 호미카 → strychnine"
+    }
+  ]
+}

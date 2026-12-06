@@ -1,0 +1,384 @@
+{
+  "deckId": "pharmacognosy-final-ax-comp-r3-2",
+  "subject": "생약학",
+  "title": "🎯 축: 대표 성분 3회전 (2/3) 10~12주",
+  "questions": [
+    {
+      "id": 1,
+      "question": "[대표 성분 · 인도사목] 생약과 대표 성분의 연결이 틀린 것은?",
+      "choices": [
+        "택사 — alisol A·B",
+        "하수오 — 2",
+        "내복자 — sulphoraphene",
+        "인도사목 — strychnine",
+        "히드라스티스근 — berberine"
+      ],
+      "answer": "인도사목 — strychnine",
+      "explanation": "✗ 인도사목은(는) \"strychnine\"가 아니라 \"reserpine\"\n✔ 하수오 — 2\n✔ 택사 — alisol A·B\n✔ 히드라스티스근 — berberine\n✔ 내복자 — sulphoraphene\n\n📊 족보 등급 S · 6년 출제\n핵심: 인도사목 → reserpine"
+    },
+    {
+      "id": 2,
+      "question": "[대표 성분 · 인삼] 생약과 대표 성분의 연결이 틀린 것은?",
+      "choices": [
+        "모근 — cylindrin",
+        "빈랑자 — arecoline",
+        "인삼 — karounidiol",
+        "아출 — curzerenone",
+        "황금 — baicalin"
+      ],
+      "answer": "인삼 — karounidiol",
+      "explanation": "✗ 인삼은(는) \"karounidiol\"가 아니라 \"ginsenoside Rb₁\"\n✔ 모근 — cylindrin\n✔ 황금 — baicalin\n✔ 아출 — curzerenone\n✔ 빈랑자 — arecoline\n\n📊 족보 등급 S · 4년 출제\n핵심: 인삼 → ginsenoside Rb₁"
+    },
+    {
+      "id": 3,
+      "question": "[대표 성분 · 홍삼] 생약과 대표 성분의 연결이 틀린 것은?",
+      "choices": [
+        "고삼 — matrine",
+        "파두 — phorbol ester",
+        "방풍 — hamaudol",
+        "홍삼 — nupharidine",
+        "천초근 — alizarin"
+      ],
+      "answer": "홍삼 — nupharidine",
+      "explanation": "✗ 홍삼은(는) \"nupharidine\"가 아니라 \"ginsenoside Rg₃\"\n✔ 고삼 — matrine\n✔ 방풍 — hamaudol\n✔ 파두 — phorbol ester\n✔ 천초근 — alizarin\n\n📊 족보 등급 A · 3년 출제\n핵심: 홍삼 → ginsenoside Rg₃"
+    },
+    {
+      "id": 4,
+      "question": "[대표 성분 · 자근] 생약과 대표 성분의 연결이 틀린 것은?",
+      "choices": [
+        "견우자 — pharbitin",
+        "용담 — gentiopicroside",
+        "일당귀 — ligustilide",
+        "황정 — sibiricoside",
+        "자근 — chrysophanol"
+      ],
+      "answer": "자근 — chrysophanol",
+      "explanation": "✗ 자근은(는) \"chrysophanol\"가 아니라 \"shikonin\"\n✔ 견우자 — pharbitin\n✔ 일당귀 — ligustilide\n✔ 용담 — gentiopicroside\n✔ 황정 — sibiricoside\n\n📊 족보 등급 S · 4년 출제\n핵심: 자근 → shikonin"
+    },
+    {
+      "id": 5,
+      "question": "[대표 성분 · 작약] 생약과 대표 성분의 연결이 틀린 것은?",
+      "choices": [
+        "작약 — rotenone",
+        "백부근 — stemonine",
+        "육두구 — myristicin",
+        "갈근 — puerarin",
+        "지황 — catalpol"
+      ],
+      "answer": "작약 — rotenone",
+      "explanation": "✗ 작약은(는) \"rotenone\"가 아니라 \"paeoniflorin\"\n✔ 백부근 — stemonine\n✔ 갈근 — puerarin\n✔ 지황 — catalpol\n✔ 육두구 — myristicin\n\n📊 족보 등급 A · 3년 출제\n핵심: 작약 → paeoniflorin"
+    },
+    {
+      "id": 6,
+      "question": "[대표 성분 · 지유] 생약과 대표 성분의 연결이 틀린 것은?",
+      "choices": [
+        "하수오 — 2",
+        "은시호 — dichotomin",
+        "갈화 — tectorigenin",
+        "고삼 — matrine",
+        "지유 — armepavine"
+      ],
+      "answer": "지유 — armepavine",
+      "explanation": "✗ 지유은(는) \"armepavine\"가 아니라 \"sanguiin H-6\"\n✔ 하수오 — 2\n✔ 고삼 — matrine\n✔ 갈화 — tectorigenin\n✔ 은시호 — dichotomin\n\n📊 족보 등급 A · 3년 출제\n핵심: 지유 → sanguiin H-6"
+    },
+    {
+      "id": 7,
+      "question": "[대표 성분 · 지황] 생약과 대표 성분의 연결이 틀린 것은?",
+      "choices": [
+        "고삼 — matrine",
+        "목향 — costunolide",
+        "지황 — dichotomin",
+        "내복자 — sulphoraphene",
+        "오약 — linderane"
+      ],
+      "answer": "지황 — dichotomin",
+      "explanation": "✗ 지황은(는) \"dichotomin\"가 아니라 \"catalpol\"\n✔ 고삼 — matrine\n✔ 목향 — costunolide\n✔ 내복자 — sulphoraphene\n✔ 오약 — linderane\n\n📊 족보 등급 S · 5년 출제\n핵심: 지황 → catalpol"
+    },
+    {
+      "id": 8,
+      "question": "[대표 성분 · 숙지황] 생약과 대표 성분의 연결이 틀린 것은?",
+      "choices": [
+        "길초근 — valerenic acid",
+        "숙지황 — monotropein",
+        "호미카 — strychnine",
+        "작약 — paeoniflorin",
+        "산약 — dioscin"
+      ],
+      "answer": "숙지황 — monotropein",
+      "explanation": "✗ 숙지황은(는) \"monotropein\"가 아니라 \"catalpol\"\n✔ 길초근 — valerenic acid\n✔ 호미카 — strychnine\n✔ 산약 — dioscin\n✔ 작약 — paeoniflorin\n\n📊 족보 등급 S · 6년 출제\n핵심: 숙지황 → catalpol"
+    },
+    {
+      "id": 9,
+      "question": "[대표 성분 · 칼룸바] 생약과 대표 성분의 연결이 틀린 것은?",
+      "choices": [
+        "생강 — 6-gingerol",
+        "산약 — dioscin",
+        "욱리인 — prunuside",
+        "자근 — shikonin",
+        "칼룸바 — reserpine"
+      ],
+      "answer": "칼룸바 — reserpine",
+      "explanation": "✗ 칼룸바은(는) \"reserpine\"가 아니라 \"palmatine\"\n✔ 산약 — dioscin\n✔ 욱리인 — prunuside\n✔ 자근 — shikonin\n✔ 생강 — 6-gingerol\n\n📊 족보 등급 A · 3년 출제\n핵심: 칼룸바 → palmatine"
+    },
+    {
+      "id": 10,
+      "question": "[대표 성분 · 토근] 생약과 대표 성분의 연결이 틀린 것은?",
+      "choices": [
+        "천초근 — alizarin",
+        "용담 — gentiopicroside",
+        "건강 — 6-shogaol",
+        "지유 — sanguiin H-6",
+        "토근 — sinomenine"
+      ],
+      "answer": "토근 — sinomenine",
+      "explanation": "✗ 토근은(는) \"sinomenine\"가 아니라 \"emetine\"\n✔ 지유 — sanguiin H-6\n✔ 천초근 — alizarin\n✔ 용담 — gentiopicroside\n✔ 건강 — 6-shogaol\n\n📊 족보 등급 S · 4년 출제\n핵심: 토근 → emetine"
+    },
+    {
+      "id": 11,
+      "question": "[대표 성분 · 하수오] 생약과 대표 성분의 연결이 틀린 것은?",
+      "choices": [
+        "한속단 — acteoside",
+        "은시호 — dichotomin",
+        "하수오 — β-eudesmol",
+        "카라발두 — physostigmine",
+        "천초근 — alizarin"
+      ],
+      "answer": "하수오 — β-eudesmol",
+      "explanation": "✗ 하수오은(는) \"β-eudesmol\"가 아니라 \"2\"\n✔ 카라발두 — physostigmine\n✔ 한속단 — acteoside\n✔ 은시호 — dichotomin\n✔ 천초근 — alizarin\n\n📊 족보 등급 S · 4년 출제\n핵심: 하수오 → 2"
+    },
+    {
+      "id": 12,
+      "question": "[대표 성분 · 현삼] 생약과 대표 성분의 연결이 틀린 것은?",
+      "choices": [
+        "백자인 — cedrol",
+        "파극천 — monotropein",
+        "감초 — glycyrrhizin",
+        "현삼 — plantasan",
+        "욱리인 — prunuside"
+      ],
+      "answer": "현삼 — plantasan",
+      "explanation": "✗ 현삼은(는) \"plantasan\"가 아니라 \"harpagide\"\n✔ 백자인 — cedrol\n✔ 욱리인 — prunuside\n✔ 파극천 — monotropein\n✔ 감초 — glycyrrhizin\n\n📊 족보 등급 S · 5년 출제\n핵심: 현삼 → harpagide"
+    },
+    {
+      "id": 13,
+      "question": "[대표 성분 · 황금] 생약과 대표 성분의 연결이 틀린 것은?",
+      "choices": [
+        "데리스근 — rotenone",
+        "황금 — hyperoside",
+        "반하 — homogentisic acid",
+        "승마 — cimifugin",
+        "도인 — amygdalin"
+      ],
+      "answer": "황금 — hyperoside",
+      "explanation": "✗ 황금은(는) \"hyperoside\"가 아니라 \"baicalin\"\n✔ 승마 — cimifugin\n✔ 데리스근 — rotenone\n✔ 반하 — homogentisic acid\n✔ 도인 — amygdalin\n\n📊 족보 등급 S · 4년 출제\n핵심: 황금 → baicalin"
+    },
+    {
+      "id": 14,
+      "question": "[대표 성분 · 황기] 생약과 대표 성분의 연결이 틀린 것은?",
+      "choices": [
+        "건강 — 6-shogaol",
+        "총백 — allicin",
+        "대극 — ingol",
+        "육두구 — myristicin",
+        "황기 — puerarin"
+      ],
+      "answer": "황기 — puerarin",
+      "explanation": "✗ 황기은(는) \"puerarin\"가 아니라 \"formononetin\"\n✔ 육두구 — myristicin\n✔ 대극 — ingol\n✔ 건강 — 6-shogaol\n✔ 총백 — allicin\n\n📊 족보 등급 S · 4년 출제\n핵심: 황기 → formononetin"
+    },
+    {
+      "id": 15,
+      "question": "[대표 성분 · 건강] 생약과 대표 성분의 연결이 틀린 것은?",
+      "choices": [
+        "방기 — sinomenine",
+        "건강 — glycyrrhizin",
+        "시호 — saikosaponin a·d",
+        "인삼 — ginsenoside Rb₁",
+        "길경 — platycodin D"
+      ],
+      "answer": "건강 — glycyrrhizin",
+      "explanation": "✗ 건강은(는) \"glycyrrhizin\"가 아니라 \"6-shogaol\"\n✔ 방기 — sinomenine\n✔ 시호 — saikosaponin a·d\n✔ 길경 — platycodin D\n✔ 인삼 — ginsenoside Rb₁\n\n📊 족보 등급 A · 3년 출제\n핵심: 건강 → 6-shogaol"
+    },
+    {
+      "id": 16,
+      "question": "[대표 성분 · 생강] 생약과 대표 성분의 연결이 틀린 것은?",
+      "choices": [
+        "생강 — myristicin",
+        "결명자 — chrysophanol",
+        "창출 — β-eudesmol",
+        "정력자 — helveticoside",
+        "석창포 — β-asarone"
+      ],
+      "answer": "생강 — myristicin",
+      "explanation": "✗ 생강은(는) \"myristicin\"가 아니라 \"6-gingerol\"\n✔ 석창포 — β-asarone\n✔ 결명자 — chrysophanol\n✔ 창출 — β-eudesmol\n✔ 정력자 — helveticoside\n\n📊 족보 등급 A · 2년 출제\n핵심: 생강 → 6-gingerol"
+    },
+    {
+      "id": 17,
+      "question": "[대표 성분 · 대산] 생약과 대표 성분의 연결이 틀린 것은?",
+      "choices": [
+        "대산 — atractylon",
+        "전호 — praeruptorin A·B",
+        "대풍자 — hydnocarpic acid",
+        "차전자 — plantasan",
+        "방풍 — hamaudol"
+      ],
+      "answer": "대산 — atractylon",
+      "explanation": "✗ 대산은(는) \"atractylon\"가 아니라 \"alliin\"\n✔ 차전자 — plantasan\n✔ 전호 — praeruptorin A·B\n✔ 방풍 — hamaudol\n✔ 대풍자 — hydnocarpic acid\n\n📊 족보 등급 A · 3년 출제\n핵심: 대산 → alliin"
+    },
+    {
+      "id": 18,
+      "question": "[대표 성분 · 대황] 생약과 대표 성분의 연결이 틀린 것은?",
+      "choices": [
+        "백부근 — stemonine",
+        "진교 — gentiopicroside",
+        "토근 — emetine",
+        "아출 — curzerenone",
+        "대황 — sibiricoside"
+      ],
+      "answer": "대황 — sibiricoside",
+      "explanation": "✗ 대황은(는) \"sibiricoside\"가 아니라 \"sennoside A\"\n✔ 아출 — curzerenone\n✔ 백부근 — stemonine\n✔ 진교 — gentiopicroside\n✔ 토근 — emetine\n\n📊 족보 등급 A · 3년 출제\n핵심: 대황 → sennoside A"
+    },
+    {
+      "id": 19,
+      "question": "[대표 성분 · 반하] 생약과 대표 성분의 연결이 틀린 것은?",
+      "choices": [
+        "반하 — sulphoraphene",
+        "전호 — praeruptorin A·B",
+        "백출 — atractylon",
+        "다투라엽 — hyoscyamine",
+        "현호색 — corydaline"
+      ],
+      "answer": "반하 — sulphoraphene",
+      "explanation": "✗ 반하은(는) \"sulphoraphene\"가 아니라 \"homogentisic acid\"\n✔ 전호 — praeruptorin A·B\n✔ 백출 — atractylon\n✔ 현호색 — corydaline\n✔ 다투라엽 — hyoscyamine\n\n📊 족보 등급 A · 2년 출제\n핵심: 반하 → homogentisic acid"
+    },
+    {
+      "id": 20,
+      "question": "[대표 성분 · 방기] 생약과 대표 성분의 연결이 틀린 것은?",
+      "choices": [
+        "방기 — chrysophanol",
+        "백두옹 — pulsatilloside A~C",
+        "세신 — methyleugenol",
+        "의이인 — coixenolide",
+        "정력자 — helveticoside"
+      ],
+      "answer": "방기 — chrysophanol",
+      "explanation": "✗ 방기은(는) \"chrysophanol\"가 아니라 \"sinomenine\"\n✔ 의이인 — coixenolide\n✔ 백두옹 — pulsatilloside A~C\n✔ 세신 — methyleugenol\n✔ 정력자 — helveticoside\n\n📊 족보 등급 A · 3년 출제\n핵심: 방기 → sinomenine"
+    },
+    {
+      "id": 21,
+      "question": "[대표 성분 · 백출] 생약과 대표 성분의 연결이 틀린 것은?",
+      "choices": [
+        "백출 — curzerenone",
+        "해방풍 — falcarindiol",
+        "택사 — alisol A·B",
+        "토복령 — smilax saponin",
+        "숙지황 — catalpol"
+      ],
+      "answer": "백출 — curzerenone",
+      "explanation": "✗ 백출은(는) \"curzerenone\"가 아니라 \"atractylon\"\n✔ 해방풍 — falcarindiol\n✔ 택사 — alisol A·B\n✔ 숙지황 — catalpol\n✔ 토복령 — smilax saponin\n\n📊 족보 등급 S · 4년 출제\n핵심: 백출 → atractylon"
+    },
+    {
+      "id": 22,
+      "question": "[대표 성분 · 창출] 생약과 대표 성분의 연결이 틀린 것은?",
+      "choices": [
+        "오약 — linderane",
+        "감초 — glycyrrhizin",
+        "벨라돈나근 — hyoscyamine",
+        "창출 — myristicin",
+        "하수오 — 2"
+      ],
+      "answer": "창출 — myristicin",
+      "explanation": "✗ 창출은(는) \"myristicin\"가 아니라 \"β-eudesmol\"\n✔ 하수오 — 2\n✔ 오약 — linderane\n✔ 벨라돈나근 — hyoscyamine\n✔ 감초 — glycyrrhizin\n\n📊 족보 등급 S · 4년 출제\n핵심: 창출 → β-eudesmol"
+    },
+    {
+      "id": 23,
+      "question": "[대표 성분 · 백합] 생약과 대표 성분의 연결이 틀린 것은?",
+      "choices": [
+        "정력자 — helveticoside",
+        "백합 — costunolide",
+        "호미카 — strychnine",
+        "반하 — homogentisic acid",
+        "삼칠 — notoginsenoside R₁"
+      ],
+      "answer": "백합 — costunolide",
+      "explanation": "✗ 백합은(는) \"costunolide\"가 아니라 \"lilioside\"\n✔ 정력자 — helveticoside\n✔ 삼칠 — notoginsenoside R₁\n✔ 호미카 — strychnine\n✔ 반하 — homogentisic acid\n\n📊 족보 등급 A · 2년 출제\n핵심: 백합 → lilioside"
+    },
+    {
+      "id": 24,
+      "question": "[대표 성분 · 산약] 생약과 대표 성분의 연결이 틀린 것은?",
+      "choices": [
+        "전호 — praeruptorin A·B",
+        "우슬 — inokosterone",
+        "해방풍 — falcarindiol",
+        "속단 — loganin",
+        "산약 — asparacoside"
+      ],
+      "answer": "산약 — asparacoside",
+      "explanation": "✗ 산약은(는) \"asparacoside\"가 아니라 \"dioscin\"\n✔ 속단 — loganin\n✔ 전호 — praeruptorin A·B\n✔ 우슬 — inokosterone\n✔ 해방풍 — falcarindiol\n\n📊 족보 등급 A · 2년 출제\n핵심: 산약 → dioscin"
+    },
+    {
+      "id": 25,
+      "question": "[대표 성분 · 삼릉] 생약과 대표 성분의 연결이 틀린 것은?",
+      "choices": [
+        "커피두 — caffeine",
+        "용담 — gentiopicroside",
+        "파극천 — monotropein",
+        "생강 — 6-gingerol",
+        "삼릉 — sanjoinine A"
+      ],
+      "answer": "삼릉 — sanjoinine A",
+      "explanation": "✗ 삼릉은(는) \"sanjoinine A\"가 아니라 \"betulinic acid\"\n✔ 파극천 — monotropein\n✔ 생강 — 6-gingerol\n✔ 용담 — gentiopicroside\n✔ 커피두 — caffeine\n\n📊 족보 등급 S · 7년 출제\n핵심: 삼릉 → betulinic acid"
+    },
+    {
+      "id": 26,
+      "question": "[대표 성분 · 스코폴리아근] 생약과 대표 성분의 연결이 틀린 것은?",
+      "choices": [
+        "택사 — alisol A·B",
+        "방기 — sinomenine",
+        "작약 — paeoniflorin",
+        "스코폴리아근 — atratoside",
+        "숙지황 — catalpol"
+      ],
+      "answer": "스코폴리아근 — atratoside",
+      "explanation": "✗ 스코폴리아근은(는) \"atratoside\"가 아니라 \"hyoscyamine\"\n✔ 숙지황 — catalpol\n✔ 작약 — paeoniflorin\n✔ 방기 — sinomenine\n✔ 택사 — alisol A·B\n\n📊 족보 등급 A · 2년 출제\n핵심: 스코폴리아근 → hyoscyamine"
+    },
+    {
+      "id": 27,
+      "question": "[대표 성분 · 벨라돈나근] 생약과 대표 성분의 연결이 틀린 것은?",
+      "choices": [
+        "반하 — homogentisic acid",
+        "천초근 — alizarin",
+        "내복자 — sulphoraphene",
+        "벨라돈나근 — physostigmine",
+        "토사자 — hyperoside"
+      ],
+      "answer": "벨라돈나근 — physostigmine",
+      "explanation": "✗ 벨라돈나근은(는) \"physostigmine\"가 아니라 \"hyoscyamine\"\n✔ 내복자 — sulphoraphene\n✔ 반하 — homogentisic acid\n✔ 천초근 — alizarin\n✔ 토사자 — hyperoside\n\n📊 족보 등급 A · 2년 출제\n핵심: 벨라돈나근 → hyoscyamine"
+    },
+    {
+      "id": 28,
+      "question": "[대표 성분 · 다투라엽] 생약과 대표 성분의 연결이 틀린 것은?",
+      "choices": [
+        "다투라엽 — valerenic acid",
+        "초오 — aconitine",
+        "세네가 — senegin I~IV",
+        "토사자 — hyperoside",
+        "지모 — timosaponin A-III"
+      ],
+      "answer": "다투라엽 — valerenic acid",
+      "explanation": "✗ 다투라엽은(는) \"valerenic acid\"가 아니라 \"hyoscyamine\"\n✔ 지모 — timosaponin A-III\n✔ 세네가 — senegin I~IV\n✔ 초오 — aconitine\n✔ 토사자 — hyperoside\n\n📊 족보 등급 A · 2년 출제\n핵심: 다투라엽 → hyoscyamine"
+    },
+    {
+      "id": 29,
+      "question": "[대표 성분 · 승마] 생약과 대표 성분의 연결이 틀린 것은?",
+      "choices": [
+        "모근 — cylindrin",
+        "승마 — oxypeucedanin",
+        "절패모 — peimine",
+        "백두옹 — pulsatilloside A~C",
+        "향부자 — cyperene"
+      ],
+      "answer": "승마 — oxypeucedanin",
+      "explanation": "✗ 승마은(는) \"oxypeucedanin\"가 아니라 \"cimifugin\"\n✔ 백두옹 — pulsatilloside A~C\n✔ 절패모 — peimine\n✔ 모근 — cylindrin\n✔ 향부자 — cyperene\n\n📊 족보 등급 A · 3년 출제\n핵심: 승마 → cimifugin"
+    }
+  ]
+}

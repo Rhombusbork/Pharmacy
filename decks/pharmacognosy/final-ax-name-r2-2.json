@@ -1,0 +1,345 @@
+{
+  "deckId": "pharmacognosy-final-ax-name-r2-2",
+  "subject": "생약학",
+  "title": "🎯 축: 이름 2회전 (2/4) 10~11주",
+  "questions": [
+    {
+      "id": 1,
+      "question": "[이름 · 속단] Dipsaci Radix은(는) 어느 생약인가?",
+      "choices": [
+        "칼룸바",
+        "속단",
+        "전호",
+        "당귀",
+        "지황"
+      ],
+      "answer": "속단",
+      "explanation": "✔ 속단 → Dipsaci Radix\n✗ 칼룸바 → Calumbae Radix\n✗ 당귀 → Angelicae Gigantis Radix\n✗ 지황 → Rehmanniae Radix\n✗ 전호 → Peucedani Radix\n\n📊 족보 등급 S · 4년 출제\n핵심: 속단 → Dipsaci Radix"
+    },
+    {
+      "id": 2,
+      "question": "[이름 · 한속단] Phlomidis Radix은(는) 어느 생약인가?",
+      "choices": [
+        "인삼",
+        "진교",
+        "한속단",
+        "원지",
+        "당귀"
+      ],
+      "answer": "한속단",
+      "explanation": "✔ 한속단 → Phlomidis Radix\n✗ 원지 → Polygalae Radix\n✗ 진교 → Gentianae Macrophyllae Radix\n✗ 당귀 → Angelicae Gigantis Radix\n✗ 인삼 → Ginseng Radix\n\n📊 족보 등급 B · 1년 출제\n핵심: 한속단 → Phlomidis Radix"
+    },
+    {
+      "id": 3,
+      "question": "[이름 · 시호] Bupleuri Radix은(는) 어느 생약인가?",
+      "choices": [
+        "인삼",
+        "독활",
+        "방풍",
+        "시호",
+        "파극천"
+      ],
+      "answer": "시호",
+      "explanation": "✔ 시호 → Bupleuri Radix\n✗ 독활 → Araliae Continentalis Radix\n✗ 파극천 → Morindae Radix\n✗ 인삼 → Ginseng Radix\n✗ 방풍 → Saposhnikoviae Radix\n\n📊 족보 등급 S · 4년 출제\n핵심: 시호 → Bupleuri Radix"
+    },
+    {
+      "id": 4,
+      "question": "[이름 · 오약] Linderae Radix은(는) 어느 생약인가?",
+      "choices": [
+        "갈근",
+        "인삼",
+        "고삼",
+        "오약",
+        "작약"
+      ],
+      "answer": "오약",
+      "explanation": "✔ 오약 → Linderae Radix\n✗ 고삼 → Sophorae Radix\n✗ 갈근 → Puerariae Radix\n✗ 인삼 → Ginseng Radix\n✗ 작약 → Paeoniae Radix\n\n📊 족보 등급 B · 1년 출제\n핵심: 오약 → Linderae Radix"
+    },
+    {
+      "id": 5,
+      "question": "[이름 · 용담] Gentianae Scabrae Radix et Rhizoma은(는) 어느 생약인가?",
+      "choices": [
+        "백미",
+        "용담",
+        "겐티아나근",
+        "길초근",
+        "강활"
+      ],
+      "answer": "용담",
+      "explanation": "✔ 용담 → Gentianae Scabrae Radix et Rhizoma\n✗ 겐티아나근 → Gentianae Luteae Radix et Rhizoma\n✗ 길초근 → Valerianae Radix et Rhizoma\n✗ 백미 → Cynanchi Atrati Radix et Rhizoma\n✗ 강활 → Osterici seu Notopterygii Radix et Rhizoma\n\n📊 족보 등급 B · 1년 출제\n핵심: 용담 → Gentianae Scabrae Radix et Rhizoma"
+    },
+    {
+      "id": 6,
+      "question": "[이름 · 우슬] Achyranthis Radix은(는) 어느 생약인가?",
+      "choices": [
+        "우슬",
+        "진교",
+        "목향",
+        "한속단",
+        "단삼"
+      ],
+      "answer": "우슬",
+      "explanation": "✔ 우슬 → Achyranthis Radix\n✗ 목향 → Aucklandiae Radix\n✗ 한속단 → Phlomidis Radix\n✗ 진교 → Gentianae Macrophyllae Radix\n✗ 단삼 → Salviae Miltiorrhizae Radix\n\n📊 족보 등급 S · 4년 출제\n핵심: 우슬 → Achyranthis Radix"
+    },
+    {
+      "id": 7,
+      "question": "[이름 · 울금] Curcumae Radix은(는) 어느 생약인가?",
+      "choices": [
+        "방풍",
+        "백지",
+        "괄루근",
+        "파극천",
+        "울금"
+      ],
+      "answer": "울금",
+      "explanation": "✔ 울금 → Curcumae Radix\n✗ 방풍 → Saposhnikoviae Radix\n✗ 백지 → Angelicae Dahuricae Radix\n✗ 파극천 → Morindae Radix\n✗ 괄루근 → Trichosanthis Radix\n\n📊 족보 등급 S · 4년 출제\n핵심: 울금 → Curcumae Radix"
+    },
+    {
+      "id": 8,
+      "question": "[이름 · 원지] Polygalae Radix은(는) 어느 생약인가?",
+      "choices": [
+        "하수오",
+        "원지",
+        "일당귀",
+        "황기",
+        "갈근"
+      ],
+      "answer": "원지",
+      "explanation": "✔ 원지 → Polygalae Radix\n✗ 하수오 → Polygoni Multiflori Radix\n✗ 일당귀 → Japonicae Angelicae Radix\n✗ 황기 → Astragali Radix\n✗ 갈근 → Puerariae Radix\n\n📊 족보 등급 S · 6년 출제\n핵심: 원지 → Polygalae Radix"
+    },
+    {
+      "id": 9,
+      "question": "[이름 · 위령선] Clematidis Radix et Rhizoma은(는) 어느 생약인가?",
+      "choices": [
+        "길초근",
+        "토근",
+        "위령선",
+        "백미",
+        "겐티아나근"
+      ],
+      "answer": "위령선",
+      "explanation": "✔ 위령선 → Clematidis Radix et Rhizoma\n✗ 토근 → Ipecacuanhae Radix et Rhizoma\n✗ 백미 → Cynanchi Atrati Radix et Rhizoma\n✗ 길초근 → Valerianae Radix et Rhizoma\n✗ 겐티아나근 → Gentianae Luteae Radix et Rhizoma\n\n📊 족보 등급 S · 4년 출제\n핵심: 위령선 → Clematidis Radix et Rhizoma"
+    },
+    {
+      "id": 10,
+      "question": "[이름 · 은시호] Stellariae seu Gypsophilae Radix은(는) 어느 생약인가?",
+      "choices": [
+        "대극",
+        "진교",
+        "지유",
+        "은시호",
+        "백부근"
+      ],
+      "answer": "은시호",
+      "explanation": "✔ 은시호 → Stellariae seu Gypsophilae Radix\n✗ 백부근 → Stemonae Radix\n✗ 대극 → Euphorbiae Pekinensis Radix\n✗ 지유 → Sanguisorbae Radix\n✗ 진교 → Gentianae Macrophyllae Radix\n\n📊 족보 등급 A · 2년 출제\n핵심: 은시호 → Stellariae seu Gypsophilae Radix"
+    },
+    {
+      "id": 11,
+      "question": "[이름 · 인도사목] Rauwolfiae Radix은(는) 어느 생약인가?",
+      "choices": [
+        "목향",
+        "은시호",
+        "당귀",
+        "인도사목",
+        "백부근"
+      ],
+      "answer": "인도사목",
+      "explanation": "✔ 인도사목 → Rauwolfiae Radix\n✗ 백부근 → Stemonae Radix\n✗ 은시호 → Stellariae seu Gypsophilae Radix\n✗ 당귀 → Angelicae Gigantis Radix\n✗ 목향 → Aucklandiae Radix\n\n📊 족보 등급 S · 6년 출제\n핵심: 인도사목 → Rauwolfiae Radix"
+    },
+    {
+      "id": 12,
+      "question": "[이름 · 인삼] Ginseng Radix은(는) 어느 생약인가?",
+      "choices": [
+        "인삼",
+        "황기",
+        "목향",
+        "괄루근",
+        "세네가"
+      ],
+      "answer": "인삼",
+      "explanation": "✔ 인삼 → Ginseng Radix\n✗ 황기 → Astragali Radix\n✗ 괄루근 → Trichosanthis Radix\n✗ 목향 → Aucklandiae Radix\n✗ 세네가 → Senegae Radix\n\n📊 족보 등급 S · 4년 출제\n핵심: 인삼 → Ginseng Radix"
+    },
+    {
+      "id": 13,
+      "question": "[이름 · 홍삼] Ginseng Radix Rubra은(는) 어느 생약인가?",
+      "choices": [
+        "삼칠",
+        "목향",
+        "건강",
+        "인삼",
+        "홍삼"
+      ],
+      "answer": "홍삼",
+      "explanation": "✔ 홍삼 → Ginseng Radix Rubra\n✗ 인삼 → Ginseng Radix\n✗ 건강 → Zingiberis Rhizoma\n✗ 삼칠 → Notoginseng Radix et Rhizoma\n✗ 목향 → Aucklandiae Radix\n\n📊 족보 등급 A · 3년 출제\n핵심: 홍삼 → Ginseng Radix Rubra"
+    },
+    {
+      "id": 14,
+      "question": "[이름 · 자근] Lithospermi Radix은(는) 어느 생약인가?",
+      "choices": [
+        "은시호",
+        "자근",
+        "우슬",
+        "울금",
+        "진교"
+      ],
+      "answer": "자근",
+      "explanation": "✔ 자근 → Lithospermi Radix\n✗ 울금 → Curcumae Radix\n✗ 은시호 → Stellariae seu Gypsophilae Radix\n✗ 우슬 → Achyranthis Radix\n✗ 진교 → Gentianae Macrophyllae Radix\n\n📊 족보 등급 S · 4년 출제\n핵심: 자근 → Lithospermi Radix"
+    },
+    {
+      "id": 15,
+      "question": "[이름 · 작약] Paeoniae Radix은(는) 어느 생약인가?",
+      "choices": [
+        "칼룸바",
+        "작약",
+        "진교",
+        "원지",
+        "시호"
+      ],
+      "answer": "작약",
+      "explanation": "✔ 작약 → Paeoniae Radix\n✗ 진교 → Gentianae Macrophyllae Radix\n✗ 칼룸바 → Calumbae Radix\n✗ 원지 → Polygalae Radix\n✗ 시호 → Bupleuri Radix\n\n📊 족보 등급 A · 3년 출제\n핵심: 작약 → Paeoniae Radix"
+    },
+    {
+      "id": 16,
+      "question": "[이름 · 전호] Peucedani Radix은(는) 어느 생약인가?",
+      "choices": [
+        "현삼",
+        "황기",
+        "우슬",
+        "백지",
+        "전호"
+      ],
+      "answer": "전호",
+      "explanation": "✔ 전호 → Peucedani Radix\n✗ 백지 → Angelicae Dahuricae Radix\n✗ 우슬 → Achyranthis Radix\n✗ 현삼 → Scrophulariae Radix\n✗ 황기 → Astragali Radix\n\n📊 족보 등급 B · 1년 출제\n핵심: 전호 → Peucedani Radix"
+    },
+    {
+      "id": 17,
+      "question": "[이름 · 지유] Sanguisorbae Radix은(는) 어느 생약인가?",
+      "choices": [
+        "지유",
+        "자근",
+        "황기",
+        "울금",
+        "한속단"
+      ],
+      "answer": "지유",
+      "explanation": "✔ 지유 → Sanguisorbae Radix\n✗ 한속단 → Phlomidis Radix\n✗ 울금 → Curcumae Radix\n✗ 황기 → Astragali Radix\n✗ 자근 → Lithospermi Radix\n\n📊 족보 등급 A · 3년 출제\n핵심: 지유 → Sanguisorbae Radix"
+    },
+    {
+      "id": 18,
+      "question": "[이름 · 지황] Rehmanniae Radix은(는) 어느 생약인가?",
+      "choices": [
+        "하수오",
+        "전호",
+        "지황",
+        "한속단",
+        "진교"
+      ],
+      "answer": "지황",
+      "explanation": "✔ 지황 → Rehmanniae Radix\n✗ 진교 → Gentianae Macrophyllae Radix\n✗ 한속단 → Phlomidis Radix\n✗ 전호 → Peucedani Radix\n✗ 하수오 → Polygoni Multiflori Radix\n\n📊 족보 등급 S · 5년 출제\n핵심: 지황 → Rehmanniae Radix"
+    },
+    {
+      "id": 19,
+      "question": "[이름 · 숙지황] Rehmanniae Radix Preparata은(는) 어느 생약인가?",
+      "choices": [
+        "초오",
+        "부자",
+        "지황",
+        "파극천",
+        "숙지황"
+      ],
+      "answer": "숙지황",
+      "explanation": "✔ 숙지황 → Rehmanniae Radix Preparata\n✗ 부자 → Aconiti Lateralis Radix Preparata\n✗ 지황 → Rehmanniae Radix\n✗ 초오 → Aconiti Ciliare Tuber\n✗ 파극천 → Morindae Radix\n\n📊 족보 등급 S · 6년 출제\n핵심: 숙지황 → Rehmanniae Radix Preparata"
+    },
+    {
+      "id": 20,
+      "question": "[이름 · 천초근] Rubiae Radix은(는) 어느 생약인가?",
+      "choices": [
+        "천초근",
+        "세네가",
+        "전호",
+        "울금",
+        "백지"
+      ],
+      "answer": "천초근",
+      "explanation": "✔ 천초근 → Rubiae Radix\n✗ 울금 → Curcumae Radix\n✗ 백지 → Angelicae Dahuricae Radix\n✗ 전호 → Peucedani Radix\n✗ 세네가 → Senegae Radix\n\n📊 족보 등급 B · 1년 출제\n핵심: 천초근 → Rubiae Radix"
+    },
+    {
+      "id": 21,
+      "question": "[이름 · 칼룸바] Calumbae Radix은(는) 어느 생약인가?",
+      "choices": [
+        "속단",
+        "울금",
+        "작약",
+        "진교",
+        "칼룸바"
+      ],
+      "answer": "칼룸바",
+      "explanation": "✔ 칼룸바 → Calumbae Radix\n✗ 속단 → Dipsaci Radix\n✗ 진교 → Gentianae Macrophyllae Radix\n✗ 울금 → Curcumae Radix\n✗ 작약 → Paeoniae Radix\n\n📊 족보 등급 A · 3년 출제\n핵심: 칼룸바 → Calumbae Radix"
+    },
+    {
+      "id": 22,
+      "question": "[이름 · 토근] Ipecacuanhae Radix et Rhizoma은(는) 어느 생약인가?",
+      "choices": [
+        "모근",
+        "노근",
+        "토근",
+        "위령선",
+        "창출"
+      ],
+      "answer": "토근",
+      "explanation": "✔ 토근 → Ipecacuanhae Radix et Rhizoma\n✗ 모근 → Imperatae Rhizoma\n✗ 위령선 → Clematidis Radix et Rhizoma\n✗ 창출 → Atractylodis Rhizoma\n✗ 노근 → Phragmitis Rhizoma\n\n📊 족보 등급 S · 4년 출제\n핵심: 토근 → Ipecacuanhae Radix et Rhizoma"
+    },
+    {
+      "id": 23,
+      "question": "[이름 · 하수오] Polygoni Multiflori Radix은(는) 어느 생약인가?",
+      "choices": [
+        "원지",
+        "현삼",
+        "울금",
+        "진교",
+        "하수오"
+      ],
+      "answer": "하수오",
+      "explanation": "✔ 하수오 → Polygoni Multiflori Radix\n✗ 원지 → Polygalae Radix\n✗ 현삼 → Scrophulariae Radix\n✗ 울금 → Curcumae Radix\n✗ 진교 → Gentianae Macrophyllae Radix\n\n📊 족보 등급 S · 4년 출제\n핵심: 하수오 → Polygoni Multiflori Radix"
+    },
+    {
+      "id": 24,
+      "question": "[이름 · 현삼] Scrophulariae Radix은(는) 어느 생약인가?",
+      "choices": [
+        "칼룸바",
+        "세네가",
+        "현삼",
+        "오약",
+        "벨라돈나근"
+      ],
+      "answer": "현삼",
+      "explanation": "✔ 현삼 → Scrophulariae Radix\n✗ 오약 → Linderae Radix\n✗ 세네가 → Senegae Radix\n✗ 칼룸바 → Calumbae Radix\n✗ 벨라돈나근 → Belladonnae Radix\n\n📊 족보 등급 S · 5년 출제\n핵심: 현삼 → Scrophulariae Radix"
+    },
+    {
+      "id": 25,
+      "question": "[이름 · 황금] Scutellariae Radix은(는) 어느 생약인가?",
+      "choices": [
+        "칼룸바",
+        "황금",
+        "백지",
+        "인삼",
+        "지유"
+      ],
+      "answer": "황금",
+      "explanation": "✔ 황금 → Scutellariae Radix\n✗ 인삼 → Ginseng Radix\n✗ 백지 → Angelicae Dahuricae Radix\n✗ 칼룸바 → Calumbae Radix\n✗ 지유 → Sanguisorbae Radix\n\n📊 족보 등급 S · 4년 출제\n핵심: 황금 → Scutellariae Radix"
+    },
+    {
+      "id": 26,
+      "question": "[이름 · 황기] Astragali Radix은(는) 어느 생약인가?",
+      "choices": [
+        "원지",
+        "칼룸바",
+        "인삼",
+        "황기",
+        "현삼"
+      ],
+      "answer": "황기",
+      "explanation": "✔ 황기 → Astragali Radix\n✗ 원지 → Polygalae Radix\n✗ 현삼 → Scrophulariae Radix\n✗ 인삼 → Ginseng Radix\n✗ 칼룸바 → Calumbae Radix\n\n📊 족보 등급 S · 4년 출제\n핵심: 황기 → Astragali Radix"
+    }
+  ]
+}

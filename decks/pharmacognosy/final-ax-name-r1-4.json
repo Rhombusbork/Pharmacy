@@ -1,0 +1,332 @@
+{
+  "deckId": "pharmacognosy-final-ax-name-r1-4",
+  "subject": "생약학",
+  "title": "🎯 축: 이름 1회전 (4/5) 12~13주",
+  "questions": [
+    {
+      "id": 1,
+      "question": "[이름 · 승마] 승마의 라틴 생약명은?",
+      "choices": [
+        "Phragmitis Rhizoma",
+        "Nupharis Rhizoma",
+        "Curcumae Rhizoma",
+        "Cimicifugae Rhizoma",
+        "Smilacis Rhizoma"
+      ],
+      "answer": "Cimicifugae Rhizoma",
+      "explanation": "승마 → Cimicifugae Rhizoma\n\n보기 풀이\n✔ Cimicifugae Rhizoma → 승마\n✗ Smilacis Rhizoma → 토복령\n✗ Curcumae Rhizoma → 아출\n✗ Nupharis Rhizoma → 천골\n✗ Phragmitis Rhizoma → 노근\n\n📊 족보 등급 A · 3년 출제\n핵심: 승마 → Cimicifugae Rhizoma"
+    },
+    {
+      "id": 2,
+      "question": "[이름 · 아출] 아출의 라틴 생약명은?",
+      "choices": [
+        "Cnidii Rhizoma",
+        "Cimicifugae Rhizoma",
+        "Sparganii Rhizoma",
+        "Curcumae Rhizoma",
+        "Cyperi Rhizoma"
+      ],
+      "answer": "Curcumae Rhizoma",
+      "explanation": "아출 → Curcumae Rhizoma\n\n보기 풀이\n✔ Curcumae Rhizoma → 아출\n✗ Cnidii Rhizoma → 천궁\n✗ Cimicifugae Rhizoma → 승마\n✗ Cyperi Rhizoma → 향부자\n✗ Sparganii Rhizoma → 삼릉\n\n📊 족보 등급 B · 1년 출제\n핵심: 아출 → Curcumae Rhizoma"
+    },
+    {
+      "id": 3,
+      "question": "[이름 · 여로] 여로의 라틴 생약명은?",
+      "choices": [
+        "Phragmitis Rhizoma",
+        "Veratri Rhizoma",
+        "Sparganii Rhizoma",
+        "Imperatae Rhizoma",
+        "Arisaematis Rhizoma"
+      ],
+      "answer": "Veratri Rhizoma",
+      "explanation": "여로 → Veratri Rhizoma\n\n보기 풀이\n✔ Veratri Rhizoma → 여로\n✗ Imperatae Rhizoma → 모근\n✗ Phragmitis Rhizoma → 노근\n✗ Sparganii Rhizoma → 삼릉\n✗ Arisaematis Rhizoma → 천남성\n\n📊 족보 등급 C\n핵심: 여로 → Veratri Rhizoma"
+    },
+    {
+      "id": 4,
+      "question": "[이름 · 절패모] 절패모의 라틴 생약명은?",
+      "choices": [
+        "Allii Fistulosi Bulbus",
+        "Allii Bulbus",
+        "Stellariae seu Gypsophilae Radix",
+        "Lilii Bulbus",
+        "Fritillariae Thunbergii Bulbus"
+      ],
+      "answer": "Fritillariae Thunbergii Bulbus",
+      "explanation": "절패모 → Fritillariae Thunbergii Bulbus\n\n보기 풀이\n✔ Fritillariae Thunbergii Bulbus → 절패모\n✗ Allii Fistulosi Bulbus → 총백\n✗ Lilii Bulbus → 백합\n✗ Allii Bulbus → 대산\n✗ Stellariae seu Gypsophilae Radix → 은시호\n\n📊 족보 등급 S · 5년 출제\n핵심: 절패모 → Fritillariae Thunbergii Bulbus"
+    },
+    {
+      "id": 5,
+      "question": "[이름 · 지모] 지모의 라틴 생약명은?",
+      "choices": [
+        "Rhei Radix et Rhizoma",
+        "Atractylodis Rhizoma",
+        "Nupharis Rhizoma",
+        "Anemarrhenae Rhizoma",
+        "Arisaematis Rhizoma"
+      ],
+      "answer": "Anemarrhenae Rhizoma",
+      "explanation": "지모 → Anemarrhenae Rhizoma\n\n보기 풀이\n✔ Anemarrhenae Rhizoma → 지모\n✗ Atractylodis Rhizoma → 창출\n✗ Nupharis Rhizoma → 천골\n✗ Rhei Radix et Rhizoma → 대황\n✗ Arisaematis Rhizoma → 천남성\n\n📊 족보 등급 A · 3년 출제\n핵심: 지모 → Anemarrhenae Rhizoma"
+    },
+    {
+      "id": 6,
+      "question": "[이름 · 천골] 천골의 라틴 생약명은?",
+      "choices": [
+        "Hydrastidis Rhizoma",
+        "Nupharis Rhizoma",
+        "Veratri Rhizoma",
+        "Atractylodis Rhizoma",
+        "Polygonati Rhizoma"
+      ],
+      "answer": "Nupharis Rhizoma",
+      "explanation": "천골 → Nupharis Rhizoma\n\n보기 풀이\n✔ Nupharis Rhizoma → 천골\n✗ Polygonati Rhizoma → 황정\n✗ Veratri Rhizoma → 여로\n✗ Atractylodis Rhizoma → 창출\n✗ Hydrastidis Rhizoma → 히드라스티스근\n\n📊 족보 등급 A · 3년 출제\n핵심: 천골 → Nupharis Rhizoma"
+    },
+    {
+      "id": 7,
+      "question": "[이름 · 천궁] 천궁의 라틴 생약명은?",
+      "choices": [
+        "Smilacis Rhizoma",
+        "Zingiberis Rhizoma",
+        "Curcumae Rhizoma",
+        "Cnidii Rhizoma",
+        "Phragmitis Rhizoma"
+      ],
+      "answer": "Cnidii Rhizoma",
+      "explanation": "천궁 → Cnidii Rhizoma\n\n보기 풀이\n✔ Cnidii Rhizoma → 천궁\n✗ Curcumae Rhizoma → 아출\n✗ Zingiberis Rhizoma → 건강\n✗ Phragmitis Rhizoma → 노근\n✗ Smilacis Rhizoma → 토복령\n\n📊 족보 등급 S · 4년 출제\n핵심: 천궁 → Cnidii Rhizoma"
+    },
+    {
+      "id": 8,
+      "question": "[이름 · 천남성] 천남성의 라틴 생약명은?",
+      "choices": [
+        "Arisaematis Rhizoma",
+        "Nupharis Rhizoma",
+        "Coptidis Rhizoma",
+        "Dioscoreae Rhizoma",
+        "Sparganii Rhizoma"
+      ],
+      "answer": "Arisaematis Rhizoma",
+      "explanation": "천남성 → Arisaematis Rhizoma\n\n보기 풀이\n✔ Arisaematis Rhizoma → 천남성\n✗ Sparganii Rhizoma → 삼릉\n✗ Nupharis Rhizoma → 천골\n✗ Coptidis Rhizoma → 황련\n✗ Dioscoreae Rhizoma → 산약\n\n📊 족보 등급 S · 5년 출제\n핵심: 천남성 → Arisaematis Rhizoma"
+    },
+    {
+      "id": 9,
+      "question": "[이름 · 천마] 천마의 라틴 생약명은?",
+      "choices": [
+        "Sparganii Rhizoma",
+        "Zingiberis Rhizoma",
+        "Gastrodiae Rhizoma",
+        "Atractylodis Rhizoma",
+        "Imperatae Rhizoma"
+      ],
+      "answer": "Gastrodiae Rhizoma",
+      "explanation": "천마 → Gastrodiae Rhizoma\n\n보기 풀이\n✔ Gastrodiae Rhizoma → 천마\n✗ Zingiberis Rhizoma → 건강\n✗ Sparganii Rhizoma → 삼릉\n✗ Imperatae Rhizoma → 모근\n✗ Atractylodis Rhizoma → 창출\n\n📊 족보 등급 S · 5년 출제\n핵심: 천마 → Gastrodiae Rhizoma"
+    },
+    {
+      "id": 10,
+      "question": "[이름 · 천문동] 천문동의 라틴 생약명은?",
+      "choices": [
+        "Aconiti Ciliare Tuber",
+        "Asparagi Tuber",
+        "Aconiti Tuber",
+        "Pinelliae Tuber",
+        "Corydalis Tuber"
+      ],
+      "answer": "Asparagi Tuber",
+      "explanation": "천문동 → Asparagi Tuber\n\n보기 풀이\n✔ Asparagi Tuber → 천문동\n✗ Pinelliae Tuber → 반하\n✗ Aconiti Tuber → 천오\n✗ Corydalis Tuber → 현호색\n✗ Aconiti Ciliare Tuber → 초오\n\n📊 족보 등급 C\n핵심: 천문동 → Asparagi Tuber"
+    },
+    {
+      "id": 11,
+      "question": "[이름 · 택사] 택사의 라틴 생약명은?",
+      "choices": [
+        "Alismatis Rhizoma",
+        "Imperatae Rhizoma",
+        "Gastrodiae Rhizoma",
+        "Rhei Radix et Rhizoma",
+        "Dioscoreae Rhizoma"
+      ],
+      "answer": "Alismatis Rhizoma",
+      "explanation": "택사 → Alismatis Rhizoma\n\n보기 풀이\n✔ Alismatis Rhizoma → 택사\n✗ Gastrodiae Rhizoma → 천마\n✗ Dioscoreae Rhizoma → 산약\n✗ Rhei Radix et Rhizoma → 대황\n✗ Imperatae Rhizoma → 모근\n\n📊 족보 등급 B · 1년 출제\n핵심: 택사 → Alismatis Rhizoma"
+    },
+    {
+      "id": 12,
+      "question": "[이름 · 토복령] 토복령의 라틴 생약명은?",
+      "choices": [
+        "Atractylodis Rhizoma",
+        "Gastrodiae Rhizoma",
+        "Arisaematis Rhizoma",
+        "Smilacis Rhizoma",
+        "Curcumae Rhizoma"
+      ],
+      "answer": "Smilacis Rhizoma",
+      "explanation": "토복령 → Smilacis Rhizoma\n\n보기 풀이\n✔ Smilacis Rhizoma → 토복령\n✗ Arisaematis Rhizoma → 천남성\n✗ Gastrodiae Rhizoma → 천마\n✗ Curcumae Rhizoma → 아출\n✗ Atractylodis Rhizoma → 창출\n\n📊 족보 등급 B · 1년 출제\n핵심: 토복령 → Smilacis Rhizoma"
+    },
+    {
+      "id": 13,
+      "question": "[이름 · 해방풍] 해방풍의 라틴 생약명은?",
+      "choices": [
+        "Notoginseng Radix et Rhizoma",
+        "Acori Graminei Rhizoma",
+        "Sinomeni Caulis et Rhizoma",
+        "Glehniae Radix cum Rhizoma",
+        "Glycyrrhizae Radix et Rhizoma"
+      ],
+      "answer": "Glehniae Radix cum Rhizoma",
+      "explanation": "해방풍 → Glehniae Radix cum Rhizoma\n\n보기 풀이\n✔ Glehniae Radix cum Rhizoma → 해방풍\n✗ Acori Graminei Rhizoma → 석창포\n✗ Sinomeni Caulis et Rhizoma → 방기\n✗ Glycyrrhizae Radix et Rhizoma → 감초\n✗ Notoginseng Radix et Rhizoma → 삼칠\n\n📊 족보 등급 B · 1년 출제\n핵심: 해방풍 → Glehniae Radix cum Rhizoma"
+    },
+    {
+      "id": 14,
+      "question": "[이름 · 향부자] 향부자의 라틴 생약명은?",
+      "choices": [
+        "Smilacis Rhizoma",
+        "Cyperi Rhizoma",
+        "Gastrodiae Rhizoma",
+        "Coptidis Rhizoma",
+        "Polygonati Rhizoma"
+      ],
+      "answer": "Cyperi Rhizoma",
+      "explanation": "향부자 → Cyperi Rhizoma\n\n보기 풀이\n✔ Cyperi Rhizoma → 향부자\n✗ Gastrodiae Rhizoma → 천마\n✗ Coptidis Rhizoma → 황련\n✗ Polygonati Rhizoma → 황정\n✗ Smilacis Rhizoma → 토복령\n\n📊 족보 등급 S · 5년 출제\n핵심: 향부자 → Cyperi Rhizoma"
+    },
+    {
+      "id": 15,
+      "question": "[이름 · 현호색] 현호색의 라틴 생약명은?",
+      "choices": [
+        "Aconiti Ciliare Tuber",
+        "Pinelliae Tuber",
+        "Asparagi Tuber",
+        "Aconiti Tuber",
+        "Corydalis Tuber"
+      ],
+      "answer": "Corydalis Tuber",
+      "explanation": "현호색 → Corydalis Tuber\n\n보기 풀이\n✔ Corydalis Tuber → 현호색\n✗ Pinelliae Tuber → 반하\n✗ Aconiti Tuber → 천오\n✗ Asparagi Tuber → 천문동\n✗ Aconiti Ciliare Tuber → 초오\n\n📊 족보 등급 A · 2년 출제\n핵심: 현호색 → Corydalis Tuber"
+    },
+    {
+      "id": 16,
+      "question": "[이름 · 황련] 황련의 라틴 생약명은?",
+      "choices": [
+        "Coptidis Rhizoma",
+        "Phragmitis Rhizoma",
+        "Hydrastidis Rhizoma",
+        "Nupharis Rhizoma",
+        "Cyperi Rhizoma"
+      ],
+      "answer": "Coptidis Rhizoma",
+      "explanation": "황련 → Coptidis Rhizoma\n\n보기 풀이\n✔ Coptidis Rhizoma → 황련\n✗ Nupharis Rhizoma → 천골\n✗ Phragmitis Rhizoma → 노근\n✗ Hydrastidis Rhizoma → 히드라스티스근\n✗ Cyperi Rhizoma → 향부자\n\n📊 족보 등급 A · 3년 출제\n핵심: 황련 → Coptidis Rhizoma"
+    },
+    {
+      "id": 17,
+      "question": "[이름 · 황정] 황정의 라틴 생약명은?",
+      "choices": [
+        "Polygonati Rhizoma",
+        "Acori Graminei Rhizoma",
+        "Zingiberis Rhizoma",
+        "Cyperi Rhizoma",
+        "Curcumae Rhizoma"
+      ],
+      "answer": "Polygonati Rhizoma",
+      "explanation": "황정 → Polygonati Rhizoma\n\n보기 풀이\n✔ Polygonati Rhizoma → 황정\n✗ Cyperi Rhizoma → 향부자\n✗ Zingiberis Rhizoma → 건강\n✗ Curcumae Rhizoma → 아출\n✗ Acori Graminei Rhizoma → 석창포\n\n📊 족보 등급 A · 3년 출제\n핵심: 황정 → Polygonati Rhizoma"
+    },
+    {
+      "id": 18,
+      "question": "[이름 · 히드라스티스근] 히드라스티스근의 라틴 생약명은?",
+      "choices": [
+        "Sparganii Rhizoma",
+        "Imperatae Rhizoma",
+        "Hydrastidis Rhizoma",
+        "Atractylodis Rhizoma",
+        "Smilacis Rhizoma"
+      ],
+      "answer": "Hydrastidis Rhizoma",
+      "explanation": "히드라스티스근 → Hydrastidis Rhizoma\n\n보기 풀이\n✔ Hydrastidis Rhizoma → 히드라스티스근\n✗ Smilacis Rhizoma → 토복령\n✗ Imperatae Rhizoma → 모근\n✗ Sparganii Rhizoma → 삼릉\n✗ Atractylodis Rhizoma → 창출\n\n📊 족보 등급 A · 3년 출제\n핵심: 히드라스티스근 → Hydrastidis Rhizoma"
+    },
+    {
+      "id": 19,
+      "question": "[이름 · 개자] 개자의 라틴 생약명은?",
+      "choices": [
+        "Coicis Semen",
+        "Brassicae Semen",
+        "Psoraleae Semen",
+        "Crotonis Semen",
+        "Strychni Semen"
+      ],
+      "answer": "Brassicae Semen",
+      "explanation": "개자 → Brassicae Semen\n\n보기 풀이\n✔ Brassicae Semen → 개자\n✗ Crotonis Semen → 파두\n✗ Coicis Semen → 의이인\n✗ Psoraleae Semen → 보골지\n✗ Strychni Semen → 호미카\n\n📊 족보 등급 A · 3년 출제\n핵심: 개자 → Brassicae Semen"
+    },
+    {
+      "id": 20,
+      "question": "[이름 · 견우자] 견우자의 라틴 생약명은?",
+      "choices": [
+        "Strychni Semen",
+        "Physostigmatis Semen",
+        "Crotonis Semen",
+        "Pharbitidis Semen",
+        "Myristicae Semen"
+      ],
+      "answer": "Pharbitidis Semen",
+      "explanation": "견우자 → Pharbitidis Semen\n\n보기 풀이\n✔ Pharbitidis Semen → 견우자\n✗ Myristicae Semen → 육두구\n✗ Crotonis Semen → 파두\n✗ Physostigmatis Semen → 카라발두\n✗ Strychni Semen → 호미카\n\n📊 족보 등급 A · 3년 출제\n핵심: 견우자 → Pharbitidis Semen"
+    },
+    {
+      "id": 21,
+      "question": "[이름 · 결명자] 결명자의 라틴 생약명은?",
+      "choices": [
+        "Pharbitidis Semen",
+        "Coicis Semen",
+        "Raphani Semen",
+        "Cassiae Semen",
+        "Psoraleae Semen"
+      ],
+      "answer": "Cassiae Semen",
+      "explanation": "결명자 → Cassiae Semen\n\n보기 풀이\n✔ Cassiae Semen → 결명자\n✗ Pharbitidis Semen → 견우자\n✗ Coicis Semen → 의이인\n✗ Psoraleae Semen → 보골지\n✗ Raphani Semen → 내복자\n\n📊 족보 등급 C\n핵심: 결명자 → Cassiae Semen"
+    },
+    {
+      "id": 22,
+      "question": "[이름 · 괄루인] 괄루인의 라틴 생약명은?",
+      "choices": [
+        "Plantaginis Semen",
+        "Trichosanthis Semen",
+        "Myristicae Semen",
+        "Physostigmatis Semen",
+        "Pharbitidis Semen"
+      ],
+      "answer": "Trichosanthis Semen",
+      "explanation": "괄루인 → Trichosanthis Semen\n\n보기 풀이\n✔ Trichosanthis Semen → 괄루인\n✗ Myristicae Semen → 육두구\n✗ Plantaginis Semen → 차전자\n✗ Physostigmatis Semen → 카라발두\n✗ Pharbitidis Semen → 견우자\n\n📊 족보 등급 S · 5년 출제\n핵심: 괄루인 → Trichosanthis Semen"
+    },
+    {
+      "id": 23,
+      "question": "[이름 · 내복자] 내복자의 라틴 생약명은?",
+      "choices": [
+        "Arecae Semen",
+        "Hydnocarpi Semen",
+        "Coicis Semen",
+        "Raphani Semen",
+        "Nelumbinis Semen"
+      ],
+      "answer": "Raphani Semen",
+      "explanation": "내복자 → Raphani Semen\n\n보기 풀이\n✔ Raphani Semen → 내복자\n✗ Arecae Semen → 빈랑자\n✗ Coicis Semen → 의이인\n✗ Nelumbinis Semen → 연자육\n✗ Hydnocarpi Semen → 대풍자\n\n📊 족보 등급 C\n핵심: 내복자 → Raphani Semen"
+    },
+    {
+      "id": 24,
+      "question": "[이름 · 대풍자] 대풍자의 라틴 생약명은?",
+      "choices": [
+        "Hydnocarpi Semen",
+        "Psoraleae Semen",
+        "Dolichos Semen",
+        "Armeniacae Semen",
+        "Coicis Semen"
+      ],
+      "answer": "Hydnocarpi Semen",
+      "explanation": "대풍자 → Hydnocarpi Semen\n\n보기 풀이\n✔ Hydnocarpi Semen → 대풍자\n✗ Psoraleae Semen → 보골지\n✗ Dolichos Semen → 백편두\n✗ Coicis Semen → 의이인\n✗ Armeniacae Semen → 행인\n\n📊 족보 등급 A · 3년 출제\n핵심: 대풍자 → Hydnocarpi Semen"
+    },
+    {
+      "id": 25,
+      "question": "[이름 · 백자인] 백자인의 라틴 생약명은?",
+      "choices": [
+        "Nelumbinis Semen",
+        "Coicis Semen",
+        "Thujae Semen",
+        "Strychni Semen",
+        "Torreyae Semen"
+      ],
+      "answer": "Thujae Semen",
+      "explanation": "백자인 → Thujae Semen\n\n보기 풀이\n✔ Thujae Semen → 백자인\n✗ Coicis Semen → 의이인\n✗ Torreyae Semen → 비자\n✗ Strychni Semen → 호미카\n✗ Nelumbinis Semen → 연자육\n\n📊 족보 등급 B · 1년 출제\n핵심: 백자인 → Thujae Semen"
+    }
+  ]
+}

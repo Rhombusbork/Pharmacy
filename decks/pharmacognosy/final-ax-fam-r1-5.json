@@ -1,0 +1,293 @@
+{
+  "deckId": "pharmacognosy-final-ax-fam-r1-5",
+  "subject": "생약학",
+  "title": "🎯 축: 과 1회전 (5/5) 13~14주",
+  "questions": [
+    {
+      "id": 1,
+      "question": "[과 · 백편두] 백편두(Dolichos Semen)의 과는?",
+      "choices": [
+        "산형과 Umbelliferae",
+        "국화과 Compositae",
+        "꿀풀과 Labiatae",
+        "콩과 Leguminosae",
+        "산토끼꽃과 Dipsacaceae"
+      ],
+      "answer": "콩과 Leguminosae",
+      "explanation": "백편두 → 콩과 Leguminosae\n\n보기 풀이\n✔ 콩과 Leguminosae → 갈근·갈화·감초·고삼\n✗ 국화과 Compositae → 목향·백출·창출\n✗ 산형과 Umbelliferae → 강활·당귀·일당귀·방풍\n✗ 꿀풀과 Labiatae → 단삼·한속단·황금\n✗ 산토끼꽃과 Dipsacaceae → 속단\n\n📊 족보 등급 C\n핵심: 백편두 → 콩과 Leguminosae"
+    },
+    {
+      "id": 2,
+      "question": "[과 · 보골지] 보골지(Psoraleae Semen)의 과는?",
+      "choices": [
+        "산형과 Umbelliferae",
+        "콩과 Leguminosae",
+        "국화과 Compositae",
+        "꿀풀과 Labiatae",
+        "야자과 Palmae"
+      ],
+      "answer": "콩과 Leguminosae",
+      "explanation": "보골지 → 콩과 Leguminosae\n\n보기 풀이\n✔ 콩과 Leguminosae → 갈근·갈화·감초·고삼\n✗ 꿀풀과 Labiatae → 단삼·한속단·황금\n✗ 산형과 Umbelliferae → 강활·당귀·일당귀·방풍\n✗ 국화과 Compositae → 목향·백출·창출\n✗ 야자과 Palmae → 빈랑자\n\n📊 족보 등급 A · 3년 출제\n핵심: 보골지 → 콩과 Leguminosae"
+    },
+    {
+      "id": 3,
+      "question": "[과 · 비자] 비자(Torreyae Semen)의 과는?",
+      "choices": [
+        "주목과 Taxaceae",
+        "녹나무과 Lauraceae",
+        "수련과 Nymphaeaceae",
+        "천남성과 Araceae",
+        "백합과 Liliaceae"
+      ],
+      "answer": "주목과 Taxaceae",
+      "explanation": "비자 → 주목과 Taxaceae\n\n보기 풀이\n✔ 주목과 Taxaceae → 비자\n✗ 천남성과 Araceae → 반하·석창포·천남성\n✗ 수련과 Nymphaeaceae → 천골·연자육\n✗ 녹나무과 Lauraceae → 오약\n✗ 백합과 Liliaceae → 대산·총백·맥문동·백합\n\n📊 족보 등급 C\n핵심: 비자 → 주목과 Taxaceae"
+    },
+    {
+      "id": 4,
+      "question": "[과 · 빈랑자] 빈랑자(Arecae Semen)의 과는?",
+      "choices": [
+        "콩과 Leguminosae",
+        "야자과 Palmae",
+        "백합과 Liliaceae",
+        "사초과 Cyperaceae",
+        "녹나무과 Lauraceae"
+      ],
+      "answer": "야자과 Palmae",
+      "explanation": "빈랑자 → 야자과 Palmae\n\n보기 풀이\n✔ 야자과 Palmae → 빈랑자\n✗ 콩과 Leguminosae → 갈근·갈화·감초·고삼\n✗ 사초과 Cyperaceae → 향부자\n✗ 녹나무과 Lauraceae → 오약\n✗ 백합과 Liliaceae → 대산·총백·맥문동·백합\n\n📊 족보 등급 B · 1년 출제\n핵심: 빈랑자 → 야자과 Palmae"
+    },
+    {
+      "id": 5,
+      "question": "[과 · 산조인] 산조인(Zizyphi Semen)의 과는?",
+      "choices": [
+        "벼과 Gramineae",
+        "갈매나무과 Rhamnaceae",
+        "국화과 Compositae",
+        "사초과 Cyperaceae",
+        "녹나무과 Lauraceae"
+      ],
+      "answer": "갈매나무과 Rhamnaceae",
+      "explanation": "산조인 → 갈매나무과 Rhamnaceae\n\n보기 풀이\n✔ 갈매나무과 Rhamnaceae → 산조인\n✗ 국화과 Compositae → 목향·백출·창출\n✗ 녹나무과 Lauraceae → 오약\n✗ 벼과 Gramineae → 노근·모근·의이인\n✗ 사초과 Cyperaceae → 향부자\n\n📊 족보 등급 A · 2년 출제\n핵심: 산조인 → 갈매나무과 Rhamnaceae"
+    },
+    {
+      "id": 6,
+      "question": "[과 · 스트로판투스] 스트로판투스(Strophanthi Semen)의 과는?",
+      "choices": [
+        "현삼과 Scrophulariaceae",
+        "사초과 Cyperaceae",
+        "협죽도과 Apocynaceae",
+        "산토끼꽃과 Dipsacaceae",
+        "작약과 Paeoniaceae"
+      ],
+      "answer": "협죽도과 Apocynaceae",
+      "explanation": "스트로판투스 → 협죽도과 Apocynaceae\n\n보기 풀이\n✔ 협죽도과 Apocynaceae → 인도사목·스트로판투스\n✗ 현삼과 Scrophulariaceae → 지황·숙지황·현삼\n✗ 산토끼꽃과 Dipsacaceae → 속단\n✗ 사초과 Cyperaceae → 향부자\n✗ 작약과 Paeoniaceae → 작약\n\n📊 족보 등급 B · 1년 출제\n핵심: 스트로판투스 → 협죽도과 Apocynaceae"
+    },
+    {
+      "id": 7,
+      "question": "[과 · 아마인] 아마인(Lini Semen)의 과는?",
+      "choices": [
+        "아마과 Linaceae",
+        "백부과 Stemonaceae",
+        "작약과 Paeoniaceae",
+        "국화과 Compositae",
+        "백합과 Liliaceae"
+      ],
+      "answer": "아마과 Linaceae",
+      "explanation": "아마인 → 아마과 Linaceae\n\n보기 풀이\n✔ 아마과 Linaceae → 아마인\n✗ 백합과 Liliaceae → 대산·총백·맥문동·백합\n✗ 백부과 Stemonaceae → 백부근\n✗ 국화과 Compositae → 목향·백출·창출\n✗ 작약과 Paeoniaceae → 작약\n\n📊 족보 등급 A · 3년 출제\n핵심: 아마인 → 아마과 Linaceae"
+    },
+    {
+      "id": 8,
+      "question": "[과 · 연자육] 연자육(Nelumbinis Semen)의 과는?",
+      "choices": [
+        "작약과 Paeoniaceae",
+        "산형과 Umbelliferae",
+        "방기과 Menispermaceae",
+        "마과 Dioscoreaceae",
+        "수련과 Nymphaeaceae"
+      ],
+      "answer": "수련과 Nymphaeaceae",
+      "explanation": "연자육 → 수련과 Nymphaeaceae\n\n보기 풀이\n✔ 수련과 Nymphaeaceae → 천골·연자육\n✗ 마과 Dioscoreaceae → 산약\n✗ 방기과 Menispermaceae → 칼룸바·방기\n✗ 작약과 Paeoniaceae → 작약\n✗ 산형과 Umbelliferae → 강활·당귀·일당귀·방풍\n\n📊 족보 등급 C\n핵심: 연자육 → 수련과 Nymphaeaceae"
+    },
+    {
+      "id": 9,
+      "question": "[과 · 육두구] 육두구(Myristicae Semen)의 과는?",
+      "choices": [
+        "수련과 Nymphaeaceae",
+        "꼭두서니과 Rubiaceae",
+        "육두구과 Myristicaceae",
+        "방기과 Menispermaceae",
+        "녹나무과 Lauraceae"
+      ],
+      "answer": "육두구과 Myristicaceae",
+      "explanation": "육두구 → 육두구과 Myristicaceae\n\n보기 풀이\n✔ 육두구과 Myristicaceae → 육두구\n✗ 방기과 Menispermaceae → 칼룸바·방기\n✗ 수련과 Nymphaeaceae → 천골·연자육\n✗ 꼭두서니과 Rubiaceae → 천초근·토근·파극천·커피두\n✗ 녹나무과 Lauraceae → 오약\n\n📊 족보 등급 A · 3년 출제\n핵심: 육두구 → 육두구과 Myristicaceae"
+    },
+    {
+      "id": 10,
+      "question": "[과 · 의이인] 의이인(Coicis Semen)의 과는?",
+      "choices": [
+        "벼과 Gramineae",
+        "장미과 Rosaceae",
+        "원지과 Polygalaceae",
+        "가지과 Solanaceae",
+        "용담과 Gentianaceae"
+      ],
+      "answer": "벼과 Gramineae",
+      "explanation": "의이인 → 벼과 Gramineae\n\n보기 풀이\n✔ 벼과 Gramineae → 노근·모근·의이인\n✗ 용담과 Gentianaceae → 용담·겐티아나근·진교\n✗ 장미과 Rosaceae → 지유·행인·고편도·도인\n✗ 가지과 Solanaceae → 스코폴리아근·벨라돈나근·다투라엽\n✗ 원지과 Polygalaceae → 세네가·원지\n\n📊 족보 등급 A · 2년 출제\n핵심: 의이인 → 벼과 Gramineae"
+    },
+    {
+      "id": 11,
+      "question": "[과 · 정력자] 정력자(Lepidii seu Descurainiae Semen)의 과는?",
+      "choices": [
+        "박과 Cucurbitaceae",
+        "원지과 Polygalaceae",
+        "꿀풀과 Labiatae",
+        "십자화과 Cruciferae",
+        "난초과 Orchidaceae"
+      ],
+      "answer": "십자화과 Cruciferae",
+      "explanation": "정력자 → 십자화과 Cruciferae\n\n보기 풀이\n✔ 십자화과 Cruciferae → 개자·내복자·정력자\n✗ 박과 Cucurbitaceae → 괄루근·괄루인\n✗ 원지과 Polygalaceae → 세네가·원지\n✗ 난초과 Orchidaceae → 천마\n✗ 꿀풀과 Labiatae → 단삼·한속단·황금\n\n📊 족보 등급 C\n핵심: 정력자 → 십자화과 Cruciferae"
+    },
+    {
+      "id": 12,
+      "question": "[과 · 차전자] 차전자(Plantaginis Semen)의 과는?",
+      "choices": [
+        "현삼과 Scrophulariaceae",
+        "질경이과 Plantaginaceae",
+        "측백나무과 Cupressaceae",
+        "협죽도과 Apocynaceae",
+        "대극과 Euphorbiaceae"
+      ],
+      "answer": "질경이과 Plantaginaceae",
+      "explanation": "차전자 → 질경이과 Plantaginaceae\n\n보기 풀이\n✔ 질경이과 Plantaginaceae → 차전자\n✗ 현삼과 Scrophulariaceae → 지황·숙지황·현삼\n✗ 대극과 Euphorbiaceae → 대극·파두\n✗ 협죽도과 Apocynaceae → 인도사목·스트로판투스\n✗ 측백나무과 Cupressaceae → 백자인\n\n📊 족보 등급 C\n핵심: 차전자 → 질경이과 Plantaginaceae"
+    },
+    {
+      "id": 13,
+      "question": "[과 · 카라발두] 카라발두(Physostigmatis Semen)의 과는?",
+      "choices": [
+        "산형과 Umbelliferae",
+        "녹나무과 Lauraceae",
+        "콩과 Leguminosae",
+        "꿀풀과 Labiatae",
+        "국화과 Compositae"
+      ],
+      "answer": "콩과 Leguminosae",
+      "explanation": "카라발두 → 콩과 Leguminosae\n\n보기 풀이\n✔ 콩과 Leguminosae → 갈근·갈화·감초·고삼\n✗ 국화과 Compositae → 목향·백출·창출\n✗ 산형과 Umbelliferae → 강활·당귀·일당귀·방풍\n✗ 꿀풀과 Labiatae → 단삼·한속단·황금\n✗ 녹나무과 Lauraceae → 오약\n\n📊 족보 등급 A · 3년 출제\n핵심: 카라발두 → 콩과 Leguminosae"
+    },
+    {
+      "id": 14,
+      "question": "[과 · 커피두] 커피두(Coffeae Semen)의 과는?",
+      "choices": [
+        "녹나무과 Lauraceae",
+        "작약과 Paeoniaceae",
+        "꼭두서니과 Rubiaceae",
+        "질경이과 Plantaginaceae",
+        "마타리과 Valerianaceae"
+      ],
+      "answer": "꼭두서니과 Rubiaceae",
+      "explanation": "커피두 → 꼭두서니과 Rubiaceae\n\n보기 풀이\n✔ 꼭두서니과 Rubiaceae → 천초근·토근·파극천·커피두\n✗ 질경이과 Plantaginaceae → 차전자\n✗ 작약과 Paeoniaceae → 작약\n✗ 마타리과 Valerianaceae → 길초근\n✗ 녹나무과 Lauraceae → 오약\n\n📊 족보 등급 B · 1년 출제\n핵심: 커피두 → 꼭두서니과 Rubiaceae"
+    },
+    {
+      "id": 15,
+      "question": "[과 · 콜히쿰자] 콜히쿰자(Colchici Semen)의 과는?",
+      "choices": [
+        "생강과 Zingiberaceae",
+        "마과 Dioscoreaceae",
+        "갈매나무과 Rhamnaceae",
+        "아마과 Linaceae",
+        "백합과 Liliaceae"
+      ],
+      "answer": "백합과 Liliaceae",
+      "explanation": "콜히쿰자 → 백합과 Liliaceae\n\n보기 풀이\n✔ 백합과 Liliaceae → 대산·총백·맥문동·백합\n✗ 아마과 Linaceae → 아마인\n✗ 생강과 Zingiberaceae → 울금·건강·생강·아출\n✗ 마과 Dioscoreaceae → 산약\n✗ 갈매나무과 Rhamnaceae → 산조인\n\n📊 족보 등급 C\n핵심: 콜히쿰자 → 백합과 Liliaceae"
+    },
+    {
+      "id": 16,
+      "question": "[과 · 토사자] 토사자(Cuscutae Semen)의 과는?",
+      "choices": [
+        "꼭두서니과 Rubiaceae",
+        "수련과 Nymphaeaceae",
+        "메꽃과 Convolvulaceae",
+        "녹나무과 Lauraceae",
+        "질경이과 Plantaginaceae"
+      ],
+      "answer": "메꽃과 Convolvulaceae",
+      "explanation": "토사자 → 메꽃과 Convolvulaceae\n\n보기 풀이\n✔ 메꽃과 Convolvulaceae → 견우자·토사자\n✗ 질경이과 Plantaginaceae → 차전자\n✗ 수련과 Nymphaeaceae → 천골·연자육\n✗ 녹나무과 Lauraceae → 오약\n✗ 꼭두서니과 Rubiaceae → 천초근·토근·파극천·커피두\n\n📊 족보 등급 B · 1년 출제\n핵심: 토사자 → 메꽃과 Convolvulaceae"
+    },
+    {
+      "id": 17,
+      "question": "[과 · 파두] 파두(Crotonis Semen)의 과는?",
+      "choices": [
+        "마과 Dioscoreaceae",
+        "마디풀과 Polygonaceae",
+        "콩과 Leguminosae",
+        "대극과 Euphorbiaceae",
+        "백합과 Liliaceae"
+      ],
+      "answer": "대극과 Euphorbiaceae",
+      "explanation": "파두 → 대극과 Euphorbiaceae\n\n보기 풀이\n✔ 대극과 Euphorbiaceae → 대극·파두\n✗ 백합과 Liliaceae → 대산·총백·맥문동·백합\n✗ 마과 Dioscoreaceae → 산약\n✗ 콩과 Leguminosae → 갈근·갈화·감초·고삼\n✗ 마디풀과 Polygonaceae → 하수오·대황\n\n📊 족보 등급 A · 3년 출제\n핵심: 파두 → 대극과 Euphorbiaceae"
+    },
+    {
+      "id": 18,
+      "question": "[과 · 행인] 행인(Armeniacae Semen)의 과는?",
+      "choices": [
+        "수련과 Nymphaeaceae",
+        "장미과 Rosaceae",
+        "백합과 Liliaceae",
+        "가지과 Solanaceae",
+        "미나리아재비과 Ranunculaceae"
+      ],
+      "answer": "장미과 Rosaceae",
+      "explanation": "행인 → 장미과 Rosaceae\n\n보기 풀이\n✔ 장미과 Rosaceae → 지유·행인·고편도·도인\n✗ 미나리아재비과 Ranunculaceae → 백두옹·부자·천오·초오\n✗ 가지과 Solanaceae → 스코폴리아근·벨라돈나근·다투라엽\n✗ 수련과 Nymphaeaceae → 천골·연자육\n✗ 백합과 Liliaceae → 대산·총백·맥문동·백합\n\n📊 족보 등급 B · 1년 출제\n핵심: 행인 → 장미과 Rosaceae"
+    },
+    {
+      "id": 19,
+      "question": "[과 · 고편도] 고편도(Amygdali Semen Amara)의 과는?",
+      "choices": [
+        "산형과 Umbelliferae",
+        "마과 Dioscoreaceae",
+        "장미과 Rosaceae",
+        "박과 Cucurbitaceae",
+        "미나리아재비과 Ranunculaceae"
+      ],
+      "answer": "장미과 Rosaceae",
+      "explanation": "고편도 → 장미과 Rosaceae\n\n보기 풀이\n✔ 장미과 Rosaceae → 지유·행인·고편도·도인\n✗ 미나리아재비과 Ranunculaceae → 백두옹·부자·천오·초오\n✗ 마과 Dioscoreaceae → 산약\n✗ 산형과 Umbelliferae → 강활·당귀·일당귀·방풍\n✗ 박과 Cucurbitaceae → 괄루근·괄루인\n\n📊 족보 등급 B · 1년 출제\n핵심: 고편도 → 장미과 Rosaceae"
+    },
+    {
+      "id": 20,
+      "question": "[과 · 도인] 도인(Persicae Semen)의 과는?",
+      "choices": [
+        "장미과 Rosaceae",
+        "협죽도과 Apocynaceae",
+        "미나리아재비과 Ranunculaceae",
+        "백부과 Stemonaceae",
+        "국화과 Compositae"
+      ],
+      "answer": "장미과 Rosaceae",
+      "explanation": "도인 → 장미과 Rosaceae\n\n보기 풀이\n✔ 장미과 Rosaceae → 지유·행인·고편도·도인\n✗ 미나리아재비과 Ranunculaceae → 백두옹·부자·천오·초오\n✗ 국화과 Compositae → 목향·백출·창출\n✗ 백부과 Stemonaceae → 백부근\n✗ 협죽도과 Apocynaceae → 인도사목·스트로판투스\n\n📊 족보 등급 C\n핵심: 도인 → 장미과 Rosaceae"
+    },
+    {
+      "id": 21,
+      "question": "[과 · 욱리인] 욱리인(Pruni Japonicae Semen)의 과는?",
+      "choices": [
+        "갈매나무과 Rhamnaceae",
+        "장미과 Rosaceae",
+        "마전과 Loganiaceae",
+        "작약과 Paeoniaceae",
+        "미나리아재비과 Ranunculaceae"
+      ],
+      "answer": "장미과 Rosaceae",
+      "explanation": "욱리인 → 장미과 Rosaceae\n\n보기 풀이\n✔ 장미과 Rosaceae → 지유·행인·고편도·도인\n✗ 미나리아재비과 Ranunculaceae → 백두옹·부자·천오·초오\n✗ 갈매나무과 Rhamnaceae → 산조인\n✗ 마전과 Loganiaceae → 호미카\n✗ 작약과 Paeoniaceae → 작약\n\n📊 족보 등급 C\n핵심: 욱리인 → 장미과 Rosaceae"
+    },
+    {
+      "id": 22,
+      "question": "[과 · 호미카] 호미카(Strychni Semen)의 과는?",
+      "choices": [
+        "생강과 Zingiberaceae",
+        "천남성과 Araceae",
+        "꼭두서니과 Rubiaceae",
+        "마전과 Loganiaceae",
+        "용담과 Gentianaceae"
+      ],
+      "answer": "마전과 Loganiaceae",
+      "explanation": "호미카 → 마전과 Loganiaceae\n\n보기 풀이\n✔ 마전과 Loganiaceae → 호미카\n✗ 생강과 Zingiberaceae → 울금·건강·생강·아출\n✗ 용담과 Gentianaceae → 용담·겐티아나근·진교\n✗ 꼭두서니과 Rubiaceae → 천초근·토근·파극천·커피두\n✗ 천남성과 Araceae → 반하·석창포·천남성\n\n📊 족보 등급 A · 3년 출제\n핵심: 호미카 → 마전과 Loganiaceae"
+    }
+  ]
+}

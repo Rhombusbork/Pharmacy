@@ -1,0 +1,332 @@
+{
+  "deckId": "pharmacognosy-final-ax-fam-r1-3",
+  "subject": "생약학",
+  "title": "🎯 축: 과 1회전 (3/5) 11~12주",
+  "questions": [
+    {
+      "id": 1,
+      "question": "[과 · 토근] 토근(Ipecacuanhae Radix et Rhizoma)의 과는?",
+      "choices": [
+        "꼭두서니과 Rubiaceae",
+        "측백나무과 Cupressaceae",
+        "백합과 Liliaceae",
+        "난초과 Orchidaceae",
+        "원지과 Polygalaceae"
+      ],
+      "answer": "꼭두서니과 Rubiaceae",
+      "explanation": "토근 → 꼭두서니과 Rubiaceae\n\n보기 풀이\n✔ 꼭두서니과 Rubiaceae → 천초근·토근·파극천·커피두\n✗ 백합과 Liliaceae → 대산·총백·맥문동·백합\n✗ 난초과 Orchidaceae → 천마\n✗ 측백나무과 Cupressaceae → 백자인\n✗ 원지과 Polygalaceae → 세네가·원지\n\n📊 족보 등급 S · 4년 출제\n핵심: 토근 → 꼭두서니과 Rubiaceae"
+    },
+    {
+      "id": 2,
+      "question": "[과 · 파극천] 파극천(Morindae Radix)의 과는?",
+      "choices": [
+        "백합과 Liliaceae",
+        "원지과 Polygalaceae",
+        "국화과 Compositae",
+        "난초과 Orchidaceae",
+        "꼭두서니과 Rubiaceae"
+      ],
+      "answer": "꼭두서니과 Rubiaceae",
+      "explanation": "파극천 → 꼭두서니과 Rubiaceae\n\n보기 풀이\n✔ 꼭두서니과 Rubiaceae → 천초근·토근·파극천·커피두\n✗ 국화과 Compositae → 목향·백출·창출\n✗ 난초과 Orchidaceae → 천마\n✗ 원지과 Polygalaceae → 세네가·원지\n✗ 백합과 Liliaceae → 대산·총백·맥문동·백합\n\n📊 족보 등급 C\n핵심: 파극천 → 꼭두서니과 Rubiaceae"
+    },
+    {
+      "id": 3,
+      "question": "[과 · 하수오] 하수오(Polygoni Multiflori Radix)의 과는?",
+      "choices": [
+        "국화과 Compositae",
+        "마디풀과 Polygonaceae",
+        "갈매나무과 Rhamnaceae",
+        "원지과 Polygalaceae",
+        "방기과 Menispermaceae"
+      ],
+      "answer": "마디풀과 Polygonaceae",
+      "explanation": "하수오 → 마디풀과 Polygonaceae\n\n보기 풀이\n✔ 마디풀과 Polygonaceae → 하수오·대황\n✗ 원지과 Polygalaceae → 세네가·원지\n✗ 방기과 Menispermaceae → 칼룸바·방기\n✗ 갈매나무과 Rhamnaceae → 산조인\n✗ 국화과 Compositae → 목향·백출·창출\n\n📊 족보 등급 S · 4년 출제\n핵심: 하수오 → 마디풀과 Polygonaceae"
+    },
+    {
+      "id": 4,
+      "question": "[과 · 현삼] 현삼(Scrophulariae Radix)의 과는?",
+      "choices": [
+        "현삼과 Scrophulariaceae",
+        "석죽과 Caryophyllaceae",
+        "가지과 Solanaceae",
+        "수련과 Nymphaeaceae",
+        "미나리아재비과 Ranunculaceae"
+      ],
+      "answer": "현삼과 Scrophulariaceae",
+      "explanation": "현삼 → 현삼과 Scrophulariaceae\n\n보기 풀이\n✔ 현삼과 Scrophulariaceae → 지황·숙지황·현삼\n✗ 가지과 Solanaceae → 스코폴리아근·벨라돈나근·다투라엽\n✗ 석죽과 Caryophyllaceae → 은시호\n✗ 미나리아재비과 Ranunculaceae → 백두옹·부자·천오·초오\n✗ 수련과 Nymphaeaceae → 천골·연자육\n\n📊 족보 등급 S · 5년 출제\n핵심: 현삼 → 현삼과 Scrophulariaceae"
+    },
+    {
+      "id": 5,
+      "question": "[과 · 황금] 황금(Scutellariae Radix)의 과는?",
+      "choices": [
+        "콩과 Leguminosae",
+        "마과 Dioscoreaceae",
+        "꿀풀과 Labiatae",
+        "산형과 Umbelliferae",
+        "국화과 Compositae"
+      ],
+      "answer": "꿀풀과 Labiatae",
+      "explanation": "황금 → 꿀풀과 Labiatae\n\n보기 풀이\n✔ 꿀풀과 Labiatae → 단삼·한속단·황금\n✗ 콩과 Leguminosae → 갈근·갈화·감초·고삼\n✗ 국화과 Compositae → 목향·백출·창출\n✗ 산형과 Umbelliferae → 강활·당귀·일당귀·방풍\n✗ 마과 Dioscoreaceae → 산약\n\n📊 족보 등급 S · 4년 출제\n핵심: 황금 → 꿀풀과 Labiatae"
+    },
+    {
+      "id": 6,
+      "question": "[과 · 황기] 황기(Astragali Radix)의 과는?",
+      "choices": [
+        "꿀풀과 Labiatae",
+        "비름과 Amaranthaceae",
+        "국화과 Compositae",
+        "산형과 Umbelliferae",
+        "콩과 Leguminosae"
+      ],
+      "answer": "콩과 Leguminosae",
+      "explanation": "황기 → 콩과 Leguminosae\n\n보기 풀이\n✔ 콩과 Leguminosae → 갈근·갈화·감초·고삼\n✗ 국화과 Compositae → 목향·백출·창출\n✗ 산형과 Umbelliferae → 강활·당귀·일당귀·방풍\n✗ 꿀풀과 Labiatae → 단삼·한속단·황금\n✗ 비름과 Amaranthaceae → 우슬\n\n📊 족보 등급 S · 4년 출제\n핵심: 황기 → 콩과 Leguminosae"
+    },
+    {
+      "id": 7,
+      "question": "[과 · 건강] 건강(Zingiberis Rhizoma)의 과는?",
+      "choices": [
+        "생강과 Zingiberaceae",
+        "콩과 Leguminosae",
+        "수련과 Nymphaeaceae",
+        "협죽도과 Apocynaceae",
+        "갈매나무과 Rhamnaceae"
+      ],
+      "answer": "생강과 Zingiberaceae",
+      "explanation": "건강 → 생강과 Zingiberaceae\n\n보기 풀이\n✔ 생강과 Zingiberaceae → 울금·건강·생강·아출\n✗ 수련과 Nymphaeaceae → 천골·연자육\n✗ 콩과 Leguminosae → 갈근·갈화·감초·고삼\n✗ 갈매나무과 Rhamnaceae → 산조인\n✗ 협죽도과 Apocynaceae → 인도사목·스트로판투스\n\n📊 족보 등급 A · 3년 출제\n핵심: 건강 → 생강과 Zingiberaceae"
+    },
+    {
+      "id": 8,
+      "question": "[과 · 생강] 생강(Zingiberis Rhizoma Recens)의 과는?",
+      "choices": [
+        "마타리과 Valerianaceae",
+        "녹나무과 Lauraceae",
+        "마과 Dioscoreaceae",
+        "방기과 Menispermaceae",
+        "생강과 Zingiberaceae"
+      ],
+      "answer": "생강과 Zingiberaceae",
+      "explanation": "생강 → 생강과 Zingiberaceae\n\n보기 풀이\n✔ 생강과 Zingiberaceae → 울금·건강·생강·아출\n✗ 마과 Dioscoreaceae → 산약\n✗ 녹나무과 Lauraceae → 오약\n✗ 방기과 Menispermaceae → 칼룸바·방기\n✗ 마타리과 Valerianaceae → 길초근\n\n📊 족보 등급 A · 2년 출제\n핵심: 생강 → 생강과 Zingiberaceae"
+    },
+    {
+      "id": 9,
+      "question": "[과 · 노근] 노근(Phragmitis Rhizoma)의 과는?",
+      "choices": [
+        "벼과 Gramineae",
+        "작약과 Paeoniaceae",
+        "주목과 Taxaceae",
+        "용담과 Gentianaceae",
+        "십자화과 Cruciferae"
+      ],
+      "answer": "벼과 Gramineae",
+      "explanation": "노근 → 벼과 Gramineae\n\n보기 풀이\n✔ 벼과 Gramineae → 노근·모근·의이인\n✗ 용담과 Gentianaceae → 용담·겐티아나근·진교\n✗ 작약과 Paeoniaceae → 작약\n✗ 주목과 Taxaceae → 비자\n✗ 십자화과 Cruciferae → 개자·내복자·정력자\n\n📊 족보 등급 C\n핵심: 노근 → 벼과 Gramineae"
+    },
+    {
+      "id": 10,
+      "question": "[과 · 대산] 대산(Allii Bulbus)의 과는?",
+      "choices": [
+        "아마과 Linaceae",
+        "녹나무과 Lauraceae",
+        "원지과 Polygalaceae",
+        "백합과 Liliaceae",
+        "두릅나무과 Araliaceae"
+      ],
+      "answer": "백합과 Liliaceae",
+      "explanation": "대산 → 백합과 Liliaceae\n\n보기 풀이\n✔ 백합과 Liliaceae → 대산·총백·맥문동·백합\n✗ 아마과 Linaceae → 아마인\n✗ 녹나무과 Lauraceae → 오약\n✗ 원지과 Polygalaceae → 세네가·원지\n✗ 두릅나무과 Araliaceae → 독활·삼칠·인삼·홍삼\n\n📊 족보 등급 A · 3년 출제\n핵심: 대산 → 백합과 Liliaceae"
+    },
+    {
+      "id": 11,
+      "question": "[과 · 총백] 총백(Allii Fistulosi Bulbus)의 과는?",
+      "choices": [
+        "아마과 Linaceae",
+        "주목과 Taxaceae",
+        "십자화과 Cruciferae",
+        "가지과 Solanaceae",
+        "백합과 Liliaceae"
+      ],
+      "answer": "백합과 Liliaceae",
+      "explanation": "총백 → 백합과 Liliaceae\n\n보기 풀이\n✔ 백합과 Liliaceae → 대산·총백·맥문동·백합\n✗ 아마과 Linaceae → 아마인\n✗ 가지과 Solanaceae → 스코폴리아근·벨라돈나근·다투라엽\n✗ 십자화과 Cruciferae → 개자·내복자·정력자\n✗ 주목과 Taxaceae → 비자\n\n📊 족보 등급 C\n핵심: 총백 → 백합과 Liliaceae"
+    },
+    {
+      "id": 12,
+      "question": "[과 · 대황] 대황(Rhei Radix et Rhizoma)의 과는?",
+      "choices": [
+        "갈매나무과 Rhamnaceae",
+        "원지과 Polygalaceae",
+        "두릅나무과 Araliaceae",
+        "마디풀과 Polygonaceae",
+        "초롱꽃과 Campanulaceae"
+      ],
+      "answer": "마디풀과 Polygonaceae",
+      "explanation": "대황 → 마디풀과 Polygonaceae\n\n보기 풀이\n✔ 마디풀과 Polygonaceae → 하수오·대황\n✗ 원지과 Polygalaceae → 세네가·원지\n✗ 갈매나무과 Rhamnaceae → 산조인\n✗ 초롱꽃과 Campanulaceae → 길경·당삼\n✗ 두릅나무과 Araliaceae → 독활·삼칠·인삼·홍삼\n\n📊 족보 등급 A · 3년 출제\n핵심: 대황 → 마디풀과 Polygonaceae"
+    },
+    {
+      "id": 13,
+      "question": "[과 · 맥문동] 맥문동(Liriopis seu Ophiopogonis Tuber)의 과는?",
+      "choices": [
+        "백합과 Liliaceae",
+        "대극과 Euphorbiaceae",
+        "아마과 Linaceae",
+        "갈매나무과 Rhamnaceae",
+        "천남성과 Araceae"
+      ],
+      "answer": "백합과 Liliaceae",
+      "explanation": "맥문동 → 백합과 Liliaceae\n\n보기 풀이\n✔ 백합과 Liliaceae → 대산·총백·맥문동·백합\n✗ 아마과 Linaceae → 아마인\n✗ 갈매나무과 Rhamnaceae → 산조인\n✗ 대극과 Euphorbiaceae → 대극·파두\n✗ 천남성과 Araceae → 반하·석창포·천남성\n\n📊 족보 등급 B · 1년 출제\n핵심: 맥문동 → 백합과 Liliaceae"
+    },
+    {
+      "id": 14,
+      "question": "[과 · 모근] 모근(Imperatae Rhizoma)의 과는?",
+      "choices": [
+        "마과 Dioscoreaceae",
+        "콩과 Leguminosae",
+        "마전과 Loganiaceae",
+        "벼과 Gramineae",
+        "용담과 Gentianaceae"
+      ],
+      "answer": "벼과 Gramineae",
+      "explanation": "모근 → 벼과 Gramineae\n\n보기 풀이\n✔ 벼과 Gramineae → 노근·모근·의이인\n✗ 용담과 Gentianaceae → 용담·겐티아나근·진교\n✗ 마과 Dioscoreaceae → 산약\n✗ 콩과 Leguminosae → 갈근·갈화·감초·고삼\n✗ 마전과 Loganiaceae → 호미카\n\n📊 족보 등급 C\n핵심: 모근 → 벼과 Gramineae"
+    },
+    {
+      "id": 15,
+      "question": "[과 · 반하] 반하(Pinelliae Tuber)의 과는?",
+      "choices": [
+        "콩과 Leguminosae",
+        "작약과 Paeoniaceae",
+        "주목과 Taxaceae",
+        "천남성과 Araceae",
+        "두릅나무과 Araliaceae"
+      ],
+      "answer": "천남성과 Araceae",
+      "explanation": "반하 → 천남성과 Araceae\n\n보기 풀이\n✔ 천남성과 Araceae → 반하·석창포·천남성\n✗ 두릅나무과 Araliaceae → 독활·삼칠·인삼·홍삼\n✗ 주목과 Taxaceae → 비자\n✗ 작약과 Paeoniaceae → 작약\n✗ 콩과 Leguminosae → 갈근·갈화·감초·고삼\n\n📊 족보 등급 A · 2년 출제\n핵심: 반하 → 천남성과 Araceae"
+    },
+    {
+      "id": 16,
+      "question": "[과 · 방기] 방기(Sinomeni Caulis et Rhizoma)의 과는?",
+      "choices": [
+        "육두구과 Myristicaceae",
+        "작약과 Paeoniaceae",
+        "난초과 Orchidaceae",
+        "방기과 Menispermaceae",
+        "사초과 Cyperaceae"
+      ],
+      "answer": "방기과 Menispermaceae",
+      "explanation": "방기 → 방기과 Menispermaceae\n\n보기 풀이\n✔ 방기과 Menispermaceae → 칼룸바·방기\n✗ 육두구과 Myristicaceae → 육두구\n✗ 작약과 Paeoniaceae → 작약\n✗ 사초과 Cyperaceae → 향부자\n✗ 난초과 Orchidaceae → 천마\n\n📊 족보 등급 A · 3년 출제\n핵심: 방기 → 방기과 Menispermaceae"
+    },
+    {
+      "id": 17,
+      "question": "[과 · 백출] 백출(Atractylodis Rhizoma Alba)의 과는?",
+      "choices": [
+        "작약과 Paeoniaceae",
+        "꿀풀과 Labiatae",
+        "콩과 Leguminosae",
+        "산형과 Umbelliferae",
+        "국화과 Compositae"
+      ],
+      "answer": "국화과 Compositae",
+      "explanation": "백출 → 국화과 Compositae\n\n보기 풀이\n✔ 국화과 Compositae → 목향·백출·창출\n✗ 산형과 Umbelliferae → 강활·당귀·일당귀·방풍\n✗ 콩과 Leguminosae → 갈근·갈화·감초·고삼\n✗ 꿀풀과 Labiatae → 단삼·한속단·황금\n✗ 작약과 Paeoniaceae → 작약\n\n📊 족보 등급 S · 4년 출제\n핵심: 백출 → 국화과 Compositae"
+    },
+    {
+      "id": 18,
+      "question": "[과 · 창출] 창출(Atractylodis Rhizoma)의 과는?",
+      "choices": [
+        "난초과 Orchidaceae",
+        "국화과 Compositae",
+        "꿀풀과 Labiatae",
+        "산형과 Umbelliferae",
+        "콩과 Leguminosae"
+      ],
+      "answer": "국화과 Compositae",
+      "explanation": "창출 → 국화과 Compositae\n\n보기 풀이\n✔ 국화과 Compositae → 목향·백출·창출\n✗ 콩과 Leguminosae → 갈근·갈화·감초·고삼\n✗ 꿀풀과 Labiatae → 단삼·한속단·황금\n✗ 산형과 Umbelliferae → 강활·당귀·일당귀·방풍\n✗ 난초과 Orchidaceae → 천마\n\n📊 족보 등급 S · 4년 출제\n핵심: 창출 → 국화과 Compositae"
+    },
+    {
+      "id": 19,
+      "question": "[과 · 백합] 백합(Lilii Bulbus)의 과는?",
+      "choices": [
+        "마디풀과 Polygonaceae",
+        "백합과 Liliaceae",
+        "협죽도과 Apocynaceae",
+        "십자화과 Cruciferae",
+        "아마과 Linaceae"
+      ],
+      "answer": "백합과 Liliaceae",
+      "explanation": "백합 → 백합과 Liliaceae\n\n보기 풀이\n✔ 백합과 Liliaceae → 대산·총백·맥문동·백합\n✗ 아마과 Linaceae → 아마인\n✗ 마디풀과 Polygonaceae → 하수오·대황\n✗ 십자화과 Cruciferae → 개자·내복자·정력자\n✗ 협죽도과 Apocynaceae → 인도사목·스트로판투스\n\n📊 족보 등급 A · 2년 출제\n핵심: 백합 → 백합과 Liliaceae"
+    },
+    {
+      "id": 20,
+      "question": "[과 · 산약] 산약(Dioscoreae Rhizoma)의 과는?",
+      "choices": [
+        "수련과 Nymphaeaceae",
+        "산형과 Umbelliferae",
+        "비름과 Amaranthaceae",
+        "사초과 Cyperaceae",
+        "마과 Dioscoreaceae"
+      ],
+      "answer": "마과 Dioscoreaceae",
+      "explanation": "산약 → 마과 Dioscoreaceae\n\n보기 풀이\n✔ 마과 Dioscoreaceae → 산약\n✗ 수련과 Nymphaeaceae → 천골·연자육\n✗ 사초과 Cyperaceae → 향부자\n✗ 산형과 Umbelliferae → 강활·당귀·일당귀·방풍\n✗ 비름과 Amaranthaceae → 우슬\n\n📊 족보 등급 A · 2년 출제\n핵심: 산약 → 마과 Dioscoreaceae"
+    },
+    {
+      "id": 21,
+      "question": "[과 · 삼릉] 삼릉(Sparganii Rhizoma)의 과는?",
+      "choices": [
+        "흑삼릉과 Sparganiaceae",
+        "두릅나무과 Araliaceae",
+        "비름과 Amaranthaceae",
+        "이나무과 Flacourtiaceae",
+        "측백나무과 Cupressaceae"
+      ],
+      "answer": "흑삼릉과 Sparganiaceae",
+      "explanation": "삼릉 → 흑삼릉과 Sparganiaceae\n\n보기 풀이\n✔ 흑삼릉과 Sparganiaceae → 삼릉\n✗ 이나무과 Flacourtiaceae → 대풍자\n✗ 비름과 Amaranthaceae → 우슬\n✗ 두릅나무과 Araliaceae → 독활·삼칠·인삼·홍삼\n✗ 측백나무과 Cupressaceae → 백자인\n\n📊 족보 등급 S · 7년 출제\n핵심: 삼릉 → 흑삼릉과 Sparganiaceae"
+    },
+    {
+      "id": 22,
+      "question": "[과 · 석창포] 석창포(Acori Graminei Rhizoma)의 과는?",
+      "choices": [
+        "백부과 Stemonaceae",
+        "두릅나무과 Araliaceae",
+        "작약과 Paeoniaceae",
+        "꿀풀과 Labiatae",
+        "천남성과 Araceae"
+      ],
+      "answer": "천남성과 Araceae",
+      "explanation": "석창포 → 천남성과 Araceae\n\n보기 풀이\n✔ 천남성과 Araceae → 반하·석창포·천남성\n✗ 두릅나무과 Araliaceae → 독활·삼칠·인삼·홍삼\n✗ 작약과 Paeoniaceae → 작약\n✗ 꿀풀과 Labiatae → 단삼·한속단·황금\n✗ 백부과 Stemonaceae → 백부근\n\n📊 족보 등급 C\n핵심: 석창포 → 천남성과 Araceae"
+    },
+    {
+      "id": 23,
+      "question": "[과 · 스코폴리아근] 스코폴리아근(Scopoliae Rhizoma)의 과는?",
+      "choices": [
+        "육두구과 Myristicaceae",
+        "가지과 Solanaceae",
+        "현삼과 Scrophulariaceae",
+        "비름과 Amaranthaceae",
+        "초롱꽃과 Campanulaceae"
+      ],
+      "answer": "가지과 Solanaceae",
+      "explanation": "스코폴리아근 → 가지과 Solanaceae\n\n보기 풀이\n✔ 가지과 Solanaceae → 스코폴리아근·벨라돈나근·다투라엽\n✗ 현삼과 Scrophulariaceae → 지황·숙지황·현삼\n✗ 비름과 Amaranthaceae → 우슬\n✗ 초롱꽃과 Campanulaceae → 길경·당삼\n✗ 육두구과 Myristicaceae → 육두구\n\n📊 족보 등급 A · 2년 출제\n핵심: 스코폴리아근 → 가지과 Solanaceae"
+    },
+    {
+      "id": 24,
+      "question": "[과 · 벨라돈나근] 벨라돈나근(Belladonnae Radix)의 과는?",
+      "choices": [
+        "가지과 Solanaceae",
+        "사초과 Cyperaceae",
+        "십자화과 Cruciferae",
+        "국화과 Compositae",
+        "현삼과 Scrophulariaceae"
+      ],
+      "answer": "가지과 Solanaceae",
+      "explanation": "벨라돈나근 → 가지과 Solanaceae\n\n보기 풀이\n✔ 가지과 Solanaceae → 스코폴리아근·벨라돈나근·다투라엽\n✗ 현삼과 Scrophulariaceae → 지황·숙지황·현삼\n✗ 사초과 Cyperaceae → 향부자\n✗ 십자화과 Cruciferae → 개자·내복자·정력자\n✗ 국화과 Compositae → 목향·백출·창출\n\n📊 족보 등급 A · 2년 출제\n핵심: 벨라돈나근 → 가지과 Solanaceae"
+    },
+    {
+      "id": 25,
+      "question": "[과 · 다투라엽] 다투라엽(Daturae Folium)의 과는?",
+      "choices": [
+        "작약과 Paeoniaceae",
+        "가지과 Solanaceae",
+        "천남성과 Araceae",
+        "메꽃과 Convolvulaceae",
+        "현삼과 Scrophulariaceae"
+      ],
+      "answer": "가지과 Solanaceae",
+      "explanation": "다투라엽 → 가지과 Solanaceae\n\n보기 풀이\n✔ 가지과 Solanaceae → 스코폴리아근·벨라돈나근·다투라엽\n✗ 현삼과 Scrophulariaceae → 지황·숙지황·현삼\n✗ 메꽃과 Convolvulaceae → 견우자·토사자\n✗ 작약과 Paeoniaceae → 작약\n✗ 천남성과 Araceae → 반하·석창포·천남성\n\n📊 족보 등급 A · 2년 출제\n핵심: 다투라엽 → 가지과 Solanaceae"
+    }
+  ]
+}
