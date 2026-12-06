@@ -26,10 +26,33 @@ export function renderQuiz(container, entry, onFinish) {
     return;
   }
 
-  const session = createQuizSession(playable, deck.deckId);
+  // 족보 원본 덱(deckId에 -ex- 또는 -exam-)은 시험지 순서 그대로 내고, 🔀 버튼으로 남은 문제를 섞을 수 있다.
+  const isExamDeck = /-(ex|exam)-/.test(deck.deckId);
+  const session = createQuizSession(playable, deck.deckId, { shuffle: !isExamDeck });
+
+  const topBar = document.createElement("div");
+  topBar.className = "quiz-topbar";
 
   const progress = document.createElement("div");
   progress.className = "quiz-progress";
+  topBar.appendChild(progress);
+
+  if (isExamDeck) {
+    const shuffleBtn = document.createElement("button");
+    shuffleBtn.type = "button";
+    shuffleBtn.className = "shuffle-btn";
+    const label = () => {
+      shuffleBtn.textContent = session.shuffled ? "↩ 순서대로" : "🔀 섞기";
+      shuffleBtn.title = session.shuffled ? "남은 문제를 시험지 순서로 되돌립니다" : "남은 문제를 섞습니다";
+    };
+    label();
+    shuffleBtn.addEventListener("click", () => {
+      session.setShuffled(!session.shuffled);
+      label();
+      shuffleBtn.blur(); // Enter 키가 이 버튼을 다시 누르지 않게
+    });
+    topBar.appendChild(shuffleBtn);
+  }
 
   const qBox = document.createElement("div");
   qBox.className = "quiz-question";
@@ -39,7 +62,7 @@ export function renderQuiz(container, entry, onFinish) {
   nextBtn.textContent = "다음";
   nextBtn.hidden = true;
 
-  container.appendChild(progress);
+  container.appendChild(topBar);
   container.appendChild(qBox);
   container.appendChild(nextBtn);
 

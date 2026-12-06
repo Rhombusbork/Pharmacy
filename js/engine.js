@@ -13,15 +13,33 @@ function shuffledIndices(n) {
 }
 
 // questions: 문제 배열(각 항목은 최소한 id를 가짐), source: 세션 출처 식별자(예: deckId)
+// options.shuffle: true면 섞어서(기본), false면 배열 순서 그대로 낸다.
 // 문제마다 전역 ID(`${source}/${id}`)를 붙여서 돌려준다.
-export function createQuizSession(questions, source) {
+export function createQuizSession(questions, source, { shuffle = true } = {}) {
   const withGlobalId = questions.map((q) => ({ ...q, qid: `${source}/${q.id}` }));
-  const order = shuffledIndices(withGlobalId.length);
+  let order = shuffle ? shuffledIndices(withGlobalId.length) : withGlobalId.map((_, i) => i);
+  let shuffled = shuffle;
   let pos = 0;
   const results = [];
 
   return {
     total: withGlobalId.length,
+
+    get shuffled() {
+      return shuffled;
+    },
+
+    // 지금 문제는 그대로 두고, 아직 안 나온 문제만 섞거나(true) 원래 순서로 되돌린다(false).
+    setShuffled(on) {
+      const rest = order.slice(pos + 1);
+      if (on) {
+        const idx = shuffledIndices(rest.length);
+        order = [...order.slice(0, pos + 1), ...idx.map((i) => rest[i])];
+      } else {
+        order = [...order.slice(0, pos + 1), ...rest.sort((a, b) => a - b)];
+      }
+      shuffled = on;
+    },
 
     get currentIndex() {
       return pos;

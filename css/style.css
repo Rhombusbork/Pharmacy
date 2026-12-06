@@ -106,10 +106,27 @@ h2 {
 
 /* ── 풀이 화면 ── */
 
+/* 진행도 + (족보 덱) 섞기 버튼 한 줄 */
+.quiz-topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  margin-bottom: 0.5rem;
+}
+
 .quiz-progress {
   color: #666;
   font-size: 0.9rem;
-  margin-bottom: 0.5rem;
+}
+
+.shuffle-btn {
+  padding: 0.3rem 0.7rem;
+  border: 1px solid #ccc;
+  border-radius: 0.4rem;
+  background: #fff;
+  font-size: 0.85rem;
+  cursor: pointer;
 }
 
 .quiz-question {
