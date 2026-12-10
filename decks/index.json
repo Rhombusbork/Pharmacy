@@ -352,6 +352,13 @@
     "orgmech/draw-a.json",
     "orgmech/draw-b.json",
     "orgmech/draw-c.json",
-    "orgmech/draw-d.json"
+    "orgmech/draw-d.json",
+    "analchem/sheet-blanks-1.json",
+    "analchem/sheet-blanks-2.json",
+    "biochem/sheet-blanks-1.json",
+    "biochem/sheet-blanks-2.json",
+    "biochem/sheet-blanks-3.json",
+    "biochem/sheet-blanks-4.json",
+    "biochem/sheet-blanks-5.json"
   ]
 }
