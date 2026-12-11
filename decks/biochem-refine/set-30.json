@@ -1,0 +1,119 @@
+{
+  "deckId": "biochem-refine-30",
+  "subject": "생화학 정련",
+  "title": "30. mRNA 정량법 · dAMP 구조",
+  "questions": [
+    {
+      "id": 1,
+      "question": "[28. mRNA 정량법 (Ch09) 🅱] 빈칸에 들어갈 말은?\nQ. qRT-PCR의 원리와 장단점은?\n\n（　）: mRNA를 역전사한 뒤 실시간 PCR의 Ct로 정량한다. 매우 민감하고 정확하지만, 미리 정한 몇 개 유전자만 볼 수 있다.",
+      "answer": [
+        "qRT-PCR"
+      ],
+      "keywords": [
+        "qRT-PCR"
+      ],
+      "explanation": "정답: qRT-PCR\n\n완성 문장: 「qRT-PCR」: mRNA를 역전사한 뒤 실시간 PCR의 Ct로 정량한다. 매우 민감하고 정확하지만, 미리 정한 몇 개 유전자만 볼 수 있다.\n\n— 개념 시트 —\n이름 쪼개기\n| 용어 | 쪼개면 |\n|---|---|\n| qRT-PCR | quantitative Reverse Transcription PCR: RNA → cDNA → 실시간 PCR |\n| RNA-seq | RNA sequencing: 전사체 전체를 서열분석 |\n\n답안\n1. qRT-PCR: mRNA를 역전사한 뒤 실시간 PCR의 Ct로 정량한다. 매우 민감하고 정확하지만, 미리 정한 몇 개 유전자만 볼 수 있다.\n2. RNA-seq: 전체 전사체를 서열분석한다. 새 전사체도 찾지만 비용과 분석 부담이 크다.\n3. (마이크로어레이: 수천 개를 동시에 보지만 아는 서열만 보고 민감도가 낮다.)\n\n장소 그림\n```\nmRNA ─역전사→ cDNA ─실시간 PCR→ Ct     (소수 유전자, 정밀)\nmRNA ─────── 차세대 서열분석 ──→ 전체 개수 (전체, 비쌈)\n```\n비유 돋보기(qRT-PCR) vs 위성 사진(RNA-seq)\n\n질문 사슬(답안 순서대로)\n1. qRT-PCR의 원리와 장단점은?\n2. RNA-seq의 원리와 장단점은?\n3. 마이크로어레이의 장단점은?\n\n🔑 소수를 정밀하게(qRT-PCR) vs 전부를 넓게(RNA-seq)"
+    },
+    {
+      "id": 2,
+      "question": "[28. mRNA 정량법 (Ch09) 🅱] 질문에 답하시오 (핵심어 1개가 들어가면 정답)\nQ. qRT-PCR의 원리와 장단점은?",
+      "answer": [
+        "qRT-PCR: mRNA를 역전사한 뒤 실시간 PCR의 Ct로 정량한다. 매우 민감하고 정확하지만, 미리 정한 몇 개 유전자만 볼 수 있다."
+      ],
+      "keywords": [
+        "qRT-PCR"
+      ],
+      "explanation": "핵심어: qRT-PCR\n\n모범 답: qRT-PCR: mRNA를 역전사한 뒤 실시간 PCR의 Ct로 정량한다. 매우 민감하고 정확하지만, 미리 정한 몇 개 유전자만 볼 수 있다.\n\n— 개념 시트 —\n이름 쪼개기\n| 용어 | 쪼개면 |\n|---|---|\n| qRT-PCR | quantitative Reverse Transcription PCR: RNA → cDNA → 실시간 PCR |\n| RNA-seq | RNA sequencing: 전사체 전체를 서열분석 |\n\n답안\n1. qRT-PCR: mRNA를 역전사한 뒤 실시간 PCR의 Ct로 정량한다. 매우 민감하고 정확하지만, 미리 정한 몇 개 유전자만 볼 수 있다.\n2. RNA-seq: 전체 전사체를 서열분석한다. 새 전사체도 찾지만 비용과 분석 부담이 크다.\n3. (마이크로어레이: 수천 개를 동시에 보지만 아는 서열만 보고 민감도가 낮다.)\n\n장소 그림\n```\nmRNA ─역전사→ cDNA ─실시간 PCR→ Ct     (소수 유전자, 정밀)\nmRNA ─────── 차세대 서열분석 ──→ 전체 개수 (전체, 비쌈)\n```\n비유 돋보기(qRT-PCR) vs 위성 사진(RNA-seq)\n\n질문 사슬(답안 순서대로)\n1. qRT-PCR의 원리와 장단점은?\n2. RNA-seq의 원리와 장단점은?\n3. 마이크로어레이의 장단점은?\n\n🔑 소수를 정밀하게(qRT-PCR) vs 전부를 넓게(RNA-seq)"
+    },
+    {
+      "id": 3,
+      "question": "[28. mRNA 정량법 (Ch09) 🅱] 빈칸에 들어갈 말은?\nQ. RNA-seq의 원리와 장단점은?\n\n（　）: 전체 전사체를 서열분석한다. 새 전사체도 찾지만 비용과 분석 부담이 크다.",
+      "answer": [
+        "RNA-seq"
+      ],
+      "keywords": [
+        "RNA-seq"
+      ],
+      "explanation": "정답: RNA-seq\n\n완성 문장: 「RNA-seq」: 전체 전사체를 서열분석한다. 새 전사체도 찾지만 비용과 분석 부담이 크다.\n\n— 개념 시트 —\n이름 쪼개기\n| 용어 | 쪼개면 |\n|---|---|\n| qRT-PCR | quantitative Reverse Transcription PCR: RNA → cDNA → 실시간 PCR |\n| RNA-seq | RNA sequencing: 전사체 전체를 서열분석 |\n\n답안\n1. qRT-PCR: mRNA를 역전사한 뒤 실시간 PCR의 Ct로 정량한다. 매우 민감하고 정확하지만, 미리 정한 몇 개 유전자만 볼 수 있다.\n2. RNA-seq: 전체 전사체를 서열분석한다. 새 전사체도 찾지만 비용과 분석 부담이 크다.\n3. (마이크로어레이: 수천 개를 동시에 보지만 아는 서열만 보고 민감도가 낮다.)\n\n장소 그림\n```\nmRNA ─역전사→ cDNA ─실시간 PCR→ Ct     (소수 유전자, 정밀)\nmRNA ─────── 차세대 서열분석 ──→ 전체 개수 (전체, 비쌈)\n```\n비유 돋보기(qRT-PCR) vs 위성 사진(RNA-seq)\n\n질문 사슬(답안 순서대로)\n1. qRT-PCR의 원리와 장단점은?\n2. RNA-seq의 원리와 장단점은?\n3. 마이크로어레이의 장단점은?\n\n🔑 소수를 정밀하게(qRT-PCR) vs 전부를 넓게(RNA-seq)"
+    },
+    {
+      "id": 4,
+      "question": "[28. mRNA 정량법 (Ch09) 🅱] 질문에 답하시오 (핵심어 1개가 들어가면 정답)\nQ. RNA-seq의 원리와 장단점은?",
+      "answer": [
+        "RNA-seq: 전체 전사체를 서열분석한다. 새 전사체도 찾지만 비용과 분석 부담이 크다."
+      ],
+      "keywords": [
+        "RNA-seq"
+      ],
+      "explanation": "핵심어: RNA-seq\n\n모범 답: RNA-seq: 전체 전사체를 서열분석한다. 새 전사체도 찾지만 비용과 분석 부담이 크다.\n\n— 개념 시트 —\n이름 쪼개기\n| 용어 | 쪼개면 |\n|---|---|\n| qRT-PCR | quantitative Reverse Transcription PCR: RNA → cDNA → 실시간 PCR |\n| RNA-seq | RNA sequencing: 전사체 전체를 서열분석 |\n\n답안\n1. qRT-PCR: mRNA를 역전사한 뒤 실시간 PCR의 Ct로 정량한다. 매우 민감하고 정확하지만, 미리 정한 몇 개 유전자만 볼 수 있다.\n2. RNA-seq: 전체 전사체를 서열분석한다. 새 전사체도 찾지만 비용과 분석 부담이 크다.\n3. (마이크로어레이: 수천 개를 동시에 보지만 아는 서열만 보고 민감도가 낮다.)\n\n장소 그림\n```\nmRNA ─역전사→ cDNA ─실시간 PCR→ Ct     (소수 유전자, 정밀)\nmRNA ─────── 차세대 서열분석 ──→ 전체 개수 (전체, 비쌈)\n```\n비유 돋보기(qRT-PCR) vs 위성 사진(RNA-seq)\n\n질문 사슬(답안 순서대로)\n1. qRT-PCR의 원리와 장단점은?\n2. RNA-seq의 원리와 장단점은?\n3. 마이크로어레이의 장단점은?\n\n🔑 소수를 정밀하게(qRT-PCR) vs 전부를 넓게(RNA-seq)"
+    },
+    {
+      "id": 5,
+      "question": "[28. mRNA 정량법 (Ch09) 🅱] 빈칸에 들어갈 말은?\nQ. 마이크로어레이의 장단점은?\n\n(（　）: 수천 개를 동시에 보지만 아는 서열만 보고 민감도가 낮다.)",
+      "answer": [
+        "마이크로어레이"
+      ],
+      "keywords": [
+        "마이크로어레이"
+      ],
+      "explanation": "정답: 마이크로어레이\n\n완성 문장: (「마이크로어레이」: 수천 개를 동시에 보지만 아는 서열만 보고 민감도가 낮다.)\n\n— 개념 시트 —\n이름 쪼개기\n| 용어 | 쪼개면 |\n|---|---|\n| qRT-PCR | quantitative Reverse Transcription PCR: RNA → cDNA → 실시간 PCR |\n| RNA-seq | RNA sequencing: 전사체 전체를 서열분석 |\n\n답안\n1. qRT-PCR: mRNA를 역전사한 뒤 실시간 PCR의 Ct로 정량한다. 매우 민감하고 정확하지만, 미리 정한 몇 개 유전자만 볼 수 있다.\n2. RNA-seq: 전체 전사체를 서열분석한다. 새 전사체도 찾지만 비용과 분석 부담이 크다.\n3. (마이크로어레이: 수천 개를 동시에 보지만 아는 서열만 보고 민감도가 낮다.)\n\n장소 그림\n```\nmRNA ─역전사→ cDNA ─실시간 PCR→ Ct     (소수 유전자, 정밀)\nmRNA ─────── 차세대 서열분석 ──→ 전체 개수 (전체, 비쌈)\n```\n비유 돋보기(qRT-PCR) vs 위성 사진(RNA-seq)\n\n질문 사슬(답안 순서대로)\n1. qRT-PCR의 원리와 장단점은?\n2. RNA-seq의 원리와 장단점은?\n3. 마이크로어레이의 장단점은?\n\n🔑 소수를 정밀하게(qRT-PCR) vs 전부를 넓게(RNA-seq)"
+    },
+    {
+      "id": 6,
+      "question": "[28. mRNA 정량법 (Ch09) 🅱] 질문에 답하시오 (핵심어 1개가 들어가면 정답)\nQ. 마이크로어레이의 장단점은?",
+      "answer": [
+        "(마이크로어레이: 수천 개를 동시에 보지만 아는 서열만 보고 민감도가 낮다.)"
+      ],
+      "keywords": [
+        "마이크로어레이"
+      ],
+      "explanation": "핵심어: 마이크로어레이\n\n모범 답: (마이크로어레이: 수천 개를 동시에 보지만 아는 서열만 보고 민감도가 낮다.)\n\n— 개념 시트 —\n이름 쪼개기\n| 용어 | 쪼개면 |\n|---|---|\n| qRT-PCR | quantitative Reverse Transcription PCR: RNA → cDNA → 실시간 PCR |\n| RNA-seq | RNA sequencing: 전사체 전체를 서열분석 |\n\n답안\n1. qRT-PCR: mRNA를 역전사한 뒤 실시간 PCR의 Ct로 정량한다. 매우 민감하고 정확하지만, 미리 정한 몇 개 유전자만 볼 수 있다.\n2. RNA-seq: 전체 전사체를 서열분석한다. 새 전사체도 찾지만 비용과 분석 부담이 크다.\n3. (마이크로어레이: 수천 개를 동시에 보지만 아는 서열만 보고 민감도가 낮다.)\n\n장소 그림\n```\nmRNA ─역전사→ cDNA ─실시간 PCR→ Ct     (소수 유전자, 정밀)\nmRNA ─────── 차세대 서열분석 ──→ 전체 개수 (전체, 비쌈)\n```\n비유 돋보기(qRT-PCR) vs 위성 사진(RNA-seq)\n\n질문 사슬(답안 순서대로)\n1. qRT-PCR의 원리와 장단점은?\n2. RNA-seq의 원리와 장단점은?\n3. 마이크로어레이의 장단점은?\n\n🔑 소수를 정밀하게(qRT-PCR) vs 전부를 넓게(RNA-seq)"
+    },
+    {
+      "id": 7,
+      "question": "[29. dAMP 구조 (Ch08) 🅱] 빈칸에 들어갈 말은?\nQ. 염기의 몇 번 N이 당의 몇 번 C와 결합하나?\n\n아데닌의 （　）가 디옥시리보스의 C1′와 β-N-글리코사이드 결합을 한다.",
+      "answer": [
+        "N9"
+      ],
+      "keywords": [
+        "N9"
+      ],
+      "explanation": "정답: N9\n\n완성 문장: 아데닌의 「N9」가 디옥시리보스의 C1′와 β-N-글리코사이드 결합을 한다.\n\n— 개념 시트 —\n답안\n1. 아데닌의 N9가 디옥시리보스의 C1′와 β-N-글리코사이드 결합을 한다.\n2. C2′에는 OH가 없고 H다(디옥시).\n3. C3′에는 OH, C5′에 인산 1개가 붙어 있다.\n\n그림: `images/ch08_nucleotides.png` (ATP에서 인산 2개를 빼고 2′-OH를 H로 바꾸면 된다)\n\n장소 그림\n```\n        아데닌\n          │ N9\n   5′-P─CH₂ ─ C1′(β)\n         │      │\n        C4′    C2′─H (디옥시)\n         │      │\n        C3′─OH\n```\n비유 ATP에서 인산 2개 빼고, 2′-OH를 H로\n\n질문 사슬(답안 순서대로)\n1. 염기의 몇 번 N이 당의 몇 번 C와 결합하나?\n2. 2′ 자리에는?\n3. 인산은 어디에 몇 개?\n\n🔑 N9–C1′ / 2′-H / 5′-인산"
+    },
+    {
+      "id": 8,
+      "question": "[29. dAMP 구조 (Ch08) 🅱] 빈칸에 들어갈 말은?\nQ. 염기의 몇 번 N이 당의 몇 번 C와 결합하나?\n\n아데닌의 N9가 디옥시리보스의 （　）와 β-N-글리코사이드 결합을 한다.",
+      "answer": [
+        "C1′"
+      ],
+      "keywords": [
+        "C1′"
+      ],
+      "explanation": "정답: C1′\n\n완성 문장: 아데닌의 N9가 디옥시리보스의 「C1′」와 β-N-글리코사이드 결합을 한다.\n\n— 개념 시트 —\n답안\n1. 아데닌의 N9가 디옥시리보스의 C1′와 β-N-글리코사이드 결합을 한다.\n2. C2′에는 OH가 없고 H다(디옥시).\n3. C3′에는 OH, C5′에 인산 1개가 붙어 있다.\n\n그림: `images/ch08_nucleotides.png` (ATP에서 인산 2개를 빼고 2′-OH를 H로 바꾸면 된다)\n\n장소 그림\n```\n        아데닌\n          │ N9\n   5′-P─CH₂ ─ C1′(β)\n         │      │\n        C4′    C2′─H (디옥시)\n         │      │\n        C3′─OH\n```\n비유 ATP에서 인산 2개 빼고, 2′-OH를 H로\n\n질문 사슬(답안 순서대로)\n1. 염기의 몇 번 N이 당의 몇 번 C와 결합하나?\n2. 2′ 자리에는?\n3. 인산은 어디에 몇 개?\n\n🔑 N9–C1′ / 2′-H / 5′-인산"
+    },
+    {
+      "id": 9,
+      "question": "[29. dAMP 구조 (Ch08) 🅱] 질문에 답하시오 (핵심어 2개가 들어가면 정답)\nQ. 염기의 몇 번 N이 당의 몇 번 C와 결합하나?",
+      "answer": [
+        "아데닌의 N9가 디옥시리보스의 C1′와 β-N-글리코사이드 결합을 한다."
+      ],
+      "keywords": [
+        "N9",
+        "C1′"
+      ],
+      "explanation": "핵심어: N9, C1′\n\n모범 답: 아데닌의 N9가 디옥시리보스의 C1′와 β-N-글리코사이드 결합을 한다.\n\n— 개념 시트 —\n답안\n1. 아데닌의 N9가 디옥시리보스의 C1′와 β-N-글리코사이드 결합을 한다.\n2. C2′에는 OH가 없고 H다(디옥시).\n3. C3′에는 OH, C5′에 인산 1개가 붙어 있다.\n\n그림: `images/ch08_nucleotides.png` (ATP에서 인산 2개를 빼고 2′-OH를 H로 바꾸면 된다)\n\n장소 그림\n```\n        아데닌\n          │ N9\n   5′-P─CH₂ ─ C1′(β)\n         │      │\n        C4′    C2′─H (디옥시)\n         │      │\n        C3′─OH\n```\n비유 ATP에서 인산 2개 빼고, 2′-OH를 H로\n\n질문 사슬(답안 순서대로)\n1. 염기의 몇 번 N이 당의 몇 번 C와 결합하나?\n2. 2′ 자리에는?\n3. 인산은 어디에 몇 개?\n\n🔑 N9–C1′ / 2′-H / 5′-인산"
+    },
+    {
+      "id": 10,
+      "question": "[29. dAMP 구조 (Ch08) 🅱] 빈칸에 들어갈 말은?\nQ. 2′ 자리에는?\n\n（　）다(디옥시).",
+      "answer": [
+        "C2′에는 OH가 없고 H",
+        "C2′에는OH가없고H"
+      ],
+      "keywords": [
+        "C2′에는 OH가 없고 H"
+      ],
+      "explanation": "정답: C2′에는 OH가 없고 H\n\n완성 문장: 「C2′에는 OH가 없고 H」다(디옥시).\n\n— 개념 시트 —\n답안\n1. 아데닌의 N9가 디옥시리보스의 C1′와 β-N-글리코사이드 결합을 한다.\n2. C2′에는 OH가 없고 H다(디옥시).\n3. C3′에는 OH, C5′에 인산 1개가 붙어 있다.\n\n그림: `images/ch08_nucleotides.png` (ATP에서 인산 2개를 빼고 2′-OH를 H로 바꾸면 된다)\n\n장소 그림\n```\n        아데닌\n          │ N9\n   5′-P─CH₂ ─ C1′(β)\n         │      │\n        C4′    C2′─H (디옥시)\n         │      │\n        C3′─OH\n```\n비유 ATP에서 인산 2개 빼고, 2′-OH를 H로\n\n질문 사슬(답안 순서대로)\n1. 염기의 몇 번 N이 당의 몇 번 C와 결합하나?\n2. 2′ 자리에는?\n3. 인산은 어디에 몇 개?\n\n🔑 N9–C1′ / 2′-H / 5′-인산"
+    }
+  ]
+}

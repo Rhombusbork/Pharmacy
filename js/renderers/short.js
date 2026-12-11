@@ -17,11 +17,33 @@ function normalize(s, mu = "u") {
     .replace(/[−–—‐]/g, "-");
 }
 
-// answer가 배열이면 하나라도 일치하면 정답으로 본다. 정답 쪽 μ는 u·m 둘 다 인정.
-function isCorrect(input, answer) {
-  const candidates = Array.isArray(answer) ? answer : [answer];
+// 키워드 끝의 어미·조사를 떼어 "줄기"만 남긴다(커진다 → 커, 높고 → 높, 단량체를 → 단량체).
+// 어미(다·고·며 꼴)는 한 글자까지 남기고, 조사(이·가·를 …)는 명사가 잘리지 않게 두 글자 이상 남을 때만 뗀다.
+const VERB_END = ["되어야", "해야", "아야", "어야", "된다", "한다", "진다", "는다", "하다", "되다", "이다", "하고", "되고", "하며", "해서", "이며", "이고", "다", "고", "며", "함", "됨", "짐"];
+const PARTICLE = ["으로", "에서", "까지", "부터", "에게", "은", "는", "이", "가", "을", "를", "에", "의", "로", "도", "와", "과"];
+function stem(k) {
+  for (const e of VERB_END) if (k.length - e.length >= 1 && k.endsWith(e)) return k.slice(0, -e.length);
+  for (const e of PARTICLE) if (k.length - e.length >= 2 && k.endsWith(e)) return k.slice(0, -e.length);
+  return k;
+}
+
+// 키워드 하나가 답 안에 들어 있나 (μ는 u·m 둘 다)
+function hasKeyword(normInput, k) {
+  return ["u", "m"].some((mu) => {
+    const nk = normalize(k, mu);
+    return nk === "" || normInput.includes(stem(nk));
+  });
+}
+
+// 채점: 순서·조사·동사 꼴은 보지 않고 핵심어만 본다.
+// - 문제에 keywords가 있으면: 키워드가 답에 모두 들어 있으면 정답.
+// - 없으면: 정답(배열이면 그중 하나)의 줄기가 답에 들어 있으면 정답.
+function isCorrect(input, answer, keywords) {
   const normInput = normalize(input);
-  return candidates.some((a) => normalize(a) === normInput || normalize(a, "m") === normInput);
+  if (normInput === "") return false;
+  if (Array.isArray(keywords) && keywords.length) return keywords.every((k) => hasKeyword(normInput, k));
+  const candidates = Array.isArray(answer) ? answer : [answer];
+  return candidates.some((a) => hasKeyword(normInput, String(a)));
 }
 
 // question: 문제 객체(전역 ID qid 포함), container: 그릴 DOM 요소
@@ -59,7 +81,7 @@ export function render(question, container, onAnswer) {
     answered = true;
 
     const response = input.value;
-    const correct = isCorrect(response, question.answer);
+    const correct = isCorrect(response, question.answer, question.keywords);
 
     input.disabled = true;
     submitBtn.disabled = true;
@@ -73,7 +95,7 @@ export function render(question, container, onAnswer) {
       const answers = Array.isArray(question.answer) ? question.answer : [question.answer];
       const ansLine = document.createElement("p");
       ansLine.className = "short-answer";
-      renderRichText(ansLine, `정답: ${answers.join(" / ")}`);
+      renderRichText(ansLine, `정답: ${answers[0]}`); // 첫 번째가 대표 정답(나머지는 표기만 다른 인정 답)
       container.appendChild(ansLine);
 
       const fixBtn = document.createElement("button");
