@@ -3,16 +3,25 @@
 import { registerRenderer } from "./registry.js";
 import { renderRichText } from "../ui/richtext.js";
 
-// 비교 전 정규화: 앞뒤 공백 제거 → 중간 공백 제거 → 영문 소문자화 → 유니코드 NFC 정규화
-function normalize(s) {
-  return s.trim().replace(/\s+/g, "").toLowerCase().normalize("NFC");
+// 그리스 문자 → 알파벳 (Gsα = gsa, β-제거 = b-제거). μ는 u로(μm = um), 아래 isCorrect에서 m도 인정.
+const GREEK = {
+  α: "a", β: "b", γ: "g", δ: "d", ε: "e", ϵ: "e", ζ: "z", η: "h", θ: "th", ι: "i", κ: "k",
+  λ: "l", μ: "u", ν: "n", ξ: "x", ο: "o", π: "p", ρ: "r", σ: "s", ς: "s", τ: "t", υ: "u",
+  φ: "ph", ϕ: "ph", χ: "ch", ψ: "ps", ω: "w",
+};
+
+// 비교 전 정규화: 공백 제거 → NFKC(위·아래 첨자 ⁺ ₂ → + 2, µ → μ) → 소문자 → 그리스 문자 → 알파벳 → 빼기·대시 기호 통일
+function normalize(s, mu = "u") {
+  return s.trim().replace(/\s+/g, "").normalize("NFKC").toLowerCase()
+    .replace(/[α-ωϵϕ]/g, (c) => (c === "μ" ? mu : GREEK[c] ?? c))
+    .replace(/[−–—‐]/g, "-");
 }
 
-// answer가 배열이면 하나라도 일치하면 정답으로 본다.
+// answer가 배열이면 하나라도 일치하면 정답으로 본다. 정답 쪽 μ는 u·m 둘 다 인정.
 function isCorrect(input, answer) {
   const candidates = Array.isArray(answer) ? answer : [answer];
   const normInput = normalize(input);
-  return candidates.some((a) => normalize(a) === normInput);
+  return candidates.some((a) => normalize(a) === normInput || normalize(a, "m") === normInput);
 }
 
 // question: 문제 객체(전역 ID qid 포함), container: 그릴 DOM 요소

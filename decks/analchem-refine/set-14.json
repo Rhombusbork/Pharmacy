@@ -29,7 +29,7 @@
     },
     {
       "id": 4,
-      "question": "[11. 라만 광도법 (21강)] 빈칸에 들어갈 말은?\nQ. Stokes와 anti-Stokes 중 센 쪽은?\n\n바닥상태 분자가 더 많아서 （　） 선이 anti-Stokes 선보다 세다. (슬라이드 밖)",
+      "question": "[11. 라만 광도법 (21강)] 빈칸에 들어갈 말은?\nQ. Stokes와 anti-Stokes 중 센 쪽은?\n\n바닥상태 분자가 더 많아서 （　） 선이 anti-（　） 선보다 세다. (슬라이드 밖)",
       "answer": [
         "Stokes"
       ],

@@ -54,7 +54,7 @@
     },
     {
       "id": 6,
-      "question": "[17. 팔라듐 짝지음: Suzuki·Heck, Gilman 시약 (Ch26) ⭐] 빈칸 2개를 순서대로 쓰시오 (쉼표로 구분)\nQ. Heck 반응은?\n\n（①） 반응: 바이닐·아릴 할라이드 + （②） + Pd(OAc)₂ + 염기 → 치환 알켄(주로 trans).",
+      "question": "[17. 팔라듐 짝지음: Suzuki·Heck, Gilman 시약 (Ch26) ⭐] 빈칸 2개를 순서대로 쓰시오 (쉼표로 구분)\nQ. Heck 반응은?\n\n（①） 반응: 바이닐·아릴 할라이드 + （②） + Pd(OAc)₂ + 염기 → 치환 （②）(주로 trans).",
       "answer": [
         "Heck, 알켄",
         "Heck,알켄",
