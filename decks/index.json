@@ -364,6 +364,10 @@
     "analchem/sheet-blanks-4.json",
     "analchem/sheet-blanks-5.json",
     "analchem/sheet-blanks-6.json",
-    "analchem/sheet-blanks-7.json"
+    "analchem/sheet-blanks-7.json",
+    "ethics/sheet-blanks-1.json",
+    "ethics/sheet-blanks-2.json",
+    "ethics/sheet-blanks-3.json",
+    "ethics/sheet-blanks-4.json"
   ]
 }
