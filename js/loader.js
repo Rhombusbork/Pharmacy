@@ -19,8 +19,11 @@ async function loadDeckPaths() {
       throw new Error("JSON 문법 오류 (쉼표·따옴표·괄호 확인)");
     }
     if (!Array.isArray(data?.decks)) throw new Error('"decks" 배열이 없음');
-    const paths = data.decks.filter((p) => typeof p === "string" && p.trim() !== "");
-    const skipped = data.decks.length - paths.length;
+    const valid = data.decks.filter((p) => typeof p === "string" && p.trim() !== "");
+    const skipped = data.decks.length - valid.length;
+    // 링크로 덱 묶음을 나눈다: 주소에 ?v=a 가 있으면 정련 덱(폴더 이름이 -refine)만, 없으면 정련 덱을 뺀 나머지만.
+    const refineOnly = new URLSearchParams(location.search).get("v") === "a";
+    const paths = valid.filter((p) => p.split("/")[0].endsWith("-refine") === refineOnly);
     return { paths, error: skipped > 0 ? `문자열이 아니거나 빈 경로 ${skipped}개를 건너뜀` : null };
   } catch (err) {
     console.error("[loader] 덱 목록을 읽지 못했습니다:", err);

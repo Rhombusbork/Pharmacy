@@ -20,7 +20,7 @@
     },
     {
       "id": 2,
-      "question": "[15. 아민 합성: Gabriel·LiAlH₄ 환원 (Ch25) ⭐] 질문에 답하시오 (핵심어 2개가 들어가면 정답)\nQ. LiAlH₄가 나이트릴에 하는 일은?",
+      "question": "[15. 아민 합성: Gabriel·LiAlH₄ 환원 (Ch25) ⭐] 질문에 답하시오 (핵심어 2개 이상 들어가면 정답)\nQ. LiAlH₄가 나이트릴에 하는 일은?",
       "answer": [
         "LiAlH₄는 나이트릴(R–C≡N)을 1차 아민 R–CH₂NH₂로 환원한다."
       ],
@@ -28,6 +28,7 @@
         "나이트릴",
         "CH₂"
       ],
+      "minKeywords": 2,
       "explanation": "핵심어: 나이트릴, CH₂\n\n모범 답: LiAlH₄는 나이트릴(R–C≡N)을 1차 아민 R–CH₂NH₂로 환원한다.\n\n— 개념 시트 —\n원리 Gabriel은 프탈이미드로 N을 하나만 붙여 1차 아민만 만든다. LiAlH₄는 C=O와 C≡N을 CH₂로 바꿔 아민을 만든다.\n\n답안\n1. Gabriel 합성: 프탈이미드 음이온 + R–X(SN2) → 가수분해(또는 N₂H₄) → R–NH₂.\n2. Gabriel은 1차 아민만 만들며, R–X는 SN2가 가능한 메틸·1차(일부 2차)여야 한다.\n3. 그래서 아닐린류(N이 벤젠에 직접), 2차 아민, N이 3차 탄소에 붙은 아민은 만들 수 없다.\n4. LiAlH₄는 아마이드의 C=O를 CH₂로 바꿔 아민을 만든다(RCONH₂ → RCH₂NH₂).\n5. LiAlH₄는 나이트릴(R–C≡N)을 1차 아민 R–CH₂NH₂로 환원한다.\n\n질문 사슬\n1. Gabriel 합성의 순서는?\n2. Gabriel로 만드는 아민과 R–X 조건은?\n3. Gabriel로 못 만드는 아민은?\n4. LiAlH₄가 아마이드에 하는 일은?\n5. LiAlH₄가 나이트릴에 하는 일은?\n\n📌 족보: 23-9, 23-10, 24-16, 25-6, 24-22, 23-11, 24-17, 25-16\n⚠️ 벤질아민은 Gabriel로 만들 수 있다(PhCH₂Br은 SN2를 잘 함)."
     },
     {
@@ -49,7 +50,7 @@
     },
     {
       "id": 4,
-      "question": "[16. 아민의 반응과 다이아조늄 합성 경로 (Ch25·18) ⭐] 질문에 답하시오 (핵심어 2개가 들어가면 정답)\nQ. Hofmann 제거의 시약과 생성물은?",
+      "question": "[16. 아민의 반응과 다이아조늄 합성 경로 (Ch25·18) ⭐] 질문에 답하시오 (핵심어 2개 이상 들어가면 정답)\nQ. Hofmann 제거의 시약과 생성물은?",
       "answer": [
         "Hofmann 제거: 과량 CH₃I → 4차 암모늄 → Ag₂O, 가열 → 덜 치환된 알켄."
       ],
@@ -57,6 +58,7 @@
         "Hofmann",
         "덜 치환된"
       ],
+      "minKeywords": 2,
       "explanation": "핵심어: Hofmann, 덜 치환된\n\n모범 답: Hofmann 제거: 과량 CH₃I → 4차 암모늄 → Ag₂O, 가열 → 덜 치환된 알켄.\n\n— 개념 시트 —\n원리 아민을 좋은 이탈기(4차 암모늄, N₂)로 바꾸면 다른 기로 갈아 끼울 수 있다. 원하는 자리를 정하려면 지향기를 먼저 넣고 나중에 바꾼다.\n\n답안\n1. Hofmann 제거: 과량 CH₃I → 4차 암모늄 → Ag₂O, 가열 → 덜 치환된 알켄.\n2. ArNH₂ + NaNO₂, HCl, 0 °C → 아릴 다이아조늄염 ArN₂⁺.\n3. ArN₂⁺ + CuCl·CuBr·CuCN → ArCl·ArBr·ArCN: Sandmeyer 반응. H₂O·가열 → 페놀.\n4. 아민·아닐린은 AlCl₃와 착물을 만들어 Friedel-Crafts가 안 된다.\n5. 벤젠 → m-클로로페놀: 나이트로화 → 염소화(NO₂가 meta 지향) → 환원(NH₂) → 다이아조화 → H₂O, 가열.\n6. Cl과 OH는 둘 다 o,p-지향기라 직접 meta로 만들 수 없어, meta 지향기 NO₂로 자리를 먼저 정한다.\n\n질문 사슬\n1. Hofmann 제거의 시약과 생성물은?\n2. 다이아조늄염 만드는 법은?\n3. Sandmeyer 반응과 페놀 만드는 법은?\n4. 아민이 Friedel-Crafts를 못 하는 이유는?\n5. 벤젠 → m-클로로페놀 경로는?\n6. NO₂를 먼저 넣는 이유는?\n\n📌 족보: 24-19, 25-18, 23-19, 24-29\n⚠️ 지방족 아민 + CuBr → 브로모 화합물 ✗(Sandmeyer는 아릴 다이아조늄만). Hofmann 제거는 더 치환된 알켄 ✗."
     },
     {
@@ -76,7 +78,7 @@
     },
     {
       "id": 6,
-      "question": "[16. 아민의 반응과 다이아조늄 합성 경로 (Ch25·18) ⭐] 질문에 답하시오 (핵심어 2개가 들어가면 정답)\nQ. 다이아조늄염 만드는 법은?",
+      "question": "[16. 아민의 반응과 다이아조늄 합성 경로 (Ch25·18) ⭐] 질문에 답하시오 (핵심어 2개 이상 들어가면 정답)\nQ. 다이아조늄염 만드는 법은?",
       "answer": [
         "ArNH₂ + NaNO₂, HCl, 0 °C → 아릴 다이아조늄염 ArN₂⁺."
       ],
@@ -84,6 +86,7 @@
         "NaNO₂",
         "다이아조늄"
       ],
+      "minKeywords": 2,
       "explanation": "핵심어: NaNO₂, 다이아조늄\n\n모범 답: ArNH₂ + NaNO₂, HCl, 0 °C → 아릴 다이아조늄염 ArN₂⁺.\n\n— 개념 시트 —\n원리 아민을 좋은 이탈기(4차 암모늄, N₂)로 바꾸면 다른 기로 갈아 끼울 수 있다. 원하는 자리를 정하려면 지향기를 먼저 넣고 나중에 바꾼다.\n\n답안\n1. Hofmann 제거: 과량 CH₃I → 4차 암모늄 → Ag₂O, 가열 → 덜 치환된 알켄.\n2. ArNH₂ + NaNO₂, HCl, 0 °C → 아릴 다이아조늄염 ArN₂⁺.\n3. ArN₂⁺ + CuCl·CuBr·CuCN → ArCl·ArBr·ArCN: Sandmeyer 반응. H₂O·가열 → 페놀.\n4. 아민·아닐린은 AlCl₃와 착물을 만들어 Friedel-Crafts가 안 된다.\n5. 벤젠 → m-클로로페놀: 나이트로화 → 염소화(NO₂가 meta 지향) → 환원(NH₂) → 다이아조화 → H₂O, 가열.\n6. Cl과 OH는 둘 다 o,p-지향기라 직접 meta로 만들 수 없어, meta 지향기 NO₂로 자리를 먼저 정한다.\n\n질문 사슬\n1. Hofmann 제거의 시약과 생성물은?\n2. 다이아조늄염 만드는 법은?\n3. Sandmeyer 반응과 페놀 만드는 법은?\n4. 아민이 Friedel-Crafts를 못 하는 이유는?\n5. 벤젠 → m-클로로페놀 경로는?\n6. NO₂를 먼저 넣는 이유는?\n\n📌 족보: 24-19, 25-18, 23-19, 24-29\n⚠️ 지방족 아민 + CuBr → 브로모 화합물 ✗(Sandmeyer는 아릴 다이아조늄만). Hofmann 제거는 더 치환된 알켄 ✗."
     },
     {
@@ -103,7 +106,7 @@
     },
     {
       "id": 8,
-      "question": "[16. 아민의 반응과 다이아조늄 합성 경로 (Ch25·18) ⭐] 질문에 답하시오 (핵심어 2개가 들어가면 정답)\nQ. Sandmeyer 반응과 페놀 만드는 법은?",
+      "question": "[16. 아민의 반응과 다이아조늄 합성 경로 (Ch25·18) ⭐] 질문에 답하시오 (핵심어 2개 이상 들어가면 정답)\nQ. Sandmeyer 반응과 페놀 만드는 법은?",
       "answer": [
         "ArN₂⁺ + CuCl·CuBr·CuCN → ArCl·ArBr·ArCN: Sandmeyer 반응. H₂O·가열 → 페놀."
       ],
@@ -111,6 +114,7 @@
         "Sandmeyer",
         "페놀"
       ],
+      "minKeywords": 2,
       "explanation": "핵심어: Sandmeyer, 페놀\n\n모범 답: ArN₂⁺ + CuCl·CuBr·CuCN → ArCl·ArBr·ArCN: Sandmeyer 반응. H₂O·가열 → 페놀.\n\n— 개념 시트 —\n원리 아민을 좋은 이탈기(4차 암모늄, N₂)로 바꾸면 다른 기로 갈아 끼울 수 있다. 원하는 자리를 정하려면 지향기를 먼저 넣고 나중에 바꾼다.\n\n답안\n1. Hofmann 제거: 과량 CH₃I → 4차 암모늄 → Ag₂O, 가열 → 덜 치환된 알켄.\n2. ArNH₂ + NaNO₂, HCl, 0 °C → 아릴 다이아조늄염 ArN₂⁺.\n3. ArN₂⁺ + CuCl·CuBr·CuCN → ArCl·ArBr·ArCN: Sandmeyer 반응. H₂O·가열 → 페놀.\n4. 아민·아닐린은 AlCl₃와 착물을 만들어 Friedel-Crafts가 안 된다.\n5. 벤젠 → m-클로로페놀: 나이트로화 → 염소화(NO₂가 meta 지향) → 환원(NH₂) → 다이아조화 → H₂O, 가열.\n6. Cl과 OH는 둘 다 o,p-지향기라 직접 meta로 만들 수 없어, meta 지향기 NO₂로 자리를 먼저 정한다.\n\n질문 사슬\n1. Hofmann 제거의 시약과 생성물은?\n2. 다이아조늄염 만드는 법은?\n3. Sandmeyer 반응과 페놀 만드는 법은?\n4. 아민이 Friedel-Crafts를 못 하는 이유는?\n5. 벤젠 → m-클로로페놀 경로는?\n6. NO₂를 먼저 넣는 이유는?\n\n📌 족보: 24-19, 25-18, 23-19, 24-29\n⚠️ 지방족 아민 + CuBr → 브로모 화합물 ✗(Sandmeyer는 아릴 다이아조늄만). Hofmann 제거는 더 치환된 알켄 ✗."
     },
     {
@@ -130,7 +134,7 @@
     },
     {
       "id": 10,
-      "question": "[16. 아민의 반응과 다이아조늄 합성 경로 (Ch25·18) ⭐] 질문에 답하시오 (핵심어 2개가 들어가면 정답)\nQ. 아민이 Friedel-Crafts를 못 하는 이유는?",
+      "question": "[16. 아민의 반응과 다이아조늄 합성 경로 (Ch25·18) ⭐] 질문에 답하시오 (핵심어 2개 이상 들어가면 정답)\nQ. 아민이 Friedel-Crafts를 못 하는 이유는?",
       "answer": [
         "아민·아닐린은 AlCl₃와 착물을 만들어 Friedel-Crafts가 안 된다."
       ],
@@ -138,6 +142,7 @@
         "착물",
         "안"
       ],
+      "minKeywords": 2,
       "explanation": "핵심어: 착물, 안\n\n모범 답: 아민·아닐린은 AlCl₃와 착물을 만들어 Friedel-Crafts가 안 된다.\n\n— 개념 시트 —\n원리 아민을 좋은 이탈기(4차 암모늄, N₂)로 바꾸면 다른 기로 갈아 끼울 수 있다. 원하는 자리를 정하려면 지향기를 먼저 넣고 나중에 바꾼다.\n\n답안\n1. Hofmann 제거: 과량 CH₃I → 4차 암모늄 → Ag₂O, 가열 → 덜 치환된 알켄.\n2. ArNH₂ + NaNO₂, HCl, 0 °C → 아릴 다이아조늄염 ArN₂⁺.\n3. ArN₂⁺ + CuCl·CuBr·CuCN → ArCl·ArBr·ArCN: Sandmeyer 반응. H₂O·가열 → 페놀.\n4. 아민·아닐린은 AlCl₃와 착물을 만들어 Friedel-Crafts가 안 된다.\n5. 벤젠 → m-클로로페놀: 나이트로화 → 염소화(NO₂가 meta 지향) → 환원(NH₂) → 다이아조화 → H₂O, 가열.\n6. Cl과 OH는 둘 다 o,p-지향기라 직접 meta로 만들 수 없어, meta 지향기 NO₂로 자리를 먼저 정한다.\n\n질문 사슬\n1. Hofmann 제거의 시약과 생성물은?\n2. 다이아조늄염 만드는 법은?\n3. Sandmeyer 반응과 페놀 만드는 법은?\n4. 아민이 Friedel-Crafts를 못 하는 이유는?\n5. 벤젠 → m-클로로페놀 경로는?\n6. NO₂를 먼저 넣는 이유는?\n\n📌 족보: 24-19, 25-18, 23-19, 24-29\n⚠️ 지방족 아민 + CuBr → 브로모 화합물 ✗(Sandmeyer는 아릴 다이아조늄만). Hofmann 제거는 더 치환된 알켄 ✗."
     }
   ]

@@ -10,11 +10,12 @@ const GREEK = {
   φ: "ph", ϕ: "ph", χ: "ch", ψ: "ps", ω: "w",
 };
 
-// 비교 전 정규화: 공백 제거 → NFKC(위·아래 첨자 ⁺ ₂ → + 2, µ → μ) → 소문자 → 그리스 문자 → 알파벳 → 빼기·대시 기호 통일
+// 비교 전 정규화: 공백 제거 → NFKC(위·아래 첨자 ⁺ ₂ → + 2, µ → μ) → 소문자 → 그리스 문자 → 알파벳 → 빼기·대시 기호 통일 → 프라임(′)·둥근 따옴표를 ' 로
 function normalize(s, mu = "u") {
   return s.trim().replace(/\s+/g, "").normalize("NFKC").toLowerCase()
     .replace(/[α-ωϵϕ]/g, (c) => (c === "μ" ? mu : GREEK[c] ?? c))
-    .replace(/[−–—‐]/g, "-");
+    .replace(/[−–—‐]/g, "-")
+    .replace(/[′’‘`´]/g, "'");
 }
 
 // 키워드 끝의 어미·조사를 떼어 "줄기"만 남긴다(커진다 → 커, 높고 → 높, 단량체를 → 단량체).
@@ -35,15 +36,38 @@ function hasKeyword(normInput, k) {
   });
 }
 
-// 채점: 순서·조사·동사 꼴은 보지 않고 핵심어만 본다.
-// - 문제에 keywords가 있으면: 키워드가 답에 모두 들어 있으면 정답.
-// - 없으면: 정답(배열이면 그중 하나)의 줄기가 답에 들어 있으면 정답.
-function isCorrect(input, answer, keywords) {
+// 정답 문자열이 "핵심어 · 핵심어 · …" 꼴의 긴 답(족보 서술형)이면 "·"로 나눈 덩어리를 자동 키워드로 쓴다.
+// 덩어리 하나는 그 안 낱말(두 글자 이상, 기호 제외)의 절반 이상이 답에 있으면 맞은 것으로 본다.
+const STOP = new Set(["vs", "및", "또는", "등"]);
+function autoChunks(answer) {
+  const a = String(answer);
+  if (!a.includes("·") && a.replace(/\s/g, "").length <= 25) return null;
+  return a.split("·").map((c) => c.trim()).filter(Boolean).map((text) => {
+    const words = text.split(/[\s,/()[\]\-]+/).map((w) => w.replace(/[^0-9A-Za-z가-힣α-ωΑ-Ω'′+]/g, ""));
+    return { text, words: [...new Set(words.filter((w) => w.length >= 2 && !STOP.has(w.toLowerCase())))] };
+  }).filter((c) => c.words.length);
+}
+
+// 채점: 순서·조사·동사 꼴은 보지 않고 핵심어만 본다. { correct, missing } 를 돌려준다.
+// - keywords가 있으면: minKeywords개(없으면 전부) 이상 들어 있으면 정답. (정련 덱 순수 질문은 4개 이상이면 60%)
+// - 없고 정답이 긴 핵심어 목록이면: "·" 덩어리의 절반(내림) 이상이 들어 있으면 정답.
+// - 그 밖에는: 정답(배열이면 그중 하나)의 줄기가 답에 들어 있으면 정답.
+function grade(input, question) {
   const normInput = normalize(input);
-  if (normInput === "") return false;
-  if (Array.isArray(keywords) && keywords.length) return keywords.every((k) => hasKeyword(normInput, k));
-  const candidates = Array.isArray(answer) ? answer : [answer];
-  return candidates.some((a) => hasKeyword(normInput, String(a)));
+  if (normInput === "") return { correct: false, missing: [] };
+  const answers = Array.isArray(question.answer) ? question.answer : [question.answer];
+  const kws = Array.isArray(question.keywords) && question.keywords.length ? question.keywords : null;
+  if (kws) {
+    const need = question.minKeywords ?? kws.length;
+    const missing = kws.filter((k) => !hasKeyword(normInput, k));
+    return { correct: kws.length - missing.length >= need, missing };
+  }
+  const chunks = autoChunks(answers[0]);
+  if (chunks && chunks.length) {
+    const missing = chunks.filter((c) => c.words.filter((w) => hasKeyword(normInput, w)).length < Math.ceil(c.words.length / 2)).map((c) => c.text);
+    return { correct: chunks.length - missing.length >= Math.max(1, Math.floor(chunks.length / 2)), missing };
+  }
+  return { correct: answers.some((a) => hasKeyword(normInput, String(a))), missing: [] };
 }
 
 // question: 문제 객체(전역 ID qid 포함), container: 그릴 DOM 요소
@@ -81,7 +105,7 @@ export function render(question, container, onAnswer) {
     answered = true;
 
     const response = input.value;
-    const correct = isCorrect(response, question.answer, question.keywords);
+    const { correct, missing } = grade(response, question);
 
     input.disabled = true;
     submitBtn.disabled = true;
@@ -90,6 +114,14 @@ export function render(question, container, onAnswer) {
     resultLine.className = correct ? "short-result correct" : "short-result wrong";
     resultLine.textContent = correct ? "정답입니다." : "오답입니다.";
     container.appendChild(resultLine);
+
+    // 핵심어 채점이면 빠진 핵심어를 보여 준다(정답이어도 일부가 빠졌으면 알려 줌)
+    if (missing.length) {
+      const missLine = document.createElement("p");
+      missLine.className = "short-answer";
+      missLine.textContent = `빠진 핵심어: ${missing.join(", ")}`;
+      container.appendChild(missLine);
+    }
 
     if (!correct) {
       const answers = Array.isArray(question.answer) ? question.answer : [question.answer];
