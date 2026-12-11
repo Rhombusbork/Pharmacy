@@ -375,6 +375,9 @@
     "biochem-refine/set-20.json",
     "biochem-refine/set-21.json",
     "biochem-refine/set-22.json",
+    "biochem-refine/set-23.json",
+    "biochem-refine/set-24.json",
+    "biochem-refine/set-25.json",
     "analchem-refine/set-01.json",
     "analchem-refine/set-02.json",
     "analchem-refine/set-03.json",
@@ -407,6 +410,8 @@
     "analchem-refine/set-30.json",
     "analchem-refine/set-31.json",
     "analchem-refine/set-32.json",
+    "analchem-refine/set-33.json",
+    "analchem-refine/set-34.json",
     "ethics-refine/set-01.json",
     "ethics-refine/set-02.json",
     "ethics-refine/set-03.json",
@@ -444,6 +449,8 @@
     "ethics-refine/set-35.json",
     "ethics-refine/set-36.json",
     "ethics-refine/set-37.json",
+    "ethics-refine/set-38.json",
+    "ethics-refine/set-39.json",
     "physpharm-refine/set-01.json",
     "physpharm-refine/set-02.json",
     "physpharm-refine/set-03.json",
@@ -477,6 +484,9 @@
     "physpharm-refine/set-31.json",
     "physpharm-refine/set-32.json",
     "physpharm-refine/set-33.json",
+    "physpharm-refine/set-34.json",
+    "physpharm-refine/set-35.json",
+    "physpharm-refine/set-36.json",
     "orgchem-refine/set-01.json",
     "orgchem-refine/set-02.json",
     "orgchem-refine/set-03.json",
@@ -500,6 +510,8 @@
     "orgchem-refine/set-21.json",
     "orgchem-refine/set-22.json",
     "orgchem-refine/set-23.json",
-    "orgchem-refine/set-24.json"
+    "orgchem-refine/set-24.json",
+    "orgchem-refine/set-25.json",
+    "orgchem-refine/set-26.json"
   ]
 }
