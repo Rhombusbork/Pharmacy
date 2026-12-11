@@ -90,17 +90,8 @@ export function render(question, container, onAnswer) {
   const form = document.createElement("form");
   form.className = "short-form";
 
-  // 긴 답(전체 서술·핵심어 4개 이상·긴 정답)은 여러 줄 칸. Enter는 줄바꿈, Ctrl+Enter로 제출.
-  const firstAns = String(Array.isArray(question.answer) ? question.answer[0] : question.answer);
-  const isLong = (question.keywords?.length ?? 0) > 3 || firstAns.length > 40;
-  const input = document.createElement(isLong ? "textarea" : "input");
-  if (isLong) {
-    input.rows = 5;
-    input.placeholder = "Ctrl+Enter로 제출";
-    input.addEventListener("keydown", (e) => {
-      if (e.key === "Enter" && (e.ctrlKey || e.metaKey)) form.requestSubmit();
-    });
-  } else input.type = "text";
+  const input = document.createElement("input");
+  input.type = "text";
   input.className = "short-input";
   input.autocomplete = "off";
   form.appendChild(input);

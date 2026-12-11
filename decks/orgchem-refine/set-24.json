@@ -1,0 +1,65 @@
+{
+  "deckId": "orgchem-refine-24",
+  "subject": "유기약화학 정련",
+  "title": "24. 인명반응 한눈에",
+  "questions": [
+    {
+      "id": 1,
+      "question": "[23. 인명반응 한눈에 (Ch23~27) ⭐] 빈칸 3개를 순서대로 쓰시오 (쉼표로 구분)\nQ. [3,3] 자리옮김 세 가지는?\n\n1,5-다이엔 [3,3]: （①）, 3번 OH가 있으면 （②）, 알릴 바이닐 에터 [3,3]: （③） 자리옮김.",
+      "answer": [
+        "Cope, oxy-Cope, Claisen",
+        "Cope,oxy-Cope,Claisen",
+        "Cope oxy-Cope Claisen",
+        "Copeoxy-CopeClaisen"
+      ],
+      "keywords": [
+        "Cope",
+        "oxy-Cope",
+        "Claisen"
+      ],
+      "explanation": "정답: Cope, oxy-Cope, Claisen\n\n완성 문장: 1,5-다이엔 [3,3]: 「Cope」, 3번 OH가 있으면 「oxy-Cope」, 알릴 바이닐 에터 [3,3]: 「Claisen」 자리옮김.\n\n— 개념 시트 —\n원리 족보는 매년 \"이 반응의 이름(인명반응)을 쓰시오\"를 낸다. 재료와 결과 한 줄로 이름을 떠올린다.\n\n답안\n1. 프탈이미드 음이온 + R–X → 1차 아민: Gabriel 합성.\n2. 에스터 두 분자 → β-케토 에스터: Claisen 축합. 분자 안에서 하면 Dieckmann 반응.\n3. 마이클 반응 + 분자 내 알돌 축합 → 사이클로헥센온: Robinson 고리만듦.\n4. 4차 암모늄 + Ag₂O, 가열 → 덜 치환된 알켄: Hofmann 제거. ArN₂⁺ + CuX → ArX: Sandmeyer 반응.\n5. 할라이드 + 유기붕소 + Pd → C–C: Suzuki 반응. 할라이드 + 알켄 + Pd: Heck 반응.\n6. CH₂I₂ + Zn(Cu) → 사이클로프로페인: Simmons-Smith 반응. 올레핀 상호교환의 Ru 촉매: Grubbs 촉매.\n7. 1,5-다이엔 [3,3]: Cope, 3번 OH가 있으면 oxy-Cope, 알릴 바이닐 에터 [3,3]: Claisen 자리옮김.\n8. 다이엔 + 친다이엔체 [4+2]: Diels-Alder 반응. 전자고리화의 회전 규칙: Woodward-Hoffmann 규칙.\n\n질문 사슬\n1. 프탈이미드로 1차 아민을 만드는 반응은?\n2. 에스터 두 분자 → β-케토 에스터 반응과, 그 분자 내 판의 이름은?\n3. 마이클 + 분자 내 알돌 축합은?\n4. 4차 암모늄 제거와 다이아조늄 + CuX 반응은?\n5. Pd 짝지음 두 가지(유기붕소, 알켄)는?\n6. 사이클로프로페인 만드는 반응과 Ru 상호교환 촉매는?\n7. [3,3] 자리옮김 세 가지는?\n8. [4+2] 고리화첨가와 페리고리 회전 규칙의 이름은?\n\n📌 족보: 23-10, 23-13, 23-15, 23-18, 24-12, 24-28, 25-12, 25-19, 25-30\n⚠️ 철자 주의: Dieckmann(ck·nn), Simmons-Smith, Grubbs."
+    },
+    {
+      "id": 2,
+      "question": "[23. 인명반응 한눈에 (Ch23~27) ⭐] 질문에 답하시오 (핵심어 3개 이상 들어가면 정답)\nQ. [3,3] 자리옮김 세 가지는?",
+      "answer": [
+        "1,5-다이엔 [3,3]: Cope, 3번 OH가 있으면 oxy-Cope, 알릴 바이닐 에터 [3,3]: Claisen 자리옮김."
+      ],
+      "keywords": [
+        "Cope",
+        "oxy-Cope",
+        "Claisen"
+      ],
+      "minKeywords": 3,
+      "explanation": "핵심어: Cope, oxy-Cope, Claisen\n\n모범 답: 1,5-다이엔 [3,3]: Cope, 3번 OH가 있으면 oxy-Cope, 알릴 바이닐 에터 [3,3]: Claisen 자리옮김.\n\n— 개념 시트 —\n원리 족보는 매년 \"이 반응의 이름(인명반응)을 쓰시오\"를 낸다. 재료와 결과 한 줄로 이름을 떠올린다.\n\n답안\n1. 프탈이미드 음이온 + R–X → 1차 아민: Gabriel 합성.\n2. 에스터 두 분자 → β-케토 에스터: Claisen 축합. 분자 안에서 하면 Dieckmann 반응.\n3. 마이클 반응 + 분자 내 알돌 축합 → 사이클로헥센온: Robinson 고리만듦.\n4. 4차 암모늄 + Ag₂O, 가열 → 덜 치환된 알켄: Hofmann 제거. ArN₂⁺ + CuX → ArX: Sandmeyer 반응.\n5. 할라이드 + 유기붕소 + Pd → C–C: Suzuki 반응. 할라이드 + 알켄 + Pd: Heck 반응.\n6. CH₂I₂ + Zn(Cu) → 사이클로프로페인: Simmons-Smith 반응. 올레핀 상호교환의 Ru 촉매: Grubbs 촉매.\n7. 1,5-다이엔 [3,3]: Cope, 3번 OH가 있으면 oxy-Cope, 알릴 바이닐 에터 [3,3]: Claisen 자리옮김.\n8. 다이엔 + 친다이엔체 [4+2]: Diels-Alder 반응. 전자고리화의 회전 규칙: Woodward-Hoffmann 규칙.\n\n질문 사슬\n1. 프탈이미드로 1차 아민을 만드는 반응은?\n2. 에스터 두 분자 → β-케토 에스터 반응과, 그 분자 내 판의 이름은?\n3. 마이클 + 분자 내 알돌 축합은?\n4. 4차 암모늄 제거와 다이아조늄 + CuX 반응은?\n5. Pd 짝지음 두 가지(유기붕소, 알켄)는?\n6. 사이클로프로페인 만드는 반응과 Ru 상호교환 촉매는?\n7. [3,3] 자리옮김 세 가지는?\n8. [4+2] 고리화첨가와 페리고리 회전 규칙의 이름은?\n\n📌 족보: 23-10, 23-13, 23-15, 23-18, 24-12, 24-28, 25-12, 25-19, 25-30\n⚠️ 철자 주의: Dieckmann(ck·nn), Simmons-Smith, Grubbs."
+    },
+    {
+      "id": 3,
+      "question": "[23. 인명반응 한눈에 (Ch23~27) ⭐] 빈칸 2개를 순서대로 쓰시오 (쉼표로 구분)\nQ. [4+2] 고리화첨가와 페리고리 회전 규칙의 이름은?\n\n다이엔 + 친다이엔체 [4+2]: （①） 반응. 전자고리화의 회전 규칙: （②） 규칙.",
+      "answer": [
+        "Diels-Alder, Woodward-Hoffmann",
+        "Diels-Alder,Woodward-Hoffmann",
+        "Diels-Alder Woodward-Hoffmann",
+        "Diels-AlderWoodward-Hoffmann"
+      ],
+      "keywords": [
+        "Diels-Alder",
+        "Woodward-Hoffmann"
+      ],
+      "explanation": "정답: Diels-Alder, Woodward-Hoffmann\n\n완성 문장: 다이엔 + 친다이엔체 [4+2]: 「Diels-Alder」 반응. 전자고리화의 회전 규칙: 「Woodward-Hoffmann」 규칙.\n\n— 개념 시트 —\n원리 족보는 매년 \"이 반응의 이름(인명반응)을 쓰시오\"를 낸다. 재료와 결과 한 줄로 이름을 떠올린다.\n\n답안\n1. 프탈이미드 음이온 + R–X → 1차 아민: Gabriel 합성.\n2. 에스터 두 분자 → β-케토 에스터: Claisen 축합. 분자 안에서 하면 Dieckmann 반응.\n3. 마이클 반응 + 분자 내 알돌 축합 → 사이클로헥센온: Robinson 고리만듦.\n4. 4차 암모늄 + Ag₂O, 가열 → 덜 치환된 알켄: Hofmann 제거. ArN₂⁺ + CuX → ArX: Sandmeyer 반응.\n5. 할라이드 + 유기붕소 + Pd → C–C: Suzuki 반응. 할라이드 + 알켄 + Pd: Heck 반응.\n6. CH₂I₂ + Zn(Cu) → 사이클로프로페인: Simmons-Smith 반응. 올레핀 상호교환의 Ru 촉매: Grubbs 촉매.\n7. 1,5-다이엔 [3,3]: Cope, 3번 OH가 있으면 oxy-Cope, 알릴 바이닐 에터 [3,3]: Claisen 자리옮김.\n8. 다이엔 + 친다이엔체 [4+2]: Diels-Alder 반응. 전자고리화의 회전 규칙: Woodward-Hoffmann 규칙.\n\n질문 사슬\n1. 프탈이미드로 1차 아민을 만드는 반응은?\n2. 에스터 두 분자 → β-케토 에스터 반응과, 그 분자 내 판의 이름은?\n3. 마이클 + 분자 내 알돌 축합은?\n4. 4차 암모늄 제거와 다이아조늄 + CuX 반응은?\n5. Pd 짝지음 두 가지(유기붕소, 알켄)는?\n6. 사이클로프로페인 만드는 반응과 Ru 상호교환 촉매는?\n7. [3,3] 자리옮김 세 가지는?\n8. [4+2] 고리화첨가와 페리고리 회전 규칙의 이름은?\n\n📌 족보: 23-10, 23-13, 23-15, 23-18, 24-12, 24-28, 25-12, 25-19, 25-30\n⚠️ 철자 주의: Dieckmann(ck·nn), Simmons-Smith, Grubbs."
+    },
+    {
+      "id": 4,
+      "question": "[23. 인명반응 한눈에 (Ch23~27) ⭐] 질문에 답하시오 (핵심어 2개 이상 들어가면 정답)\nQ. [4+2] 고리화첨가와 페리고리 회전 규칙의 이름은?",
+      "answer": [
+        "다이엔 + 친다이엔체 [4+2]: Diels-Alder 반응. 전자고리화의 회전 규칙: Woodward-Hoffmann 규칙."
+      ],
+      "keywords": [
+        "Diels-Alder",
+        "Woodward-Hoffmann"
+      ],
+      "minKeywords": 2,
+      "explanation": "핵심어: Diels-Alder, Woodward-Hoffmann\n\n모범 답: 다이엔 + 친다이엔체 [4+2]: Diels-Alder 반응. 전자고리화의 회전 규칙: Woodward-Hoffmann 규칙.\n\n— 개념 시트 —\n원리 족보는 매년 \"이 반응의 이름(인명반응)을 쓰시오\"를 낸다. 재료와 결과 한 줄로 이름을 떠올린다.\n\n답안\n1. 프탈이미드 음이온 + R–X → 1차 아민: Gabriel 합성.\n2. 에스터 두 분자 → β-케토 에스터: Claisen 축합. 분자 안에서 하면 Dieckmann 반응.\n3. 마이클 반응 + 분자 내 알돌 축합 → 사이클로헥센온: Robinson 고리만듦.\n4. 4차 암모늄 + Ag₂O, 가열 → 덜 치환된 알켄: Hofmann 제거. ArN₂⁺ + CuX → ArX: Sandmeyer 반응.\n5. 할라이드 + 유기붕소 + Pd → C–C: Suzuki 반응. 할라이드 + 알켄 + Pd: Heck 반응.\n6. CH₂I₂ + Zn(Cu) → 사이클로프로페인: Simmons-Smith 반응. 올레핀 상호교환의 Ru 촉매: Grubbs 촉매.\n7. 1,5-다이엔 [3,3]: Cope, 3번 OH가 있으면 oxy-Cope, 알릴 바이닐 에터 [3,3]: Claisen 자리옮김.\n8. 다이엔 + 친다이엔체 [4+2]: Diels-Alder 반응. 전자고리화의 회전 규칙: Woodward-Hoffmann 규칙.\n\n질문 사슬\n1. 프탈이미드로 1차 아민을 만드는 반응은?\n2. 에스터 두 분자 → β-케토 에스터 반응과, 그 분자 내 판의 이름은?\n3. 마이클 + 분자 내 알돌 축합은?\n4. 4차 암모늄 제거와 다이아조늄 + CuX 반응은?\n5. Pd 짝지음 두 가지(유기붕소, 알켄)는?\n6. 사이클로프로페인 만드는 반응과 Ru 상호교환 촉매는?\n7. [3,3] 자리옮김 세 가지는?\n8. [4+2] 고리화첨가와 페리고리 회전 규칙의 이름은?\n\n📌 족보: 23-10, 23-13, 23-15, 23-18, 24-12, 24-28, 25-12, 25-19, 25-30\n⚠️ 철자 주의: Dieckmann(ck·nn), Simmons-Smith, Grubbs."
+    }
+  ]
+}
