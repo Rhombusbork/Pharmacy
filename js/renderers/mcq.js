@@ -2,6 +2,7 @@
 
 import { registerRenderer } from "./registry.js";
 import { renderRichText } from "../ui/richtext.js";
+import { getSetting } from "../storage.js";
 
 function shuffleArray(arr) {
   const copy = [...arr];
@@ -22,7 +23,8 @@ export function render(question, container, onAnswer) {
   renderRichText(qText, question.question);
   container.appendChild(qText);
 
-  const choices = shuffleArray(question.choices);
+  // 전체 설정이 "랜덤 섞기: 켬"일 때만 선지를 섞는다. 끔이면 덱에 적힌 순서 그대로. (2026-12-11)
+  const choices = getSetting("shuffle") ? shuffleArray(question.choices) : [...question.choices];
   const list = document.createElement("div");
   list.className = "choice-list";
   container.appendChild(list);

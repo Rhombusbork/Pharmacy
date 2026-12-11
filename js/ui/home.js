@@ -3,7 +3,7 @@
 //   - 과목 페이지(subject 있음): 그 과목의 덱 목록. 덱을 클릭하면 퀴즈 시작
 // 어느 과목을 보여줄지는 main.js가 주소의 #과목명 을 읽어서 정해준다.
 
-import { getDeckSummary, exportAll, importAll } from "../storage.js";
+import { getDeckSummary, exportAll, importAll, getSetting, setSetting } from "../storage.js";
 
 // entries: main.js의 buildDeckEntries()가 만든 배열.
 //   - { path, fatal }                                  → 덱 전체 제외, 경고로만 표시
@@ -24,6 +24,7 @@ export function renderHome(container, entries, subject, callbacks) {
   container.appendChild(title);
 
   renderBackupControls(container, callbacks);
+  renderSettings(container);
   renderErrorBox(container, entries);
   renderSubjectList(container, bySubject, callbacks);
 }
@@ -78,6 +79,7 @@ function renderSubjectPage(container, subject, decks, callbacks) {
   const heading = document.createElement("h1");
   heading.textContent = subject;
   container.appendChild(heading);
+  renderSettings(container);
 
   const list = document.createElement("ul");
   list.className = "deck-list";
@@ -85,6 +87,28 @@ function renderSubjectPage(container, subject, decks, callbacks) {
     list.appendChild(renderDeckItem(e, callbacks));
   }
   container.appendChild(list);
+}
+
+// 전체 설정: 🔀 랜덤 섞기 켬/끔. 모든 덱의 문제 순서와 객관식 선지 순서에 적용된다.
+// 끔(기본)이면 덱에 적힌 순서 = 배우는 순서 그대로 나온다.
+function renderSettings(container) {
+  const box = document.createElement("div");
+  box.className = "backup-controls settings-controls";
+  const btn = document.createElement("button");
+  btn.type = "button";
+  const label = () => {
+    const on = getSetting("shuffle");
+    btn.textContent = on ? "🔀 랜덤 섞기: 켬" : "🔀 랜덤 섞기: 끔 (순서대로)";
+    btn.title = "모든 퀴즈의 문제·선지 순서를 섞을지 정합니다";
+    btn.setAttribute("aria-pressed", on ? "true" : "false");
+  };
+  label();
+  btn.addEventListener("click", () => {
+    setSetting("shuffle", !getSetting("shuffle"));
+    label();
+  });
+  box.appendChild(btn);
+  container.appendChild(box);
 }
 
 // "기록 내보내기(JSON 다운로드)" / "기록 불러오기" 버튼.

@@ -1,6 +1,7 @@
 // 풀이 화면: 진행도 표시, 문제를 해당 유형 렌더러에 넘기기, 다음 버튼/Enter 처리.
 
 import { createQuizSession } from "../engine.js";
+import { getSetting } from "../storage.js";
 import { getRenderer, detectType, hasRenderer } from "../renderers/registry.js";
 
 // entry: { deck, validQuestions } (home.js가 다루는 것과 같은 모양)
@@ -26,9 +27,9 @@ export function renderQuiz(container, entry, onFinish) {
     return;
   }
 
-  // 족보 원본 덱(deckId에 -ex- 또는 -exam-)은 시험지 순서 그대로 내고, 🔀 버튼으로 남은 문제를 섞을 수 있다.
-  const isExamDeck = /-(ex|exam)-/.test(deck.deckId);
-  const session = createQuizSession(playable, deck.deckId, { shuffle: !isExamDeck });
+  // 모든 덱은 전체 설정(홈의 "🔀 랜덤 섞기")을 따른다. 기본은 덱에 적힌 순서(배우는 순서) 그대로.
+  // 풀이 중에도 🔀 버튼으로 남은 문제만 섞거나 되돌릴 수 있다. (2026-12-11)
+  const session = createQuizSession(playable, deck.deckId, { shuffle: getSetting("shuffle") });
 
   const topBar = document.createElement("div");
   topBar.className = "quiz-topbar";
@@ -37,13 +38,13 @@ export function renderQuiz(container, entry, onFinish) {
   progress.className = "quiz-progress";
   topBar.appendChild(progress);
 
-  if (isExamDeck) {
+  {
     const shuffleBtn = document.createElement("button");
     shuffleBtn.type = "button";
     shuffleBtn.className = "shuffle-btn";
     const label = () => {
       shuffleBtn.textContent = session.shuffled ? "↩ 순서대로" : "🔀 섞기";
-      shuffleBtn.title = session.shuffled ? "남은 문제를 시험지 순서로 되돌립니다" : "남은 문제를 섞습니다";
+      shuffleBtn.title = session.shuffled ? "남은 문제를 덱 순서로 되돌립니다" : "남은 문제를 섞습니다";
     };
     label();
     shuffleBtn.addEventListener("click", () => {

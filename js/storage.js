@@ -132,3 +132,33 @@ export function importAll(data) {
   save(cleanData(data));
   return true;
 }
+
+// ── 전체 설정 (2026-12-11) ──
+// 풀이 기록과 다른 키에 저장한다. 그래서 기록을 불러오기(importAll)해도 설정은 덮어써지지 않는다.
+// shuffle: false(기본) = 문제·선지를 덱에 적힌 순서대로, true = 섞어서 낸다.
+const SETTINGS_KEY = "quizapp:settings";
+const DEFAULT_SETTINGS = { shuffle: false };
+
+function loadSettings() {
+  try {
+    const raw = localStorage.getItem(SETTINGS_KEY);
+    const parsed = raw ? JSON.parse(raw) : {};
+    return { ...DEFAULT_SETTINGS, ...(parsed && typeof parsed === "object" ? parsed : {}) };
+  } catch (err) {
+    return { ...DEFAULT_SETTINGS };
+  }
+}
+
+export function getSetting(name) {
+  return loadSettings()[name];
+}
+
+export function setSetting(name, value) {
+  const s = loadSettings();
+  s[name] = value;
+  try {
+    localStorage.setItem(SETTINGS_KEY, JSON.stringify(s));
+  } catch (err) {
+    console.error("[storage] 설정 저장 실패:", err);
+  }
+}
