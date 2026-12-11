@@ -29,10 +29,17 @@ function stem(k) {
 }
 
 // 키워드 하나가 답 안에 들어 있나 (μ는 u·m 둘 다)
+// 여러 낱말 키워드("GTPase 활성이 멈춰")는 낱말별로 본다: 한 글자 낱말(B 소단위의 B)은 꼭 있어야 하고,
+// 두 글자 이상 낱말은 절반(올림) 이상 있으면 된다. 붙여 쓴 그대로 있어도 맞다.
 function hasKeyword(normInput, k) {
   return ["u", "m"].some((mu) => {
     const nk = normalize(k, mu);
-    return nk === "" || normInput.includes(stem(nk));
+    if (nk === "" || normInput.includes(stem(nk))) return true;
+    const words = k.trim().split(/\s+/).map((w) => stem(normalize(w, mu))).filter(Boolean);
+    if (words.length < 2) return false;
+    const one = words.filter((w) => w.length === 1), long = words.filter((w) => w.length > 1);
+    return one.every((w) => normInput.includes(w)) &&
+      long.filter((w) => normInput.includes(w)).length >= Math.ceil(long.length / 2);
   });
 }
 
@@ -83,8 +90,17 @@ export function render(question, container, onAnswer) {
   const form = document.createElement("form");
   form.className = "short-form";
 
-  const input = document.createElement("input");
-  input.type = "text";
+  // 긴 답(전체 서술·핵심어 4개 이상·긴 정답)은 여러 줄 칸. Enter는 줄바꿈, Ctrl+Enter로 제출.
+  const firstAns = String(Array.isArray(question.answer) ? question.answer[0] : question.answer);
+  const isLong = (question.keywords?.length ?? 0) > 3 || firstAns.length > 40;
+  const input = document.createElement(isLong ? "textarea" : "input");
+  if (isLong) {
+    input.rows = 5;
+    input.placeholder = "Ctrl+Enter로 제출";
+    input.addEventListener("keydown", (e) => {
+      if (e.key === "Enter" && (e.ctrlKey || e.metaKey)) form.requestSubmit();
+    });
+  } else input.type = "text";
   input.className = "short-input";
   input.autocomplete = "off";
   form.appendChild(input);

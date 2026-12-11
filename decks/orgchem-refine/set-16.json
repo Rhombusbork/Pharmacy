@@ -1,149 +1,150 @@
 {
   "deckId": "orgchem-refine-16",
   "subject": "유기약화학 정련",
-  "title": "16. 아민 합성: Gabriel·LiAlH₄ 환원 · 아민의 반응과 다이아조늄 합성 경로",
+  "title": "16. 시그마 결합 자리옮김: Cope·oxy-Cope·Claisen · 인명반응 한눈에",
   "questions": [
     {
       "id": 1,
-      "question": "[15. 아민 합성: Gabriel·LiAlH₄ 환원 (Ch25) ⭐] 빈칸 2개를 순서대로 쓰시오 (쉼표로 구분)\nQ. LiAlH₄가 나이트릴에 하는 일은?\n\nLiAlH₄는 （①）(R–C≡N)을 1차 아민 R–（②）NH₂로 환원한다.",
+      "question": "[22. 시그마 결합 자리옮김: Cope·oxy-Cope·Claisen (Ch27) ⭐] 질문에 답하시오 (핵심어 2개 모두 들어가면 정답)\nQ. 알릴 바이닐 에터의 [3,3]은?",
       "answer": [
-        "나이트릴, CH₂",
-        "나이트릴,CH₂",
-        "나이트릴 CH₂",
-        "나이트릴CH₂"
+        "알릴 바이닐 에터의 [3,3]은 Claisen 자리옮김이며 γ,δ-불포화 카보닐을 만든다."
       ],
       "keywords": [
-        "나이트릴",
-        "CH₂"
+        "Claisen",
+        "γ,δ-불포화"
       ],
-      "explanation": "정답: 나이트릴, CH₂\n\n완성 문장: LiAlH₄는 「나이트릴」(R–C≡N)을 1차 아민 R–「CH₂」NH₂로 환원한다.\n\n— 개념 시트 —\n원리 Gabriel은 프탈이미드로 N을 하나만 붙여 1차 아민만 만든다. LiAlH₄는 C=O와 C≡N을 CH₂로 바꿔 아민을 만든다.\n\n답안\n1. Gabriel 합성: 프탈이미드 음이온 + R–X(SN2) → 가수분해(또는 N₂H₄) → R–NH₂.\n2. Gabriel은 1차 아민만 만들며, R–X는 SN2가 가능한 메틸·1차(일부 2차)여야 한다.\n3. 그래서 아닐린류(N이 벤젠에 직접), 2차 아민, N이 3차 탄소에 붙은 아민은 만들 수 없다.\n4. LiAlH₄는 아마이드의 C=O를 CH₂로 바꿔 아민을 만든다(RCONH₂ → RCH₂NH₂).\n5. LiAlH₄는 나이트릴(R–C≡N)을 1차 아민 R–CH₂NH₂로 환원한다.\n\n질문 사슬\n1. Gabriel 합성의 순서는?\n2. Gabriel로 만드는 아민과 R–X 조건은?\n3. Gabriel로 못 만드는 아민은?\n4. LiAlH₄가 아마이드에 하는 일은?\n5. LiAlH₄가 나이트릴에 하는 일은?\n\n📌 족보: 23-9, 23-10, 24-16, 25-6, 24-22, 23-11, 24-17, 25-16\n⚠️ 벤질아민은 Gabriel로 만들 수 있다(PhCH₂Br은 SN2를 잘 함)."
+      "minKeywords": 2,
+      "explanation": "핵심어: Claisen, γ,δ-불포화\n\n모범 답: 알릴 바이닐 에터의 [3,3]은 Claisen 자리옮김이며 γ,δ-불포화 카보닐을 만든다.\n\n— 개념 시트 —\n원리 [3,3]: 1번–1′번 σ결합이 끊기고 3번–3′번에 새 σ결합이 생기며 π결합이 옮겨 간다(6원 고리 전이상태).\n\n답안\n1. 1,5-다이엔의 [3,3] 자리옮김은 Cope 자리옮김이다.\n2. 3번 탄소에 OH가 있는 1,5-다이엔의 [3,3]은 oxy-Cope 자리옮김이다.\n3. oxy-Cope는 먼저 엔올이 생기고, 토토머화되어 카보닐 화합물이 된다.\n4. 알릴 바이닐 에터의 [3,3]은 Claisen 자리옮김이며 γ,δ-불포화 카보닐을 만든다.\n5. 알릴 아릴 에터의 Claisen 자리옮김은 o-알릴페놀을 만든다.\n\n질문 사슬\n1. 1,5-다이엔의 [3,3]은?\n2. OH가 있으면?\n3. oxy-Cope의 최종 생성물은?\n4. 알릴 바이닐 에터의 [3,3]은?\n5. 알릴 아릴 에터는?\n\n📌 족보: 23-17, 23-18, 24-24, 25-19, 25-24\n⚠️ Claisen 자리옮김(Ch27)과 Claisen 축합(Ch24)은 다른 반응이다."
     },
     {
       "id": 2,
-      "question": "[15. 아민 합성: Gabriel·LiAlH₄ 환원 (Ch25) ⭐] 질문에 답하시오 (핵심어 2개 이상 들어가면 정답)\nQ. LiAlH₄가 나이트릴에 하는 일은?",
+      "question": "[22. 시그마 결합 자리옮김: Cope·oxy-Cope·Claisen (Ch27) ⭐] 질문에 답하시오 (핵심어 1개 모두 들어가면 정답)\nQ. 알릴 아릴 에터는?",
       "answer": [
-        "LiAlH₄는 나이트릴(R–C≡N)을 1차 아민 R–CH₂NH₂로 환원한다."
+        "알릴 아릴 에터의 Claisen 자리옮김은 o-알릴페놀을 만든다."
       ],
       "keywords": [
-        "나이트릴",
-        "CH₂"
+        "o-알릴페놀"
       ],
-      "minKeywords": 2,
-      "explanation": "핵심어: 나이트릴, CH₂\n\n모범 답: LiAlH₄는 나이트릴(R–C≡N)을 1차 아민 R–CH₂NH₂로 환원한다.\n\n— 개념 시트 —\n원리 Gabriel은 프탈이미드로 N을 하나만 붙여 1차 아민만 만든다. LiAlH₄는 C=O와 C≡N을 CH₂로 바꿔 아민을 만든다.\n\n답안\n1. Gabriel 합성: 프탈이미드 음이온 + R–X(SN2) → 가수분해(또는 N₂H₄) → R–NH₂.\n2. Gabriel은 1차 아민만 만들며, R–X는 SN2가 가능한 메틸·1차(일부 2차)여야 한다.\n3. 그래서 아닐린류(N이 벤젠에 직접), 2차 아민, N이 3차 탄소에 붙은 아민은 만들 수 없다.\n4. LiAlH₄는 아마이드의 C=O를 CH₂로 바꿔 아민을 만든다(RCONH₂ → RCH₂NH₂).\n5. LiAlH₄는 나이트릴(R–C≡N)을 1차 아민 R–CH₂NH₂로 환원한다.\n\n질문 사슬\n1. Gabriel 합성의 순서는?\n2. Gabriel로 만드는 아민과 R–X 조건은?\n3. Gabriel로 못 만드는 아민은?\n4. LiAlH₄가 아마이드에 하는 일은?\n5. LiAlH₄가 나이트릴에 하는 일은?\n\n📌 족보: 23-9, 23-10, 24-16, 25-6, 24-22, 23-11, 24-17, 25-16\n⚠️ 벤질아민은 Gabriel로 만들 수 있다(PhCH₂Br은 SN2를 잘 함)."
+      "minKeywords": 1,
+      "explanation": "핵심어: o-알릴페놀\n\n모범 답: 알릴 아릴 에터의 Claisen 자리옮김은 o-알릴페놀을 만든다.\n\n— 개념 시트 —\n원리 [3,3]: 1번–1′번 σ결합이 끊기고 3번–3′번에 새 σ결합이 생기며 π결합이 옮겨 간다(6원 고리 전이상태).\n\n답안\n1. 1,5-다이엔의 [3,3] 자리옮김은 Cope 자리옮김이다.\n2. 3번 탄소에 OH가 있는 1,5-다이엔의 [3,3]은 oxy-Cope 자리옮김이다.\n3. oxy-Cope는 먼저 엔올이 생기고, 토토머화되어 카보닐 화합물이 된다.\n4. 알릴 바이닐 에터의 [3,3]은 Claisen 자리옮김이며 γ,δ-불포화 카보닐을 만든다.\n5. 알릴 아릴 에터의 Claisen 자리옮김은 o-알릴페놀을 만든다.\n\n질문 사슬\n1. 1,5-다이엔의 [3,3]은?\n2. OH가 있으면?\n3. oxy-Cope의 최종 생성물은?\n4. 알릴 바이닐 에터의 [3,3]은?\n5. 알릴 아릴 에터는?\n\n📌 족보: 23-17, 23-18, 24-24, 25-19, 25-24\n⚠️ Claisen 자리옮김(Ch27)과 Claisen 축합(Ch24)은 다른 반응이다."
     },
     {
       "id": 3,
-      "question": "[16. 아민의 반응과 다이아조늄 합성 경로 (Ch25·18) ⭐] 빈칸 2개를 순서대로 쓰시오 (쉼표로 구분)\nQ. Hofmann 제거의 시약과 생성물은?\n\n（①） 제거: 과량 CH₃I → 4차 암모늄 → Ag₂O, 가열 → （②） 알켄.",
+      "question": "[22. 시그마 결합 자리옮김: Cope·oxy-Cope·Claisen (Ch27) ⭐] 전체 서술: 이 주제를 처음부터 순서대로 서술하시오 (핵심어 8개 모두 들어가야 정답)",
       "answer": [
-        "Hofmann, 덜 치환된",
-        "Hofmann,덜 치환된",
-        "Hofmann 덜 치환된",
-        "Hofmann덜 치환된",
-        "Hofmann,덜치환된",
-        "Hofmann덜치환된"
+        "1. 1,5-다이엔의 [3,3] 자리옮김은 Cope 자리옮김이다.\n2. 3번 탄소에 OH가 있는 1,5-다이엔의 [3,3]은 oxy-Cope 자리옮김이다.\n3. oxy-Cope는 먼저 엔올이 생기고, 토토머화되어 카보닐 화합물이 된다.\n4. 알릴 바이닐 에터의 [3,3]은 Claisen 자리옮김이며 γ,δ-불포화 카보닐을 만든다.\n5. 알릴 아릴 에터의 Claisen 자리옮김은 o-알릴페놀을 만든다."
       ],
       "keywords": [
-        "Hofmann",
-        "덜 치환된"
+        "Cope",
+        "OH",
+        "oxy-Cope",
+        "엔올",
+        "카보닐",
+        "Claisen",
+        "γ,δ-불포화",
+        "o-알릴페놀"
       ],
-      "explanation": "정답: Hofmann, 덜 치환된\n\n완성 문장: 「Hofmann」 제거: 과량 CH₃I → 4차 암모늄 → Ag₂O, 가열 → 「덜 치환된」 알켄.\n\n— 개념 시트 —\n원리 아민을 좋은 이탈기(4차 암모늄, N₂)로 바꾸면 다른 기로 갈아 끼울 수 있다. 원하는 자리를 정하려면 지향기를 먼저 넣고 나중에 바꾼다.\n\n답안\n1. Hofmann 제거: 과량 CH₃I → 4차 암모늄 → Ag₂O, 가열 → 덜 치환된 알켄.\n2. ArNH₂ + NaNO₂, HCl, 0 °C → 아릴 다이아조늄염 ArN₂⁺.\n3. ArN₂⁺ + CuCl·CuBr·CuCN → ArCl·ArBr·ArCN: Sandmeyer 반응. H₂O·가열 → 페놀.\n4. 아민·아닐린은 AlCl₃와 착물을 만들어 Friedel-Crafts가 안 된다.\n5. 벤젠 → m-클로로페놀: 나이트로화 → 염소화(NO₂가 meta 지향) → 환원(NH₂) → 다이아조화 → H₂O, 가열.\n6. Cl과 OH는 둘 다 o,p-지향기라 직접 meta로 만들 수 없어, meta 지향기 NO₂로 자리를 먼저 정한다.\n\n질문 사슬\n1. Hofmann 제거의 시약과 생성물은?\n2. 다이아조늄염 만드는 법은?\n3. Sandmeyer 반응과 페놀 만드는 법은?\n4. 아민이 Friedel-Crafts를 못 하는 이유는?\n5. 벤젠 → m-클로로페놀 경로는?\n6. NO₂를 먼저 넣는 이유는?\n\n📌 족보: 24-19, 25-18, 23-19, 24-29\n⚠️ 지방족 아민 + CuBr → 브로모 화합물 ✗(Sandmeyer는 아릴 다이아조늄만). Hofmann 제거는 더 치환된 알켄 ✗."
+      "explanation": "핵심어: Cope, OH, oxy-Cope, 엔올, 카보닐, Claisen, γ,δ-불포화, o-알릴페놀\n\n모범 답:\n1. 1,5-다이엔의 [3,3] 자리옮김은 Cope 자리옮김이다.\n2. 3번 탄소에 OH가 있는 1,5-다이엔의 [3,3]은 oxy-Cope 자리옮김이다.\n3. oxy-Cope는 먼저 엔올이 생기고, 토토머화되어 카보닐 화합물이 된다.\n4. 알릴 바이닐 에터의 [3,3]은 Claisen 자리옮김이며 γ,δ-불포화 카보닐을 만든다.\n5. 알릴 아릴 에터의 Claisen 자리옮김은 o-알릴페놀을 만든다.\n\n— 개념 시트 —\n원리 [3,3]: 1번–1′번 σ결합이 끊기고 3번–3′번에 새 σ결합이 생기며 π결합이 옮겨 간다(6원 고리 전이상태).\n\n답안\n1. 1,5-다이엔의 [3,3] 자리옮김은 Cope 자리옮김이다.\n2. 3번 탄소에 OH가 있는 1,5-다이엔의 [3,3]은 oxy-Cope 자리옮김이다.\n3. oxy-Cope는 먼저 엔올이 생기고, 토토머화되어 카보닐 화합물이 된다.\n4. 알릴 바이닐 에터의 [3,3]은 Claisen 자리옮김이며 γ,δ-불포화 카보닐을 만든다.\n5. 알릴 아릴 에터의 Claisen 자리옮김은 o-알릴페놀을 만든다.\n\n질문 사슬\n1. 1,5-다이엔의 [3,3]은?\n2. OH가 있으면?\n3. oxy-Cope의 최종 생성물은?\n4. 알릴 바이닐 에터의 [3,3]은?\n5. 알릴 아릴 에터는?\n\n📌 족보: 23-17, 23-18, 24-24, 25-19, 25-24\n⚠️ Claisen 자리옮김(Ch27)과 Claisen 축합(Ch24)은 다른 반응이다."
     },
     {
       "id": 4,
-      "question": "[16. 아민의 반응과 다이아조늄 합성 경로 (Ch25·18) ⭐] 질문에 답하시오 (핵심어 2개 이상 들어가면 정답)\nQ. Hofmann 제거의 시약과 생성물은?",
+      "question": "[23. 인명반응 한눈에 (Ch23~27) ⭐] 빈칸 14개를 모두 쓰시오 (순서 상관없이, 키워드가 모두 들어가면 정답)\n\n1. 프탈이미드 음이온 + R–X → 1차 아민: （①） 합성.\n2. 에스터 두 분자 → β-케토 에스터: （②） 축합. 분자 안에서 하면 （③） 반응.\n3. 마이클 반응 + 분자 내 알돌 축합 → 사이클로헥센온: （④） 고리만듦.\n4. 4차 암모늄 + Ag₂O, 가열 → 덜 치환된 알켄: （⑤） 제거. ArN₂⁺ + CuX → ArX: （⑥） 반응.\n5. 할라이드 + 유기붕소 + Pd → C–C: （⑦） 반응. 할라이드 + 알켄 + Pd: （⑧） 반응.\n6. CH₂I₂ + Zn(Cu) → 사이클로프로페인: （⑨） 반응. 올레핀 상호교환의 Ru 촉매: （⑩） 촉매.\n7. 1,5-다이엔 [3,3]: （⑪）, 3번 OH가 있으면 （⑫）, 알릴 바이닐 에터 [3,3]: （②） 자리옮김.\n8. 다이엔 + 친다이엔체 [4+2]: （⑬） 반응. 전자고리화의 회전 규칙: （⑭） 규칙.",
       "answer": [
-        "Hofmann 제거: 과량 CH₃I → 4차 암모늄 → Ag₂O, 가열 → 덜 치환된 알켄."
+        "Gabriel, Claisen, Dieckmann, Robinson, Hofmann, Sandmeyer, Suzuki, Heck, Simmons-Smith, Grubbs, Cope, oxy-Cope, Diels-Alder, Woodward-Hoffmann"
       ],
       "keywords": [
+        "Gabriel",
+        "Claisen",
+        "Dieckmann",
+        "Robinson",
         "Hofmann",
-        "덜 치환된"
+        "Sandmeyer",
+        "Suzuki",
+        "Heck",
+        "Simmons-Smith",
+        "Grubbs",
+        "Cope",
+        "oxy-Cope",
+        "Diels-Alder",
+        "Woodward-Hoffmann"
       ],
-      "minKeywords": 2,
-      "explanation": "핵심어: Hofmann, 덜 치환된\n\n모범 답: Hofmann 제거: 과량 CH₃I → 4차 암모늄 → Ag₂O, 가열 → 덜 치환된 알켄.\n\n— 개념 시트 —\n원리 아민을 좋은 이탈기(4차 암모늄, N₂)로 바꾸면 다른 기로 갈아 끼울 수 있다. 원하는 자리를 정하려면 지향기를 먼저 넣고 나중에 바꾼다.\n\n답안\n1. Hofmann 제거: 과량 CH₃I → 4차 암모늄 → Ag₂O, 가열 → 덜 치환된 알켄.\n2. ArNH₂ + NaNO₂, HCl, 0 °C → 아릴 다이아조늄염 ArN₂⁺.\n3. ArN₂⁺ + CuCl·CuBr·CuCN → ArCl·ArBr·ArCN: Sandmeyer 반응. H₂O·가열 → 페놀.\n4. 아민·아닐린은 AlCl₃와 착물을 만들어 Friedel-Crafts가 안 된다.\n5. 벤젠 → m-클로로페놀: 나이트로화 → 염소화(NO₂가 meta 지향) → 환원(NH₂) → 다이아조화 → H₂O, 가열.\n6. Cl과 OH는 둘 다 o,p-지향기라 직접 meta로 만들 수 없어, meta 지향기 NO₂로 자리를 먼저 정한다.\n\n질문 사슬\n1. Hofmann 제거의 시약과 생성물은?\n2. 다이아조늄염 만드는 법은?\n3. Sandmeyer 반응과 페놀 만드는 법은?\n4. 아민이 Friedel-Crafts를 못 하는 이유는?\n5. 벤젠 → m-클로로페놀 경로는?\n6. NO₂를 먼저 넣는 이유는?\n\n📌 족보: 24-19, 25-18, 23-19, 24-29\n⚠️ 지방족 아민 + CuBr → 브로모 화합물 ✗(Sandmeyer는 아릴 다이아조늄만). Hofmann 제거는 더 치환된 알켄 ✗."
+      "explanation": "정답: （①）Gabriel, （②）Claisen, （③）Dieckmann, （④）Robinson, （⑤）Hofmann, （⑥）Sandmeyer, （⑦）Suzuki, （⑧）Heck, （⑨）Simmons-Smith, （⑩）Grubbs, （⑪）Cope, （⑫）oxy-Cope, （⑬）Diels-Alder, （⑭）Woodward-Hoffmann\n\n— 개념 시트 —\n원리 족보는 매년 \"이 반응의 이름(인명반응)을 쓰시오\"를 낸다. 재료와 결과 한 줄로 이름을 떠올린다.\n\n답안\n1. 프탈이미드 음이온 + R–X → 1차 아민: Gabriel 합성.\n2. 에스터 두 분자 → β-케토 에스터: Claisen 축합. 분자 안에서 하면 Dieckmann 반응.\n3. 마이클 반응 + 분자 내 알돌 축합 → 사이클로헥센온: Robinson 고리만듦.\n4. 4차 암모늄 + Ag₂O, 가열 → 덜 치환된 알켄: Hofmann 제거. ArN₂⁺ + CuX → ArX: Sandmeyer 반응.\n5. 할라이드 + 유기붕소 + Pd → C–C: Suzuki 반응. 할라이드 + 알켄 + Pd: Heck 반응.\n6. CH₂I₂ + Zn(Cu) → 사이클로프로페인: Simmons-Smith 반응. 올레핀 상호교환의 Ru 촉매: Grubbs 촉매.\n7. 1,5-다이엔 [3,3]: Cope, 3번 OH가 있으면 oxy-Cope, 알릴 바이닐 에터 [3,3]: Claisen 자리옮김.\n8. 다이엔 + 친다이엔체 [4+2]: Diels-Alder 반응. 전자고리화의 회전 규칙: Woodward-Hoffmann 규칙.\n\n질문 사슬\n1. 프탈이미드로 1차 아민을 만드는 반응은?\n2. 에스터 두 분자 → β-케토 에스터, 그리고 분자 내 판은?\n3. 마이클 + 분자 내 알돌 축합은?\n4. 4차 암모늄 제거와 다이아조늄 + CuX 반응은?\n5. Pd 짝지음 두 가지(유기붕소, 알켄)는?\n6. 사이클로프로페인 만드는 반응과 Ru 상호교환 촉매는?\n7. [3,3] 자리옮김 세 가지는?\n8. [4+2] 고리화첨가와 페리고리 회전 규칙의 이름은?\n\n📌 족보: 23-10, 23-13, 23-15, 23-18, 24-12, 24-28, 25-12, 25-19, 25-30\n⚠️ 철자 주의: Dieckmann(ck·nn), Simmons-Smith, Grubbs."
     },
     {
       "id": 5,
-      "question": "[16. 아민의 반응과 다이아조늄 합성 경로 (Ch25·18) ⭐] 빈칸 2개를 순서대로 쓰시오 (쉼표로 구분)\nQ. 다이아조늄염 만드는 법은?\n\nArNH₂ + （①）, HCl, 0 °C → 아릴 （②）염 ArN₂⁺.",
+      "question": "[23. 인명반응 한눈에 (Ch23~27) ⭐] 질문에 답하시오 (핵심어 1개 모두 들어가면 정답)\nQ. 프탈이미드로 1차 아민을 만드는 반응은?",
       "answer": [
-        "NaNO₂, 다이아조늄",
-        "NaNO₂,다이아조늄",
-        "NaNO₂ 다이아조늄",
-        "NaNO₂다이아조늄"
+        "프탈이미드 음이온 + R–X → 1차 아민: Gabriel 합성."
       ],
       "keywords": [
-        "NaNO₂",
-        "다이아조늄"
+        "Gabriel"
       ],
-      "explanation": "정답: NaNO₂, 다이아조늄\n\n완성 문장: ArNH₂ + 「NaNO₂」, HCl, 0 °C → 아릴 「다이아조늄」염 ArN₂⁺.\n\n— 개념 시트 —\n원리 아민을 좋은 이탈기(4차 암모늄, N₂)로 바꾸면 다른 기로 갈아 끼울 수 있다. 원하는 자리를 정하려면 지향기를 먼저 넣고 나중에 바꾼다.\n\n답안\n1. Hofmann 제거: 과량 CH₃I → 4차 암모늄 → Ag₂O, 가열 → 덜 치환된 알켄.\n2. ArNH₂ + NaNO₂, HCl, 0 °C → 아릴 다이아조늄염 ArN₂⁺.\n3. ArN₂⁺ + CuCl·CuBr·CuCN → ArCl·ArBr·ArCN: Sandmeyer 반응. H₂O·가열 → 페놀.\n4. 아민·아닐린은 AlCl₃와 착물을 만들어 Friedel-Crafts가 안 된다.\n5. 벤젠 → m-클로로페놀: 나이트로화 → 염소화(NO₂가 meta 지향) → 환원(NH₂) → 다이아조화 → H₂O, 가열.\n6. Cl과 OH는 둘 다 o,p-지향기라 직접 meta로 만들 수 없어, meta 지향기 NO₂로 자리를 먼저 정한다.\n\n질문 사슬\n1. Hofmann 제거의 시약과 생성물은?\n2. 다이아조늄염 만드는 법은?\n3. Sandmeyer 반응과 페놀 만드는 법은?\n4. 아민이 Friedel-Crafts를 못 하는 이유는?\n5. 벤젠 → m-클로로페놀 경로는?\n6. NO₂를 먼저 넣는 이유는?\n\n📌 족보: 24-19, 25-18, 23-19, 24-29\n⚠️ 지방족 아민 + CuBr → 브로모 화합물 ✗(Sandmeyer는 아릴 다이아조늄만). Hofmann 제거는 더 치환된 알켄 ✗."
+      "minKeywords": 1,
+      "explanation": "핵심어: Gabriel\n\n모범 답: 프탈이미드 음이온 + R–X → 1차 아민: Gabriel 합성.\n\n— 개념 시트 —\n원리 족보는 매년 \"이 반응의 이름(인명반응)을 쓰시오\"를 낸다. 재료와 결과 한 줄로 이름을 떠올린다.\n\n답안\n1. 프탈이미드 음이온 + R–X → 1차 아민: Gabriel 합성.\n2. 에스터 두 분자 → β-케토 에스터: Claisen 축합. 분자 안에서 하면 Dieckmann 반응.\n3. 마이클 반응 + 분자 내 알돌 축합 → 사이클로헥센온: Robinson 고리만듦.\n4. 4차 암모늄 + Ag₂O, 가열 → 덜 치환된 알켄: Hofmann 제거. ArN₂⁺ + CuX → ArX: Sandmeyer 반응.\n5. 할라이드 + 유기붕소 + Pd → C–C: Suzuki 반응. 할라이드 + 알켄 + Pd: Heck 반응.\n6. CH₂I₂ + Zn(Cu) → 사이클로프로페인: Simmons-Smith 반응. 올레핀 상호교환의 Ru 촉매: Grubbs 촉매.\n7. 1,5-다이엔 [3,3]: Cope, 3번 OH가 있으면 oxy-Cope, 알릴 바이닐 에터 [3,3]: Claisen 자리옮김.\n8. 다이엔 + 친다이엔체 [4+2]: Diels-Alder 반응. 전자고리화의 회전 규칙: Woodward-Hoffmann 규칙.\n\n질문 사슬\n1. 프탈이미드로 1차 아민을 만드는 반응은?\n2. 에스터 두 분자 → β-케토 에스터, 그리고 분자 내 판은?\n3. 마이클 + 분자 내 알돌 축합은?\n4. 4차 암모늄 제거와 다이아조늄 + CuX 반응은?\n5. Pd 짝지음 두 가지(유기붕소, 알켄)는?\n6. 사이클로프로페인 만드는 반응과 Ru 상호교환 촉매는?\n7. [3,3] 자리옮김 세 가지는?\n8. [4+2] 고리화첨가와 페리고리 회전 규칙의 이름은?\n\n📌 족보: 23-10, 23-13, 23-15, 23-18, 24-12, 24-28, 25-12, 25-19, 25-30\n⚠️ 철자 주의: Dieckmann(ck·nn), Simmons-Smith, Grubbs."
     },
     {
       "id": 6,
-      "question": "[16. 아민의 반응과 다이아조늄 합성 경로 (Ch25·18) ⭐] 질문에 답하시오 (핵심어 2개 이상 들어가면 정답)\nQ. 다이아조늄염 만드는 법은?",
+      "question": "[23. 인명반응 한눈에 (Ch23~27) ⭐] 질문에 답하시오 (핵심어 2개 모두 들어가면 정답)\nQ. 에스터 두 분자 → β-케토 에스터, 그리고 분자 내 판은?",
       "answer": [
-        "ArNH₂ + NaNO₂, HCl, 0 °C → 아릴 다이아조늄염 ArN₂⁺."
+        "에스터 두 분자 → β-케토 에스터: Claisen 축합. 분자 안에서 하면 Dieckmann 반응."
       ],
       "keywords": [
-        "NaNO₂",
-        "다이아조늄"
+        "Claisen",
+        "Dieckmann"
       ],
       "minKeywords": 2,
-      "explanation": "핵심어: NaNO₂, 다이아조늄\n\n모범 답: ArNH₂ + NaNO₂, HCl, 0 °C → 아릴 다이아조늄염 ArN₂⁺.\n\n— 개념 시트 —\n원리 아민을 좋은 이탈기(4차 암모늄, N₂)로 바꾸면 다른 기로 갈아 끼울 수 있다. 원하는 자리를 정하려면 지향기를 먼저 넣고 나중에 바꾼다.\n\n답안\n1. Hofmann 제거: 과량 CH₃I → 4차 암모늄 → Ag₂O, 가열 → 덜 치환된 알켄.\n2. ArNH₂ + NaNO₂, HCl, 0 °C → 아릴 다이아조늄염 ArN₂⁺.\n3. ArN₂⁺ + CuCl·CuBr·CuCN → ArCl·ArBr·ArCN: Sandmeyer 반응. H₂O·가열 → 페놀.\n4. 아민·아닐린은 AlCl₃와 착물을 만들어 Friedel-Crafts가 안 된다.\n5. 벤젠 → m-클로로페놀: 나이트로화 → 염소화(NO₂가 meta 지향) → 환원(NH₂) → 다이아조화 → H₂O, 가열.\n6. Cl과 OH는 둘 다 o,p-지향기라 직접 meta로 만들 수 없어, meta 지향기 NO₂로 자리를 먼저 정한다.\n\n질문 사슬\n1. Hofmann 제거의 시약과 생성물은?\n2. 다이아조늄염 만드는 법은?\n3. Sandmeyer 반응과 페놀 만드는 법은?\n4. 아민이 Friedel-Crafts를 못 하는 이유는?\n5. 벤젠 → m-클로로페놀 경로는?\n6. NO₂를 먼저 넣는 이유는?\n\n📌 족보: 24-19, 25-18, 23-19, 24-29\n⚠️ 지방족 아민 + CuBr → 브로모 화합물 ✗(Sandmeyer는 아릴 다이아조늄만). Hofmann 제거는 더 치환된 알켄 ✗."
+      "explanation": "핵심어: Claisen, Dieckmann\n\n모범 답: 에스터 두 분자 → β-케토 에스터: Claisen 축합. 분자 안에서 하면 Dieckmann 반응.\n\n— 개념 시트 —\n원리 족보는 매년 \"이 반응의 이름(인명반응)을 쓰시오\"를 낸다. 재료와 결과 한 줄로 이름을 떠올린다.\n\n답안\n1. 프탈이미드 음이온 + R–X → 1차 아민: Gabriel 합성.\n2. 에스터 두 분자 → β-케토 에스터: Claisen 축합. 분자 안에서 하면 Dieckmann 반응.\n3. 마이클 반응 + 분자 내 알돌 축합 → 사이클로헥센온: Robinson 고리만듦.\n4. 4차 암모늄 + Ag₂O, 가열 → 덜 치환된 알켄: Hofmann 제거. ArN₂⁺ + CuX → ArX: Sandmeyer 반응.\n5. 할라이드 + 유기붕소 + Pd → C–C: Suzuki 반응. 할라이드 + 알켄 + Pd: Heck 반응.\n6. CH₂I₂ + Zn(Cu) → 사이클로프로페인: Simmons-Smith 반응. 올레핀 상호교환의 Ru 촉매: Grubbs 촉매.\n7. 1,5-다이엔 [3,3]: Cope, 3번 OH가 있으면 oxy-Cope, 알릴 바이닐 에터 [3,3]: Claisen 자리옮김.\n8. 다이엔 + 친다이엔체 [4+2]: Diels-Alder 반응. 전자고리화의 회전 규칙: Woodward-Hoffmann 규칙.\n\n질문 사슬\n1. 프탈이미드로 1차 아민을 만드는 반응은?\n2. 에스터 두 분자 → β-케토 에스터, 그리고 분자 내 판은?\n3. 마이클 + 분자 내 알돌 축합은?\n4. 4차 암모늄 제거와 다이아조늄 + CuX 반응은?\n5. Pd 짝지음 두 가지(유기붕소, 알켄)는?\n6. 사이클로프로페인 만드는 반응과 Ru 상호교환 촉매는?\n7. [3,3] 자리옮김 세 가지는?\n8. [4+2] 고리화첨가와 페리고리 회전 규칙의 이름은?\n\n📌 족보: 23-10, 23-13, 23-15, 23-18, 24-12, 24-28, 25-12, 25-19, 25-30\n⚠️ 철자 주의: Dieckmann(ck·nn), Simmons-Smith, Grubbs."
     },
     {
       "id": 7,
-      "question": "[16. 아민의 반응과 다이아조늄 합성 경로 (Ch25·18) ⭐] 빈칸 2개를 순서대로 쓰시오 (쉼표로 구분)\nQ. Sandmeyer 반응과 페놀 만드는 법은?\n\nArN₂⁺ + CuCl·CuBr·CuCN → ArCl·ArBr·ArCN: （①） 반응. H₂O·가열 → （②）.",
+      "question": "[23. 인명반응 한눈에 (Ch23~27) ⭐] 질문에 답하시오 (핵심어 1개 모두 들어가면 정답)\nQ. 마이클 + 분자 내 알돌 축합은?",
       "answer": [
-        "Sandmeyer, 페놀",
-        "Sandmeyer,페놀",
-        "Sandmeyer 페놀",
-        "Sandmeyer페놀"
+        "마이클 반응 + 분자 내 알돌 축합 → 사이클로헥센온: Robinson 고리만듦."
       ],
       "keywords": [
-        "Sandmeyer",
-        "페놀"
+        "Robinson"
       ],
-      "explanation": "정답: Sandmeyer, 페놀\n\n완성 문장: ArN₂⁺ + CuCl·CuBr·CuCN → ArCl·ArBr·ArCN: 「Sandmeyer」 반응. H₂O·가열 → 「페놀」.\n\n— 개념 시트 —\n원리 아민을 좋은 이탈기(4차 암모늄, N₂)로 바꾸면 다른 기로 갈아 끼울 수 있다. 원하는 자리를 정하려면 지향기를 먼저 넣고 나중에 바꾼다.\n\n답안\n1. Hofmann 제거: 과량 CH₃I → 4차 암모늄 → Ag₂O, 가열 → 덜 치환된 알켄.\n2. ArNH₂ + NaNO₂, HCl, 0 °C → 아릴 다이아조늄염 ArN₂⁺.\n3. ArN₂⁺ + CuCl·CuBr·CuCN → ArCl·ArBr·ArCN: Sandmeyer 반응. H₂O·가열 → 페놀.\n4. 아민·아닐린은 AlCl₃와 착물을 만들어 Friedel-Crafts가 안 된다.\n5. 벤젠 → m-클로로페놀: 나이트로화 → 염소화(NO₂가 meta 지향) → 환원(NH₂) → 다이아조화 → H₂O, 가열.\n6. Cl과 OH는 둘 다 o,p-지향기라 직접 meta로 만들 수 없어, meta 지향기 NO₂로 자리를 먼저 정한다.\n\n질문 사슬\n1. Hofmann 제거의 시약과 생성물은?\n2. 다이아조늄염 만드는 법은?\n3. Sandmeyer 반응과 페놀 만드는 법은?\n4. 아민이 Friedel-Crafts를 못 하는 이유는?\n5. 벤젠 → m-클로로페놀 경로는?\n6. NO₂를 먼저 넣는 이유는?\n\n📌 족보: 24-19, 25-18, 23-19, 24-29\n⚠️ 지방족 아민 + CuBr → 브로모 화합물 ✗(Sandmeyer는 아릴 다이아조늄만). Hofmann 제거는 더 치환된 알켄 ✗."
+      "minKeywords": 1,
+      "explanation": "핵심어: Robinson\n\n모범 답: 마이클 반응 + 분자 내 알돌 축합 → 사이클로헥센온: Robinson 고리만듦.\n\n— 개념 시트 —\n원리 족보는 매년 \"이 반응의 이름(인명반응)을 쓰시오\"를 낸다. 재료와 결과 한 줄로 이름을 떠올린다.\n\n답안\n1. 프탈이미드 음이온 + R–X → 1차 아민: Gabriel 합성.\n2. 에스터 두 분자 → β-케토 에스터: Claisen 축합. 분자 안에서 하면 Dieckmann 반응.\n3. 마이클 반응 + 분자 내 알돌 축합 → 사이클로헥센온: Robinson 고리만듦.\n4. 4차 암모늄 + Ag₂O, 가열 → 덜 치환된 알켄: Hofmann 제거. ArN₂⁺ + CuX → ArX: Sandmeyer 반응.\n5. 할라이드 + 유기붕소 + Pd → C–C: Suzuki 반응. 할라이드 + 알켄 + Pd: Heck 반응.\n6. CH₂I₂ + Zn(Cu) → 사이클로프로페인: Simmons-Smith 반응. 올레핀 상호교환의 Ru 촉매: Grubbs 촉매.\n7. 1,5-다이엔 [3,3]: Cope, 3번 OH가 있으면 oxy-Cope, 알릴 바이닐 에터 [3,3]: Claisen 자리옮김.\n8. 다이엔 + 친다이엔체 [4+2]: Diels-Alder 반응. 전자고리화의 회전 규칙: Woodward-Hoffmann 규칙.\n\n질문 사슬\n1. 프탈이미드로 1차 아민을 만드는 반응은?\n2. 에스터 두 분자 → β-케토 에스터, 그리고 분자 내 판은?\n3. 마이클 + 분자 내 알돌 축합은?\n4. 4차 암모늄 제거와 다이아조늄 + CuX 반응은?\n5. Pd 짝지음 두 가지(유기붕소, 알켄)는?\n6. 사이클로프로페인 만드는 반응과 Ru 상호교환 촉매는?\n7. [3,3] 자리옮김 세 가지는?\n8. [4+2] 고리화첨가와 페리고리 회전 규칙의 이름은?\n\n📌 족보: 23-10, 23-13, 23-15, 23-18, 24-12, 24-28, 25-12, 25-19, 25-30\n⚠️ 철자 주의: Dieckmann(ck·nn), Simmons-Smith, Grubbs."
     },
     {
       "id": 8,
-      "question": "[16. 아민의 반응과 다이아조늄 합성 경로 (Ch25·18) ⭐] 질문에 답하시오 (핵심어 2개 이상 들어가면 정답)\nQ. Sandmeyer 반응과 페놀 만드는 법은?",
+      "question": "[23. 인명반응 한눈에 (Ch23~27) ⭐] 질문에 답하시오 (핵심어 2개 모두 들어가면 정답)\nQ. 4차 암모늄 제거와 다이아조늄 + CuX 반응은?",
       "answer": [
-        "ArN₂⁺ + CuCl·CuBr·CuCN → ArCl·ArBr·ArCN: Sandmeyer 반응. H₂O·가열 → 페놀."
+        "4차 암모늄 + Ag₂O, 가열 → 덜 치환된 알켄: Hofmann 제거. ArN₂⁺ + CuX → ArX: Sandmeyer 반응."
       ],
       "keywords": [
-        "Sandmeyer",
-        "페놀"
+        "Hofmann",
+        "Sandmeyer"
       ],
       "minKeywords": 2,
-      "explanation": "핵심어: Sandmeyer, 페놀\n\n모범 답: ArN₂⁺ + CuCl·CuBr·CuCN → ArCl·ArBr·ArCN: Sandmeyer 반응. H₂O·가열 → 페놀.\n\n— 개념 시트 —\n원리 아민을 좋은 이탈기(4차 암모늄, N₂)로 바꾸면 다른 기로 갈아 끼울 수 있다. 원하는 자리를 정하려면 지향기를 먼저 넣고 나중에 바꾼다.\n\n답안\n1. Hofmann 제거: 과량 CH₃I → 4차 암모늄 → Ag₂O, 가열 → 덜 치환된 알켄.\n2. ArNH₂ + NaNO₂, HCl, 0 °C → 아릴 다이아조늄염 ArN₂⁺.\n3. ArN₂⁺ + CuCl·CuBr·CuCN → ArCl·ArBr·ArCN: Sandmeyer 반응. H₂O·가열 → 페놀.\n4. 아민·아닐린은 AlCl₃와 착물을 만들어 Friedel-Crafts가 안 된다.\n5. 벤젠 → m-클로로페놀: 나이트로화 → 염소화(NO₂가 meta 지향) → 환원(NH₂) → 다이아조화 → H₂O, 가열.\n6. Cl과 OH는 둘 다 o,p-지향기라 직접 meta로 만들 수 없어, meta 지향기 NO₂로 자리를 먼저 정한다.\n\n질문 사슬\n1. Hofmann 제거의 시약과 생성물은?\n2. 다이아조늄염 만드는 법은?\n3. Sandmeyer 반응과 페놀 만드는 법은?\n4. 아민이 Friedel-Crafts를 못 하는 이유는?\n5. 벤젠 → m-클로로페놀 경로는?\n6. NO₂를 먼저 넣는 이유는?\n\n📌 족보: 24-19, 25-18, 23-19, 24-29\n⚠️ 지방족 아민 + CuBr → 브로모 화합물 ✗(Sandmeyer는 아릴 다이아조늄만). Hofmann 제거는 더 치환된 알켄 ✗."
+      "explanation": "핵심어: Hofmann, Sandmeyer\n\n모범 답: 4차 암모늄 + Ag₂O, 가열 → 덜 치환된 알켄: Hofmann 제거. ArN₂⁺ + CuX → ArX: Sandmeyer 반응.\n\n— 개념 시트 —\n원리 족보는 매년 \"이 반응의 이름(인명반응)을 쓰시오\"를 낸다. 재료와 결과 한 줄로 이름을 떠올린다.\n\n답안\n1. 프탈이미드 음이온 + R–X → 1차 아민: Gabriel 합성.\n2. 에스터 두 분자 → β-케토 에스터: Claisen 축합. 분자 안에서 하면 Dieckmann 반응.\n3. 마이클 반응 + 분자 내 알돌 축합 → 사이클로헥센온: Robinson 고리만듦.\n4. 4차 암모늄 + Ag₂O, 가열 → 덜 치환된 알켄: Hofmann 제거. ArN₂⁺ + CuX → ArX: Sandmeyer 반응.\n5. 할라이드 + 유기붕소 + Pd → C–C: Suzuki 반응. 할라이드 + 알켄 + Pd: Heck 반응.\n6. CH₂I₂ + Zn(Cu) → 사이클로프로페인: Simmons-Smith 반응. 올레핀 상호교환의 Ru 촉매: Grubbs 촉매.\n7. 1,5-다이엔 [3,3]: Cope, 3번 OH가 있으면 oxy-Cope, 알릴 바이닐 에터 [3,3]: Claisen 자리옮김.\n8. 다이엔 + 친다이엔체 [4+2]: Diels-Alder 반응. 전자고리화의 회전 규칙: Woodward-Hoffmann 규칙.\n\n질문 사슬\n1. 프탈이미드로 1차 아민을 만드는 반응은?\n2. 에스터 두 분자 → β-케토 에스터, 그리고 분자 내 판은?\n3. 마이클 + 분자 내 알돌 축합은?\n4. 4차 암모늄 제거와 다이아조늄 + CuX 반응은?\n5. Pd 짝지음 두 가지(유기붕소, 알켄)는?\n6. 사이클로프로페인 만드는 반응과 Ru 상호교환 촉매는?\n7. [3,3] 자리옮김 세 가지는?\n8. [4+2] 고리화첨가와 페리고리 회전 규칙의 이름은?\n\n📌 족보: 23-10, 23-13, 23-15, 23-18, 24-12, 24-28, 25-12, 25-19, 25-30\n⚠️ 철자 주의: Dieckmann(ck·nn), Simmons-Smith, Grubbs."
     },
     {
       "id": 9,
-      "question": "[16. 아민의 반응과 다이아조늄 합성 경로 (Ch25·18) ⭐] 빈칸 2개를 순서대로 쓰시오 (쉼표로 구분)\nQ. 아민이 Friedel-Crafts를 못 하는 이유는?\n\n아민·아닐린은 AlCl₃와 （①）을 만들어 Friedel-Crafts가 （②） 된다.",
+      "question": "[23. 인명반응 한눈에 (Ch23~27) ⭐] 질문에 답하시오 (핵심어 2개 모두 들어가면 정답)\nQ. Pd 짝지음 두 가지(유기붕소, 알켄)는?",
       "answer": [
-        "착물, 안",
-        "착물,안",
-        "착물 안",
-        "착물안"
+        "할라이드 + 유기붕소 + Pd → C–C: Suzuki 반응. 할라이드 + 알켄 + Pd: Heck 반응."
       ],
       "keywords": [
-        "착물",
-        "안"
+        "Suzuki",
+        "Heck"
       ],
-      "explanation": "정답: 착물, 안\n\n완성 문장: 아민·아닐린은 AlCl₃와 「착물」을 만들어 Friedel-Crafts가 「안」 된다.\n\n— 개념 시트 —\n원리 아민을 좋은 이탈기(4차 암모늄, N₂)로 바꾸면 다른 기로 갈아 끼울 수 있다. 원하는 자리를 정하려면 지향기를 먼저 넣고 나중에 바꾼다.\n\n답안\n1. Hofmann 제거: 과량 CH₃I → 4차 암모늄 → Ag₂O, 가열 → 덜 치환된 알켄.\n2. ArNH₂ + NaNO₂, HCl, 0 °C → 아릴 다이아조늄염 ArN₂⁺.\n3. ArN₂⁺ + CuCl·CuBr·CuCN → ArCl·ArBr·ArCN: Sandmeyer 반응. H₂O·가열 → 페놀.\n4. 아민·아닐린은 AlCl₃와 착물을 만들어 Friedel-Crafts가 안 된다.\n5. 벤젠 → m-클로로페놀: 나이트로화 → 염소화(NO₂가 meta 지향) → 환원(NH₂) → 다이아조화 → H₂O, 가열.\n6. Cl과 OH는 둘 다 o,p-지향기라 직접 meta로 만들 수 없어, meta 지향기 NO₂로 자리를 먼저 정한다.\n\n질문 사슬\n1. Hofmann 제거의 시약과 생성물은?\n2. 다이아조늄염 만드는 법은?\n3. Sandmeyer 반응과 페놀 만드는 법은?\n4. 아민이 Friedel-Crafts를 못 하는 이유는?\n5. 벤젠 → m-클로로페놀 경로는?\n6. NO₂를 먼저 넣는 이유는?\n\n📌 족보: 24-19, 25-18, 23-19, 24-29\n⚠️ 지방족 아민 + CuBr → 브로모 화합물 ✗(Sandmeyer는 아릴 다이아조늄만). Hofmann 제거는 더 치환된 알켄 ✗."
+      "minKeywords": 2,
+      "explanation": "핵심어: Suzuki, Heck\n\n모범 답: 할라이드 + 유기붕소 + Pd → C–C: Suzuki 반응. 할라이드 + 알켄 + Pd: Heck 반응.\n\n— 개념 시트 —\n원리 족보는 매년 \"이 반응의 이름(인명반응)을 쓰시오\"를 낸다. 재료와 결과 한 줄로 이름을 떠올린다.\n\n답안\n1. 프탈이미드 음이온 + R–X → 1차 아민: Gabriel 합성.\n2. 에스터 두 분자 → β-케토 에스터: Claisen 축합. 분자 안에서 하면 Dieckmann 반응.\n3. 마이클 반응 + 분자 내 알돌 축합 → 사이클로헥센온: Robinson 고리만듦.\n4. 4차 암모늄 + Ag₂O, 가열 → 덜 치환된 알켄: Hofmann 제거. ArN₂⁺ + CuX → ArX: Sandmeyer 반응.\n5. 할라이드 + 유기붕소 + Pd → C–C: Suzuki 반응. 할라이드 + 알켄 + Pd: Heck 반응.\n6. CH₂I₂ + Zn(Cu) → 사이클로프로페인: Simmons-Smith 반응. 올레핀 상호교환의 Ru 촉매: Grubbs 촉매.\n7. 1,5-다이엔 [3,3]: Cope, 3번 OH가 있으면 oxy-Cope, 알릴 바이닐 에터 [3,3]: Claisen 자리옮김.\n8. 다이엔 + 친다이엔체 [4+2]: Diels-Alder 반응. 전자고리화의 회전 규칙: Woodward-Hoffmann 규칙.\n\n질문 사슬\n1. 프탈이미드로 1차 아민을 만드는 반응은?\n2. 에스터 두 분자 → β-케토 에스터, 그리고 분자 내 판은?\n3. 마이클 + 분자 내 알돌 축합은?\n4. 4차 암모늄 제거와 다이아조늄 + CuX 반응은?\n5. Pd 짝지음 두 가지(유기붕소, 알켄)는?\n6. 사이클로프로페인 만드는 반응과 Ru 상호교환 촉매는?\n7. [3,3] 자리옮김 세 가지는?\n8. [4+2] 고리화첨가와 페리고리 회전 규칙의 이름은?\n\n📌 족보: 23-10, 23-13, 23-15, 23-18, 24-12, 24-28, 25-12, 25-19, 25-30\n⚠️ 철자 주의: Dieckmann(ck·nn), Simmons-Smith, Grubbs."
     },
     {
       "id": 10,
-      "question": "[16. 아민의 반응과 다이아조늄 합성 경로 (Ch25·18) ⭐] 질문에 답하시오 (핵심어 2개 이상 들어가면 정답)\nQ. 아민이 Friedel-Crafts를 못 하는 이유는?",
+      "question": "[23. 인명반응 한눈에 (Ch23~27) ⭐] 질문에 답하시오 (핵심어 2개 모두 들어가면 정답)\nQ. 사이클로프로페인 만드는 반응과 Ru 상호교환 촉매는?",
       "answer": [
-        "아민·아닐린은 AlCl₃와 착물을 만들어 Friedel-Crafts가 안 된다."
+        "CH₂I₂ + Zn(Cu) → 사이클로프로페인: Simmons-Smith 반응. 올레핀 상호교환의 Ru 촉매: Grubbs 촉매."
       ],
       "keywords": [
-        "착물",
-        "안"
+        "Simmons-Smith",
+        "Grubbs"
       ],
       "minKeywords": 2,
-      "explanation": "핵심어: 착물, 안\n\n모범 답: 아민·아닐린은 AlCl₃와 착물을 만들어 Friedel-Crafts가 안 된다.\n\n— 개념 시트 —\n원리 아민을 좋은 이탈기(4차 암모늄, N₂)로 바꾸면 다른 기로 갈아 끼울 수 있다. 원하는 자리를 정하려면 지향기를 먼저 넣고 나중에 바꾼다.\n\n답안\n1. Hofmann 제거: 과량 CH₃I → 4차 암모늄 → Ag₂O, 가열 → 덜 치환된 알켄.\n2. ArNH₂ + NaNO₂, HCl, 0 °C → 아릴 다이아조늄염 ArN₂⁺.\n3. ArN₂⁺ + CuCl·CuBr·CuCN → ArCl·ArBr·ArCN: Sandmeyer 반응. H₂O·가열 → 페놀.\n4. 아민·아닐린은 AlCl₃와 착물을 만들어 Friedel-Crafts가 안 된다.\n5. 벤젠 → m-클로로페놀: 나이트로화 → 염소화(NO₂가 meta 지향) → 환원(NH₂) → 다이아조화 → H₂O, 가열.\n6. Cl과 OH는 둘 다 o,p-지향기라 직접 meta로 만들 수 없어, meta 지향기 NO₂로 자리를 먼저 정한다.\n\n질문 사슬\n1. Hofmann 제거의 시약과 생성물은?\n2. 다이아조늄염 만드는 법은?\n3. Sandmeyer 반응과 페놀 만드는 법은?\n4. 아민이 Friedel-Crafts를 못 하는 이유는?\n5. 벤젠 → m-클로로페놀 경로는?\n6. NO₂를 먼저 넣는 이유는?\n\n📌 족보: 24-19, 25-18, 23-19, 24-29\n⚠️ 지방족 아민 + CuBr → 브로모 화합물 ✗(Sandmeyer는 아릴 다이아조늄만). Hofmann 제거는 더 치환된 알켄 ✗."
+      "explanation": "핵심어: Simmons-Smith, Grubbs\n\n모범 답: CH₂I₂ + Zn(Cu) → 사이클로프로페인: Simmons-Smith 반응. 올레핀 상호교환의 Ru 촉매: Grubbs 촉매.\n\n— 개념 시트 —\n원리 족보는 매년 \"이 반응의 이름(인명반응)을 쓰시오\"를 낸다. 재료와 결과 한 줄로 이름을 떠올린다.\n\n답안\n1. 프탈이미드 음이온 + R–X → 1차 아민: Gabriel 합성.\n2. 에스터 두 분자 → β-케토 에스터: Claisen 축합. 분자 안에서 하면 Dieckmann 반응.\n3. 마이클 반응 + 분자 내 알돌 축합 → 사이클로헥센온: Robinson 고리만듦.\n4. 4차 암모늄 + Ag₂O, 가열 → 덜 치환된 알켄: Hofmann 제거. ArN₂⁺ + CuX → ArX: Sandmeyer 반응.\n5. 할라이드 + 유기붕소 + Pd → C–C: Suzuki 반응. 할라이드 + 알켄 + Pd: Heck 반응.\n6. CH₂I₂ + Zn(Cu) → 사이클로프로페인: Simmons-Smith 반응. 올레핀 상호교환의 Ru 촉매: Grubbs 촉매.\n7. 1,5-다이엔 [3,3]: Cope, 3번 OH가 있으면 oxy-Cope, 알릴 바이닐 에터 [3,3]: Claisen 자리옮김.\n8. 다이엔 + 친다이엔체 [4+2]: Diels-Alder 반응. 전자고리화의 회전 규칙: Woodward-Hoffmann 규칙.\n\n질문 사슬\n1. 프탈이미드로 1차 아민을 만드는 반응은?\n2. 에스터 두 분자 → β-케토 에스터, 그리고 분자 내 판은?\n3. 마이클 + 분자 내 알돌 축합은?\n4. 4차 암모늄 제거와 다이아조늄 + CuX 반응은?\n5. Pd 짝지음 두 가지(유기붕소, 알켄)는?\n6. 사이클로프로페인 만드는 반응과 Ru 상호교환 촉매는?\n7. [3,3] 자리옮김 세 가지는?\n8. [4+2] 고리화첨가와 페리고리 회전 규칙의 이름은?\n\n📌 족보: 23-10, 23-13, 23-15, 23-18, 24-12, 24-28, 25-12, 25-19, 25-30\n⚠️ 철자 주의: Dieckmann(ck·nn), Simmons-Smith, Grubbs."
     }
   ]
 }
