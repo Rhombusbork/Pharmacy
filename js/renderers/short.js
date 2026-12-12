@@ -61,6 +61,14 @@ function hasOne(normInput, k) {
   });
 }
 
+// 핵심어가 "이름+번호"(caspase-8, M3, CDK4)인데 답에 같은 이름+다른 번호만 있으면 true.
+function wrongNumber(spacedInput, k) {
+  const m = normalize(k).match(/^(.*[a-z가-힣])-?(\d+)$/);
+  if (!m || m[1].length < 1) return false;
+  const re = new RegExp("(?<![a-z])" + m[1].replace(/[.*+?^${}()|[\]\\]/g, "\\$&") + "[-\\s]?(\\d+)", "g");
+  return [...spacedInput.matchAll(re)].some((x) => x[1] !== m[2]);
+}
+
 // 정답 문자열이 "핵심어 · 핵심어 · …" 꼴의 긴 답(족보 서술형)이면 "·"로 나눈 덩어리를 자동 키워드로 쓴다.
 // 덩어리 하나는 그 안 낱말(두 글자 이상, 기호 제외)의 절반 이상이 답에 있으면 맞은 것으로 본다.
 const STOP = new Set(["vs", "및", "또는", "등"]);
@@ -85,7 +93,9 @@ function grade(input, question) {
   if (kws) {
     const need = question.minKeywords ?? kws.length;
     const missing = kws.filter((k) => !hasKeyword(normInput, k));
-    return { correct: kws.length - missing.length >= need, missing };
+    // 번호만 다른 틀린 답(caspase-8 자리에 caspase-9, M3 자리에 M2)을 쓰면 핵심어 수가 넘어도 오답.
+    const wrong = missing.filter((k) => wrongNumber(input.normalize("NFKC").toLowerCase(), k));
+    return { correct: !wrong.length && kws.length - missing.length >= need, missing, wrong };
   }
   const chunks = autoChunks(answers[0]);
   if (chunks && chunks.length) {
@@ -130,7 +140,7 @@ export function render(question, container, onAnswer) {
     answered = true;
 
     const response = input.value;
-    const { correct, missing } = grade(response, question);
+    const { correct, missing, wrong = [] } = grade(response, question);
 
     input.disabled = true;
     submitBtn.disabled = true;
@@ -141,6 +151,12 @@ export function render(question, container, onAnswer) {
     container.appendChild(resultLine);
 
     // 핵심어 채점이면 빠진 핵심어를 보여 준다(정답이어도 일부가 빠졌으면 알려 줌)
+    if (wrong.length) {
+      const wLine = document.createElement("p");
+      wLine.className = "short-answer";
+      wLine.textContent = `번호가 틀림: ${wrong.join(", ")} 자리에 다른 번호를 씀`;
+      container.appendChild(wLine);
+    }
     if (missing.length) {
       const missLine = document.createElement("p");
       missLine.className = "short-answer";
