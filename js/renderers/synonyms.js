@@ -3,7 +3,7 @@
 // 새 용어가 생기면 여기에 한 줄 추가한다.
 const GROUPS = `
 사이토크롬 c = cytochrome c = 시토크롬 c
-아팝토솜 = apoptosome
+아팝토솜 = apoptosome = 아폽토솜
 세포사멸 = apoptosis = 아폽토시스
 리소좀 = lysosome
 소포체 = endoplasmic reticulum = ER

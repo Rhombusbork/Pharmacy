@@ -16,6 +16,7 @@ function normalize(s, mu = "u") {
   return s.trim().replace(/\s+/g, "").normalize("NFKC").toLowerCase()
     .replace(/[α-ωϵϕ]/g, (c) => (c === "μ" ? mu : GREEK[c] ?? c))
     .replace(/[−–—‐]/g, "-")
+    .replace(/(?<=[a-z0-9가-힣])-(?=[a-z0-9가-힣])/g, "") // caspase-3 = caspase 3 = caspase3, Bcl-2 = Bcl2
     .replace(/[′’‘`´]/g, "'");
 }
 
@@ -36,7 +37,7 @@ for (const g of SYNONYM_GROUPS) for (const n of g) {
   SYN.set(key, [...new Set([...(SYN.get(key) || []), ...g])]);
 }
 function variants(k) {
-  const out = [k];
+  const out = [k, k.replace(/\s*\([^()]*\)/g, "")]; // 괄호 부분은 안 써도 됨: 내인성(안) = 내인성
   for (const t of [k, k.replace(/\s*\([^()]*\)/g, "")]) for (const n of SYN.get(normalize(t)) || []) out.push(n);
   return [...new Set(out)];
 }
