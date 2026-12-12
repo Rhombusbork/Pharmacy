@@ -2,6 +2,7 @@
 
 import { registerRenderer } from "./registry.js";
 import { renderRichText } from "../ui/richtext.js";
+import { SYNONYM_GROUPS } from "./synonyms.js";
 
 // 그리스 문자 → 알파벳 (Gsα = gsa, β-제거 = b-제거). μ는 u로(μm = um), 아래 isCorrect에서 m도 인정.
 const GREEK = {
@@ -28,10 +29,26 @@ function stem(k) {
   return k;
 }
 
-// 키워드 하나가 답 안에 들어 있나 (μ는 u·m 둘 다)
+// 같은 뜻 다른 표기(synonyms.js): 핵심어(괄호 부분을 뺀 것도)가 묶음에 있으면 묶음의 다른 이름도 인정.
+const SYN = new Map();
+for (const g of SYNONYM_GROUPS) for (const n of g) {
+  const key = normalize(n);
+  SYN.set(key, [...new Set([...(SYN.get(key) || []), ...g])]);
+}
+function variants(k) {
+  const out = [k];
+  for (const t of [k, k.replace(/\s*\([^()]*\)/g, "")]) for (const n of SYN.get(normalize(t)) || []) out.push(n);
+  return [...new Set(out)];
+}
+
+// 키워드 하나가 답 안에 들어 있나 (μ는 u·m 둘 다, 같은 뜻 다른 표기도)
+function hasKeyword(normInput, k) {
+  return variants(k).some((v) => hasOne(normInput, v));
+}
+
 // 여러 낱말 키워드("GTPase 활성이 멈춰")는 낱말별로 본다: 한 글자 낱말(B 소단위의 B)은 꼭 있어야 하고,
 // 두 글자 이상 낱말은 절반(올림) 이상 있으면 된다. 붙여 쓴 그대로 있어도 맞다.
-function hasKeyword(normInput, k) {
+function hasOne(normInput, k) {
   return ["u", "m"].some((mu) => {
     const nk = normalize(k, mu);
     if (nk === "" || normInput.includes(stem(nk))) return true;
