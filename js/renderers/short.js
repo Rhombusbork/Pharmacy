@@ -16,7 +16,7 @@ function normalize(s, mu = "u") {
   return s.trim().replace(/\s+/g, "").normalize("NFKC").toLowerCase()
     .replace(/[α-ωϵϕ]/g, (c) => (c === "μ" ? mu : GREEK[c] ?? c))
     .replace(/[−–—‐]/g, "-")
-    .replace(/(?<=[a-z0-9가-힣])-(?=[a-z0-9가-힣])/g, "") // caspase-3 = caspase 3 = caspase3, Bcl-2 = Bcl2
+    .replace(/-/g, "") // 하이픈·빼기 무시: caspase-3 = caspase3, Bcl-2 = Bcl2, Cl⁻이 = Cl-이 (전하 −도 같이 무시)
     .replace(/[′’‘`´]/g, "'");
 }
 
@@ -45,7 +45,8 @@ function variants(k) {
 // 키워드 하나가 답 안에 들어 있나 (μ는 u·m 둘 다, 같은 뜻 다른 표기도)
 function hasKeyword(normInput, k) {
   // "A + B"(띄어 쓴 +)는 A와 B 둘 다 있어야 한다. (n+1, Na⁺처럼 붙은 +는 그대로)
-  const parts = k.split(/\s+\+\s+/);
+  // "A, B, C"(쉼표 목록 하나가 굵은 핵심어)는 쉼표 덩어리마다 따로 본다(모두 필요, 덩어리 안은 낱말 절반 규칙).
+  const parts = k.split(/\s+\+\s+|,\s+/);
   if (parts.length > 1) return parts.every((p) => hasKeyword(normInput, p));
   return variants(k).some((v) => hasOne(normInput, v));
 }
@@ -61,7 +62,7 @@ function hasOne(normInput, k) {
     const raw = k.trim().split(/[\s/·]+/).filter((w) => /[\p{L}\p{N}]/u.test(w));
     if (raw.length < 2) return false;
     const has = (w) => [w, ...(SYN.get(normalize(w)) || [])].some((v) => normInput.includes(stem(normalize(v, mu))));
-    const one = raw.filter((w) => stem(normalize(w, mu)).length === 1), long = raw.filter((w) => stem(normalize(w, mu)).length > 1);
+    const one = raw.filter((w) => stem(normalize(w, mu)).length === 1 && !/^[가-힣]$/.test(w)), long = raw.filter((w) => stem(normalize(w, mu)).length > 1); // 한글 한 글자(든·및)는 세지 않는다
     return one.every(has) && long.filter(has).length >= Math.ceil(long.length / 2);
   });
 }
