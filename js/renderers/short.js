@@ -52,11 +52,12 @@ function hasOne(normInput, k) {
   return ["u", "m"].some((mu) => {
     const nk = normalize(k, mu);
     if (nk === "" || normInput.includes(stem(nk))) return true;
-    const words = k.trim().split(/\s+/).map((w) => stem(normalize(w, mu))).filter(Boolean);
-    if (words.length < 2) return false;
-    const one = words.filter((w) => w.length === 1), long = words.filter((w) => w.length > 1);
-    return one.every((w) => normInput.includes(w)) &&
-      long.filter((w) => normInput.includes(w)).length >= Math.ceil(long.length / 2);
+    // 낱말은 공백·/·로 나눈다(Bax/Bak = Bax Bak). 낱말마다 같은 뜻 다른 표기도 인정(미토콘드리아 = mitochondria).
+    const raw = k.trim().split(/[\s/·]+/).filter(Boolean);
+    if (raw.length < 2) return false;
+    const has = (w) => [w, ...(SYN.get(normalize(w)) || [])].some((v) => normInput.includes(stem(normalize(v, mu))));
+    const one = raw.filter((w) => stem(normalize(w, mu)).length === 1), long = raw.filter((w) => stem(normalize(w, mu)).length > 1);
+    return one.every(has) && long.filter(has).length >= Math.ceil(long.length / 2);
   });
 }
 

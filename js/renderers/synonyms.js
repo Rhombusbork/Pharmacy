@@ -7,7 +7,11 @@ const GROUPS = `
 세포사멸 = apoptosis = 아폽토시스
 리소좀 = lysosome
 소포체 = endoplasmic reticulum = ER
-미토콘드리아 외막 = mitochondrial outer membrane = 외막
+미토콘드리아 외막 = mitochondrial outer membrane = outer mitochondrial membrane
+미토콘드리아 = mitochondria = mitochondrion = mitochondrial
+외막 = outer membrane
+내인성 = intrinsic
+외인성 = extrinsic
 엔도사이토시스 = endocytosis = 세포내이입
 글루타티온 = glutathione = GSH
 인슐린 = insulin
