@@ -62,17 +62,16 @@
     },
     {
       "id": 5,
-      "question": "[18. Simmons-Smith 반응 (Ch26)] 질문에 답하시오 (핵심어 3개 모두 들어가면 정답)\nQ. Simmons-Smith 반응의 시약과 생성물은?",
+      "question": "[18. Simmons-Smith 반응 (Ch26)] 질문에 답하시오 (핵심어 2개 모두 들어가면 정답)\nQ. Simmons-Smith 반응의 시약과 생성물은?",
       "answer": [
         "알켄 + CH₂I₂, Zn(Cu) → 사이클로프로페인: Simmons-Smith 반응."
       ],
       "keywords": [
         "CH₂I₂",
-        "Zn(Cu)",
-        "Simmons-Smith"
+        "Zn(Cu)"
       ],
-      "minKeywords": 3,
-      "explanation": "핵심어: CH₂I₂, Zn(Cu), Simmons-Smith\n\n모범 답: 알켄 + CH₂I₂, Zn(Cu) → 사이클로프로페인: Simmons-Smith 반응.\n\n— 개념 시트 —\n원리 CH₂ 조각(카벤과 비슷한 것)이 C=C에 한 번에 붙어 삼원 고리를 만든다.\n\n답안\n1. 알켄 + CH₂I₂, Zn(Cu) → 사이클로프로페인: Simmons-Smith 반응.\n2. 알켄의 cis/trans 배치가 생성물에 그대로 남는 입체특이적 반응이다.\n3. 사이클로헥센 → 바이사이클로[4.1.0]헵테인.\n\n질문 사슬\n1. Simmons-Smith 반응의 시약과 생성물은?\n2. Simmons-Smith 반응의 입체 특성은?\n3. 사이클로헥센의 Simmons-Smith 반응 생성물은?\n\n📌 족보: 24-27, 25-27"
+      "minKeywords": 2,
+      "explanation": "핵심어: CH₂I₂, Zn(Cu)\n\n모범 답: 알켄 + CH₂I₂, Zn(Cu) → 사이클로프로페인: Simmons-Smith 반응.\n\n— 개념 시트 —\n원리 CH₂ 조각(카벤과 비슷한 것)이 C=C에 한 번에 붙어 삼원 고리를 만든다.\n\n답안\n1. 알켄 + CH₂I₂, Zn(Cu) → 사이클로프로페인: Simmons-Smith 반응.\n2. 알켄의 cis/trans 배치가 생성물에 그대로 남는 입체특이적 반응이다.\n3. 사이클로헥센 → 바이사이클로[4.1.0]헵테인.\n\n질문 사슬\n1. Simmons-Smith 반응의 시약과 생성물은?\n2. Simmons-Smith 반응의 입체 특성은?\n3. 사이클로헥센의 Simmons-Smith 반응 생성물은?\n\n📌 족보: 24-27, 25-27"
     },
     {
       "id": 6,

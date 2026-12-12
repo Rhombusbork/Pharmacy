@@ -5,7 +5,7 @@
   "questions": [
     {
       "id": 1,
-      "question": "[15. 아민 합성: Gabriel·LiAlH₄ 환원 (Ch25) ⭐] 빈칸 2개를 순서대로 쓰시오 (쉼표로 구분)\nQ. LiAlH₄가 나이트릴에 하는 일은?\n\nLiAlH₄는 （①）(R–C≡N)을 1차 아민 R–（②）NH₂로 환원한다.",
+      "question": "[15. 아민 합성: Gabriel·LiAlH₄ 환원 (Ch25) ⭐] 빈칸 2개를 순서대로 쓰시오 (쉼표로 구분)\nQ. LiAlH₄가 나이트릴에 하는 일은?\n\nLiAlH₄는 （①）을 1차 아민 R–（②）NH₂로 환원한다.",
       "answer": [
         "나이트릴, CH₂",
         "나이트릴,CH₂",
@@ -20,17 +20,16 @@
     },
     {
       "id": 2,
-      "question": "[15. 아민 합성: Gabriel·LiAlH₄ 환원 (Ch25) ⭐] 질문에 답하시오 (핵심어 3개 모두 들어가면 정답)\nQ. Gabriel 합성의 순서는?",
+      "question": "[15. 아민 합성: Gabriel·LiAlH₄ 환원 (Ch25) ⭐] 질문에 답하시오 (핵심어 2개 모두 들어가면 정답)\nQ. Gabriel 합성의 순서는?",
       "answer": [
         "Gabriel 합성: 프탈이미드 음이온 + R–X(SN2) → 가수분해(또는 N₂H₄) → R–NH₂."
       ],
       "keywords": [
-        "Gabriel",
         "SN2",
         "N₂H₄"
       ],
-      "minKeywords": 3,
-      "explanation": "핵심어: Gabriel, SN2, N₂H₄\n\n모범 답: Gabriel 합성: 프탈이미드 음이온 + R–X(SN2) → 가수분해(또는 N₂H₄) → R–NH₂.\n\n— 개념 시트 —\n원리 Gabriel은 프탈이미드로 N을 하나만 붙여 1차 아민만 만든다. LiAlH₄는 C=O와 C≡N을 CH₂로 바꿔 아민을 만든다.\n\n답안\n1. Gabriel 합성: 프탈이미드 음이온 + R–X(SN2) → 가수분해(또는 N₂H₄) → R–NH₂.\n2. Gabriel은 1차 아민만 만들며, R–X는 SN2가 가능한 메틸·1차(일부 2차)여야 한다.\n3. 그래서 아닐린류(N이 벤젠에 직접), 2차 아민, N이 3차 탄소에 붙은 아민은 만들 수 없다.\n4. LiAlH₄는 아마이드의 C=O를 CH₂로 바꿔 아민을 만든다(RCONH₂ → RCH₂NH₂).\n5. LiAlH₄는 나이트릴(R–C≡N)을 1차 아민 R–CH₂NH₂로 환원한다.\n\n질문 사슬\n1. Gabriel 합성의 순서는?\n2. Gabriel로 만드는 아민과 R–X 조건은?\n3. Gabriel로 못 만드는 아민은?\n4. LiAlH₄가 아마이드에 하는 일은?\n5. LiAlH₄가 나이트릴에 하는 일은?\n\n📌 족보: 23-9, 23-10, 24-16, 25-6, 24-22, 23-11, 24-17, 25-16\n⚠️ 벤질아민은 Gabriel로 만들 수 있다(PhCH₂Br은 SN2를 잘 함)."
+      "minKeywords": 2,
+      "explanation": "핵심어: SN2, N₂H₄\n\n모범 답: Gabriel 합성: 프탈이미드 음이온 + R–X(SN2) → 가수분해(또는 N₂H₄) → R–NH₂.\n\n— 개념 시트 —\n원리 Gabriel은 프탈이미드로 N을 하나만 붙여 1차 아민만 만든다. LiAlH₄는 C=O와 C≡N을 CH₂로 바꿔 아민을 만든다.\n\n답안\n1. Gabriel 합성: 프탈이미드 음이온 + R–X(SN2) → 가수분해(또는 N₂H₄) → R–NH₂.\n2. Gabriel은 1차 아민만 만들며, R–X는 SN2가 가능한 메틸·1차(일부 2차)여야 한다.\n3. 그래서 아닐린류(N이 벤젠에 직접), 2차 아민, N이 3차 탄소에 붙은 아민은 만들 수 없다.\n4. LiAlH₄는 아마이드의 C=O를 CH₂로 바꿔 아민을 만든다(RCONH₂ → RCH₂NH₂).\n5. LiAlH₄는 나이트릴(R–C≡N)을 1차 아민 R–CH₂NH₂로 환원한다.\n\n질문 사슬\n1. Gabriel 합성의 순서는?\n2. Gabriel로 만드는 아민과 R–X 조건은?\n3. Gabriel로 못 만드는 아민은?\n4. LiAlH₄가 아마이드에 하는 일은?\n5. LiAlH₄가 나이트릴에 하는 일은?\n\n📌 족보: 23-9, 23-10, 24-16, 25-6, 24-22, 23-11, 24-17, 25-16\n⚠️ 벤질아민은 Gabriel로 만들 수 있다(PhCH₂Br은 SN2를 잘 함)."
     },
     {
       "id": 3,
@@ -72,16 +71,15 @@
     },
     {
       "id": 6,
-      "question": "[15. 아민 합성: Gabriel·LiAlH₄ 환원 (Ch25) ⭐] 질문에 답하시오 (핵심어 2개 모두 들어가면 정답)\nQ. LiAlH₄가 나이트릴에 하는 일은?",
+      "question": "[15. 아민 합성: Gabriel·LiAlH₄ 환원 (Ch25) ⭐] 질문에 답하시오 (핵심어 1개 들어가면 정답)\nQ. LiAlH₄가 나이트릴에 하는 일은?",
       "answer": [
         "LiAlH₄는 나이트릴(R–C≡N)을 1차 아민 R–CH₂NH₂로 환원한다."
       ],
       "keywords": [
-        "나이트릴",
         "CH₂"
       ],
-      "minKeywords": 2,
-      "explanation": "핵심어: 나이트릴, CH₂\n\n모범 답: LiAlH₄는 나이트릴(R–C≡N)을 1차 아민 R–CH₂NH₂로 환원한다.\n\n— 개념 시트 —\n원리 Gabriel은 프탈이미드로 N을 하나만 붙여 1차 아민만 만든다. LiAlH₄는 C=O와 C≡N을 CH₂로 바꿔 아민을 만든다.\n\n답안\n1. Gabriel 합성: 프탈이미드 음이온 + R–X(SN2) → 가수분해(또는 N₂H₄) → R–NH₂.\n2. Gabriel은 1차 아민만 만들며, R–X는 SN2가 가능한 메틸·1차(일부 2차)여야 한다.\n3. 그래서 아닐린류(N이 벤젠에 직접), 2차 아민, N이 3차 탄소에 붙은 아민은 만들 수 없다.\n4. LiAlH₄는 아마이드의 C=O를 CH₂로 바꿔 아민을 만든다(RCONH₂ → RCH₂NH₂).\n5. LiAlH₄는 나이트릴(R–C≡N)을 1차 아민 R–CH₂NH₂로 환원한다.\n\n질문 사슬\n1. Gabriel 합성의 순서는?\n2. Gabriel로 만드는 아민과 R–X 조건은?\n3. Gabriel로 못 만드는 아민은?\n4. LiAlH₄가 아마이드에 하는 일은?\n5. LiAlH₄가 나이트릴에 하는 일은?\n\n📌 족보: 23-9, 23-10, 24-16, 25-6, 24-22, 23-11, 24-17, 25-16\n⚠️ 벤질아민은 Gabriel로 만들 수 있다(PhCH₂Br은 SN2를 잘 함)."
+      "minKeywords": 1,
+      "explanation": "핵심어: CH₂\n\n모범 답: LiAlH₄는 나이트릴(R–C≡N)을 1차 아민 R–CH₂NH₂로 환원한다.\n\n— 개념 시트 —\n원리 Gabriel은 프탈이미드로 N을 하나만 붙여 1차 아민만 만든다. LiAlH₄는 C=O와 C≡N을 CH₂로 바꿔 아민을 만든다.\n\n답안\n1. Gabriel 합성: 프탈이미드 음이온 + R–X(SN2) → 가수분해(또는 N₂H₄) → R–NH₂.\n2. Gabriel은 1차 아민만 만들며, R–X는 SN2가 가능한 메틸·1차(일부 2차)여야 한다.\n3. 그래서 아닐린류(N이 벤젠에 직접), 2차 아민, N이 3차 탄소에 붙은 아민은 만들 수 없다.\n4. LiAlH₄는 아마이드의 C=O를 CH₂로 바꿔 아민을 만든다(RCONH₂ → RCH₂NH₂).\n5. LiAlH₄는 나이트릴(R–C≡N)을 1차 아민 R–CH₂NH₂로 환원한다.\n\n질문 사슬\n1. Gabriel 합성의 순서는?\n2. Gabriel로 만드는 아민과 R–X 조건은?\n3. Gabriel로 못 만드는 아민은?\n4. LiAlH₄가 아마이드에 하는 일은?\n5. LiAlH₄가 나이트릴에 하는 일은?\n\n📌 족보: 23-9, 23-10, 24-16, 25-6, 24-22, 23-11, 24-17, 25-16\n⚠️ 벤질아민은 Gabriel로 만들 수 있다(PhCH₂Br은 SN2를 잘 함)."
     },
     {
       "id": 7,
