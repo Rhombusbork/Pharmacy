@@ -44,6 +44,9 @@ function variants(k) {
 
 // 키워드 하나가 답 안에 들어 있나 (μ는 u·m 둘 다, 같은 뜻 다른 표기도)
 function hasKeyword(normInput, k) {
+  // "A + B"(띄어 쓴 +)는 A와 B 둘 다 있어야 한다. (n+1, Na⁺처럼 붙은 +는 그대로)
+  const parts = k.split(/\s+\+\s+/);
+  if (parts.length > 1) return parts.every((p) => hasKeyword(normInput, p));
   return variants(k).some((v) => hasOne(normInput, v));
 }
 
