@@ -75,6 +75,8 @@ export function renderQuiz(container, entry, onFinish) {
   function onKeydown(e) {
     if (e.key === "Enter" && !nextBtn.hidden) {
       e.preventDefault();
+      // Shift+Enter = "맞은 걸로 처리" 누르고 바로 다음 문제로
+      if (e.shiftKey) container.querySelector(".fix-correct-btn:not(:disabled)")?.click();
       goNext();
     }
   }

@@ -174,7 +174,7 @@ export function render(question, container, onAnswer) {
       const fixBtn = document.createElement("button");
       fixBtn.type = "button";
       fixBtn.className = "fix-correct-btn";
-      fixBtn.textContent = "맞은 걸로 처리";
+      fixBtn.textContent = "맞은 걸로 처리 (Shift+Enter)";
       fixBtn.addEventListener("click", () => {
         fixBtn.disabled = true;
         resultLine.textContent = "정답으로 정정됨";
