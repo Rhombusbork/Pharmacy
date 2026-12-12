@@ -54,7 +54,8 @@ function hasOne(normInput, k) {
     const nk = normalize(k, mu);
     if (nk === "" || normInput.includes(stem(nk))) return true;
     // 낱말은 공백·/·로 나눈다(Bax/Bak = Bax Bak). 낱말마다 같은 뜻 다른 표기도 인정(미토콘드리아 = mitochondria).
-    const raw = k.trim().split(/[\s/·]+/).filter(Boolean);
+    // +·→ 같은 기호만 있는 낱말은 뺀다(세라마이드 + 포스포콜린 = 세라마이드와 포스포콜린).
+    const raw = k.trim().split(/[\s/·]+/).filter((w) => /[\p{L}\p{N}]/u.test(w));
     if (raw.length < 2) return false;
     const has = (w) => [w, ...(SYN.get(normalize(w)) || [])].some((v) => normInput.includes(stem(normalize(v, mu))));
     const one = raw.filter((w) => stem(normalize(w, mu)).length === 1), long = raw.filter((w) => stem(normalize(w, mu)).length > 1);
